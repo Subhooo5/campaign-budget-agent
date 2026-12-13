@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1278,
+   "output_tokens": 210,
+   "status": "ok",
+   "usd": 0.009598200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_67 receives $72 in Greater London, where its confirmed cost per outcome is $4.8 against $7.69 for ad_68 there, with a stock-related cancellation rate of 4.65% within the 8% limit. ad_68 receives $35 in West Midlands, where its confirmed cost per outcome is $11.67 and its cancellation rate of 5.88% meets the 8% limit. No ad is excluded. $38 of the $145 budget stays unallocated because the plan places no further spend beyond these two allocations."
+ },
+ "key": "43cedc3726e6b49943524431a75a369da20e5c41dbf3ad979ac296bec51fca51",
+ "label": "writer:case_430",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1278,
+  "output_tokens": 210
+ },
+ "usd": 0.009598200000000001
+}

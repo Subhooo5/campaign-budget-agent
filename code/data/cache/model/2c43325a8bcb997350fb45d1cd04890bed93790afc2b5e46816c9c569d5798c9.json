@@ -1,0 +1,49 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "cream armchair",
+     "bookshelf with books",
+     "blue fabric in foreground"
+    ],
+    "on_screen_text": [
+     "SAMSUNG",
+     "presents"
+    ],
+    "people": [
+     "woman with long highlighted hair in dark knit sweater gesturing with hand",
+     "person partially visible at right edge"
+    ],
+    "setting": "living room with bookshelves"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "cream armchair",
+     "bookshelf with books",
+     "blue fabric in foreground"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman with long highlighted hair in dark knit sweater gesturing with hands",
+     "person partially visible in foreground"
+    ],
+    "setting": "living room with bookshelves"
+   }
+  ]
+ },
+ "key": "2c43325a8bcb997350fb45d1cd04890bed93790afc2b5e46816c9c569d5798c9",
+ "label": "media:media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 241
+ },
+ "usd": 0.00026723000000000003
+}

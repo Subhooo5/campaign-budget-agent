@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Garmin Fenix smartwatch",
+     "black watch strap",
+     "yellow price tag",
+     "two yellow ornaments"
+    ],
+    "on_screen_text": [
+     "Save $250"
+    ],
+    "people": [],
+    "setting": "blue holiday patterned background"
+   }
+  ]
+ },
+ "key": "c81eebbb01fbb6ac97b62c3f3a5743526ed92502d8c7d3dc7985cd9948902bcd",
+ "label": "media:media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 102
+ },
+ "usd": 0.0022345999999999998
+}

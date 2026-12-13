@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1515,
+   "output_tokens": 329,
+   "status": "parse_error",
+   "usd": 0.0003288
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1887,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.00029400000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_63 in designated area A with $50 and ad_64 in designated area B with $80, leaving $10 unallocated, because the primary metric is cost per outcome and both funded ads meet the 5% install eligibility rejection limit. ad_164 is not funded because its secondary result of 9.57 misses the limit despite a lower cost per outcome. The proposed creative comparison should not change today's spend because it is awaiting approval and has no completed results."
+ },
+ "key": "b5f10eac124fb9756f8164394d9a5f367bcaee2ef16175ae88067372242a8b2e",
+ "label": "writer:case_600",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1887,
+  "output_tokens": 185
+ },
+ "usd": 0.00029400000000000004
+}

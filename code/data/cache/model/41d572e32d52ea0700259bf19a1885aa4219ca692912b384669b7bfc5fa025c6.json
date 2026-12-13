@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1521,
+   "output_tokens": 217,
+   "status": "ok",
+   "usd": 0.010710200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD goes to ad_47 in the Northeast for scope_733, where it has the lowest confirmed cost per outcome at 3.68 USD and a failed guide delivery rate of 6.29 percent, within the 8 percent limit. The breakdown that matters is by scope: in scope_732, ad_46 was cheaper at 4.55 USD versus 8.59 USD for ad_47, but scope_733 reverses that. Neither ad is funded in scope_732 because there is no room under the scope cap, and no budget is left unallocated."
+ },
+ "key": "41d572e32d52ea0700259bf19a1885aa4219ca692912b384669b7bfc5fa025c6",
+ "label": "writer:case_169",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1521,
+  "output_tokens": 217
+ },
+ "usd": 0.010710200000000001
+}

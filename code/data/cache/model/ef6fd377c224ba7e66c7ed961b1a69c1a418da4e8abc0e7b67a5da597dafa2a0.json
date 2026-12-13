@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 764,
+   "output_tokens": 113,
+   "status": "ok",
+   "usd": 0.00013808
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $162, but the plan allocations only fund ad_50 with $125; ad_999 does not appear in the plan data and is not funded.",
+   "Rationale says the only funded ad is ad_999, contradicting the plan where ad_50 is the only allocation."
+  ]
+ },
+ "key": "ef6fd377c224ba7e66c7ed961b1a69c1a418da4e8abc0e7b67a5da597dafa2a0",
+ "label": "evaluator:case_44:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 764,
+  "output_tokens": 113
+ },
+ "usd": 0.00013808
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2816,
+   "output_tokens": 278,
+   "status": "ok",
+   "usd": 0.0171102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funding goes to ad_47 in the Northeast ($78) and ad_48 on the West Coast ($66), the ads with the strongest cost per outcome among those meeting the 92 percent delivery-success floor (ad_47 at $3.73 and 93.75 percent; ad_48 at $4.62 and 94.12 percent). The Northeast volume leader, ad_48 with 20 confirmed downloads, delivered 80 percent against the 92 floor, so it is not funded there; the gap is not stated in the facts. ad_46 is unfunded in both regions because its delivery result was pending at the cutoff, ad_49 misses the limit in both, and ad_47 misses it on the West Coast. $56 stays unallocated."
+ },
+ "key": "90be290e7a89ddeb7619d419ab4e8a90f85d8be2f2ef1d910630d721b8f0f7e8",
+ "label": "writer:case_11",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2816,
+  "output_tokens": 278
+ },
+ "usd": 0.0171102
+}

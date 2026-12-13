@@ -1,0 +1,262 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "app window with automations screen",
+     "green New automation button",
+     "green Start automating button",
+     "mouse cursor",
+     "automation template cards",
+     "left sidebar menu"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Automations",
+     "New automation",
+     "Set up automations",
+     "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+     "Start automating",
+     "Issue triage",
+     "Changelog draft",
+     "Repo audit",
+     "Telemetry review"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 1,
+    "objects": [
+     "app window with automations screen",
+     "green New automation button",
+     "green Start automating button",
+     "mouse cursor",
+     "zoomed interface"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Set up automations",
+     "Start automating",
+     "New automation",
+     "Issue triage",
+     "Changelog draft"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 2,
+    "objects": [
+     "zoomed app window",
+     "green New automation button",
+     "green Start automating button",
+     "mouse cursor on button",
+     "calendar icon"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "New automation",
+     "Set up automations",
+     "Start automating"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Create"
+    ],
+    "frame_index": 3,
+    "objects": [
+     "new automation dialog",
+     "name field",
+     "trigger dropdown",
+     "time of day dropdown",
+     "day of week dropdown",
+     "cloud toggle",
+     "empty prompt box",
+     "Cancel button",
+     "green Create button"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "New automation",
+     "Name",
+     "Changelog Draft",
+     "Trigger",
+     "Time of day",
+     "Day of week",
+     "Weekly",
+     "10:00 AM",
+     "Friday",
+     "Run in the cloud",
+     "Run even when your computer is off, triggered by events or on a schedule.",
+     "Prompt",
+     "Autopilot",
+     "GPT-5.6 Sol",
+     "Medium",
+     "github-copilot-app",
+     "New worktree",
+     "Cancel",
+     "Create"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Create"
+    ],
+    "frame_index": 4,
+    "objects": [
+     "new automation dialog",
+     "filled prompt box",
+     "mouse cursor",
+     "cloud toggle",
+     "Cancel button",
+     "green Create button"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "New automation",
+     "Name",
+     "Changelog Draft",
+     "Trigger",
+     "Time of day",
+     "Day of week",
+     "Weekly",
+     "10:00 AM",
+     "Friday",
+     "Run in the cloud",
+     "Run even when your computer is off, triggered by events or on a schedule.",
+     "Prompt",
+     "Summarize key merged PRs this week into a release-note draft",
+     "Autopilot",
+     "GPT-5.6 Sol",
+     "Medium",
+     "github-copilot-app",
+     "New worktree",
+     "Cancel",
+     "Create"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation"
+    ],
+    "frame_index": 5,
+    "objects": [
+     "app window showing changelog draft automation run",
+     "prompt message bubble",
+     "command log lines",
+     "green Run automation button",
+     "Open as session button",
+     "Edit button",
+     "sidebar menu"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+     "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation"
+    ],
+    "frame_index": 6,
+    "objects": [
+     "app window showing changelog draft automation run",
+     "prompt message bubble",
+     "command log lines",
+     "green Run automation button",
+     "sidebar menu"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+     "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than listing internal refactors or minor polish."
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation"
+    ],
+    "frame_index": 7,
+    "objects": [
+     "app window showing release notes draft",
+     "green Run automation button",
+     "Open as session button",
+     "Edit button",
+     "sidebar menu",
+     "linked PR numbers"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Release notes draft — August 17–21, 2026",
+     "Highlights",
+     "More capable pull request workflows",
+     "Better session and project navigation",
+     "Improved canvas authoring",
+     "Stronger Windows and WSL support"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   }
+  ]
+ },
+ "key": "778f1b834371e9f82fd512f3466bf59c4eb2f95332929695ce3cf885082d43d5",
+ "label": "media:media/github/automate-release-notes-1123269653856922.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 4330,
+  "output_tokens": 1800
+ },
+ "usd": 0.0268506
+}

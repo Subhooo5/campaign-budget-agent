@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 959,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.0001832
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 is funded for ad_61 in US Eastern (scope_1240) because it meets the creative gate and the primary metric cost_per_outcome is 4.81 with a two-channel publication failure rate of 8.2, within the limit of 12. ad_58 is not funded because no required creative element matched the gate. No budget is left unallocated."
+ },
+ "key": "b895f46bdb8f56cf937fee87a154f4e22065ae00af840d8f8707d1b2b49db2d6",
+ "label": "writer:case_326",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 959,
+  "output_tokens": 149
+ },
+ "usd": 0.0001832
+}

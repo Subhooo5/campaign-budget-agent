@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1223,
+   "output_tokens": 410,
+   "status": "ok",
+   "usd": 0.013378200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_318",
+    "finding": "arm_01 (ad_37): 66 outcomes on $574.98 ($8.71 each), 7.02% invalid estimate rate (32/456), which meets the <=8% limit. arm_02 (ad_154): 150 outcomes on $574.98 ($3.83 each), 6.90% invalid estimate rate (48/696), which also meets the limit. Only the ad copy differed. CTA label, media asset, audience, language setting, market, placement and spend were held fixed, so the difference can be credited to the copy edit."
+   }
+  ],
+  "rationale": "All $155 goes to ad_154 in California, which reached 150 first completed eligible trade-in estimates at $3.83 each with a 6.9% invalid estimate rate, within the <=8% limit. ad_37 is not funded because it cost $8.71 per outcome, though its 7.02% invalid rate also met the limit. The test varied only the ad copy, so the improvement can be credited to that copy edit, the added line about checking whether an Android model qualifies. The facts cover only California, so they support no claim about other markets. No budget is left unallocated."
+ },
+ "key": "71114cf9dfe3b4b735c5a6bf2140c8a7fed26db5a1573dd36c746d217ff0808f",
+ "label": "writer:case_318",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1223,
+  "output_tokens": 410
+ },
+ "usd": 0.013378200000000002
+}

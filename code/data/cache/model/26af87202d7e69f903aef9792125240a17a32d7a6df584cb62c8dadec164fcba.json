@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1282,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.009414200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_123 receives $77 in New York, where it led on net_value at $6158.24 versus $3386.24 for ad_124, with a coastal_collection_return_rate of 6.25% within the 8% limit. ad_124 receives $35 in Massachusetts, where its net_value was $1923.13 and its return rate of 4.55% met the 8% limit. No ad was excluded from funding. The remaining $43 of the $155 budget stays unallocated because the plan placed no further spend in these markets."
+ },
+ "key": "26af87202d7e69f903aef9792125240a17a32d7a6df584cb62c8dadec164fcba",
+ "label": "writer:case_212",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1282,
+  "output_tokens": 200
+ },
+ "usd": 0.009414200000000001
+}

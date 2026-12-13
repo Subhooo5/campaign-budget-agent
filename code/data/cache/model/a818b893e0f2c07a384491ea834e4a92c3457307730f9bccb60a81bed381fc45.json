@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1845,
+   "output_tokens": 944,
+   "status": "ok",
+   "usd": 0.026546200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_216",
+   "element": "first clause of the second sentence of the copy",
+   "proposed_change": "\"Open the app to see your first-order offer, then shop styles that can be delivered to your PIN code.\"",
+   "reason": "ad_216 is the rollout-ready English ad at $5.47 per outcome with 7.46% delivery failures, so this test changes only this clause and keeps the audience, placement, offer, CTA and spend per arm fixed; it switches only if cost per outcome drops and failures stay at or below 10%.",
+   "reference": "Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+   "reference_source": "ad_216"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_455",
+    "finding": "arm_01 (English copy) had 93 outcomes on $509.04, or $5.47 each, with a 7.46% first order delivery failure rate (35/469). arm_02 (Telugu copy) had 69 outcomes on $509.04, or $7.38 each, with a 7.81% rate (35/448). Both arms meet the <=10% limit. Only the copy language changed (en vs te). The audience language setting was en-IN for both arms, and the other elements were held fixed. Because only the copy language differed, the cost difference can be credited to it."
+   }
+  ],
+  "rationale": "All $120 goes to ad_216 in Hyderabad. It has the lower cost per qualifying outcome ($5.47 vs $7.38 for ad_217), and its first order delivery failure rate of 7.46% passes the <=10% limit. ad_217 also passes that limit at 7.81%, but it costs more per outcome, so it gets no allocation. No ads are excluded and no budget is left unallocated. The facts contain no timestamp or image detail, so the go-live call rests on ad_216's copy line \"New to Flipkart? Check the first-order offer in the app.\""
+ },
+ "key": "a818b893e0f2c07a384491ea834e4a92c3457307730f9bccb60a81bed381fc45",
+ "label": "writer:case_455",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1845,
+  "output_tokens": 944
+ },
+ "usd": 0.026546200000000002
+}

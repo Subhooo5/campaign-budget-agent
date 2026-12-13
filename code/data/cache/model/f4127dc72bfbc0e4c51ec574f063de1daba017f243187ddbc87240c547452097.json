@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_76 in West Midlands with 78 USD and ad_75 in Greater London with 68 USD, the lowest-cost confirmed results in each region that also meet the 18 percent dealer no-show limit. Not funded: ad_75 in West Midlands and ad_76 in Greater London, whose secondary results were pending at the cutoff, and ad_80 in Greater London, which misses the limit. The 54 USD remainder stays unallocated because no other eligible ad had a confirmed result meeting the limit at the cutoff."
+ },
+ "key": "f4127dc72bfbc0e4c51ec574f063de1daba017f243187ddbc87240c547452097",
+ "label": "writer:case_18",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2424,
+  "output_tokens": 1021
+ },
+ "usd": 0.0007656999999999999
+}

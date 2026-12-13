@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1631,
+   "output_tokens": 833,
+   "status": "ok",
+   "usd": 0.0234702
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_54",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"See how Ramp Token Spend Management helps finance trace an AI bill back to the team and project that ran it.\"",
+   "reason": "This tests whether a concrete cost-ownership example lowers ad_54's $4.08 cost per outcome while keeping no-show at or below 20%, with only this sentence changed.",
+   "reference": "See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+   "reference_source": "ad_54"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_54 gets $60 in Northeast (cost per outcome $4.08, no-show rate 17.31% within the 20% limit), and ad_55 gets $73 in West Coast ($5.1, 18%). ad_55 in Northeast is not funded: its $3.19 cost is lower, but its 23.33% no-show rate misses the limit. The $63 unallocated covers the proposed Northeast test of ad_54 against one edited element, estimated at $60, so it fits. Switch only if the edit lowers cost per qualifying outcome and no-show stays at or below 20% after both arms settle. The facts give no review date."
+ },
+ "key": "a803209c56aa5c145ef1699c4f774e669fafac7e37b21d4851b07bf99ed80b00",
+ "label": "writer:case_182",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1631,
+  "output_tokens": 833
+ },
+ "usd": 0.0234702
+}

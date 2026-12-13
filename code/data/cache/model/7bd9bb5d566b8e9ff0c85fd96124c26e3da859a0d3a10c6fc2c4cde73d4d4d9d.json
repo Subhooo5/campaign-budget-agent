@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1214,
+   "output_tokens": 428,
+   "status": "parse_error",
+   "usd": 0.0003482
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1685,
+   "output_tokens": 298,
+   "status": "ok",
+   "usd": 0.0003303
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_113",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check that the required workflow works before you publish it, then check the URL.",
+   "reason": "This moves the workflow check earlier in the ad to test the timing question, and the current ad_113 has a 7.69 percent post-publish verification failure rate against the 10 percent limit.",
+   "reference": "Verify that the required workflow works, then publish it and check the URL."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The $145 budget funds ad_113 in Northeast with $82 and ad_114 in West Coast with $48, optimizing cost per verified first published working project (primary) with post-publish verification failure rate at or below 10% as the secondary limit check; both ads meet that limit. $15 stays unallocated, and no ads were excluded from funding."
+ },
+ "key": "7bd9bb5d566b8e9ff0c85fd96124c26e3da859a0d3a10c6fc2c4cde73d4d4d9d",
+ "label": "writer:case_375",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1685,
+  "output_tokens": 298
+ },
+ "usd": 0.0003303
+}

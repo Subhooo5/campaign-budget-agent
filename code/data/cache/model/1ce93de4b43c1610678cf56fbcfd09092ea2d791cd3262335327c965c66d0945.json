@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1627,
+   "output_tokens": 233,
+   "status": "ok",
+   "usd": 0.011454200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $160, ad_81 gets $60 in Atlanta and ad_82 gets $90 in Chicago; both are confirmed on cost per fulfilled first grocery order ($3.91 and $5.62) and keep substitution rate within the 10% limit (6.67% and 7.89%). ad_84 is not funded in Atlanta because its 14.95% substitution rate misses the limit, despite a $2.9 cost per outcome. $10 stays unallocated. The proposed ZIP-check-before-basket comparison is still awaiting approval and has no results, so it should not change today's spend."
+ },
+ "key": "1ce93de4b43c1610678cf56fbcfd09092ea2d791cd3262335327c965c66d0945",
+ "label": "writer:case_628",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1627,
+  "output_tokens": 233
+ },
+ "usd": 0.011454200000000001
+}

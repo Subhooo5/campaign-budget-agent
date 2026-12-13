@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 924,
+   "output_tokens": 311,
+   "status": "parse_error",
+   "usd": 0.0002607
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1278,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.00021660000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_34 in Mumbai with 75 USD, the arm with a confirmed cost per outcome of 8.9 USD and an eligible case return rate of 8 percent, which meets the 10 percent limit. ad_33 is not funded because its outcome was still pending at the cutoff, and the remaining 75 USD stays unallocated."
+ },
+ "key": "df5c76be08a57545d22a673b84fa14e5ad0fcd28ec956add811bbfc9822c6e3d",
+ "label": "writer:case_298",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1278,
+  "output_tokens": 152
+ },
+ "usd": 0.00021660000000000003
+}

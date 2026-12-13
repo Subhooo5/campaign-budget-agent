@@ -1,0 +1,92 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 280,
+   "output_tokens": 374,
+   "status": "ok",
+   "usd": 0.008955399999999999
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "block_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "block_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 6,
+    "kind": "block_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 7,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "0738d64ca7b004ec6938a25f06ae094f8311b507613dc275c023c9146bda6f56",
+ "label": "question:case_477",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 280,
+  "output_tokens": 374
+ },
+ "usd": 0.008955399999999999
+}

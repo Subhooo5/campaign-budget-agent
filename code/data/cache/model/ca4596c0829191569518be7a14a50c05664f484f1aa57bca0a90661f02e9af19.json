@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Christmas tree with gold star topper",
+     "red ribbon wrapped around tree",
+     "gold ornaments",
+     "red and gold wrapped gift boxes",
+     "green gift box",
+     "gold gift tin",
+     "Lindt logo",
+     "gold ornament decoration on wall"
+    ],
+    "on_screen_text": [
+     "Lindt",
+     "Chocolate Gifts",
+     "Delivered",
+     "to your Door"
+    ],
+    "people": [],
+    "setting": "festive red room with Christmas tree"
+   }
+  ]
+ },
+ "key": "ca4596c0829191569518be7a14a50c05664f484f1aa57bca0a90661f02e9af19",
+ "label": "media:media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 166
+ },
+ "usd": 0.00013493
+}

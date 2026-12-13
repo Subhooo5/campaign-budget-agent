@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1383,
+   "output_tokens": 269,
+   "status": "ok",
+   "usd": 0.0111982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Next week's $120 is fully allocated: $70 to ad_46 in the Northeast and $50 to ad_47 on the West Coast, with $0 left unallocated. Both ads are funded on cost per confirmed guide download (ad_46 at $4.52, ad_47 at $6.03), and both meet the failed guide delivery rate limit of 8% (3.03% and 5.26%). No ad is excluded. To test the sizing guide question later, run current ad_46 against ad_46 with one edited element, holding audience, placement, offer, CTA and spend per arm fixed. Switch only if cost per outcome falls and failed delivery stays at or below 8%. That test is proposed and awaiting approval."
+ },
+ "key": "27d4788fcef2463f252ce910f25447db61b86024dc0b6b28f7a2d186033b9a27",
+ "label": "writer:case_401",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1383,
+  "output_tokens": 269
+ },
+ "usd": 0.0111982
+}

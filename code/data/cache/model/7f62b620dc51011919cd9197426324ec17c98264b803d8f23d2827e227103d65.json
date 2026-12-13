@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 940,
+   "output_tokens": 193,
+   "status": "parse_error",
+   "usd": 0.0002033
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1179,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.00022720000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_24 in the United States with 110 USD, the supported US general guide, with a 5.29 USD cost per outcome and a 4.65 percent failed guide delivery rate against the 8 percent limit. Nothing else is funded, and 30 USD stays unallocated because the facts give no comparison or additional approved placement to spend it on. A meaningful opening-copy test by the February readout cannot be confirmed from these facts because no comparison has been planned or completed."
+ },
+ "key": "7f62b620dc51011919cd9197426324ec17c98264b803d8f23d2827e227103d65",
+ "label": "writer:case_459",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 193
+ },
+ "usd": 0.00022720000000000002
+}

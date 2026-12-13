@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1605,
+   "output_tokens": 233,
+   "status": "ok",
+   "usd": 0.0113662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $145 budget, $87 goes to ad_67 in Greater London ($6.77 cost per fulfilled featured multipack order, 5.33% stock related cancellation rate) and $58 to ad_68 in West Midlands ($10.16 per order, 4.88% cancellation), both within the 8% limit. ad_70 is not funded: its $4.9 cost per order is lower, but its 13.04% cancellation rate misses the limit. No budget is unallocated. The proposed comparison on whether retailer availability should appear before the festive montage is awaiting approval and does not change today's spend."
+ },
+ "key": "53a9590da05e5b321939beedbc494cbfe63c2a2abd3dde9133837ce4223f550c",
+ "label": "writer:case_404",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1605,
+  "output_tokens": 233
+ },
+ "usd": 0.0113662
+}

@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "opening line of the copy",
+   "proposed_change": "Open with the pickup-time selector: \"Choose a pickup time at a participating store, then order in the Starbucks app.\"",
+   "reason": "The 00:04–00:07 segment drew 29 CTA clicks from 549 playbacks (5.28 per 100) versus 0.71 in the current opening, so the pickup-time message is the one to test first.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "No budget is allocated in this case: the budget is 0 USD and Seattle's ad_13 spend of 54 USD sits under scope_125, which has no room under its cap, so ad_13 is not funded. The plan reports ad_13 at a cost per outcome of 6 USD from 9 qualifying outcomes, with a seven day uninstall rate of 7.14 percent that meets the 10 percent limit."
+ },
+ "key": "f4def19000c03f4ccdc912d2a0f936cc9f2ebd505c02a47f26e49d3c44825bd7",
+ "label": "writer:case_34",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1499,
+  "output_tokens": 359
+ },
+ "usd": 0.00034219999999999997
+}

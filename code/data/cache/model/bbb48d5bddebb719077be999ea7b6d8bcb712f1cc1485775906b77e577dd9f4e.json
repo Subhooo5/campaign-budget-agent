@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 968,
+   "output_tokens": 188,
+   "status": "ok",
+   "usd": 0.0079182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_37 in California, which has a confirmed cost per outcome of $8.33 across 126 qualifying outcomes and an invalid estimate rate of 4.6%, within the 8% limit. ad_38 in New York also meets the limit at 5.26% but costs more per outcome at $14.57, so it receives no allocation. No budget is left unallocated, so the usable additional spend before the cutoff is the $155 placed on ad_37."
+ },
+ "key": "bbb48d5bddebb719077be999ea7b6d8bcb712f1cc1485775906b77e577dd9f4e",
+ "label": "writer:case_567",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 968,
+  "output_tokens": 188
+ },
+ "usd": 0.0079182
+}

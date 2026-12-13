@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 877,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.000189
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 budget is funded to ad_13 in Seattle (scope_945), the only allocation, with cost_per_outcome at 6.32 USD as the primary metric and seven_day_uninstall_rate at 7.41 percent meeting the 10 percent limit. Nothing is unfunded and no budget stays unallocated. The facts do not give a figure for additional usable spend before the cutoff, and no comparison has completed."
+ },
+ "key": "5f5bf1194c552ebd83e773253c893fe0bdcef951c8128d2b09bf8086256bc38d",
+ "label": "writer:case_467",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 877,
+  "output_tokens": 177
+ },
+ "usd": 0.000189
+}

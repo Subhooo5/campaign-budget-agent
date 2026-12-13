@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1186,
+   "output_tokens": 361,
+   "status": "parse_error",
+   "usd": 0.00031190000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1590,
+   "output_tokens": 385,
+   "status": "ok",
+   "usd": 0.0003643
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 is funded in Dallas–Fort Worth: ad_28 receives 73 and ad_29 receives 72, with objective cost_per_outcome and the number transfer failure rate limit of 10 or below checked as a secondary limit. Both ads meet the secondary limit, but only ad_29 has a confirmed cost per outcome of 9.32 from 60 qualifying outcomes, while ad_28 has no qualifying outcomes and its primary metric is unavailable. Nothing is left unallocated and no ads are excluded."
+ },
+ "key": "82504c7a38d8dde1d075e6c4bfb54acf26019a7a7e1fc010534b40df8ac3dbbc",
+ "label": "writer:case_168",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1590,
+  "output_tokens": 385
+ },
+ "usd": 0.0003643
+}

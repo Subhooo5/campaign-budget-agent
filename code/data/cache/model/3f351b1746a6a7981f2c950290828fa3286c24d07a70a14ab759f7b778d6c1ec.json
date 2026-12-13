@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 128 is fully allocated: ad_71 receives 59 in Nashik and ad_73 receives 69 in Parbhani, both chosen for the lowest cost per verified in-store purchase while meeting the 12 percent parlour code rejection limit. Ad_72 is not funded in either market because its rejection rate misses the limit, and ad_74 is held back because its secondary result was not confirmed."
+ },
+ "key": "3f351b1746a6a7981f2c950290828fa3286c24d07a70a14ab759f7b778d6c1ec",
+ "label": "writer:case_17",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3136,
+  "output_tokens": 172
+ },
+ "usd": 0.00041240000000000005
+}

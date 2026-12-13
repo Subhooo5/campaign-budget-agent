@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1067,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.008594200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_68 in Greater London, with $0 left unallocated. ad_68 and ad_67 tie on cost per fulfilled featured multipack order at $4.6, and both stay under the 8% stock-related cancellation limit (ad_68 at 6%, ad_67 at 5%). ad_67 is not funded because a higher-scoring candidate won the creative gate. The facts do not say whether retailer availability should appear before the festive montage, so the plan makes no call on ordering."
+ },
+ "key": "4f43437acff1162d908fc993f43fe5033852852d619171af2f5257f30bb6691a",
+ "label": "writer:case_171",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1067,
+  "output_tokens": 202
+ },
+ "usd": 0.008594200000000001
+}

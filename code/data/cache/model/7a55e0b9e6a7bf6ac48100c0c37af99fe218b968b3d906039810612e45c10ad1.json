@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1191,
+   "output_tokens": 71,
+   "status": "ok",
+   "usd": 0.003092
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The prose says the $125 goes to ad_50 \"in the Northeast\", but the plan identifies the market only as scope_1380 and never mentions the Northeast."
+  ]
+ },
+ "key": "7a55e0b9e6a7bf6ac48100c0c37af99fe218b968b3d906039810612e45c10ad1",
+ "label": "evaluator:case_44",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 71
+ },
+ "usd": 0.003092
+}

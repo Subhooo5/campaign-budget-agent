@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 986,
+   "output_tokens": 616,
+   "status": "ok",
+   "usd": 0.00041940000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $155 block is allocated to ad_123 in New York, which has the higher confirmed net_value of 3843.07 and a coastal_collection_return_rate of 5.13 percent, within the limit of 8 (<=). ad_124 shows a confirmed net_value of 3403.07 and a return rate of 4.17 percent, meeting the limit too, but it is not funded because no comparison was completed. The plan shows no unallocated budget, and the per-unit contribution terms in the request are not part of this plan's facts, so I cannot calculate value from them."
+ },
+ "key": "47f347e14aec49cb4d66680b83ebabf1f2b26fdd72e95128bb7958440a555f08",
+ "label": "writer:case_158",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 986,
+  "output_tokens": 616
+ },
+ "usd": 0.00041940000000000006
+}

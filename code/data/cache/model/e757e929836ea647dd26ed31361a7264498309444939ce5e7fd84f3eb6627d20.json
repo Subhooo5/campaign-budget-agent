@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 982,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.0001915
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is funded in Texas for ad_132 under scope_1089, using cost per outcome as the primary metric with the first sandbox publish failure rate at or below 10 percent as the secondary limit check. ad_132 meets the limit at 6.35 percent. ad_131 is not funded because the creative gate found no required element matched, so no budget remains unallocated."
+ },
+ "key": "e757e929836ea647dd26ed31361a7264498309444939ce5e7fd84f3eb6627d20",
+ "label": "writer:case_64",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 982,
+  "output_tokens": 161
+ },
+ "usd": 0.0001915
+}

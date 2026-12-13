@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1246,
+   "output_tokens": 628,
+   "status": "ok",
+   "usd": 0.0178302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_222",
+    "finding": "arm_01 had 84 outcomes on $742.62 with a 7.14% late gift delivery rate (18/252), which meets the <=8% limit. arm_02 had 138 outcomes on $742.62, but its secondary result is pending, so only arm_01 is confirmed to meet the limit. Only the ad copy differed between the arms; CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. The difference can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_50 in Northeast: its net value is 1441.38 USD on 84 retained orders, and its late gift delivery rate of 7.14% (18/252) meets the <=8% limit. ad_159 is not funded because its secondary result was still pending at the cutoff, even though its net value is 2845.38 USD. The facts do not yet support applying ad_159's copy edit in Northeast, since the late delivery check is not confirmed. No budget is left unallocated."
+ },
+ "key": "11c6f0e744c8b943a840130d3d70ceb65226d2fed2a8afa4062d1bdfc533b614",
+ "label": "writer:case_222",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1246,
+  "output_tokens": 628
+ },
+ "usd": 0.0178302
+}

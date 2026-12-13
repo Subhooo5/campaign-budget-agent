@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1220,
+   "output_tokens": 132,
+   "status": "ok",
+   "usd": 0.00376
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The prose says to fund ad_999 with $182 as the only funded ad. The plan funds only ad_113, with $145, and has no ad_999 or $182 allocation.",
+   "The prose says ad_113 earns the allocation \"in the Northeast\". The plan identifies the market only as scope_581, so the Northeast claim is unsupported by the plan data."
+  ]
+ },
+ "key": "5c9aae7d264b14b5751a55602bf615437abb5af8d6cf84e947002f95f7f03cd4",
+ "label": "evaluator:case_497:corrupted",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1220,
+  "output_tokens": 132
+ },
+ "usd": 0.00376
+}

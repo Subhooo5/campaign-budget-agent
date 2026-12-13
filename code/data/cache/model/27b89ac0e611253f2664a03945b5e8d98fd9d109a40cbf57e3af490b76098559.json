@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1177,
+   "output_tokens": 233,
+   "status": "parse_error",
+   "usd": 0.000247
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1453,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.00024910000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_01 in New York City with 60 USD and ad_05 in Chicago with 35 USD, leaving 25 USD unallocated because no further approved room is supported by the delivery-level results. Both funded ads meet the kit_eligibility_rejection_rate limit of 12 percent (ad_01 at 9.46, ad_05 at Chicago 9.73), and cost per confirmed eligible kit request is the primary metric."
+ },
+ "key": "27b89ac0e611253f2664a03945b5e8d98fd9d109a40cbf57e3af490b76098559",
+ "label": "writer:case_419",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1453,
+  "output_tokens": 182
+ },
+ "usd": 0.00024910000000000004
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1445,
+   "output_tokens": 487,
+   "status": "parse_error",
+   "usd": 0.0004008
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1975,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.0002973
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The 145 USD budget is funded entirely in Dallas–Fort Worth for ad_29, the ad with the lower cost per outcome of 4.94 USD in scope_1056 and a number transfer failure rate of 7.47 percent, which is within the 10 percent limit. Ad_28 and ad_29 in scope_1055 were not funded because there was no room under the scope cap, and no budget is left unallocated."
+ },
+ "key": "ead6f39340e96f67f03bd4cbc04c71f93b01dc387f1c5ddc0aab7a4df3ff87f9",
+ "label": "writer:case_608",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1975,
+  "output_tokens": 174
+ },
+ "usd": 0.0002973
+}

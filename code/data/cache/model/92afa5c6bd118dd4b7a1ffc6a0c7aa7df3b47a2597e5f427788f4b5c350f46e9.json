@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1226,
+   "output_tokens": 240,
+   "status": "ok",
+   "usd": 0.009990200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_11 in Twin Cities, which recorded 170 confirmed net fulfilled featured Apple units and a late gift fulfillment rate of 2.94%, within the 6% limit. ad_09 also had 170 units and met the limit at 4.17%, but it is not funded because it failed the creative gate: no required element matched, so it does not show the AirPods Max 2 creative that placement requires. Keep the AirPods Max 2 product name visible in ad_11. The facts include no data on holiday pickup availability, so they cannot say whether it should lead the ad. No budget is left unallocated."
+ },
+ "key": "92afa5c6bd118dd4b7a1ffc6a0c7aa7df3b47a2597e5f427788f4b5c350f46e9",
+ "label": "writer:case_516",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1226,
+  "output_tokens": 240
+ },
+ "usd": 0.009990200000000001
+}

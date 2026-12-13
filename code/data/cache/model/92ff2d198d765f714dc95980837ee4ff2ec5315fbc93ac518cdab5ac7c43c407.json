@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1636,
+   "output_tokens": 231,
+   "status": "ok",
+   "usd": 0.0114502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $140 budget, $85 goes to ad_63 in designated area A (cost per outcome $3.13, eligibility rejection rate 2.8% within the 5% limit) and $55 goes to ad_64 in designated area B (cost per outcome $4.35, rejection rate 2.65% within the limit). ad_164 is not funded because its 9.57% rejection rate misses the 5% limit, even though its cost per outcome of $2.37 is lower. No budget stays unallocated. The proposed first-session comparison is awaiting approval and has no results, so it should not affect today's spend."
+ },
+ "key": "92ff2d198d765f714dc95980837ee4ff2ec5315fbc93ac518cdab5ac7c43c407",
+ "label": "writer:case_205",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1636,
+  "output_tokens": 231
+ },
+ "usd": 0.0114502
+}

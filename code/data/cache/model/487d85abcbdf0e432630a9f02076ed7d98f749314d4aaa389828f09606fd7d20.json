@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1325,
+   "output_tokens": 214,
+   "status": "ok",
+   "usd": 0.0098662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_28 gets $72 in Dallas–Fort Worth, where it has the lower cost per outcome at $4.2 and a number transfer failure rate of 8.06%, within the 10% limit. ad_29 gets $35 in Houston at $7.55 per outcome with a failure rate of 5.88%, also within the limit. No ad or market is excluded. $38 of the $145 budget stays unallocated because the plan funds only these two allocations. The facts contain no completed comparison, so this plan cannot credit the result to a single creative element."
+ },
+ "key": "487d85abcbdf0e432630a9f02076ed7d98f749314d4aaa389828f09606fd7d20",
+ "label": "writer:case_556",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1325,
+  "output_tokens": 214
+ },
+ "usd": 0.0098662
+}

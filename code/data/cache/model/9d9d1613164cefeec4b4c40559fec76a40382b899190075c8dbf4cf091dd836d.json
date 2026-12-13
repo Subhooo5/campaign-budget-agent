@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1018,
+   "output_tokens": 213,
+   "status": "ok",
+   "usd": 0.008618200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 140 USD goes to ad_63 in designated area A, because it has the lower confirmed cost per outcome at 4.34 USD versus 5.49 USD for ad_64, and its install eligibility rejection rate of 2.56 percent meets the 5 percent limit. ad_64 also meets the limit at 2.08 percent but costs more per eligible attributed first app open, so it receives no budget. The facts include no past campaign report or delivery_2191 data, so the plan does not use any outside benchmark. No budget is left unallocated."
+ },
+ "key": "9d9d1613164cefeec4b4c40559fec76a40382b899190075c8dbf4cf091dd836d",
+ "label": "writer:case_336",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1018,
+  "output_tokens": 213
+ },
+ "usd": 0.008618200000000001
+}

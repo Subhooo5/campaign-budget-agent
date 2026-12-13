@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1529,
+   "output_tokens": 450,
+   "status": "parse_error",
+   "usd": 0.0003907
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2022,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00029900000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Rollout funds ad_54 in Northeast with $80 and ad_55 in West Coast with $73, chosen on cost per outcome while keeping the no-show rate at or below 20%. ad_55 in Northeast is not funded because its no-show rate of 23.33% misses the limit. The proposed comparison costs $60 and does not fit the $43 available for test, so $43 stays unallocated."
+ },
+ "key": "7a85ed59a9e5da6d10b2be7ffedb5354a23ed05733a87486ff51da254a4d22fb",
+ "label": "writer:case_153",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2022,
+  "output_tokens": 168
+ },
+ "usd": 0.00029900000000000006
+}

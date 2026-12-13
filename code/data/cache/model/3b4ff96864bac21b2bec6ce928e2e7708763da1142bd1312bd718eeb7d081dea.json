@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1183,
+   "output_tokens": 327,
+   "status": "ok",
+   "usd": 0.0002946
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_80",
+    "finding": "arm_01 produced 42 outcomes on $369.90 (8.81 USD each) with a 0.99 percent live mode misrouting rate (3 of 303), which meets the <=2 limit. arm_02 produced 84 outcomes on $369.90 (4.4 USD each) with a 0.95 percent misrouting rate (3 of 315), which also meets the limit. Ad copy and CTA label both differed between arms, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $140 is funded for ad_178 in US Eastern (scope_221) because it has the lower cost_per_outcome of 4.4 USD versus 8.81 USD for ad_107, and both arms meet the live_mode_misrouting_rate limit of <=2 percent. No budget is left unallocated, and no ad is excluded."
+ },
+ "key": "3b4ff96864bac21b2bec6ce928e2e7708763da1142bd1312bd718eeb7d081dea",
+ "label": "writer:case_80",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1183,
+  "output_tokens": 327
+ },
+ "usd": 0.0002946
+}

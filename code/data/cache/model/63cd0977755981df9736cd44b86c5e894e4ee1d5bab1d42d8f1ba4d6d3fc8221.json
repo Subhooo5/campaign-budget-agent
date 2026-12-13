@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1404,
+   "output_tokens": 395,
+   "status": "ok",
+   "usd": 0.0138022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_550",
+    "finding": "arm_01 had 91 outcomes on $864.64 with a 5.49% late gift fulfillment rate (35/637). arm_02 had 154 outcomes on $864.64 with a 5.36% late gift fulfillment rate (42/784). Both arms meet the <=6% limit. Only the ad copy differed. The CTA label, media asset, audience, language setting, market, placement and spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_145 in Twin Cities because it produced the most confirmed outcomes, 154 versus 91 for ad_09, on the same $864.64 spend, while its late gift fulfillment rate of 5.36% stays within the <=6% limit. ad_09 also meets the limit at 5.49% but delivered fewer outcomes, so it receives no allocation in this plan. No budget is unallocated. The test isolated the ad copy, so the team can credit ad_145's added pickup-availability line and run that copy in Twin Cities for the next flight."
+ },
+ "key": "63cd0977755981df9736cd44b86c5e894e4ee1d5bab1d42d8f1ba4d6d3fc8221",
+ "label": "writer:case_550",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1404,
+  "output_tokens": 395
+ },
+ "usd": 0.0138022
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 945,
+   "output_tokens": 220,
+   "status": "parse_error",
+   "usd": 0.00021730000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1208,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.0002156
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $62 is funded for ad_136 in the West Coast region under scope_675, chosen on cost_per_outcome (5.59 USD) with the first-exercise-test-failure limit of 12 percent met at 10.34. ad_135 in the Northeast is not funded because its ad limit is $0. The remaining $63 stays unallocated because the facts give no eligible funded ad for it."
+ },
+ "key": "d98d3b9f45336f27ccc2cdff192b11427e6b29fb059fb75e6fda4137d95b617e",
+ "label": "writer:case_62",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1208,
+  "output_tokens": 164
+ },
+ "usd": 0.0002156
+}

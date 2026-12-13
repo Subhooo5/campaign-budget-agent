@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo Van",
+     "Renault diamond logo",
+     "KANGOO VAN badge on front bumper"
+    ],
+    "on_screen_text": [
+     "RENAULT",
+     "KANGOO VAN"
+    ],
+    "people": [],
+    "setting": "studio grey gradient background"
+   }
+  ]
+ },
+ "key": "92f230473be87378d8ac8ccb56b3dd1ab36fb8ef8bc81315a8f45ab5a779ec37",
+ "label": "media:media/renault/discover-kangoo-28046608111677272.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 112
+ },
+ "usd": 9.693000000000001e-05
+}

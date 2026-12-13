@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 955,
+   "output_tokens": 221,
+   "status": "parse_error",
+   "usd": 0.0002188
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1219,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00021720000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_93 in California with 62 USD, the only allocation, because it has a confirmed cost per outcome of 8.2 USD and a return rate of 7.69 percent, which meets the 10 percent limit. ad_92 is not funded because its outcome is pending at the cutoff. The remaining 63 USD stays unallocated since no other option has a confirmed result that meets the limit."
+ },
+ "key": "ce708e99b2f7eed61b739e123afe2b2bc675a74c83ede40393bb8f5ac2a1a0f6",
+ "label": "writer:case_522",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1219,
+  "output_tokens": 165
+ },
+ "usd": 0.00021720000000000002
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1554,
+   "output_tokens": 368,
+   "status": "ok",
+   "usd": 0.0003522
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_126",
+    "finding": "arm_01 had 39 outcomes on $801.90 ($20.56 each) and a 7.35% post publish verification failure rate (45/612), which meets the limit of 10% or less. arm_02 had 53 outcomes on $801.90 ($15.13 each) and a 6.45% failure rate (36/558), which also meets the limit. Several elements differed with none identified, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "Northeast scope_1120 funds ad_199 with the full $145 budget, and no budget is left unallocated. Ad_199 led on the primary metric, cost per outcome at $15.13 across 53 qualifying outcomes, versus $20.56 for ad_198, and both ads met the secondary limit of 10% or less for post publish verification failure. Ad_198 is not funded, since the allocation covers only ad_199. The video opening cut is not funded yet and goes live only if it improves qualifying outcomes."
+ },
+ "key": "b4c4a428614afb295ecef25e15b7ac690fec88751a14feb7722875fee49e1d8b",
+ "label": "writer:case_126",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1554,
+  "output_tokens": 368
+ },
+ "usd": 0.0003522
+}

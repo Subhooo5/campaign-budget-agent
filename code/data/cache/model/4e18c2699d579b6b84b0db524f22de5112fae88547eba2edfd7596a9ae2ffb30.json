@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_76 in West Midlands at $78 and ad_75 in Greater London at $68, as each has the lowest confirmed cost per outcome among ads with a confirmed dealer no-show rate within the 18% limit. ad_75 in West Midlands and ad_76 in Greater London are not funded because their no-show results were pending at the cutoff. ad_80 in Greater London is not funded because its no-show rate misses the limit. $54 stays unallocated."
+ },
+ "key": "4e18c2699d579b6b84b0db524f22de5112fae88547eba2edfd7596a9ae2ffb30",
+ "label": "writer:case_18",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2424,
+  "output_tokens": 192
+ },
+ "usd": 0.007024
+}

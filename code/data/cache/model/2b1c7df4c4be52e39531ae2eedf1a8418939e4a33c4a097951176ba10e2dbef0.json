@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 894,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.0001842
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is allocated to ad_92 in California, the only funded scope, because it has the lower cost per retained eligible order (3.96) and meets the return-rate limit (7.41 against a limit of 10). ad_93 in New York is not funded; the facts do not give a reason beyond its higher cost per outcome (5.95), so no budget is held back and nothing is left unallocated."
+ },
+ "key": "2b1c7df4c4be52e39531ae2eedf1a8418939e4a33c4a097951176ba10e2dbef0",
+ "label": "writer:case_617",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 894,
+  "output_tokens": 164
+ },
+ "usd": 0.0001842
+}

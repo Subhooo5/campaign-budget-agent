@@ -1,0 +1,34 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "green curved sculptural chair",
+     "open laptop",
+     "wristwatch",
+     "round cushion"
+    ],
+    "on_screen_text": [
+     "Cut the bull$pend.",
+     "Linkedin"
+    ],
+    "people": [
+     "man in red sweater reclining in chair with legs up, reading laptop"
+    ],
+    "setting": "indoor office lounge"
+   }
+  ]
+ },
+ "key": "d7d558d5b6512d13e44cf29f70197a326645db68631bf7c6a79247201e9d14f9",
+ "label": "media:media/linkedin/designed-to-work-1117316390974202.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 125
+ },
+ "usd": 0.00010343
+}

@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_495",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_131 and ad_132 together.",
+   "source": "case_495",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-08-18 was $128.",
+   "source": "case_495",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-08-24 is $120.",
+   "source": "case_495",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018should the draft-to-publish step appear before the high-level benefit?\u2019 The test is awaiting approval.",
+   "source": "case_495",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_131",
+   "rank": 6.5,
+   "scope": "scope_1433"
+  },
+  {
+   "ad": "ad_132",
+   "rank": 9.1,
+   "scope": "scope_1434"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_589",
+   "ad-limit_590",
+   "ad-limit_591"
+  ],
+  "as_of": "2026-08-25",
+  "brief": "campaign_28",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2441",
+   "delivery_2442"
+  ],
+  "scopes": [
+   "scope_1433",
+   "scope_1434"
+  ]
+ },
+ "shared_cap_used": 120.0
+}

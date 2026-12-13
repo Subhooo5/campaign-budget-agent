@@ -1,0 +1,112 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_627",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The onboarding slot needs the actual automation setup dialog and its trigger fields.",
+   "source": "ad-limit_833",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "Showing generated notes alone cannot fill it.",
+   "source": "ad-limit_833",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The onboarding slot needs the actual automation setup dialog and its trigger fields.",
+   "source": "ad-limit_835",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "Showing generated notes alone cannot fill it.",
+   "source": "ad-limit_835",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The output-verification slot requires the generated draft with its Highlights section visible.",
+   "source": "ad-limit_837",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A setup modal does not count as a result.",
+   "source": "ad-limit_837",
+   "template": "l_req_not_count"
+  },
+  {
+   "sentence": "The output-verification slot requires the generated draft with its Highlights section visible.",
+   "source": "ad-limit_838",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A setup modal does not count as a result.",
+   "source": "ad-limit_838",
+   "template": "l_req_not_count"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_202",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1377"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_202",
+   "excluded_reason": null,
+   "log": [
+    "generated draft (tag on_screen_text)",
+    "missing: Highlights section"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1377"
+  },
+  {
+   "ad": "ad_203",
+   "excluded_reason": null,
+   "log": [
+    "generated draft (tag objects)",
+    "Highlights section (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1377"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_203",
+   "rank": 6.5540625,
+   "scope": "scope_1377"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_833",
+   "ad-limit_835",
+   "ad-limit_837",
+   "ad-limit_838"
+  ],
+  "as_of": "2026-11-13",
+  "brief": "campaign_30",
+  "comparisons": [
+   "ab-test_627"
+  ],
+  "deliveries": [
+   "delivery_2369",
+   "delivery_2370",
+   "delivery_2371"
+  ],
+  "scopes": [
+   "scope_1377",
+   "scope_1378"
+  ]
+ },
+ "shared_cap_used": null
+}

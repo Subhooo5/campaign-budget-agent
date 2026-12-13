@@ -1,0 +1,40 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "CHAGEE logo",
+     "layered matcha latte cup",
+     "matcha latte cup with brown cap",
+     "polaroid-style photo frame"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "① tea'ramisu Matcha Latte",
+     "(earthy, creamy, smooth)",
+     "tiramisu base",
+     "Matcha tea base",
+     "Silky cap",
+     "② tea'ramisu Matcha Latte with Cap",
+     "(layered, creamy, indulgent)"
+    ],
+    "people": [
+     "illustrated figure in logo"
+    ],
+    "setting": "textured light gray paper background with polaroid photo"
+   }
+  ]
+ },
+ "key": "11ef3652927553f847ce15db6bcdb79dcf6fa91c2bd0cdbbc10f4843c1ad89b5",
+ "label": "media:media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 212
+ },
+ "usd": 0.0031586
+}

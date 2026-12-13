@@ -1,0 +1,43 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red Amul parlour kiosk",
+     "Amul logo sign",
+     "Amul girl mascot illustration",
+     "Amul Milk banners",
+     "striped red and white awning",
+     "beverage refrigerator",
+     "shelves of products",
+     "red location pin icon",
+     "dairy product display counter"
+    ],
+    "on_screen_text": [
+     "ALL OF AMUL.",
+     "ALL IN ONE PLACE.",
+     "Amul",
+     "Amul Milk",
+     "AMUL PARLOUR NOW OPEN AT",
+     "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "people": [
+     "two staff in red caps and shirts inside kiosk"
+    ],
+    "setting": "illustrated blue sky with clouds above red kiosk, white wave and red dot pattern"
+   }
+  ]
+ },
+ "key": "d1d6e88222f82c50ee1bab5e05dd80a2d9dade07f8b234144040137266d8fea6",
+ "label": "media:media/amul/parbhani-parlour-1705825387657865.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 512,
+  "output_tokens": 278
+ },
+ "usd": 0.0061865
+}

@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "black screen"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "red phone case close-up",
+     "case cutout with circular button openings",
+     "partially visible logo on case"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "5fb4d0f3332994979655ac56deb476fe599a0e64899e3efe92e0e829bcc6cb45",
+ "label": "media:media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 129
+ },
+ "usd": 0.00026642999999999995
+}

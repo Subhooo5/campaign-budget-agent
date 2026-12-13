@@ -1,0 +1,62 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 180,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.00013577
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "color choices",
+     "fit detail"
+    ]
+   },
+   {
+    "index": 1,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "e58647e3945843948b300b700002713f6afba21a0b6453e52a81691462b157d8",
+ "label": "question:case_303",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 180,
+  "output_tokens": 200
+ },
+ "usd": 0.00013577
+}

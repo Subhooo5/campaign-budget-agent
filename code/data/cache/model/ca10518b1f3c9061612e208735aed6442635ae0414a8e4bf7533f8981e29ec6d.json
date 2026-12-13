@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1198,
+   "output_tokens": 194,
+   "status": "parse_error",
+   "usd": 0.00022960000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1435,
+   "output_tokens": 137,
+   "status": "ok",
+   "usd": 0.00022480000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_118 in California with 75 USD and in Florida with 35 USD, since it meets the 10 percent return limit in both markets on cost per retained order. ad_117 is not funded because the facts give no allocation for it. The 40 USD left unallocated is the budget the facts do not assign to any market."
+ },
+ "key": "ca10518b1f3c9061612e208735aed6442635ae0414a8e4bf7533f8981e29ec6d",
+ "label": "writer:case_585",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1435,
+  "output_tokens": 137
+ },
+ "usd": 0.00022480000000000002
+}

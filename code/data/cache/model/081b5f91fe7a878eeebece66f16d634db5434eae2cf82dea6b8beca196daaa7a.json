@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['13']"
+   ],
+   "input_tokens": 1437,
+   "output_tokens": 734,
+   "status": "parse_error",
+   "usd": 0.020714200000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1844,
+   "output_tokens": 363,
+   "status": "ok",
+   "usd": 0.0149222
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_21",
+   "element": "order of sentences in the copy",
+   "proposed_change": "\"Look out for a poster near you: it lets you send a free gift, in secret, to someone special.\"",
+   "reason": "Moving the poster prompt to the start tests the client's request for an earlier call to find a participating poster, with no change to the offer.",
+   "reference": "Look out for a poster near you…",
+   "reference_source": "ad_21"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_21 gets $58 in Greater London (cost per outcome $4.67, rejected eligible-area claim rate 5.88% within the 8% limit), and ad_23 gets $77 in West Midlands ($6.22, 6.25%). ad_23 is not funded in Greater London because its 10.17% rate misses the 8% limit, despite its $3.61 cost. $46 stays unallocated because no other ad-market pair qualifies. The facts include no London video experiment cost or timing, so we cannot price it or confirm whether both arms settle by the requested date."
+ },
+ "key": "081b5f91fe7a878eeebece66f16d634db5434eae2cf82dea6b8beca196daaa7a",
+ "label": "writer:case_138",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1844,
+  "output_tokens": 363
+ },
+ "usd": 0.0149222
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1281,
+   "output_tokens": 218,
+   "status": "ok",
+   "usd": 0.009770200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_64 with $70 in designated area A and $35 in designated area B, judged on cost per eligible attributed first app open with the install eligibility rejection rate held at or below 5%. In designated area A, ad_64 costs $5.84 per outcome against $9.73 for ad_63, and both pass the limit (2.61% and 2.56%). In designated area B, ad_64 costs $15.51 and passes at 1.89%. ad_63 receives no allocation, and $35 of the $140 budget stays unallocated because the plan places no further spend."
+ },
+ "key": "44c2fa22b13f2bfb9146ff90f38059514469c9c138487a667284f8b696128396",
+ "label": "writer:case_620",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1281,
+  "output_tokens": 218
+ },
+ "usd": 0.009770200000000001
+}

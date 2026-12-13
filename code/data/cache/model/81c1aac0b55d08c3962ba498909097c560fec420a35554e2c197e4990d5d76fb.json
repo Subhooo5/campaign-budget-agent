@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1269,
+   "output_tokens": 222,
+   "status": "ok",
+   "usd": 0.0098022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_97 in Colorado with $65, where it delivered a confirmed cost per outcome of $5.87 and a seven-day uninstall rate of 5.88%, within the 10% limit. Fund ad_98 in Texas with $35, where it delivered $17.46 per outcome and a 6.25% uninstall rate, also within the limit. No ad or market is excluded. $30 stays unallocated because the plan does not assign it to any market. No completed comparison isolates a single creative element, so these figures cannot credit fulfilled first app orders to one creative."
+ },
+ "key": "81c1aac0b55d08c3962ba498909097c560fec420a35554e2c197e4990d5d76fb",
+ "label": "writer:case_526",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1269,
+  "output_tokens": 222
+ },
+ "usd": 0.0098022
+}

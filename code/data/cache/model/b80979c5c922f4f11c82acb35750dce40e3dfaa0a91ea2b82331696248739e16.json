@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1723,
+   "output_tokens": 201,
+   "status": "ok",
+   "usd": 0.0111982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $160 budget, ad_41 gets $60 in California and ad_42 gets $90 in Texas, chosen on cost per qualifying outcome while keeping the eligible Fold8 return rate at or below 10%. ad_45 in California is not funded: its $3.4 cost per outcome is lower, but its 15% return rate misses the limit. $10 stays unallocated. The proposed workflow comparison for ad_41 is still awaiting approval and has no results, so it should not change today's spend."
+ },
+ "key": "b80979c5c922f4f11c82acb35750dce40e3dfaa0a91ea2b82331696248739e16",
+ "label": "writer:case_533",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1723,
+  "output_tokens": 201
+ },
+ "usd": 0.0111982
+}

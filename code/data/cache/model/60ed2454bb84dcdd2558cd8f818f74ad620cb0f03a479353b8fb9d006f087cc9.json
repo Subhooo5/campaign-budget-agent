@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 999,
+   "output_tokens": 190,
+   "status": "ok",
+   "usd": 0.0080822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_38 in New York receives $77, judged on cost per first completed eligible trade-in estimate ($14.1) and passing the invalid estimate rate check at 5.26% against the 8% limit. ad_37 in California is not funded because its ad limit is $0, even though it shows a cost per outcome of $8.06 and an invalid estimate rate of 4.6%. The remaining $78 of the $155 budget stays unallocated because no other funded ad or market can use it."
+ },
+ "key": "60ed2454bb84dcdd2558cd8f818f74ad620cb0f03a479353b8fb9d006f087cc9",
+ "label": "writer:case_473",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 999,
+  "output_tokens": 190
+ },
+ "usd": 0.0080822
+}

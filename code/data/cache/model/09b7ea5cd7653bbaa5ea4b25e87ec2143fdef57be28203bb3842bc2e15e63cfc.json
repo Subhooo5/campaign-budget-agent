@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1542,
+   "output_tokens": 460,
+   "status": "parse_error",
+   "usd": 0.00039700000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2053,
+   "output_tokens": 356,
+   "status": "ok",
+   "usd": 0.00039610000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_249",
+    "finding": "arm_01 produced 28 outcomes on $593.44 ($21.19 each) with a 5.13% seven day uninstall rate (16/312), meeting the <=10% limit. arm_02 produced 38 outcomes on $593.44 ($15.62 each) with a 6.54% seven day uninstall rate (35/535), also meeting the limit. Only the CTA label varied, with copy, media, audience, placement, market and spend held fixed, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "Seattle's pickup placement is funded with the full $130 budget on ad_193 (allocation $130, unallocated $0), chosen for the lowest cost per outcome of $15.62 against ad_192's $21.19 and meeting the seven day uninstall rate limit of <=10% at 6.54%. Nothing is left unfunded, and the video opening edit is not funded until qualifying outcomes improve."
+ },
+ "key": "09b7ea5cd7653bbaa5ea4b25e87ec2143fdef57be28203bb3842bc2e15e63cfc",
+ "label": "writer:case_249",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2053,
+  "output_tokens": 356
+ },
+ "usd": 0.00039610000000000003
+}

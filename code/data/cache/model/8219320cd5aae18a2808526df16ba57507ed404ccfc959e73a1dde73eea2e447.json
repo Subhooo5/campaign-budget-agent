@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1011,
+   "output_tokens": 237,
+   "status": "parse_error",
+   "usd": 0.00023240000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1291,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.0002344
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We fund ad_101 in Los Angeles with 67 USD, the only allocation, because it has a confirmed cost per fulfilled paid featured tiramisu drink order of 10.01 USD and its paid pickup cancellation rate of 5.94 percent meets the 8 percent limit. ad_102 is not funded because its outcome is still pending at the cutoff, so 68 USD of the 135 USD budget stays unallocated until that result settles."
+ },
+ "key": "8219320cd5aae18a2808526df16ba57507ed404ccfc959e73a1dde73eea2e447",
+ "label": "writer:case_232",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1291,
+  "output_tokens": 185
+ },
+ "usd": 0.0002344
+}

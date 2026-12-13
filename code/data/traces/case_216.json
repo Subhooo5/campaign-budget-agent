@@ -1,0 +1,102 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_216",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+   "source": "ad-limit_779",
+   "template": "l_req_cleared_the"
+  },
+  {
+   "sentence": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+   "source": "ad-limit_781",
+   "template": "l_req_cleared_the"
+  },
+  {
+   "sentence": "This renewal is for the cast-led opening in the teaser slot.",
+   "source": "ad-limit_783",
+   "template": "l_req_renewal"
+  },
+  {
+   "sentence": "The \u201cSamsung presents\u201d introduction must be visible in the served window.",
+   "source": "ad-limit_783",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "This renewal is for the cast-led opening in the teaser slot.",
+   "source": "ad-limit_784",
+   "template": "l_req_renewal"
+  },
+  {
+   "sentence": "The \u201cSamsung presents\u201d introduction must be visible in the served window.",
+   "source": "ad-limit_784",
+   "template": "l_req_must"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_194",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1169"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_194",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: Samsung presents introduction",
+    "missing: cast-led opening"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1169"
+  },
+  {
+   "ad": "ad_195",
+   "excluded_reason": null,
+   "log": [
+    "Samsung presents introduction (tag on_screen_text)",
+    "missing: cast-led opening"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1169"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_195",
+   "rank": 8.338064516129032,
+   "scope": "scope_1169"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_779",
+   "ad-limit_781",
+   "ad-limit_783",
+   "ad-limit_784"
+  ],
+  "as_of": "2026-03-26",
+  "brief": "campaign_09",
+  "comparisons": [
+   "ab-test_216"
+  ],
+  "deliveries": [
+   "delivery_2083",
+   "delivery_2084",
+   "delivery_2085"
+  ],
+  "scopes": [
+   "scope_1169",
+   "scope_1170"
+  ]
+ },
+ "shared_cap_used": null
+}

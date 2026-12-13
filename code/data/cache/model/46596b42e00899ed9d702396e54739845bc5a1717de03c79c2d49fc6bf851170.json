@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 896,
+   "output_tokens": 250,
+   "status": "parse_error",
+   "usd": 0.00022740000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1189,
+   "output_tokens": 167,
+   "status": "ok",
+   "usd": 0.00021520000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 145 USD is allocated to ad_113 in the Northeast (scope_1133), since it has the lower cost per outcome at 4.52 USD against 5.91 USD for ad_114 and meets the post-publish verification failure limit of 10 percent (7.32 percent). Nothing is left unallocated and no ads are excluded, so the budget is fully spent on the verified first published working project objective."
+ },
+ "key": "46596b42e00899ed9d702396e54739845bc5a1717de03c79c2d49fc6bf851170",
+ "label": "writer:case_140",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1189,
+  "output_tokens": 167
+ },
+ "usd": 0.00021520000000000003
+}

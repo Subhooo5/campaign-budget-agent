@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1178,
+   "output_tokens": 310,
+   "status": "ok",
+   "usd": 0.0002856
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_411",
+    "finding": "arm_01 produced 84 outcomes on $640.80 at $7.63 each, with a first order delivery failure rate of 9.09% (60/660), which meets the 10% limit. arm_02 produced 168 outcomes on $640.80 at $3.81 each, with a 9.09% failure rate (66/726), which also meets the limit. Only the ad copy differed between the arms, so the difference in outcomes can be credited to the copy change."
+   }
+  ],
+  "rationale": "All $120 is funded in Hyderabad for ad_171 under scope_202, with the objective of cost per outcome and first order delivery failure at 9.09% against a limit of 10% (<=). No other ads or markets are funded, and no budget is left unallocated. The client's claim should be limited to the tested Hyderabad market."
+ },
+ "key": "bc080767462779398ff3fce97be9cabc114cf7098a5f223963d18e8bd79f41d4",
+ "label": "writer:case_411",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1178,
+  "output_tokens": 310
+ },
+ "usd": 0.0002856
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 938,
+   "output_tokens": 255,
+   "status": "parse_error",
+   "usd": 0.00023410000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1236,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.00023640000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds $130 for ad_13 in Seattle, which is the only allocation and uses the full budget with nothing unallocated. ad_13 has the lower cost per outcome at 4.58 USD against 5.72 USD for ad_12, and both arms meet the uninstall limit of 10 percent (ad_13 at 6.52, ad_12 at 7.69). No other spend is funded, and the facts do not support a Dunkin' engagement target, so that question cannot be answered from this plan."
+ },
+ "key": "c6039be9fa0a3b9aef012b8f30805ef1ce26121962ec55eee499bfde5012d16e",
+ "label": "writer:case_601",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1236,
+  "output_tokens": 200
+ },
+ "usd": 0.00023640000000000003
+}

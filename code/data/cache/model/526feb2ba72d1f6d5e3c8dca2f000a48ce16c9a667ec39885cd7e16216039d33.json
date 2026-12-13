@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1185,
+   "output_tokens": 319,
+   "status": "ok",
+   "usd": 0.0002908
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_112",
+    "finding": "arm_01 (ad_85 copy) had 112 outcomes at $7.71 each with a 9.09% first order delivery failure rate (55/605), meeting the <=10% limit. arm_02 (ad_172 copy) had 224 outcomes at $3.85 each with an 8.85% failure rate (80/904), also meeting the limit. Ad copy and CTA label both differed, so the single creative edit cannot be credited for the improvement; the result applies to the full ads only."
+   }
+  ],
+  "rationale": "The full $120 is funded for ad_172 in Hyderabad (scope_204), with cost_per_outcome as the primary metric at 3.85 and first order delivery failure at 8.85, within the <=10 limit. Nothing is left unfunded or unallocated, so the budget is fully used on this one allocation."
+ },
+ "key": "526feb2ba72d1f6d5e3c8dca2f000a48ce16c9a667ec39885cd7e16216039d33",
+ "label": "writer:case_112",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1185,
+  "output_tokens": 319
+ },
+ "usd": 0.0002908
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1381,
+   "output_tokens": 334,
+   "status": "ok",
+   "usd": 0.00031790000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_579",
+    "finding": "arm_01 produced 68 outcomes on $558.46 ($8.21 each), with failed guide delivery at 5.56% (20/360), which meets the 8% limit. arm_02 produced 92 outcomes on $558.46 ($6.07 each), with failed guide delivery at 5.88% (17/289), which also meets the limit. Only the media asset varied, with copy, CTA, audience, market, placement and spend held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "US scope_1342 funds ad_210 with the full $140 budget, selected on cost per outcome ($6.07, 92 outcomes) with failed guide delivery at 5.88% against the 8% limit. ad_211 ($8.21, 68 outcomes, 5.56%) is not funded because its cost per outcome is higher. No budget is left unallocated."
+ },
+ "key": "16ea3bb7809a1cab483c4d6d475f41ec57fbac1db4dda0f29143e63e459200f0",
+ "label": "writer:case_579",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1381,
+  "output_tokens": 334
+ },
+ "usd": 0.00031790000000000003
+}

@@ -1,0 +1,97 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_50",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Use the signed New York placement quote to price the test and decide whether both arms can report by January 31.",
+   "source": "case_50",
+   "template": "test_deadline_report_by"
+  },
+  {
+   "sentence": "The separate New York test slot is January 28.",
+   "source": "ad-limit_10",
+   "template": "l_test_slot_date"
+  },
+  {
+   "sentence": "The agreed media floor is $22 for each arm and the experiment readout setup is $6 once.",
+   "source": "ad-limit_10",
+   "template": "l_test_floor"
+  },
+  {
+   "sentence": "Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day.",
+   "source": "ad-limit_10",
+   "template": "l_test_book"
+  },
+  {
+   "sentence": "Allow two days after delivery for fulfillment and eligibility reports.",
+   "source": "ad-limit_10",
+   "template": "l_test_review_days"
+  },
+  {
+   "sentence": "Compute the result date by adding full delivery days and then full review days to the start date.",
+   "source": "ad-limit_10",
+   "template": "l_test_result_date"
+  },
+  {
+   "sentence": "The start date is day zero.",
+   "source": "ad-limit_10",
+   "template": "l_test_day_zero"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_05",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_287"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Reserve the supported rollout in New York City and Chicago first.",
+   "source": "case_50"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Reserve the supported rollout in New York City and Chicago first.",
+   "other"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_01",
+   "rank": 4.333333333333333,
+   "scope": "scope_287"
+  },
+  {
+   "ad": "ad_05",
+   "rank": 6.066666666666666,
+   "scope": "scope_288"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_09",
+   "ad-limit_10"
+  ],
+  "as_of": "2026-01-27",
+  "brief": "campaign_01",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_750",
+   "delivery_751",
+   "delivery_752"
+  ],
+  "scopes": [
+   "scope_287",
+   "scope_288"
+  ]
+ },
+ "shared_cap_used": null
+}

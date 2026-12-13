@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1014,
+   "output_tokens": 208,
+   "status": "ok",
+   "usd": 0.008502200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_61 in US Pacific is funded with $67 on cost per outcome ($7.17 per first confirmed two-channel cross-post), and its two-channel publication failure rate of 9.21% meets the 12% limit. ad_58 in US Eastern is not funded because its ad limit is $0, even though it shows $4.9 per outcome and an 8.75% failure rate. Of the $135 budget, $68 stays unallocated because no other funded scope can use it, so the usable additional spend is the $67 on ad_61."
+ },
+ "key": "315f02537409a347d0ad110b788126d7bdedeceb53b8a75553b5b1cacf4d9ba2",
+ "label": "writer:case_576",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1014,
+  "output_tokens": 208
+ },
+ "usd": 0.008502200000000001
+}

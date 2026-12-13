@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 204,
+   "status": "parse_error",
+   "usd": 0.00020660000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1165,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.0002053
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is funded in Hyderabad for ad_85, the variant with the lower cost per outcome of 5.01 USD across 152 qualifying outcomes, while first-order delivery failure stays within the 10 percent limit at 7.38. Nothing is left unallocated, and no other markets or ads were funded because the facts list none."
+ },
+ "key": "4dce2ceeb4cb37c5846c517518546c63dcb22cc1977deedafd3852ea7bf54218",
+ "label": "writer:case_543",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1165,
+  "output_tokens": 152
+ },
+ "usd": 0.0002053
+}

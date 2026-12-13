@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1266,
+   "output_tokens": 258,
+   "status": "ok",
+   "usd": 0.0105102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_76 receives $50 in West Midlands, the funded ad at a confirmed cost per attended eligible Kangoo E-Tech test drive of $5 with a dealer no-show rate of 10 percent, within the 18 percent limit. ad_75 is not funded because its ad limit is $0, even though its confirmed cost per outcome was $3 with a 10 percent no-show rate that also meets the limit. The remaining $20 of the $70 stays unallocated because no other ad has room under its limit. Historically ad_75 cost $3 and ad_76 cost $5 per attended drive, so reopening the ad_75 route would be the request that could absorb the unused $20."
+ },
+ "key": "1e2af8d2baee3a58b12ec386095479e156ddc33398db706b8308311b9b2efe5d",
+ "label": "writer:case_35",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1266,
+  "output_tokens": 258
+ },
+ "usd": 0.0105102
+}

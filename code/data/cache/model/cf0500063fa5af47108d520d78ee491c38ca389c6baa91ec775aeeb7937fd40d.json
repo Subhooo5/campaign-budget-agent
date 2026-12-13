@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1231,
+   "output_tokens": 208,
+   "status": "ok",
+   "usd": 0.0093702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We commit $70 to ad_108 in US Eastern: its cost per outcome is confirmed at $5.27 from 52 qualifying outcomes, and its live-mode misrouting rate of 0% meets the 2% limit. ad_107 is not funded because its outcome was still pending at the cutoff, even though its misrouting rate of 0% also meets the limit. The remaining $70 stays unallocated until ad_107 has a confirmed result. There are no completed comparisons, so no creative test result can yet guide a revision."
+ },
+ "key": "cf0500063fa5af47108d520d78ee491c38ca389c6baa91ec775aeeb7937fd40d",
+ "label": "writer:case_525",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1231,
+  "output_tokens": 208
+ },
+ "usd": 0.0093702
+}

@@ -1,0 +1,48 @@
+{
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "9f5641ae4e56f00da33531f9cef7a5a51c8c21fc2c4b6b056424c3abb2c3cc69",
+ "label": "question:case_21",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1640,
+  "cache_write": 0,
+  "input_tokens": 190,
+  "output_tokens": 185
+ },
+ "usd": 0.00012790000000000002
+}

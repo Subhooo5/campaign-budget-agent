@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2542,
+   "output_tokens": 259,
+   "status": "ok",
+   "usd": 0.0156342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_113 in West Coast receives 65 USD: its cost per outcome is 3.33 USD and its verification rate of 94 percent (47 of 50) meets the >= 94 limit, so a result exactly at the floor counts as passing under the plan's operator. In West Coast, ad_115 (80.95 percent) and ad_116 (90) miss the limit and ad_114 was pending at the cutoff; in Northeast, ad_113, ad_114 and ad_115 miss the limit and ad_116 was pending. The remaining 106 USD stays unallocated because no other ad and market pair qualified. The plan does not recalculate the rate for a hypothetical failed review."
+ },
+ "key": "40b175ba6954b315ec6fae4e0ffde7d51bd85c3d157c1a908a27f68a2c76e1e8",
+ "label": "writer:case_25",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2542,
+  "output_tokens": 259
+ },
+ "usd": 0.0156342
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1146,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.008410200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_33 in Mumbai, which has the higher confirmed net value at $216.25 against $70.25 for ad_34. Both ads pass the secondary check, with eligible case return rates of 7.63% and 7.25% against the 10% limit, so ad_33 is the placement that pays for itself and contributes more. No ad is left unfunded for failing a check, and $0 of the budget remains unallocated."
+ },
+ "key": "2a66762ec15695f443083b5affc8dec0be8131b8f04703c4bfacb9b369cd9f0d",
+ "label": "writer:case_245",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1146,
+  "output_tokens": 177
+ },
+ "usd": 0.008410200000000001
+}

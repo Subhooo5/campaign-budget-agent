@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 901,
+   "output_tokens": 211,
+   "status": "ok",
+   "usd": 0.00020148000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $182, but the plan allocates only to ad_67 and does not fund ad_999; the stated amount 182 also exceeds the 145 budget.",
+   "Rationale claims all 145 USD goes to ad_67 in Greater London, which matches the plan, but the earlier claim of a second funded ad contradicts the single allocation in the plan data.",
+   "Rationale states the comparison rests only on two client ads, which is consistent, but describes ad_67 and ad_68 costs per outcome correctly; no other contradictions found beyond the ad_999 funding claim."
+  ]
+ },
+ "key": "d31ebd3cec6928883bc28b5790f89223ee471a3f04786e062f0196a42522802b",
+ "label": "evaluator:case_483:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 901,
+  "output_tokens": 211
+ },
+ "usd": 0.00020148000000000003
+}

@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_82",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_135 and ad_136 together.",
+   "source": "case_82",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-09-29 was $133.",
+   "source": "case_82",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-10-05 is $110.",
+   "source": "case_82",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018should the ad show a passing test result before the demo preview?\u2019 The test is awaiting approval.",
+   "source": "case_82",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_135",
+   "rank": 5.093125,
+   "scope": "scope_1381"
+  },
+  {
+   "ad": "ad_136",
+   "rank": 8.149,
+   "scope": "scope_1382"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_489",
+   "ad-limit_490",
+   "ad-limit_491"
+  ],
+  "as_of": "2026-10-06",
+  "brief": "campaign_29",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2376",
+   "delivery_2377"
+  ],
+  "scopes": [
+   "scope_1381",
+   "scope_1382"
+  ]
+ },
+ "shared_cap_used": 110.0
+}

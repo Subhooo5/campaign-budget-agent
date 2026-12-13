@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1032,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.0074941999999999995
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_98 earns the full $130 in Colorado: its cost per outcome is $5.1 and its seven-day uninstall rate of 8% is within the 10% limit. ad_97 has the lower cost per outcome at $3.89, but it is not funded because its seven-day uninstall rate of 11% misses the 10% limit. No budget is left unallocated."
+ },
+ "key": "dde9ff1b1285dd421e70aeac55495719bedaf9566a0ced3a51fbf55da35ef36e",
+ "label": "writer:case_453",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1032,
+  "output_tokens": 154
+ },
+ "usd": 0.0074941999999999995
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 914,
+   "output_tokens": 239,
+   "status": "parse_error",
+   "usd": 0.00022370000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00022440000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD is funded in Greater London for ad_67, which has the lower cost per fulfilled featured multipack order at 5.58 USD and meets the stock-related cancellation limit of 8 percent at 4.44 percent. Nothing else is funded because no other allocation or market is in the plan, and no budget is left unallocated. The past campaign report is not used as a benchmark here since this plan rests only on the current confirmed metrics."
+ },
+ "key": "fc50c3a9775b3302bc036a421209a913a8f928ce1e17d251357239ef7b36880f",
+ "label": "writer:case_99",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1196,
+  "output_tokens": 184
+ },
+ "usd": 0.00022440000000000003
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 907,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.00019
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 150 USD is funded in Parbhani for ad_72, the only allocation, because it has the lowest primary cost_per_outcome of the evaluated scopes at 5.98 USD per outcome and meets the invalid_campaign_code_rate limit of 10 percent at 7.59 percent. No budget is left unallocated and nothing is excluded, as no other ads or markets are listed as not funded."
+ },
+ "key": "ab4d002e5a1ed6e975a8dbf436f4c5debb4dd79aa74ced369df844c8da8fd738",
+ "label": "writer:case_49",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 907,
+  "output_tokens": 173
+ },
+ "usd": 0.00019
+}

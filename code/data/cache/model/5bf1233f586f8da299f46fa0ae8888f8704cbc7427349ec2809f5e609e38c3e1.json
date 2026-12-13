@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 48,
+   "output_tokens": 28,
+   "status": "ok",
+   "usd": 2.632e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "white SKU display"
+  ]
+ },
+ "key": "5bf1233f586f8da299f46fa0ae8888f8704cbc7427349ec2809f5e609e38c3e1",
+ "label": "requirement:211f1a684911",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 48,
+  "output_tokens": 28
+ },
+ "usd": 2.632e-05
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0001856
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 is funded for ad_01 in New York City, the only allocation, because it has the lower cost per confirmed outcome (5.34 USD) and meets the kit_eligibility_rejection_rate limit of 12 percent at 9.09 percent. Ad_05 is not funded because it has a higher cost per outcome of 7.12 USD. No budget is left unallocated."
+ },
+ "key": "0a95ede8e3f868f4597f14b20a79e1accdf15bc415d4460c64fda98ce603a84f",
+ "label": "writer:case_502",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 918,
+  "output_tokens": 162
+ },
+ "usd": 0.0001856
+}

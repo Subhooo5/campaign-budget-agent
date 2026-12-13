@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2655,
+   "output_tokens": 284,
+   "status": "ok",
+   "usd": 0.016586200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Atlanta funds ad_82 with 81 USD: at 3.45 USD per fulfilled eligible first grocery order it has a confirmed substitution rate of 4.76 percent, within the 7 percent limit. Nothing is funded in Chicago, where ad_82 and ad_83 had no room under the scope cap, ad_81 misses the limit at 18.52 percent and ad_84 is pending. In Atlanta ad_81 also misses the limit, and ad_84 is not funded because its substitution result was pending at the cutoff, although its 3.18 USD cost per outcome is lower than ad_82's 3.45 USD, so it is worth revisiting if its rate clears 7 percent. The remaining 101 USD stays unallocated."
+ },
+ "key": "da77fc67e7328bcb9849bb2001d6ccfd55d1ba6c6284f43648bc47b436487d70",
+ "label": "writer:case_19",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2655,
+  "output_tokens": 284
+ },
+ "usd": 0.016586200000000002
+}

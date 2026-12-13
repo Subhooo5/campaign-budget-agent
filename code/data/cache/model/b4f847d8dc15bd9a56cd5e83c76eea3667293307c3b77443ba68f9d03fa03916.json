@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1169,
+   "output_tokens": 987,
+   "status": "ok",
+   "usd": 0.0006232
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The 120 USD budget is fully allocated in Northeast (scope_338), with 60 USD each to ad_46 and ad_47. ad_47 has 60 qualifying outcomes at a cost per outcome of 5.28 USD and meets the failed guide delivery limit of 8 percent at 5.31 percent. ad_46 has 0 qualifying outcomes, so its primary metric is unavailable, though it meets the secondary limit at 5.52 percent. The one-element comparison is only proposed and has not completed, so no element can be credited and any follow-up test for ad_46 should wait for its settled result."
+ },
+ "key": "b4f847d8dc15bd9a56cd5e83c76eea3667293307c3b77443ba68f9d03fa03916",
+ "label": "writer:case_55",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1169,
+  "output_tokens": 987
+ },
+ "usd": 0.0006232
+}

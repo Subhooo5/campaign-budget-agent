@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1200,
+   "output_tokens": 685,
+   "status": "ok",
+   "usd": 0.0187862
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_108",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Start with a Payment Link instead of building a checkout page — which means you can try your first checkout sooner.\"",
+   "reason": "ad_108 has a confirmed cost per outcome of 5.6 USD against 4.35 USD for ad_107, so it is worth testing whether a stated benefit, borrowed as a format from the peer line, helps it.",
+   "reference": "Automate billing by storing customer cards on file — which means you get paid faster.",
+   "reference_source": "ad_109"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All 140 USD goes to ad_107 in US Eastern because it has the lower confirmed cost per first completed assigned test-mode checkout, at 4.35 USD versus 5.6 USD for ad_108. Both ads meet the live-mode misrouting limit of 2 percent or less, each at 0 percent. Nothing is excluded and no budget is left unallocated. Square ads can suggest ideas, but the facts do not mark them as comparable, so they cannot set an engagement target."
+ },
+ "key": "c5e115ce783ba4eb04e8b63c36361c0043f937eb2e0bf01fc765846262f632ab",
+ "label": "writer:case_300",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1200,
+  "output_tokens": 685
+ },
+ "usd": 0.0187862
+}

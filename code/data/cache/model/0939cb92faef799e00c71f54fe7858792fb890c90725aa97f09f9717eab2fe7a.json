@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1033,
+   "output_tokens": 227,
+   "status": "parse_error",
+   "usd": 0.00022960000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1303,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00023060000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget goes to ad_11 (AirPods Max 2 creative) in the Twin Cities scope_1325, the only funded allocation, because it is the ad that met the creative gate. ad_09 (Apple Watch Series 12) is not funded because no required element matched its creative gate. Nothing is left unallocated, and the budget is fully used on ad_11 for the max_confirmed_outcomes objective."
+ },
+ "key": "0939cb92faef799e00c71f54fe7858792fb890c90725aa97f09f9717eab2fe7a",
+ "label": "writer:case_516",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1303,
+  "output_tokens": 175
+ },
+ "usd": 0.00023060000000000002
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1028,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00022260000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1285,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.0002243
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Mumbai's full $150 is allocated to ad_34 (scope_471) because it has the higher confirmed net_value of 443.38 versus 144.48 for ad_33, and both meet the eligible_case_return_rate limit of 10 percent (ad_34 at 7.25, ad_33 at 7.63). No budget is left unallocated, and ad_33 is not funded as an alternative."
+ },
+ "key": "dd1a5c8246be8eea688a84e6bea0e35563755bdb125805680602246f8f8fdece",
+ "label": "writer:case_282",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1285,
+  "output_tokens": 166
+ },
+ "usd": 0.0002243
+}

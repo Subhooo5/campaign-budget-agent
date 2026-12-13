@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1197,
+   "output_tokens": 163,
+   "status": "ok",
+   "usd": 0.0083342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_23 in Greater London: its cost per confirmed eligible gift claim is $6.43, and its approved poster share of QR entries is 88.18%, meeting the 88% minimum. ad_21 has the lower cost per outcome at $4.29 but is not funded because its approved poster share of 83.33% misses the 88% limit. No budget is left unallocated."
+ },
+ "key": "451e8ecd7e0a93b9b186cf3562ac6ff6aaa54169606d117a05be380ed59e929e",
+ "label": "writer:case_76",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1197,
+  "output_tokens": 163
+ },
+ "usd": 0.0083342
+}

@@ -1,0 +1,40 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Square logo",
+     "point of sale terminal on stand",
+     "card reader",
+     "beer tap handles",
+     "glassware on shelf",
+     "wooden bar counter"
+    ],
+    "on_screen_text": [
+     "Square",
+     "Switch to Square and",
+     "get paid faster."
+    ],
+    "people": [
+     "woman with red hair and glasses behind counter",
+     "customer with long brown hair facing away",
+     "customer in dark jacket paying at card reader",
+     "person in plaid shirt partially visible"
+    ],
+    "setting": "bar or restaurant counter"
+   }
+  ]
+ },
+ "key": "a3e6444146443fd7f9583dda9f4cd279a7c94e58befcb7617099fc1cae3284a6",
+ "label": "media:media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 176
+ },
+ "usd": 0.0027986
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 252,
+   "status": "parse_error",
+   "usd": 0.00023490000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1256,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.00023940000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_85 in Hyderabad receives the full 120 USD allocation because it has the lower cost per outcome at 5.3 USD across 147 qualifying outcomes, and its first-order delivery failure rate of 6.25 percent meets the limit of 10 percent or less. ad_86 is not funded because its cost per outcome of 6.54 USD is higher, although it also meets the secondary limit. No budget is left unallocated. Meesho and peer creative engagement targets are outside this plan's facts."
+ },
+ "key": "4bfadfe89adac7cbff9f65b4ea5f038fe44f2d1b306d1ec1d54a9084c2c9d65f",
+ "label": "writer:case_331",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1256,
+  "output_tokens": 202
+ },
+ "usd": 0.00023940000000000005
+}

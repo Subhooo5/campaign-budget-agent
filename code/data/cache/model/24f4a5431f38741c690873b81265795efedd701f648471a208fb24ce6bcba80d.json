@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 62,
+   "output_tokens": 37,
+   "status": "ok",
+   "usd": 3.222e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [
+   "laptop"
+  ],
+  "required_elements": [
+   "green-sweater discussion shot"
+  ]
+ },
+ "key": "24f4a5431f38741c690873b81265795efedd701f648471a208fb24ce6bcba80d",
+ "label": "requirement:2344375a703c",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 62,
+  "output_tokens": 37
+ },
+ "usd": 3.222e-05
+}

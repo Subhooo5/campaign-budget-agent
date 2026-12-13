@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 984,
+   "output_tokens": 298,
+   "status": "ok",
+   "usd": 0.00025258
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says ad_09 led with 320 confirmed outcomes versus 256 for ad_11 and that ad_11 'receives no allocation', which is consistent; however the rationale claims ad_09 is in Twin Cities, which matches scope_1318, so no conflict there. Flagging: the plan's ad_09 spend_usd is 1195.36 and ad_11 spend_usd is also 1195.36, which the prose does not mention, so no direct contradiction. Main contradiction: the prose says ad_11 meets the limit at 4% and ad_09 at 2.7%, both matching data, but the rationale calls ad_10 a Best Buy ad while the creative recommendation reference names Garmin and the proposed copy names Apple Watch and Target Circle Card, which the prose does not address and the plan data does not confirm as Best Buy."
+  ]
+ },
+ "key": "e10853ba592776afda63372ad2133bfc175c781ecd1578841c40ad8460b2ff77",
+ "label": "evaluator:case_494",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 984,
+  "output_tokens": 298
+ },
+ "usd": 0.00025258
+}

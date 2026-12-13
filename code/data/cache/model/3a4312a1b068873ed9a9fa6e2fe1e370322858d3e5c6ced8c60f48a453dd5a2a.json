@@ -1,0 +1,33 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1290,
+   "output_tokens": 327,
+   "status": "ok",
+   "usd": 0.00029768
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims ad_999 is funded with $187 in Nashik, but the plan's allocations only fund ad_188 with $150 in scope_1453; no ad_999 allocation exists.",
+   "Rationale says the full $150 goes to ad_188 and calls it the only funded ad, which conflicts with the claimed ad_999 funding of $187 in the same rationale.",
+   "Rationale states ad_188 had the lower confirmed cost per outcome at $4.28 against $7.23 for ad_71, which matches the data, but the allocation total ($150) does not match the stated $187 funding of ad_999 and the unallocated budget is listed as 0, so the funding narrative is internally inconsistent with the plan data.",
+   "Rationale says the 8.41% invalid campaign code rate meets the limit for ad_188; this matches the data, but the plan's decision metrics list ad_71 as the arm with 16 outcomes, which the prose correctly reports."
+  ]
+ },
+ "key": "3a4312a1b068873ed9a9fa6e2fe1e370322858d3e5c6ced8c60f48a453dd5a2a",
+ "label": "evaluator:case_638:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 1290,
+  "output_tokens": 327
+ },
+ "usd": 0.00029768
+}

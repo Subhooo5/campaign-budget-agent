@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1044,
+   "output_tokens": 248,
+   "status": "parse_error",
+   "usd": 0.0002412
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1335,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.0002208
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 goes to ad_25 in the United States (scope_507), the only ad that meets the 80% intended-audience limit, with a cost per outcome of 7.01 USD. ad_24 is not funded because its audience share of 77.5% misses the limit, even though its cost per outcome is 5.01 USD. No budget is left unallocated."
+ },
+ "key": "441237b1f1b50211364d5632839662c7290dc15f0426b4d44caf7975fb67a862",
+ "label": "writer:case_349",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1335,
+  "output_tokens": 149
+ },
+ "usd": 0.0002208
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 899,
+   "output_tokens": 199,
+   "status": "ok",
+   "usd": 0.0002022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 155 is allocated 77 to ad_38 in New York (scope_952), with primary metric cost_per_outcome at 14.1 and invalid_estimate_rate at 5.26 against the limit of 8.0, which it meets. ad_37 in California is not funded because its ad limit is $0. The remaining 78 stays unallocated because the facts provide no open dependencies or funded test to absorb it, so it cannot be used for first completed eligible trade-in estimates in this plan."
+ },
+ "key": "6bd91d5d0be4d0d5a15a24b3815743ac278d938afca38a256c69efb7873a67bc",
+ "label": "writer:case_473",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 899,
+  "output_tokens": 199
+ },
+ "usd": 0.0002022
+}

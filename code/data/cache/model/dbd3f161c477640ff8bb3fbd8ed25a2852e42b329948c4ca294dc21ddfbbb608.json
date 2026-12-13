@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1214,
+   "output_tokens": 103,
+   "status": "ok",
+   "usd": 0.003458
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $162 as the only funded ad, but the plan funds only ad_50 with $125 and has no ad_999.",
+   "Rationale says the allocation is in the Northeast, but the plan data gives only scope_1380 and names no market."
+  ]
+ },
+ "key": "dbd3f161c477640ff8bb3fbd8ed25a2852e42b329948c4ca294dc21ddfbbb608",
+ "label": "evaluator:case_44:corrupted",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1214,
+  "output_tokens": 103
+ },
+ "usd": 0.003458
+}

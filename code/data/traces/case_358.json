@@ -1,0 +1,59 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_358",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 82%.",
+   "source": "case_358",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_139",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_509"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "The practice workspace quality floor governs eligibility.",
+   "source": "case_358"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "The practice workspace quality floor governs eligibility.",
+   "secondary_gate"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_140",
+   "rank": 5.511111111111111,
+   "scope": "scope_509"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-11-13",
+  "brief": "campaign_30",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1089",
+   "delivery_1090",
+   "delivery_1091"
+  ],
+  "scopes": [
+   "scope_509",
+   "scope_510"
+  ]
+ },
+ "shared_cap_used": null
+}

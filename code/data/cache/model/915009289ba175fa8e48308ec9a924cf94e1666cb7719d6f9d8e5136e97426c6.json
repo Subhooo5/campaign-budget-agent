@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 49,
+   "output_tokens": 34,
+   "status": "ok",
+   "usd": 3.0299999999999998e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [
+   "Single-serve oolong artwork"
+  ],
+  "required_elements": []
+ },
+ "key": "915009289ba175fa8e48308ec9a924cf94e1666cb7719d6f9d8e5136e97426c6",
+ "label": "requirement:39d120ef68cd",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 49,
+  "output_tokens": 34
+ },
+ "usd": 3.0299999999999998e-05
+}

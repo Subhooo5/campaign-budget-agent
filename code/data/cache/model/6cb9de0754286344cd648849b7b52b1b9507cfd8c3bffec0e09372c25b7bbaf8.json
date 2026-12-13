@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1624,
+   "output_tokens": 357,
+   "status": "ok",
+   "usd": 0.0003537
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_612",
+    "finding": "arm_01 (ad_197, Shop Now): 26 qualifying outcomes on $599.76 spend, $23.07 per outcome, number transfer failure rate 6.45% (24/372), meets the <=10% limit. arm_02 (ad_196, Learn More): 19 qualifying outcomes on $599.76 spend, $31.57 per outcome, number transfer failure rate 7.35% (25/340), meets the <=10% limit. Only the CTA label varied, so the cost difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "No budget is allocated: the $145 is fully unallocated because the placement note requirement in scope_1371 is not shown by any candidate, so ad_196 and ad_197 are not funded. The completed A/B test on CTA label showed arm_01 at $23.07 per outcome versus arm_02 at $31.57, with both arms meeting the 10% transfer failure limit."
+ },
+ "key": "6cb9de0754286344cd648849b7b52b1b9507cfd8c3bffec0e09372c25b7bbaf8",
+ "label": "writer:case_612",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1624,
+  "output_tokens": 357
+ },
+ "usd": 0.0003537
+}

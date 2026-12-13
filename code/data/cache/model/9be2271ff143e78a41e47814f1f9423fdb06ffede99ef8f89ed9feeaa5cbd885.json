@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1245,
+   "output_tokens": 637,
+   "status": "ok",
+   "usd": 0.0180062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_337",
+    "finding": "arm_01 recorded 72 outcomes on $525.42, or $7.30 each, with a 7.45% failed guide delivery rate (35/470), which meets the <=8% limit. arm_02 recorded 156 outcomes on $525.42, or $3.37 each, with a 7.26% failed guide delivery rate (45/620), which also meets the limit. Only the ad copy differed between the arms. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $140 goes to ad_149 in the United States because it has the lower confirmed cost per outcome at $3.37, against $7.30 for ad_24, and its failed guide delivery rate of 7.26% meets the <=8% limit. ad_24 also meets the limit at 7.45% but costs more per outcome, so it receives no share. No budget is left unallocated. The test supports crediting the ad copy change for the improvement, but only in the United States, which is the one market tested. The facts do not show results for any other market."
+ },
+ "key": "9be2271ff143e78a41e47814f1f9423fdb06ffede99ef8f89ed9feeaa5cbd885",
+ "label": "writer:case_337",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1245,
+  "output_tokens": 637
+ },
+ "usd": 0.0180062
+}

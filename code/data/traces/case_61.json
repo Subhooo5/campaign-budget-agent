@@ -1,0 +1,71 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_61",
+ "creative_gate": [
+  {
+   "ad": "ad_63",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "football-season",
+    "first-app-session",
+    "explainer"
+   ]
+  },
+  {
+   "ad": "ad_64",
+   "matched": [
+    "football-season (file name)",
+    "first-app-session (copy)"
+   ],
+   "score": 2,
+   "unmatched": [
+    "explainer"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use football-season first-app-session explainer.",
+   "source": "case_61",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_63",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1087"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_64",
+   "rank": 8.143076923076922,
+   "scope": "scope_1087"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-09-17",
+  "brief": "campaign_14",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1968",
+   "delivery_1969",
+   "delivery_1970"
+  ],
+  "scopes": [
+   "scope_1087",
+   "scope_1088"
+  ]
+ },
+ "shared_cap_used": null
+}

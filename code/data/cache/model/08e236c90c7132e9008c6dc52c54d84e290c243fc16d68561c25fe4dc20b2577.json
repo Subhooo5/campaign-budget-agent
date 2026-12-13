@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1333,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.0096582
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Neither ad clears the first-attempt routing requirement in US Eastern, so nothing is funded and the full $140 stays unallocated. ad_107 has the lower cost per outcome at $4.17 versus $5.65 for ad_108, but its first-attempt assigned test-link share is 93% (93 of 100) and ad_108's is 92% (92 of 100), both below the 94% floor. The facts do not include a live-mode misroute review result, but with the first-attempt check already failing, no spend is released."
+ },
+ "key": "08e236c90c7132e9008c6dc52c54d84e290c243fc16d68561c25fe4dc20b2577",
+ "label": "writer:case_429",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1333,
+  "output_tokens": 202
+ },
+ "usd": 0.0096582
+}

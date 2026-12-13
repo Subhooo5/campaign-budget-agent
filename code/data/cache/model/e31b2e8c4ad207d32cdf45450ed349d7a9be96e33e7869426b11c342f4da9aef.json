@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 56,
+   "output_tokens": 33,
+   "status": "ok",
+   "usd": 2.962e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "populated weekly shift schedule"
+  ]
+ },
+ "key": "e31b2e8c4ad207d32cdf45450ed349d7a9be96e33e7869426b11c342f4da9aef",
+ "label": "requirement:eb4dec6c8d33",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 56,
+  "output_tokens": 33
+ },
+ "usd": 2.962e-05
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 924,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.00018370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_63 in designated area A with the full 140 USD budget, and nothing is left unallocated. Ad_63 was chosen on cost_per_outcome, which is 7.75 USD, and its install_eligibility_rejection_rate of 1.67 percent meets the 5 percent limit. No other ad is funded, so ad_64 is not funded."
+ },
+ "key": "a300b253cadf47b2039e4ee610326154d0c8d6092ca4c4a75928ca28a04cc060",
+ "label": "writer:case_257",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 924,
+  "output_tokens": 157
+ },
+ "usd": 0.00018370000000000002
+}

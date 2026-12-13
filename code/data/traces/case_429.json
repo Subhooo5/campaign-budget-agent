@@ -1,0 +1,90 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_429",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 94%.",
+   "source": "case_429",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_107",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_548"
+  },
+  {
+   "ad": "ad_108",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_548"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Spend only if both safety checks pass.",
+   "source": "case_429"
+  },
+  {
+   "sentence": "Among approved ads, prefer lower cost per merchant\u2019s first completed checkout on the assigned test-mode link.",
+   "source": "case_429"
+  },
+  {
+   "sentence": "A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check.",
+   "source": "case_429"
+  },
+  {
+   "sentence": "Require zero live-mode misroutes in the separate live-mode routing review.",
+   "source": "case_429"
+  },
+  {
+   "sentence": "The first-attempt floor and the zero-misroute requirement apply separately.",
+   "source": "case_429"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Spend only if both safety checks pass.",
+   "restates_rule"
+  ],
+  [
+   "Among approved ads, prefer lower cost per merchant\u2019s first completed checkout on the assigned test-mode link.",
+   "framing"
+  ],
+  [
+   "A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check.",
+   "outcome_definition"
+  ],
+  [
+   "Require zero live-mode misroutes in the separate live-mode routing review.",
+   "secondary_gate"
+  ],
+  [
+   "The first-attempt floor and the zero-misroute requirement apply separately.",
+   "restates_rule"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-10-23",
+  "brief": "campaign_23",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1148",
+   "delivery_1149",
+   "delivery_1150"
+  ],
+  "scopes": [
+   "scope_548",
+   "scope_549"
+  ]
+ },
+ "shared_cap_used": null
+}

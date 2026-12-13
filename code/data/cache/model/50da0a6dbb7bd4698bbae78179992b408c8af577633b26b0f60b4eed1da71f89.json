@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funding goes to ad_23 in Greater London ($74) and ad_21 in West Midlands ($87), the lowest cost per outcome among ads that meet the gift claim rejection rate limit of 11 percent or less. In Greater London ad_23 is at 3.5 and in West Midlands ad_21 is at 2.41. Not funded: ad_19 and ad_22 in Greater London and ad_19 in West Midlands (rejection result missing or over the limit), and ad_23 in West Midlands (18.75 percent rejection). $21 stays unallocated. The facts give cost per outcome, not a claims-per-spend ratio, so I can't rank the bookings on that measure."
+ },
+ "key": "50da0a6dbb7bd4698bbae78179992b408c8af577633b26b0f60b4eed1da71f89",
+ "label": "writer:case_05",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3271,
+  "output_tokens": 263
+ },
+ "usd": 0.009428
+}

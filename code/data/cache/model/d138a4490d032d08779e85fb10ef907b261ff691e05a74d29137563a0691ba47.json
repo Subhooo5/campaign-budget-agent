@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 981,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.0080702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_67 in Greater London, which has a confirmed cost per outcome of $4.75 and a stock-related cancellation rate of 5.56%, within the 8% limit. ad_68 in West Midlands also meets the limit at 6.35%, but its cost per outcome is higher at $7.13, so it receives no allocation in this plan. No budget is left unallocated, and the facts do not name an operating cutoff or any open dependency limiting usable spend."
+ },
+ "key": "d138a4490d032d08779e85fb10ef907b261ff691e05a74d29137563a0691ba47",
+ "label": "writer:case_312",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 981,
+  "output_tokens": 193
+ },
+ "usd": 0.0080702
+}

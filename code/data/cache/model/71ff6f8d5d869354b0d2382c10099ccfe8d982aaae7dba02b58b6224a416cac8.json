@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white mug",
+     "glass flask on wooden tray",
+     "coffee beans",
+     "stone board with pastry",
+     "LinkedIn logo"
+    ],
+    "on_screen_text": [
+     "Cut the",
+     "bull$pend.",
+     "LinkedIn"
+    ],
+    "people": [
+     "woman in red sweater looking sideways",
+     "blurred person in background"
+    ],
+    "setting": "modern office with glass walls"
+   }
+  ]
+ },
+ "key": "71ff6f8d5d869354b0d2382c10099ccfe8d982aaae7dba02b58b6224a416cac8",
+ "label": "media:media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 137
+ },
+ "usd": 0.0021885999999999997
+}

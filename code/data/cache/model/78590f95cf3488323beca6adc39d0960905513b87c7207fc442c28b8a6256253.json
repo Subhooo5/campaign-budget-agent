@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1179,
+   "output_tokens": 308,
+   "status": "parse_error",
+   "usd": 0.0002847
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1530,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.00026230000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Both ads run in Los Angeles under scope_574 with 67 USD to ad_101 and 68 USD to ad_102, and the full 135 USD budget is allocated with nothing left unallocated. Cost per outcome is the primary metric, with paid pickup cancellation at or below 8% as the secondary limit. ad_101 has a confirmed cost per outcome of 11.25 USD and meets the limit, while ad_102 has no confirmed cost per outcome yet."
+ },
+ "key": "78590f95cf3488323beca6adc39d0960905513b87c7207fc442c28b8a6256253",
+ "label": "writer:case_482",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1530,
+  "output_tokens": 193
+ },
+ "usd": 0.00026230000000000003
+}

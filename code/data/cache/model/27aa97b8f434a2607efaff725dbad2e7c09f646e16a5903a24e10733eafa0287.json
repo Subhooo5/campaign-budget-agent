@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1044,
+   "output_tokens": 203,
+   "status": "parse_error",
+   "usd": 0.00021870000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1290,
+   "output_tokens": 153,
+   "status": "ok",
+   "usd": 0.00021830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Seattle's single bookable block of $116 is funded for ad_12, the only allocation in the plan, against the primary metric max_confirmed_outcomes. Both ads were measured in Seattle, but ad_13 is not funded because the plan allocates only the ad_12 block. The $14 unallocated balance remains because no second Seattle booking can be reserved."
+ },
+ "key": "27aa97b8f434a2607efaff725dbad2e7c09f646e16a5903a24e10733eafa0287",
+ "label": "writer:case_477",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1290,
+  "output_tokens": 153
+ },
+ "usd": 0.00021830000000000002
+}

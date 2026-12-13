@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 1694,
+   "output_tokens": 536,
+   "status": "parse_error",
+   "usd": 0.0177822
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2286,
+   "output_tokens": 842,
+   "status": "ok",
+   "usd": 0.0262702
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_198",
+   "element": "video opening (copy line kept unchanged)",
+   "proposed_change": "\"Test a cut that opens with the 00:09–00:11 segment, keeping the copy unchanged.\"",
+   "reason": "That segment drew 90 CTA clicks from 10725 playbacks (0.84 per 100) versus 0.39 in the current opening, so fund the edit only if qualifying outcomes improve.",
+   "reference": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+   "reference_source": "ad_198"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_228",
+    "finding": "arm_01 had 39 outcomes on $801.90 ($20.56 each) and a 7.35% post publish verification failure rate (45/612). arm_02 had 53 outcomes on $801.90 ($15.13 each) and a 6.45% failure rate (36/558). Both arms meet the <=10% limit. No varied element was found, since copy, CTA, media, audience, market, placement and spend were all held fixed. No single element can be credited, so the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $145 goes to ad_198 in the Northeast, which had a confirmed cost per outcome of $20.56 and a 7.35% post publish verification failure rate, within the <=10% limit. ad_199 is not funded despite $15.13 per outcome and 6.45%, because its placement note requirement was not shown. No budget is unallocated. The proposed follow-up test runs current ad_198 against a version with an edited video opening, and switches only if cost per qualifying outcome falls and the failure rate stays at or below 10%."
+ },
+ "key": "a4a867ebbcde4a13d52e1a3cc7b7b64f3bfb0aae0205ba18a13c7247a83fc257",
+ "label": "writer:case_228",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2286,
+  "output_tokens": 842
+ },
+ "usd": 0.0262702
+}

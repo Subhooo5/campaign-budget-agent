@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1169,
+   "output_tokens": 314,
+   "status": "parse_error",
+   "usd": 0.0002867
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1526,
+   "output_tokens": 139,
+   "status": "ok",
+   "usd": 0.00023490000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_50 in the Northeast with 62 USD and ad_51 in the Midwest with 35 USD, since both meet the late gift delivery limit of 8 percent or less on net_value, the objective. The facts leave 28 USD unallocated because no other approved market has delivery-level results supporting spend."
+ },
+ "key": "1b1cbc6fcc0e6c8ea6c9b72319208be8802a62f47e3d2cb9a94b92d6a8ff6e76",
+ "label": "writer:case_150",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1526,
+  "output_tokens": 139
+ },
+ "usd": 0.00023490000000000002
+}

@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1542,
+   "output_tokens": 494,
+   "status": "parse_error",
+   "usd": 0.00041400000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2087,
+   "output_tokens": 380,
+   "status": "ok",
+   "usd": 0.0004115000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_394",
+    "finding": "arm_01 (Learn More CTA) produced 38 outcomes on $593.44 spend, $15.62 each, with a 6.54% seven day uninstall rate (35/535), which meets the <=10% limit. arm_02 (Install Now CTA) produced 28 outcomes on $593.44, $21.19 each, with a 5.13% seven day uninstall rate (16/312), which also meets the limit. Only the CTA label varied, so the cost difference can be credited to the CTA label. The ad copy and creative were the same for both arms, so the copy was not tested."
+   }
+  ],
+  "rationale": "Seattle's pickup placement is funded with the full $130 on ad_193 under scope_896, optimized for cost per outcome with the seven day uninstall rate at or below 10% as the secondary limit. ad_193 meets the limit at 6.54% and has the lower cost per outcome at $15.62, so it runs next. The unallocated budget is $0 and nothing is excluded, so no budget is held back."
+ },
+ "key": "2cff9173c77eba9e738ba53425014acd88ccde6f9b8bb337f77009f7a8998f86",
+ "label": "writer:case_394",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2087,
+  "output_tokens": 380
+ },
+ "usd": 0.0004115000000000001
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1647,
+   "output_tokens": 227,
+   "status": "ok",
+   "usd": 0.011414200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD goes to ad_102 in Los Angeles scope_812, where it had the lowest confirmed cost per fulfilled paid featured tiramisu drink order at 8.92 USD (105 qualifying outcomes), with a paid pickup cancellation rate of 5.08 percent, within the 8 percent limit. The scope breakdown matters: in scope_813 ad_101 led at 7.04 USD while ad_102 cost 22.31 USD, but neither ad in scope_813 was funded because there was no room under the scope cap. No budget is left unallocated."
+ },
+ "key": "9bd7136fb8756104f02c68f16a05f58d66ef4d9471f7dcd9b7d71c8170abe74a",
+ "label": "writer:case_270",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1647,
+  "output_tokens": 227
+ },
+ "usd": 0.011414200000000001
+}

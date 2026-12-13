@@ -1,0 +1,99 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_391",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The pantry-restock placement requires the solo kitchen-counter sequence.",
+   "source": "ad-limit_935",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The family table version is booked separately and cannot substitute.",
+   "source": "ad-limit_935",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The pantry-restock placement requires the solo kitchen-counter sequence.",
+   "source": "ad-limit_937",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The family table version is booked separately and cannot substitute.",
+   "source": "ad-limit_937",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+   "source": "ad-limit_939",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+   "source": "ad-limit_940",
+   "template": "l_req_cleared_only"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_220",
+   "excluded_reason": null,
+   "log": [
+    "shared meal table (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1275"
+  },
+  {
+   "ad": "ad_221",
+   "excluded_reason": null,
+   "log": [
+    "shared meal table (tag setting)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1275"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_220",
+   "rank": 6.037090909090909,
+   "scope": "scope_1275"
+  },
+  {
+   "ad": "ad_221",
+   "rank": 8.098536585365855,
+   "scope": "scope_1275"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_935",
+   "ad-limit_937",
+   "ad-limit_939",
+   "ad-limit_940"
+  ],
+  "as_of": "2026-07-03",
+  "brief": "campaign_18",
+  "comparisons": [
+   "ab-test_391"
+  ],
+  "deliveries": [
+   "delivery_2229",
+   "delivery_2230",
+   "delivery_2231"
+  ],
+  "scopes": [
+   "scope_1275",
+   "scope_1276"
+  ]
+ },
+ "shared_cap_used": null
+}

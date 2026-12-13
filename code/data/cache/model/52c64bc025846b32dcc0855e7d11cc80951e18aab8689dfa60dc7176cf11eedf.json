@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1141,
+   "output_tokens": 238,
+   "status": "parse_error",
+   "usd": 0.0002459
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1422,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.0002505
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $140 budget is funded entirely to ad_24 in the United States (scope_984, allocation 140), since the facts show no other allocations. The primary metric is cost per outcome (2.73 USD, 138 qualifying outcomes) and the failed guide delivery rate of 6.35 percent meets the limit of 8 percent. Ad_24 in scope_985 is not funded because there is no room under the scope cap, and the full budget is allocated with 0 unallocated."
+ },
+ "key": "52c64bc025846b32dcc0855e7d11cc80951e18aab8689dfa60dc7176cf11eedf",
+ "label": "writer:case_519",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1422,
+  "output_tokens": 191
+ },
+ "usd": 0.0002505
+}

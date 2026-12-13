@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1214,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.0002234
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims the plan funds ad_999 with $162, but the allocations contain only ad_50 with $125; ad_999 does not appear in the plan data.",
+   "Rationale says the full $125 goes to ad_50 in the Northeast; the plan data shows scope_1380 without a stated Northeast market, so the market claim is unsupported by the data.",
+   "Rationale states ad_50 is the only funded ad alongside ad_999 (\"the only funded ad\"), which contradicts the plan funding only ad_50 and implies a second funded ad that the data does not show."
+  ]
+ },
+ "key": "820cdc0531dc5496a4b41d0b508dcfd8006bf6de6d95d5d7105dc3a44a5320fe",
+ "label": "evaluator:case_44:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1214,
+  "output_tokens": 204
+ },
+ "usd": 0.0002234
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 986,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.0075302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 goes to ad_81 in Atlanta because it has the lower confirmed cost per fulfilled eligible first grocery order at $5.08, and its substitution rate of 10% meets the 10% cap. ad_82 also meets the cap at 8% but costs more per outcome at $7.2, so it does not earn the next $160. No ad is excluded and no budget stays unallocated."
+ },
+ "key": "d97a7a18708fe71dc44dc566682e1ecb4b82005fdf77615d6cf54b9a24a99a90",
+ "label": "writer:case_218",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 986,
+  "output_tokens": 165
+ },
+ "usd": 0.0075302
+}

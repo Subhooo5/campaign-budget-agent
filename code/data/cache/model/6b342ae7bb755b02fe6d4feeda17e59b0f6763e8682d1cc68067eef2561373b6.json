@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "New Balance logo",
+     "white new balance shopping bag",
+     "red new balance shopping bag",
+     "gray new balance shopping bag",
+     "red tissue paper",
+     "white tissue paper"
+    ],
+    "on_screen_text": [
+     "Up to 40% off",
+     "select styles",
+     "Offer is valid on newbalance.com and in participating stores from",
+     "November 19, 2026 through December 28, 2026. Exclusions apply.",
+     "Can't be applied to previous purchases or purchase of gift cards and",
+     "cannot be redeemed for cash or used in combination with any other offer."
+    ],
+    "people": [],
+    "setting": "beige studio background"
+   }
+  ]
+ },
+ "key": "6b342ae7bb755b02fe6d4feeda17e59b0f6763e8682d1cc68067eef2561373b6",
+ "label": "media:media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 213
+ },
+ "usd": 0.0033446
+}

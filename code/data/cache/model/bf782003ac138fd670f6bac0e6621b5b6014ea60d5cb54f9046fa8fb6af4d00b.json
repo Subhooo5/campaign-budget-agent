@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 1139,
+   "output_tokens": 377,
+   "status": "parse_error",
+   "usd": 0.012382200000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1572,
+   "output_tokens": 480,
+   "status": "ok",
+   "usd": 0.0161742
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "video opening",
+   "proposed_change": "Test a cut that opens with the 00:04–00:07 segment showing how to choose a pickup time at a participating store.",
+   "reason": "That segment drew 29 CTA clicks from 549 playbacks (5.28 per 100) versus 0.71 in the current opening; switch only if cost per qualifying outcome falls and the seven day uninstall rate stays at or below 10% after both arms settle.",
+   "reference": "choose a pickup time at a participating store.",
+   "reference_source": "ad_13"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "No new budget is allocated: budget is 0 and unallocated budget is 0. ad_13 in Seattle is not funded because there is no room under the scope cap for scope_125, though it is at a confirmed $6 cost per outcome on 9 qualifying outcomes and a 7.14% seven day uninstall rate (3 of 42), within the 10% limit. The 00:04–00:07 segment drew 5.28 CTA clicks per 100 playbacks versus 0.71 in the current opening, so a future test should open with that segment."
+ },
+ "key": "bf782003ac138fd670f6bac0e6621b5b6014ea60d5cb54f9046fa8fb6af4d00b",
+ "label": "writer:case_34",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1572,
+  "output_tokens": 480
+ },
+ "usd": 0.0161742
+}

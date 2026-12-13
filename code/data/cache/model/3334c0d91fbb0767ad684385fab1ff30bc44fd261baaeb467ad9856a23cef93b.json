@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red blouse with gold embroidered flower",
+     "white skirt with gold and red border",
+     "red tassel drawstring",
+     "folded white cloth with gold border"
+    ],
+    "on_screen_text": [
+     "s-10022669"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "3334c0d91fbb0767ad684385fab1ff30bc44fd261baaeb467ad9856a23cef93b",
+ "label": "media:media/meesho/first-order-offer-953573607005202.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 294,
+  "output_tokens": 243
+ },
+ "usd": 0.00016043
+}

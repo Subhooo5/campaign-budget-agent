@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 947,
+   "output_tokens": 222,
+   "status": "parse_error",
+   "usd": 0.0002185
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1212,
+   "output_tokens": 176,
+   "status": "ok",
+   "usd": 0.000222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_05 in New York City with 60 USD, which is the only allocation. Its primary cost per outcome is 8.12 USD from 11 qualifying outcomes, and its kit_eligibility_rejection_rate of 9.88 percent meets the 12 percent limit. ad_01 is not funded because its outcome is still pending at the cutoff, so 60 USD stays unallocated until it is resolved."
+ },
+ "key": "ca02918a401c91e6a109777d42be14c2e0ffd1794408e61590b985d86a8a35b9",
+ "label": "writer:case_487",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1212,
+  "output_tokens": 176
+ },
+ "usd": 0.000222
+}

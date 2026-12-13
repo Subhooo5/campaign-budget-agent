@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1066,
+   "output_tokens": 192,
+   "status": "ok",
+   "usd": 0.0083902
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_28 in Dallas–Fort Worth because it has the lower confirmed cost per outcome at $5.1 versus $6.3 for ad_29, and both ads meet the number transfer failure rate limit of at most 10 percent (each at 6.67 percent). No ad or market is excluded, and no budget stays unallocated. The facts include no past campaign report or comparable benchmark, so the stronger past report is not used as a benchmark for this plan."
+ },
+ "key": "e063c1e7f07daa7c103846f0d2628fdc0a417ca44dcd866e73617b6117e98e9b",
+ "label": "writer:case_57",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1066,
+  "output_tokens": 192
+ },
+ "usd": 0.0083902
+}

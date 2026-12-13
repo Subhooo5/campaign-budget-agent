@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 886,
+   "output_tokens": 223,
+   "status": "parse_error",
+   "usd": 0.00021290000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1152,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0002145
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 budget is funded in US Eastern for ad_58 (scope_774), which has the lowest cost per outcome at 3.67 USD against the primary objective of cost per first confirmed two-channel cross-post. Its two-channel publication failure rate of 9.71 percent meets the secondary limit of 12 percent or lower. Nothing is left unfunded or unallocated, so the budget is fully committed."
+ },
+ "key": "49ce3ed0c58ae9ec52a1c2f3044f5d3bcba59a1e1ed784ad37e6c6cff07f42a4",
+ "label": "writer:case_213",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1152,
+  "output_tokens": 173
+ },
+ "usd": 0.0002145
+}

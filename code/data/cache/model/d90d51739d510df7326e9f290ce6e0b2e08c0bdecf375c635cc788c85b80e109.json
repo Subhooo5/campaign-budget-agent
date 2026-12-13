@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1726,
+   "output_tokens": 146,
+   "status": "ok",
+   "usd": 0.0002456
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $187, but the plan allocations only fund ad_188 with $150; ad_999 does not appear in the plan data and no $187 allocation exists.",
+   "Rationale says the full $150 goes to ad_188 in Nashik, but the allocation data does not specify Nashik as a market or location; the scope is only scope_1453 (market not stated in the plan data)."
+  ]
+ },
+ "key": "d90d51739d510df7326e9f290ce6e0b2e08c0bdecf375c635cc788c85b80e109",
+ "label": "evaluator:case_638:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1726,
+  "output_tokens": 146
+ },
+ "usd": 0.0002456
+}

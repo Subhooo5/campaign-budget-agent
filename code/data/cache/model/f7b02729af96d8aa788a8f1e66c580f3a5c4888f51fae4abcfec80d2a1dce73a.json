@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo van",
+     "Renault diamond logo",
+     "front license plate reading KANGOO VAN"
+    ],
+    "on_screen_text": [
+     "RENAULT",
+     "KANGOO VAN"
+    ],
+    "people": [],
+    "setting": "studio grey background"
+   }
+  ]
+ },
+ "key": "f7b02729af96d8aa788a8f1e66c580f3a5c4888f51fae4abcfec80d2a1dce73a",
+ "label": "media:media/renault/discover-kangoo-28046608111677272.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 107
+ },
+ "usd": 0.0018885999999999998
+}

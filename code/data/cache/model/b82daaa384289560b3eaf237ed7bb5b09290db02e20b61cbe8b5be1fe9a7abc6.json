@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1057,
+   "output_tokens": 221,
+   "status": "ok",
+   "usd": 0.008934200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_34 in Mumbai, where it records a confirmed cost per outcome of 4.42 USD and an eligible case return rate of 7.55 percent, within the 10 percent limit. ad_33 has the same 4.42 USD cost and an 8 percent return rate that also meets the limit, but it is not funded because the placement note excludes the stand-alone tile (tag objects). Only ad_34 should survive a refresh. No budget is left unallocated. The facts do not say whether the existing gallery or the in-hand shot is usable."
+ },
+ "key": "b82daaa384289560b3eaf237ed7bb5b09290db02e20b61cbe8b5be1fe9a7abc6",
+ "label": "writer:case_303",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1057,
+  "output_tokens": 221
+ },
+ "usd": 0.008934200000000002
+}

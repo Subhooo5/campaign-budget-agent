@@ -1,0 +1,70 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_388",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The current Hyderabad inventory requires the offer explanation in Telugu body copy.",
+   "source": "ad-limit_911",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A shared image and English button do not establish body-copy language.",
+   "source": "ad-limit_911",
+   "template": "l_req_no_establish"
+  },
+  {
+   "sentence": "The current Hyderabad inventory requires the offer explanation in Telugu body copy.",
+   "source": "ad-limit_913",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A shared image and English button do not establish body-copy language.",
+   "source": "ad-limit_913",
+   "template": "l_req_no_establish"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_216",
+   "rank": 5.473548387096774,
+   "scope": "scope_1273"
+  },
+  {
+   "ad": "ad_217",
+   "rank": 7.377391304347826,
+   "scope": "scope_1273"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_911",
+   "ad-limit_913",
+   "ad-limit_915",
+   "ad-limit_916"
+  ],
+  "as_of": "2026-11-19",
+  "brief": "campaign_19",
+  "comparisons": [
+   "ab-test_388"
+  ],
+  "deliveries": [
+   "delivery_2226",
+   "delivery_2227",
+   "delivery_2228"
+  ],
+  "scopes": [
+   "scope_1273",
+   "scope_1274"
+  ]
+ },
+ "shared_cap_used": null
+}

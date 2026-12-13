@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1249,
+   "output_tokens": 516,
+   "status": "ok",
+   "usd": 0.0156022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_458",
+    "finding": "arm_01 recorded 98 outcomes on $728.28 with a 7.14% late gift delivery rate (43/602). arm_02 recorded 161 outcomes on $728.28 with a 7.08% late gift delivery rate (48/678). Both arms meet the <=8% limit. Only the ad copy differed, while the CTA label, media asset, audience, language setting, market, placement and spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_159 in Northeast, which earned confirmed net value of $3457.72 versus $1819.72 for ad_50, with a late gift delivery rate of 7.08% that meets the <=8% limit. No ad is left unfunded and no budget stays unallocated. The facts contain no proposed creative edit, so this plan cannot confirm one for Northeast before the next flight. The tested change is already reflected by funding ad_159."
+ },
+ "key": "5c5bf95f43aecfeddc4626f3456f7580b130ef58f7654f18db650bcfe4e4e476",
+ "label": "writer:case_458",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1249,
+  "output_tokens": 516
+ },
+ "usd": 0.0156022
+}

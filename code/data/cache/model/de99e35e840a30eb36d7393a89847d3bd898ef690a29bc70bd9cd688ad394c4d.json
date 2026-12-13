@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1615,
+   "output_tokens": 352,
+   "status": "ok",
+   "usd": 0.0003503
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_376",
+    "finding": "arm_01 produced 34 outcomes on $362.20 spend ($10.65 each) with 0.00% live mode misrouting (0/275), meeting the <=2% limit. arm_02 produced 46 outcomes on $362.20 spend ($7.87 each) with 0.00% live mode misrouting (0/220), meeting the <=2% limit. Both arms varied CTA label and media asset, so the result cannot be credited to a single element."
+   }
+  ],
+  "rationale": "No allocations are funded: allallocations is empty and the full $140 remains unallocated because the placement note requirement in scope_1263 is not shown by any candidate. The A/B comparison ab-test_376 reports cost per outcome of $10.65 for arm_01 and $7.87 for arm_02, and both arms meet the live mode misrouting limit of 2% at 0%. Ads ad_204 and ad_205 are not funded for this placement."
+ },
+ "key": "de99e35e840a30eb36d7393a89847d3bd898ef690a29bc70bd9cd688ad394c4d",
+ "label": "writer:case_376",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1615,
+  "output_tokens": 352
+ },
+ "usd": 0.0003503
+}

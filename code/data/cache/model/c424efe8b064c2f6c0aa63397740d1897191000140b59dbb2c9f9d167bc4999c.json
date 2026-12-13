@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 840,
+   "errors": [],
+   "input_tokens": 51,
+   "output_tokens": 51,
+   "status": "ok",
+   "usd": 0.005424
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "team ownership breakdown",
+   "project ownership breakdown",
+   "key-level ownership breakdown"
+  ]
+ },
+ "key": "c424efe8b064c2f6c0aa63397740d1897191000140b59dbb2c9f9d167bc4999c",
+ "label": "requirement:e3a85154b614",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 840,
+  "input_tokens": 51,
+  "output_tokens": 51
+ },
+ "usd": 0.005424
+}

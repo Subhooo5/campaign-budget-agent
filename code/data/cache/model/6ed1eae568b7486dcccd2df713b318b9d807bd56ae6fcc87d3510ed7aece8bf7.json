@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Apple Watch Series 12 with dark metal milanese loop band",
+     "watch face showing heart rate 62 BPM",
+     "red New badge",
+     "Apple Watch Series 12 back sensor glowing green"
+    ],
+    "on_screen_text": [
+     "New",
+     "The most accurate",
+     "heart rate sensing",
+     "in a wearable.",
+     "WATCH SERIES 12",
+     "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later, Apple-conducted study of",
+     "heart rate accuracy, July-Aug, 2026, using wearables commercially available as of June 2026.",
+     "Visit http://apple.com/HRAccuracy"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "6ed1eae568b7486dcccd2df713b318b9d807bd56ae6fcc87d3510ed7aece8bf7",
+ "label": "media:media/target/apple-watch-series-12-1413050974101019.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 249
+ },
+ "usd": 0.00016543
+}

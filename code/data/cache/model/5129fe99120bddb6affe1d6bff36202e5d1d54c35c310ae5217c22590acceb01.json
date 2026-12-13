@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1199,
+   "output_tokens": 243,
+   "status": "parse_error",
+   "usd": 0.0002542
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1485,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.0002548
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_86 in Hyderabad with 60 USD and in Pune with 35 USD, using cost per first paid delivered eligible app order as the primary metric and first-order delivery failure rate at or below 10 percent as the secondary limit; both Hyderabad and Pune meet that limit. ad_85 is not funded because no allocation was made to it. 25 USD remains unallocated because the facts do not show a further market where delivery-level results support spending it."
+ },
+ "key": "5129fe99120bddb6affe1d6bff36202e5d1d54c35c310ae5217c22590acceb01",
+ "label": "writer:case_256",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1485,
+  "output_tokens": 187
+ },
+ "usd": 0.0002548
+}

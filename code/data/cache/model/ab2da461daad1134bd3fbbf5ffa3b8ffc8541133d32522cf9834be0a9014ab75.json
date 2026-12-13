@@ -1,0 +1,56 @@
+{
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "ab2da461daad1134bd3fbbf5ffa3b8ffc8541133d32522cf9834be0a9014ab75",
+ "label": "question:case_15",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1640,
+  "cache_write": 0,
+  "input_tokens": 204,
+  "output_tokens": 230
+ },
+ "usd": 0.003036
+}

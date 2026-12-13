@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 878,
+   "output_tokens": 250,
+   "status": "parse_error",
+   "usd": 0.00022560000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1171,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.00022640000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 140 USD is funded for ad_63 in designated area A, the only allocation, because it is the sole arm with a funded budget and its primary cost_per_outcome is 4.27 USD against a secondary install_eligibility_rejection_rate of 2.54 percent, which meets the 5 percent limit. Nothing is left unallocated (0 USD). ad_64 is not funded in the plan, and the facts give no open dependencies that would open extra spend before the next cutoff."
+ },
+ "key": "f5f6d8026eb45cb9382a23499740414cc0fc217cfb926a4d56424d3118045f86",
+ "label": "writer:case_443",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1171,
+  "output_tokens": 193
+ },
+ "usd": 0.00022640000000000003
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1211,
+   "output_tokens": 371,
+   "status": "ok",
+   "usd": 0.0003194
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_550",
+    "finding": "arm_01 (ad_09 copy) had 91 confirmed outcomes on $864.64 and a late gift fulfillment rate of 5.49 (35/637), meeting the limit of 6. arm_02 (ad_145 copy) had 154 confirmed outcomes on $864.64 and a late gift fulfillment rate of 5.36 (42/784), also meeting the limit of 6. Only the ad copy varied, so the outcome difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $125 budget is funded in Twin Cities for ad_145, the variant with the holiday pickup availability line, because it is the primary metric leader for max confirmed outcomes at 154 with a late gift fulfillment rate of 5.36, within the 6 limit. ad_09 is not funded, and no budget is left unallocated. The team's question is whether to apply the proposed creative edit before the next flight; the facts do not establish that edit's effect beyond this single comparison."
+ },
+ "key": "f3d24e1a1386e4c07363a3abfa1aed800230c01ed9e2252ce0584ed9ee5d2c41",
+ "label": "writer:case_550",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1211,
+  "output_tokens": 371
+ },
+ "usd": 0.0003194
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1185,
+   "output_tokens": 240,
+   "status": "parse_error",
+   "usd": 0.00025130000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1489,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.0002477
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_42 in California with 80 USD and in Texas with 35 USD, because it has the lower cost per outcome in California (6.16) and meets the eligible Fold8 return-rate limit of 10 in both markets. ad_41 is not funded because its California cost per outcome of 10.77 is higher. The remaining 45 USD stays unallocated, as the facts give no delivery-level support for placing it."
+ },
+ "key": "f3c35205dadf0c34ecf94d60786bab319aa04b510d6b0b0f68ad73546ad9a82a",
+ "label": "writer:case_584",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1489,
+  "output_tokens": 172
+ },
+ "usd": 0.0002477
+}

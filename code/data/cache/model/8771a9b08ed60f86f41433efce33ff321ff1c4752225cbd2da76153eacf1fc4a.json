@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy phone case with camera cutout",
+     "red phone case with camera cutout",
+     "black phone case with camera cutout",
+     "red round side table",
+     "small circular logo on each case"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio table on light background"
+   }
+  ]
+ },
+ "key": "8771a9b08ed60f86f41433efce33ff321ff1c4752225cbd2da76153eacf1fc4a",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 106
+ },
+ "usd": 0.00010493000000000001
+}

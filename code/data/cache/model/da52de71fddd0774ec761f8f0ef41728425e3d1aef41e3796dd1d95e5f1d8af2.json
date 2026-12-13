@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only designated area B under scope_99 is funded, with 70 dollars allocated to ad_63 against a 171 budget, leaving 101 unallocated because no other ad met the first-session eligibility rejection limit of 5 in the funded scope. ad_63 is funded because it had the lowest confirmed cost per outcome in area B (3.44) and met the 5 percent secondary limit at 4. Area A ads were excluded under scope_73 because they missed or had no room under the limit, and the archive is not part of this funded plan."
+ },
+ "key": "da52de71fddd0774ec761f8f0ef41728425e3d1aef41e3796dd1d95e5f1d8af2",
+ "label": "writer:case_15",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3114,
+  "output_tokens": 208
+ },
+ "usd": 0.00042820000000000005
+}

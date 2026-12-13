@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1056,
+   "output_tokens": 235,
+   "status": "ok",
+   "usd": 0.0092102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "In Mumbai, ad_34 receives 118 USD and ad_33 receives 32 USD of the 150 USD budget. Both ads have a confirmed cost per outcome of 4.21 USD on 128 qualifying outcomes, counted as retained eligible Stack Leatherette case orders. Both meet the eligible case return rate limit of 10 percent or lower, with ad_33 at 8 percent and ad_34 at 7.55 percent. No ad is left unfunded and no budget stays unallocated. The facts include no completed comparison, so they cannot say which render elements should stay in a new still."
+ },
+ "key": "cb91ff031d1b4d88a75156508705342cf44bfbe887bf78ea8edd8bfc8081d38e",
+ "label": "writer:case_188",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1056,
+  "output_tokens": 235
+ },
+ "usd": 0.0092102
+}

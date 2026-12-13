@@ -1,0 +1,102 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_379",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+   "source": "ad-limit_857",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The account cleared the interview excerpt for this slot.",
+   "source": "ad-limit_857",
+   "template": "l_req_account_cleared"
+  },
+  {
+   "sentence": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+   "source": "ad-limit_859",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The account cleared the interview excerpt for this slot.",
+   "source": "ad-limit_859",
+   "template": "l_req_account_cleared"
+  },
+  {
+   "sentence": "The work-session slot needs the opening shot with the presenter visibly at an open laptop.",
+   "source": "ad-limit_861",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The work-session slot needs the opening shot with the presenter visibly at an open laptop.",
+   "source": "ad-limit_862",
+   "template": "l_req_needs"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_206",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1268"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_206",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: presenter",
+    "missing: open laptop"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1268"
+  },
+  {
+   "ad": "ad_207",
+   "excluded_reason": null,
+   "log": [
+    "open laptop (tag objects)",
+    "missing: presenter"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1268"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_207",
+   "rank": 11.265714285714287,
+   "scope": "scope_1268"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_857",
+   "ad-limit_859",
+   "ad-limit_861",
+   "ad-limit_862"
+  ],
+  "as_of": "2026-10-08",
+  "brief": "campaign_29",
+  "comparisons": [
+   "ab-test_379"
+  ],
+  "deliveries": [
+   "delivery_2219",
+   "delivery_2220",
+   "delivery_2221"
+  ],
+  "scopes": [
+   "scope_1268",
+   "scope_1269"
+  ]
+ },
+ "shared_cap_used": null
+}

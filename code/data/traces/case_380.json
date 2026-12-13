@@ -1,0 +1,59 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_380",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 85%.",
+   "source": "case_380",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_23",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_521"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters.",
+   "source": "case_380"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_21",
+   "rank": 9.62125,
+   "scope": "scope_521"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-11",
+  "brief": "campaign_04",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1107",
+   "delivery_1108",
+   "delivery_1109"
+  ],
+  "scopes": [
+   "scope_521",
+   "scope_522"
+  ]
+ },
+ "shared_cap_used": null
+}

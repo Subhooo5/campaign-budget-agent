@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 982,
+   "output_tokens": 331,
+   "status": "parse_error",
+   "usd": 0.0002765
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1356,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.0002339
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No budget is allocated: the campaign has 130 unallocated, because both ads in scope_1102 are not funded since the placement note requirement is not shown and an open dependency remains. Both ad_54 and ad_55 show a cost_per_outcome of 12.58 USD on 503.2 spend with 40 qualifying outcomes, and both meet the secondary limit of 20 percent or less for no-show rate."
+ },
+ "key": "c7c65277f5dab6a2db1a30191205c76010ab3ad4ed0e458e186cda0019d3cbf6",
+ "label": "writer:case_75",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1356,
+  "output_tokens": 171
+ },
+ "usd": 0.0002339
+}

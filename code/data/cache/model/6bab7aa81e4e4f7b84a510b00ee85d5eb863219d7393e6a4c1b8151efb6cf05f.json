@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 903,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.0001811
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_34 in Mumbai, ranked by cost_per_outcome, which is 4.42 USD with 112 qualifying outcomes. Its eligible case return rate is 7.55 percent against a limit of 10 percent (<=), so it meets the secondary limit. Nothing is left unallocated, and no ads are unfunded."
+ },
+ "key": "6bab7aa81e4e4f7b84a510b00ee85d5eb863219d7393e6a4c1b8151efb6cf05f",
+ "label": "writer:case_303",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 903,
+  "output_tokens": 156
+ },
+ "usd": 0.0001811
+}

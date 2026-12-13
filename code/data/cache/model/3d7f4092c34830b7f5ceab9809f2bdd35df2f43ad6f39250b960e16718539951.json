@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo E-Tech Electric van",
+     "Renault diamond logo"
+    ],
+    "on_screen_text": [
+     "RENAULT KANGOO",
+     "E-TECH ELECTRIC"
+    ],
+    "people": [],
+    "setting": "outdoor street with green wall and blue brick building"
+   }
+  ]
+ },
+ "key": "3d7f4092c34830b7f5ceab9809f2bdd35df2f43ad6f39250b960e16718539951",
+ "label": "media:media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 119
+ },
+ "usd": 0.00010043000000000001
+}

@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "pair of white wireless earbuds",
+     "earbud stems",
+     "mesh speaker grilles"
+    ],
+    "on_screen_text": [
+     "R"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "9e8e450914150c08cc93fad5b22b115088ed091ebb935567a2cc306303998c6d",
+ "label": "media:media/target/airpods-max-product-still-1136690552479592.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 86
+ },
+ "usd": 0.0020746
+}

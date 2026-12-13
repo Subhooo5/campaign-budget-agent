@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $162 budget is fully allocated, with nothing left unallocated. In Florida, ad_117 gets $50 (cost per outcome 7.11, return rate 10.0% against the 12.0% limit) and ad_120 gets $25 (4.5, return rate 5.88%). In California, ad_120 gets $87 (4.82, return rate 5.56%). ad_121 is not funded in either market because its return rate misses the limit. ad_118 in Florida and ad_117 in California are not funded because their return-rate results were pending at the cutoff."
+ },
+ "key": "bc9db2bb009dcb2ac368c4330005c0fc44a71716ecb4cbfb06d25d1671692f03",
+ "label": "writer:case_26",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2533,
+  "output_tokens": 217
+ },
+ "usd": 0.007492
+}

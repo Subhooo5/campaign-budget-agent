@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1418,
+   "output_tokens": 418,
+   "status": "ok",
+   "usd": 0.014318200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_531",
+    "finding": "arm_01 (ad_107): 84 outcomes on $689.70, $8.21 each, live mode misrouting rate 0.99% (6/606), meets the <=2% limit. arm_02 (ad_177): 168 outcomes on $689.70, $4.11 each, misrouting rate 1.18% (6/510), meets the limit. Only the ad copy differed, with CTA label, media asset, audience, language setting, market, placement and spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $140 goes to ad_177 in US Eastern, which delivered first completed assigned test-mode checkouts at $4.11 each versus $8.21 for ad_107, with a 1.18% live mode misrouting rate inside the <=2% limit. ad_107 also met the limit (0.99%) but cost more per outcome, so it receives no allocation. The test held everything except the ad copy fixed, so the improvement can be credited to the copy change, the added opening line about opening the assigned Payment Link in test mode; the facts support this claim only in US Eastern. No budget is left unallocated."
+ },
+ "key": "804af02d6fed6e3eafc0fd5ed82f174aa5cd0dcca7a78c70db109ed7abb80e07",
+ "label": "writer:case_531",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1418,
+  "output_tokens": 418
+ },
+ "usd": 0.014318200000000001
+}

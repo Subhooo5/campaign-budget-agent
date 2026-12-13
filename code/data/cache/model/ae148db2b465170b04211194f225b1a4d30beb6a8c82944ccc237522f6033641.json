@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_06 in Chicago (scope_76) is funded, at $73, because it has 15 confirmed outcomes and a late_gift_fulfillment_rate of 4.17, within the 6.0 limit. In Chicago, ad_07, ad_08 and ad_09 miss the limit and ad_11 is still pending. Nothing is funded in Twin Cities because ad_06 misses the limit at 6.67 and ad_11 is pending. $112 stays unallocated out of the $185 budget."
+ },
+ "key": "ae148db2b465170b04211194f225b1a4d30beb6a8c82944ccc237522f6033641",
+ "label": "writer:case_03",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 3165,
+  "output_tokens": 204
+ },
+ "usd": 0.01157
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 977,
+   "output_tokens": 644,
+   "status": "ok",
+   "usd": 0.0004325
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad ad_54 is funded with 130 USD in the Northeast region (scope_1102), and no budget is left unallocated (0 USD). Its cost_per_outcome is 12.58 USD across 40 qualifying outcomes, and its qualified demo no-show rate of 17.74 percent meets the limit of 20 percent or less. Ad ad_55 is not funded because the placement note requirement was not shown. The facts do not specify any visual cue that must survive a refresh."
+ },
+ "key": "8bea022e5613ec07bb22d65a7749cfecd67f7f09bb72a1befae04787dc4038e5",
+ "label": "writer:case_75",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 977,
+  "output_tokens": 644
+ },
+ "usd": 0.0004325
+}

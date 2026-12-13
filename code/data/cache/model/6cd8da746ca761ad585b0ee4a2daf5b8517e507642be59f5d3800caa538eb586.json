@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 52,
+   "output_tokens": 32,
+   "status": "ok",
+   "usd": 2.96e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "purple Payment Links title card"
+  ]
+ },
+ "key": "6cd8da746ca761ad585b0ee4a2daf5b8517e507642be59f5d3800caa538eb586",
+ "label": "requirement:617531ddaf40",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 52,
+  "output_tokens": 32
+ },
+ "usd": 2.96e-05
+}

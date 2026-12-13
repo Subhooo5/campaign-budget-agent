@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1011,
+   "output_tokens": 340,
+   "status": "parse_error",
+   "usd": 0.0002839
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1394,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.00023320000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 130 USD goes to ad_140 in the Northeast (scope_509), since it meets the secondary limit of 82 percent with a result of 84.44 percent. ad_139 is not funded because its secondary result of 78.16 percent misses the limit, even though its cost per outcome of 4.13 USD is lower than 5.51 USD. No budget is left unallocated."
+ },
+ "key": "12ab48e4a8a22c0a612601fa203df7cb7ec6f3b942e8209608e3ecbf6215c80f",
+ "label": "writer:case_358",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1394,
+  "output_tokens": 162
+ },
+ "usd": 0.00023320000000000003
+}

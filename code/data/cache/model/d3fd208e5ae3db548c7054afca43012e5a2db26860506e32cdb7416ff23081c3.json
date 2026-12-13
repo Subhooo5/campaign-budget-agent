@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 909,
+   "output_tokens": 332,
+   "status": "parse_error",
+   "usd": 0.0002697
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1284,
+   "output_tokens": 198,
+   "status": "ok",
+   "usd": 0.0002402
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 140 is funded as 110 to ad_24 in the United States (scope_253), chosen as the primary metric cost_per_outcome at 5.29 with 17 qualifying outcomes and spend of 90. Its secondary failed_guide_delivery_rate of 5.56 meets the limit of 8 or below. Nothing is funded beyond that, and 30 remains unallocated because it is the amount available for the proposed test, which costs 22 and fits the February 25 deadline."
+ },
+ "key": "d3fd208e5ae3db548c7054afca43012e5a2db26860506e32cdb7416ff23081c3",
+ "label": "writer:case_433",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1284,
+  "output_tokens": 198
+ },
+ "usd": 0.0002402
+}

@@ -1,0 +1,58 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_631",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The draft creative question is \u2018does moving the first-order cue earlier reduce low-intent installs?\u2019 The test is awaiting approval.",
+   "source": "case_631",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_99",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1451"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_97",
+   "rank": 5.355,
+   "scope": "scope_1451"
+  },
+  {
+   "ad": "ad_98",
+   "rank": 8.23846153846154,
+   "scope": "scope_1452"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_621",
+   "ad-limit_622",
+   "ad-limit_623"
+  ],
+  "as_of": "2026-10-14",
+  "brief": "campaign_21",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2465",
+   "delivery_2466",
+   "delivery_2467"
+  ],
+  "scopes": [
+   "scope_1451",
+   "scope_1452"
+  ]
+ },
+ "shared_cap_used": null
+}

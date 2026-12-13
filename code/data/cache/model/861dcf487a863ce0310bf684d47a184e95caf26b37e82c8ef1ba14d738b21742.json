@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1396,
+   "output_tokens": 251,
+   "status": "ok",
+   "usd": 0.010890200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 140 USD is committed in US Eastern: 70 USD to ad_107 and 70 USD to ad_108, so 0 USD stays unallocated and nothing is excluded. ad_108 has a confirmed cost per outcome of 5.11 USD from 52 qualifying outcomes, while ad_107 has 0 qualifying outcomes so its cost per outcome is unavailable. Both ads meet the live mode misrouting limit of 2% at 0%. The test for ad_107 is only proposed: compare the current ad with one edited element, and switch only if cost per outcome falls and misrouting stays at or below 2% once both arms settle."
+ },
+ "key": "861dcf487a863ce0310bf684d47a184e95caf26b37e82c8ef1ba14d738b21742",
+ "label": "writer:case_578",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1396,
+  "output_tokens": 251
+ },
+ "usd": 0.010890200000000001
+}

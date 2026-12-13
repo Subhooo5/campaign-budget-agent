@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1254,
+   "output_tokens": 232,
+   "status": "ok",
+   "usd": 0.0099422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 155 USD goes to ad_75 in Greater London, so ad_75 is the existing unit to reserve. ad_75 and ad_76 both have a confirmed cost per outcome of 6.33 USD from 72 qualifying outcomes, and both meet the dealer no-show limit of 18% (ad_75 at 14%, ad_76 at 14.29%). ad_76 is not funded because a higher-scoring candidate wins the placement. No budget is left unallocated; the facts do not specify caption or button requirements, so ad_75's current copy and Learn More button simply stay as they are."
+ },
+ "key": "c842fad8e656190dd326a48088e714366671480e11510e6519d3f37ab0eaa175",
+ "label": "writer:case_162",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1254,
+  "output_tokens": 232
+ },
+ "usd": 0.0099422
+}

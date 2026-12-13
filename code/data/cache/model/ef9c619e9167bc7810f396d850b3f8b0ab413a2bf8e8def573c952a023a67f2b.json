@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1132,
+   "output_tokens": 648,
+   "status": "ok",
+   "usd": 0.0177742
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_41",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Bring your inner circle with you. See how conversations carry over to the Galaxy Z Fold8.\"",
+   "reason": "ad_41 already leads at $6.18 per outcome within the 10% return limit, so a warmer, people-focused opening on the group-chat message is worth testing without changing the offer.",
+   "reference": "Your inner circle just got brighter.",
+   "reference_source": "ad_44"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $160 goes to ad_41 in California, which has the lower confirmed cost per retained Fold8 switcher order at $6.18 versus $8.43 for ad_42. Both ads pass the return-rate check, at 7.69% and 7.94% against the 10% limit. ad_42 receives no funds because its cost per outcome is higher, and no budget stays unallocated. The Google Pixel ad cannot set an engagement target, because the facts do not treat peer results as comparable. It can only inspire copy ideas."
+ },
+ "key": "ef9c619e9167bc7810f396d850b3f8b0ab413a2bf8e8def573c952a023a67f2b",
+ "label": "writer:case_176",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1132,
+  "output_tokens": 648
+ },
+ "usd": 0.0177742
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1126,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.0083902
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan reserves the Texas block for ad_132 at $107 of the $120 budget, since the program selected it to maximize confirmed first verified sandbox publishes. Both ads meet the first sandbox publish failure rate limit of 10%: ad_131 at 7.92% and ad_132 at 7.04%. Only one complete block can be booked and partial blocks are not allowed, so $13 stays unallocated. No ad is excluded."
+ },
+ "key": "47e803161a6ceb83851c65a2486d7a5a9e09e77f833d339fadfd56ac2494abce",
+ "label": "writer:case_247",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1126,
+  "output_tokens": 180
+ },
+ "usd": 0.0083902
+}

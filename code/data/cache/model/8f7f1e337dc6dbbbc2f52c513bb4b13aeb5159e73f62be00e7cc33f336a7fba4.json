@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 840,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00017238
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose claims to fund ad_999 with $182 in the same market, but the plan allocates only ad_113 at $145 to scope_581; ad_999 does not appear in the plan data and $182 is not a plan allocation (budget is $145).",
+   "Prose says ad_113 'earns the full $145' which matches, but the rationale's claim of ad_999 being 'the only funded ad' contradicts the plan, where ad_113 is the only funded ad."
+  ]
+ },
+ "key": "8f7f1e337dc6dbbbc2f52c513bb4b13aeb5159e73f62be00e7cc33f336a7fba4",
+ "label": "evaluator:case_497:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 840,
+  "output_tokens": 165
+ },
+ "usd": 0.00017238
+}

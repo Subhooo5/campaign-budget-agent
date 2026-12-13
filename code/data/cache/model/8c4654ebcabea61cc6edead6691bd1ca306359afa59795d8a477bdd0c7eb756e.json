@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 959,
+   "output_tokens": 327,
+   "status": "parse_error",
+   "usd": 0.0002722
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1329,
+   "output_tokens": 118,
+   "status": "ok",
+   "usd": 0.00020470000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_76 in Greater London (scope_433), which meets the dealer no-show limit of 18 at 16 percent. ad_75 misses that limit at 19 percent, so it is not funded. No budget is left unallocated."
+ },
+ "key": "8c4654ebcabea61cc6edead6691bd1ca306359afa59795d8a477bdd0c7eb756e",
+ "label": "writer:case_226",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1329,
+  "output_tokens": 118
+ },
+ "usd": 0.00020470000000000002
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1028,
+   "output_tokens": 169,
+   "status": "parse_error",
+   "usd": 0.0002001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1240,
+   "output_tokens": 123,
+   "status": "ok",
+   "usd": 0.00019830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $112 is funded for Texas under ad_131, which had 70 qualifying outcomes and a first sandbox publish failure rate of 7.92%, within the 10% limit. The remaining $8 stays unallocated because no other ad or market was funded in the facts."
+ },
+ "key": "b092d31447550ec9ff4d4521976c6e4ab5877a861b7086343ab65fdcfbe85d0e",
+ "label": "writer:case_308",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1240,
+  "output_tokens": 123
+ },
+ "usd": 0.00019830000000000002
+}

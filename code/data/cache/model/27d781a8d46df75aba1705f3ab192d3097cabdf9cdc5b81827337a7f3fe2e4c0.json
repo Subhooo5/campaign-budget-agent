@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1016,
+   "output_tokens": 205,
+   "status": "ok",
+   "usd": 0.008450200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $120 goes to ad_01 in New York City today, leaving 0 unallocated. ad_01 has a confirmed cost per outcome of $4.18 across 20 qualifying outcomes, against $7.59 for ad_05 with 11. Both meet the kit eligibility rejection rate limit of 12% or less: ad_01 at 9.52% and ad_05 at 9.88%. No ad was excluded from funding. ad_01 receives the budget because it had the lower cost per outcome."
+ },
+ "key": "27d781a8d46df75aba1705f3ab192d3097cabdf9cdc5b81827337a7f3fe2e4c0",
+ "label": "writer:case_422",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1016,
+  "output_tokens": 205
+ },
+ "usd": 0.008450200000000001
+}

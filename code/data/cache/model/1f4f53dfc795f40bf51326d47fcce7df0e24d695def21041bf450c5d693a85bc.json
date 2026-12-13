@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 908,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00021660000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1177,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.0002155
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 is funded for ad_75 in Greater London, ranked by cost_per_outcome of 3.23 and checked against the dealer_no_show_rate limit of 18 (its value is 15.62, so it passes). Nothing is left unallocated and no arm is excluded. The facts do not show any additional spend beyond this allocation, so the client's question about extra spend cannot be fully answered."
+ },
+ "key": "1f4f53dfc795f40bf51326d47fcce7df0e24d695def21041bf450c5d693a85bc",
+ "label": "writer:case_488",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1177,
+  "output_tokens": 170
+ },
+ "usd": 0.0002155
+}

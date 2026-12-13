@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "opening sentence of the copy",
+   "proposed_change": "Test an opening that leads with the pickup-time choice: \"Choose a pickup time at a participating store and order in the Starbucks app.\"",
+   "reason": "The 00:04–00:07 video segment drew 29 CTA clicks from 549 playbacks (5.28 per 100) versus 0.71 in the current opening, so leading with the pickup-time choice may lift qualifying outcomes.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "No budget is funded: ad_13 in Seattle is not funded because there is no room under the scope cap, and the budget is 0 USD, so nothing is left unallocated. Ad_13 was judged on cost per outcome, which is 6 USD from 9 qualifying outcomes on 54 USD spend. Its seven day uninstall rate of 7.14 percent meets the 10 percent limit."
+ },
+ "key": "d06741dd2f4d3fb16a25dcb87ce14aaf385d35581cd7d68ded85712adbead7e9",
+ "label": "writer:case_34",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1487,
+  "output_tokens": 366
+ },
+ "usd": 0.00689
+}

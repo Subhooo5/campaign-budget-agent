@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white athletic sneaker with navy accents",
+     "silver swoosh logo on side",
+     "visible Air unit on heel"
+    ],
+    "on_screen_text": [
+     "AIR"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "a2882fc65e4c3fa9c0136229028409b68e84b1ab0d529c4856383b4ed934cdb5",
+ "label": "media:media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 296
+ },
+ "usd": 0.00020873
+}

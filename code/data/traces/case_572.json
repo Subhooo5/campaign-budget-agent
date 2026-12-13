@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_572",
+ "creative_gate": [
+  {
+   "ad": "ad_131",
+   "matched": [
+    "first (copy)",
+    "sandbox (copy)"
+   ],
+   "score": 2,
+   "unmatched": [
+    "publish",
+    "walkthrough"
+   ]
+  },
+  {
+   "ad": "ad_132",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "first",
+    "sandbox",
+    "publish",
+    "walkthrough"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy.",
+   "source": "case_572",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_132",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1337"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_131",
+   "rank": 8.477777777777778,
+   "scope": "scope_1337"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-08-27",
+  "brief": "campaign_28",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2315",
+   "delivery_2316",
+   "delivery_2317"
+  ],
+  "scopes": [
+   "scope_1337",
+   "scope_1338"
+  ]
+ },
+ "shared_cap_used": null
+}

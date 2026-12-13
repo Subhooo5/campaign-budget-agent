@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 893,
+   "output_tokens": 141,
+   "status": "ok",
+   "usd": 0.00017260000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_97 in Colorado, which has the lower cost per fulfilled first app order at 3.69 USD across 210 qualifying outcomes. Its seven-day uninstall rate of 10 percent meets the limit of 10 or below. No budget is left unallocated and nothing is excluded."
+ },
+ "key": "741c85d592227294f3331bbc4363872162753e38ee38308c82ef2fb4a054bb23",
+ "label": "writer:case_461",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 893,
+  "output_tokens": 141
+ },
+ "usd": 0.00017260000000000002
+}

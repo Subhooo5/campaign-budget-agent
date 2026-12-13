@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1296,
+   "output_tokens": 422,
+   "status": "ok",
+   "usd": 0.013910200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_424",
+    "finding": "arm_01 (ad_46): 52 outcomes on $544.24 at $10.47 each, with a 7.14% failed guide delivery rate (24/336) that meets the <=8% limit. arm_02 (ad_157): 108 outcomes on $544.24 at $5.04 each, with a 7.07% failed guide delivery rate (28/396) that meets the <=8% limit. Only the ad copy differed. CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. The difference can therefore be credited to the copy edit."
+   }
+  ],
+  "rationale": "All $120 goes to ad_157 in the Northeast, which delivered unique confirmed AI factory guide downloads at $5.04 each versus $10.47 for ad_46, with a 7.07% failed guide delivery rate that meets the <=8% limit. ad_46 also meets the limit but costs more per outcome, so it receives no budget. The test isolated the ad copy, so the improvement can be credited to that copy edit (the added opening line) in the Northeast; the facts show no other market where it has been tested. No budget is left unallocated."
+ },
+ "key": "63dc1ae5139a104d54f748ee0c81a3174c95d5694b932197f0465041b7400fd0",
+ "label": "writer:case_424",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1296,
+  "output_tokens": 422
+ },
+ "usd": 0.013910200000000001
+}

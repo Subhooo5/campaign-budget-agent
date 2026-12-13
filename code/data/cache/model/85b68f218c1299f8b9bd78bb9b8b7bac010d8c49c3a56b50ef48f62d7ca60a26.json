@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black smartphone back with triple camera",
+     "black smartphone front with abstract wallpaper",
+     "Apple logo",
+     "triple camera module",
+     "camera flash"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "85b68f218c1299f8b9bd78bb9b8b7bac010d8c49c3a56b50ef48f62d7ca60a26",
+ "label": "media:media/apple/android-trade-in-1059952120380116.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 512,
+  "output_tokens": 101
+ },
+ "usd": 0.0044165
+}

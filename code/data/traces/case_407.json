@@ -1,0 +1,69 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_407",
+ "creative_gate": [
+  {
+   "ad": "ad_50",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "country-home",
+    "play-focused"
+   ]
+  },
+  {
+   "ad": "ad_51",
+   "matched": [
+    "country-home (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "play-focused"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Country Home play-focused creative.",
+   "source": "case_407",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_50",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1279"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_51",
+   "rank": -1.9162842867339656,
+   "scope": "scope_1279"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-18",
+  "brief": "campaign_11",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2235",
+   "delivery_2236",
+   "delivery_2237"
+  ],
+  "scopes": [
+   "scope_1279",
+   "scope_1280"
+  ]
+ },
+ "shared_cap_used": null
+}

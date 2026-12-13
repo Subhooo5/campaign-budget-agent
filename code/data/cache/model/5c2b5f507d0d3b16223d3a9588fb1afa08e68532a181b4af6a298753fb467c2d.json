@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1244,
+   "output_tokens": 372,
+   "status": "ok",
+   "usd": 0.0127022
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_12",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Short on time? Order ahead in the Starbucks app and pick up at a participating store.\"",
+   "reason": "ad_12 is the funded Seattle ad, at $7.04 per outcome with a 6.52% seven day uninstall rate, so a one-element test of its opening line keeps the audience, placement, offer, CTA and spend per arm fixed.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+   "reference_source": "ad_12"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $130 goes to ad_12 in Seattle, an existing asset, so no new creative is needed. ad_12 and ad_13 both have a confirmed cost per outcome of $7.04 across 104 qualifying outcomes. Both stay within the 10% seven day uninstall limit, ad_12 at 6.52% and ad_13 at 7.84%. Nothing is excluded and no budget is left unallocated."
+ },
+ "key": "5c2b5f507d0d3b16223d3a9588fb1afa08e68532a181b4af6a298753fb467c2d",
+ "label": "writer:case_570",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1244,
+  "output_tokens": 372
+ },
+ "usd": 0.0127022
+}

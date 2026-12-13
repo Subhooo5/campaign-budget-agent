@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1144,
+   "output_tokens": 206,
+   "status": "ok",
+   "usd": 0.008982200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_24 receives the full $140 in the United States because it meets the 84% floor, with 85.71% of audited delivered guides reaching the intended audience (108 of 126), at a confirmed cost per outcome of $9.44. ad_25 has the lower cost per outcome at $6.92 but is not funded because its intended-audience share of 78.69% (96 of 122) misses the 84% limit. ad_24 is therefore the only guide ad you can reserve against the US audience audit today, and no budget remains unallocated."
+ },
+ "key": "b4da7fc4617950a7d5e2b5ca4704eabb9e659b097bed2ac7452d4ad66b63fc1a",
+ "label": "writer:case_431",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1144,
+  "output_tokens": 206
+ },
+ "usd": 0.008982200000000001
+}

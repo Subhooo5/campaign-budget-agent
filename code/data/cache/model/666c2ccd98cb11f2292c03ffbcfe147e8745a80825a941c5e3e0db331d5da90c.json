@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1213,
+   "output_tokens": 308,
+   "status": "ok",
+   "usd": 0.0002881
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_294",
+    "finding": "arm_01 produced 78 outcomes at $7.97 each with an 8.57% number transfer failure rate (21/245), which meets the limit of 10% or less. arm_02 produced 162 outcomes at $3.84 each with an 8.66% failure rate (33/381), which also meets the limit. Ad copy and CTA label both differed, so the result cannot be credited to one element and applies only to the full ads."
+   }
+  ],
+  "rationale": "The full $145 budget is funded in Dallas–Fort Worth for ad_152 (scope_150), with cost per outcome as the primary metric and number transfer failure rate at or below 10% as the secondary limit check. No budget is left unallocated and nothing is excluded. The facts do not support crediting a single creative edit or repeating it in other markets."
+ },
+ "key": "666c2ccd98cb11f2292c03ffbcfe147e8745a80825a941c5e3e0db331d5da90c",
+ "label": "writer:case_294",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1213,
+  "output_tokens": 308
+ },
+ "usd": 0.0002881
+}

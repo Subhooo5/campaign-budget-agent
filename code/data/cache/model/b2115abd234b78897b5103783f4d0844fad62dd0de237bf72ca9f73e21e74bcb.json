@@ -1,0 +1,63 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 200,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.005215399999999999
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "general PDF",
+     "current CTA"
+    ]
+   },
+   {
+    "index": 2,
+    "kind": "test_terms",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "b2115abd234b78897b5103783f4d0844fad62dd0de237bf72ca9f73e21e74bcb",
+ "label": "question:case_433",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 200,
+  "output_tokens": 203
+ },
+ "usd": 0.005215399999999999
+}

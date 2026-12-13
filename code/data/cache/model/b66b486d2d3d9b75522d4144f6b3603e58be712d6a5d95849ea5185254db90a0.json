@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1263,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.0088982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_86 in Hyderabad: its cost per first paid delivered eligible app order is 5.3 USD, and its first-order delivery failure rate of 8 percent stays within the 10 percent cap. ad_85 is not funded even though it has the lower cost per outcome at 3.74 USD, because its delivery failure rate of 11 percent misses the 10 percent limit. No budget stays unallocated."
+ },
+ "key": "b66b486d2d3d9b75522d4144f6b3603e58be712d6a5d95849ea5185254db90a0",
+ "label": "writer:case_395",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1263,
+  "output_tokens": 178
+ },
+ "usd": 0.0088982
+}

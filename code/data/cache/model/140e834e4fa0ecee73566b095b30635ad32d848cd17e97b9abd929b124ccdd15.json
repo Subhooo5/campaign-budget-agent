@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3177,
+   "output_tokens": 449,
+   "status": "ok",
+   "usd": 0.0219742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "In Mumbai, ad_36 receives $82: its cost per retained order is $3.4 and its return rate of 6.25% (1 of 16) meets the 9% limit. The plan does not compute the extra-return stress test, so approval under that case is not assessed here. Other Mumbai ads miss the limit or are pending, and in Delhi NCR ad_35 meets the limit but has no room under the scope cap. The other Delhi NCR ads miss the limit or are pending. The unused $49 stays unallocated out of the $131 budget."
+ },
+ "key": "140e834e4fa0ecee73566b095b30635ad32d848cd17e97b9abd929b124ccdd15",
+ "label": "writer:case_08",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3177,
+  "output_tokens": 449
+ },
+ "usd": 0.0219742
+}

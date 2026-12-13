@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1601,
+   "output_tokens": 482,
+   "status": "parse_error",
+   "usd": 0.00041390000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2137,
+   "output_tokens": 506,
+   "status": "ok",
+   "usd": 0.00047950000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_199",
+   "element": "copy line about verification",
+   "proposed_change": "Test a cut that opens with the 00:03–00:05 segment.",
+   "reason": "That segment drew 52 CTA clicks from 8121 playbacks (0.64 per 100) versus 0.30 in the current opening, so the edit is eligible only if qualifying outcomes improve.",
+   "reference": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_126",
+    "finding": "arm_01: 39 outcomes on $801.90 ($20.56 each), 7.35% post publish verification failure rate (45/612), meets the 10% limit. arm_02: 53 outcomes on $801.90 ($15.13 each), 6.45% post publish verification failure rate (36/558), meets the 10% limit. Several elements differed, so the result applies to the full ads, not to one element. The varied list is empty and the facts name no differing element, so no single element can be credited."
+   }
+  ],
+  "rationale": "No allocations were made: the full $145 budget stays unallocated because the only placement note in scope_1120 excludes build-workflow, so ad_198 and ad_199 are not funded. The completed ab-test_126 readout shows arm_01 at $20.56 per outcome and arm_02 at $15.13 per outcome, both within the 10% verification failure limit, but several elements differed so no single element can be credited."
+ },
+ "key": "22c2d14496852675e59a901e8437bea1aeeadc32e2c2a5140c6b254ccba193f3",
+ "label": "writer:case_126",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2137,
+  "output_tokens": 506
+ },
+ "usd": 0.00047950000000000005
+}

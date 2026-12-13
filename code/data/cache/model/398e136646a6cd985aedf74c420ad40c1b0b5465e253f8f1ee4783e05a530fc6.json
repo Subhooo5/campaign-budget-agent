@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1726,
+   "output_tokens": 139,
+   "status": "ok",
+   "usd": 0.004842
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $187 as the only funded ad, but the plan funds only ad_188 with $150.",
+   "Rationale says the full $150 goes to ad_188 in Nashik; the plan data names no market or city (only scope_1453), so Nashik is unsupported. It also conflicts with the claim of $187 for ad_999 in the same sentence block."
+  ]
+ },
+ "key": "398e136646a6cd985aedf74c420ad40c1b0b5465e253f8f1ee4783e05a530fc6",
+ "label": "evaluator:case_638:corrupted",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1726,
+  "output_tokens": 139
+ },
+ "usd": 0.004842
+}

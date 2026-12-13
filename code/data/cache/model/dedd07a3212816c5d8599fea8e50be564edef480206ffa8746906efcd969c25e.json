@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1410,
+   "output_tokens": 485,
+   "status": "parse_error",
+   "usd": 0.00039630000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1938,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0002876
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 is funded for ad_136 in the Northeast under scope_822, the only allocation, because it is the most efficient qualified delivery there on cost per outcome, with the first-exercise-test-failure rate checked against the 12 percent limit. Ad_135 and ad_136 in scope_821 are not funded because there is no room under the scope cap, and no budget is left unallocated."
+ },
+ "key": "dedd07a3212816c5d8599fea8e50be564edef480206ffa8746906efcd969c25e",
+ "label": "writer:case_289",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1938,
+  "output_tokens": 162
+ },
+ "usd": 0.0002876
+}

@@ -1,0 +1,56 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 298,
+   "status": "ok",
+   "usd": 0.0074066
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Battle Royale logo",
+     "orange crown icon",
+     "DraftKings logo",
+     "NFL shield logo",
+     "orange banner"
+    ],
+    "on_screen_text": [
+     "INTRODUCING",
+     "BATTLE",
+     "ROYALE",
+     "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+     "or 877-8-HOPENY/text HOPENY (467369)",
+     "(NY). Help is available for problem gambling.",
+     "Call (888) 789-7777 or visit ccpg.org (CT).",
+     "18+ in most eligible states, but age varies by jurisdiction.",
+     "Eligibility restrictions apply. Void where prohibited. See",
+     "terms at draftkings.com.",
+     "DRAFT KINGS",
+     "NFL",
+     "Official Daily Fantasy Partner of the NFL"
+    ],
+    "people": [],
+    "setting": "dark scaled texture background"
+   }
+  ]
+ },
+ "key": "71f2f321889291f2b6edbea8fed81fe91199841e0a54783a0c5606aa56547a70",
+ "label": "media:media/draftkings/battle-royale-app-1697032385453118.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 298
+ },
+ "usd": 0.0074066
+}

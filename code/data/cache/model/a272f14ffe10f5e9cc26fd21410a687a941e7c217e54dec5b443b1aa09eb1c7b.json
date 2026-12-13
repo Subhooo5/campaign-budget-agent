@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_113 in West Coast at 65 USD, chosen by lowest cost_per_outcome (3.33 USD) with a secondary published_workflow_verification_rate of 94 percent that meets the 94 percent floor under the >= operator. Northeast and other West Coast ads are not funded because they miss the secondary limit or have pending results; 106 USD stays unallocated because no other ad meets the limit with confirmed results."
+ },
+ "key": "a272f14ffe10f5e9cc26fd21410a687a941e7c217e54dec5b443b1aa09eb1c7b",
+ "label": "writer:case_25",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2825,
+  "output_tokens": 182
+ },
+ "usd": 0.0003863
+}

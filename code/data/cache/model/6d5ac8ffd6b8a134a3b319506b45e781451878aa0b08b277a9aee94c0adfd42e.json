@@ -1,0 +1,104 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [
+    "sentence 3: the template parser reads it as block; booking_options disagrees"
+   ],
+   "input_tokens": 349,
+   "output_tokens": 373,
+   "status": "parse_error",
+   "usd": 0.0092114
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 773,
+   "output_tokens": 373,
+   "status": "ok",
+   "usd": 0.0109074
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "block_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "block_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 6,
+    "kind": "contribution_terms",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 7,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "6d5ac8ffd6b8a134a3b319506b45e781451878aa0b08b277a9aee94c0adfd42e",
+ "label": "question:case_291",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 773,
+  "output_tokens": 373
+ },
+ "usd": 0.0109074
+}

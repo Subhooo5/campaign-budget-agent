@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $125 budget funds ad_53 in two regions: $50 in Northeast (scope_46) and $75 in Midwest (scope_101), because it has the highest net_value in both markets and meets the playset return-rate limit of 13 percent. ad_51 and ad_52 are not funded: ad_51 misses the return limit in both regions, and ad_52 has a pending return-rate result at the cutoff. The full budget is allocated, so no amount remains unallocated."
+ },
+ "key": "49519d669ee8a58cff4d7afd6d36790c741213238709d9623f6a8ffe7a40d257",
+ "label": "writer:case_12",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2711,
+  "output_tokens": 190
+ },
+ "usd": 0.00037890000000000005
+}

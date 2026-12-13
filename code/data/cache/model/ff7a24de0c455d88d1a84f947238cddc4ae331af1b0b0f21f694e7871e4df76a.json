@@ -1,0 +1,48 @@
+{
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "ff7a24de0c455d88d1a84f947238cddc4ae331af1b0b0f21f694e7871e4df76a",
+ "label": "question:case_21",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1640,
+  "cache_write": 0,
+  "input_tokens": 190,
+  "output_tokens": 190
+ },
+ "usd": 0.002608
+}

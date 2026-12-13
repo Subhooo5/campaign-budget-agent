@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1178,
+   "output_tokens": 308,
+   "status": "ok",
+   "usd": 0.00028460000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_393",
+    "finding": "arm_01 produced 60 outcomes at $7.74 each with a 10.71 percent kit eligibility rejection rate (45 of 420), meeting the limit of 12 or less. arm_02 produced 130 outcomes at $3.57 each with a 10.89 percent rejection rate (55 of 505), also meeting the limit. Ad copy and CTA label both differed between the arms, so the result cannot be credited to a single element and applies to the full ads."
+   }
+  ],
+  "rationale": "The full $120 budget is funded in New York City for ad_144 under scope_129, with cost per confirmed eligible kit request as the primary metric and kit eligibility rejection rate at or below 12 percent as the secondary limit. Nothing else is funded or excluded, and no budget is left unallocated."
+ },
+ "key": "d9f5f98a47841620ed8b41a10879a4ba24ff4203b494d7bb7321b14a0c5b2ae5",
+ "label": "writer:case_393",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1178,
+  "output_tokens": 308
+ },
+ "usd": 0.00028460000000000003
+}

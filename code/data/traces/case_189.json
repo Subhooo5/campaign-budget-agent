@@ -1,0 +1,59 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_189",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 82%.",
+   "source": "case_189",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_140",
+   "reason": "secondary result pending at the cutoff",
+   "scope": "scope_415"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "If the latest audit is pending, defer that ad and use the settled eligible alternative if available.",
+   "source": "case_189"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "If the latest audit is pending, defer that ad and use the settled eligible alternative if available.",
+   "other"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_139",
+   "rank": 6.659285714285714,
+   "scope": "scope_415"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-11-13",
+  "brief": "campaign_30",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_946",
+   "delivery_947",
+   "delivery_948"
+  ],
+  "scopes": [
+   "scope_415",
+   "scope_416"
+  ]
+ },
+ "shared_cap_used": null
+}

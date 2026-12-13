@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 992,
+   "output_tokens": 254,
+   "status": "parse_error",
+   "usd": 0.000239
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1289,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00022420000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is funded for ad_23 in Greater London (scope_353), since it has the lower cost per outcome of 6.43 and meets the approved poster share limit of 88 with a value of 88.18. ad_21 is not funded because its approved poster share of 83.33 misses the 88 limit, even though its cost per outcome is 4.29. No budget is left unallocated."
+ },
+ "key": "e34c7a7d4ce684661f32a2032027a3652c06bef361f7bf6534f13383789aa9ce",
+ "label": "writer:case_76",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1289,
+  "output_tokens": 165
+ },
+ "usd": 0.00022420000000000003
+}

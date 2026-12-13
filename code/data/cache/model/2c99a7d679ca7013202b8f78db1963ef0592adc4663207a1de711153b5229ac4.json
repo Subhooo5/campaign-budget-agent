@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "phone cases in navy, black, red, tan, and dark colors",
+     "navy leather-style phone case",
+     "black phone case",
+     "red phone case",
+     "tan phone case",
+     "camera cutouts on cases",
+     "DA logo on cases"
+    ],
+    "on_screen_text": [
+     "Stack Leatherette",
+     "A Finer Way To Stack",
+     "DA"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "2c99a7d679ca7013202b8f78db1963ef0592adc4663207a1de711153b5229ac4",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 144
+ },
+ "usd": 0.00012393000000000001
+}

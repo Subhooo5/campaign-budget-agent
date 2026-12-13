@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1271,
+   "output_tokens": 500,
+   "status": "parse_error",
+   "usd": 0.00038990000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1814,
+   "output_tokens": 358,
+   "status": "ok",
+   "usd": 0.00037319999999999996
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_85",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check delivery to your PIN code before you shop, and review the first-order offer in the Flipkart app.",
+   "reason": "This states PIN-code eligibility up front, which is the single element the proposed test varies, and ad_85 has a cost per outcome of 2.19 with a delivery failure rate of 7.97 percent, within the limit of 10.",
+   "reference": "Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Funds $70 for ad_85 in Hyderabad and $35 for ad_86 in Pune, both aimed at cost per first paid delivered eligible app order, with the first-order delivery failure rate kept at or below 10 as the limit check. The remaining $15 stays unallocated, and the facts do not give a reason for holding it. The edited-copy test is proposed and awaiting approval, so it is not yet funded."
+ },
+ "key": "01fb90eae153d5d21029416e0c3ab9834682a2d698b2f09f4ec8f4bb5fa4ca91",
+ "label": "writer:case_523",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1814,
+  "output_tokens": 358
+ },
+ "usd": 0.00037319999999999996
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1640,
+   "output_tokens": 843,
+   "status": "ok",
+   "usd": 0.0237062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_391",
+    "finding": "arm_01 had 82 outcomes on $664.08 ($8.10 each) and a 6.38% substitution rate (24/376). arm_02 had 110 outcomes on $664.08 ($6.04 each) and a 7.41% substitution rate (32/432). Both arms meet the <=10% limit. Only the media asset differed, while copy, CTA, audience, market, placement and spend were held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "All $160 goes to ad_220 in Atlanta, the creative ready to go live, because it had the lower cost per fulfilled first grocery order ($6.04 vs $8.10 for ad_221), with a 7.41% substitution rate inside the <=10% limit. ad_221 also met the limit at 6.38% but cost more per outcome, so no ads are left out for a limit failure and $0 stays unallocated. Next test: a cut of ad_220 opening with the 00:08–00:10 segment (66 CTA clicks from 6759 playbacks, 0.98 per 100 vs 0.46), with audience, placement, offer, CTA and spend per arm held fixed."
+ },
+ "key": "dc241ccd853826159c95d46392994bce5ee7ba231f638bc7efdb28c652e35b82",
+ "label": "writer:case_391",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1640,
+  "output_tokens": 843
+ },
+ "usd": 0.0237062
+}

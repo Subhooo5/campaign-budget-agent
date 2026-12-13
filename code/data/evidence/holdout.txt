@@ -1,0 +1,11 @@
+# 8 sample case_ids reserved for phase-gate scoring only. Chosen to span objective, test, cap and edge behaviors:
+# case_27 net_value | case_32 analyzed A/B + proposed test | case_637 test cost (does not fit) | case_26 ad-cap spill to 2nd ad
+# case_13 nothing fundable | case_34 zero budget | case_04 pending variant revisit | case_20 same ad in two scopes
+case_04
+case_13
+case_20
+case_26
+case_27
+case_32
+case_34
+case_637

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1005,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.0002263
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1274,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0002267
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_102 in Los Angeles, the only ad that meets the 8 percent paid pickup cancellation limit at 5.88 percent, with cost per fulfilled paid featured tiramisu drink order at 5.33 USD across 138 qualifying outcomes. ad_101 is not funded because its cancellation rate of 8.91 percent misses the limit. No budget is left unallocated."
+ },
+ "key": "263e906b452cedc9419f5d60125253d550494840662fc297e85c718590bf05d6",
+ "label": "writer:case_513",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1274,
+  "output_tokens": 173
+ },
+ "usd": 0.0002267
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2669,
+   "output_tokens": 248,
+   "status": "ok",
+   "usd": 0.0159222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Nashik funds ad_71 at $59 (cost per outcome $3.4, parlour code rejection rate 4.76% within the 12% limit) and Parbhani funds ad_73 at $69 (cost per outcome $3.11, rejection rate 5.26% within the limit). ad_72 is cheaper in both cities but misses the limit (17.86% and 18.52%), ad_74 is pending in Nashik and has a $0 ad limit in Parbhani (the hard stop), and ad_71 is pending in Parbhani. ad_73's city-neutral message is the one already funded in both markets' results, and no budget stays unallocated."
+ },
+ "key": "bd1ac96887a9f7382430407f7cb41aa018c8edf1c8c65464624417a4f46bc270",
+ "label": "writer:case_17",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2669,
+  "output_tokens": 248
+ },
+ "usd": 0.0159222
+}

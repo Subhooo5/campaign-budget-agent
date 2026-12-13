@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1162,
+   "output_tokens": 218,
+   "status": "ok",
+   "usd": 0.0092942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_101 in Los Angeles, which delivers a confirmed cost per outcome of $4.4 across 161 fulfilled orders and keeps paid pickup cancellations at 5.17%, within the 8% limit. ad_102 ties on cost per outcome at $4.4 and also meets the limit at 5.88%, but the plan funds ad_101 only. Nothing is excluded and no budget stays unallocated. The facts include no image or visual-element comparison, so they cannot say which image to use or what to carry into a refresh."
+ },
+ "key": "5ef16d366f4a92e62c8e7a0205d2512e462b6df2ef454dc47b4f61b23c290d5e",
+ "label": "writer:case_101",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1162,
+  "output_tokens": 218
+ },
+ "usd": 0.0092942
+}

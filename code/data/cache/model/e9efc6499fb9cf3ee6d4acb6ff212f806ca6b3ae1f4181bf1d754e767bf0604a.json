@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 908,
+   "output_tokens": 228,
+   "status": "parse_error",
+   "usd": 0.00021760000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1179,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00021820000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 is funded in Atlanta for ad_81 (scope_1249), the only allocation, because its cost per outcome of 3.52 USD is the primary metric and its substitution rate of 6.25 percent meets the limit of 10 percent or less. Nothing is left unallocated, and no ads are unfunded. The past campaign report is not a usable benchmark here, since the facts contain no comparison or reference data for it."
+ },
+ "key": "e9efc6499fb9cf3ee6d4acb6ff212f806ca6b3ae1f4181bf1d754e767bf0604a",
+ "label": "writer:case_350",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 175
+ },
+ "usd": 0.00021820000000000002
+}

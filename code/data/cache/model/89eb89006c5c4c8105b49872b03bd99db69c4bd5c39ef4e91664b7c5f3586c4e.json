@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1126,
+   "output_tokens": 1232,
+   "status": "ok",
+   "usd": 0.0007414
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds 68 USD for ad_58 and 67 USD for ad_61 in US Eastern (scope_366), using all 135 USD with nothing unallocated. Cost per outcome is the primary metric: ad_61 shows 7.33 USD across 44 qualifying outcomes, while ad_58 has no cost per outcome because its status is unavailable and it shows 0 qualifying outcomes. Both ads meet the two-channel publication failure limit of 12 percent (ad_58 at 10.32, ad_61 at 10.11). The proposed one-element comparison has not completed, so no creative revision is committed yet and no element can be credited. A follow-up test for ad_58 depends on the account note's settled-count condition, which the facts do not confirm."
+ },
+ "key": "89eb89006c5c4c8105b49872b03bd99db69c4bd5c39ef4e91664b7c5f3586c4e",
+ "label": "writer:case_109",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1126,
+  "output_tokens": 1232
+ },
+ "usd": 0.0007414
+}

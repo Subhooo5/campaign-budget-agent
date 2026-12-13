@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "cordless drill",
+     "white dresser",
+     "table lamp",
+     "wooden building blocks",
+     "colorful toy blocks"
+    ],
+    "on_screen_text": [
+     "Anchoring furniture",
+     "keeps homes safer"
+    ],
+    "people": [
+     "woman in red cardigan holding drill with arms crossed",
+     "young child sitting on floor playing with blocks"
+    ],
+    "setting": "studio grey background with white dresser"
+   }
+  ]
+ },
+ "key": "0c105795e3d601034b0a19b09b71f0ddfab8e65ad890e449012cc82d614f27f5",
+ "label": "media:media/ikea/free-kit-family-context-1336231831609815.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 146
+ },
+ "usd": 0.00011393
+}

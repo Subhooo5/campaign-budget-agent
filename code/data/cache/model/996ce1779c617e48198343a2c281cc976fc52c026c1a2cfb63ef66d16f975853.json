@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1435,
+   "output_tokens": 215,
+   "status": "parse_error",
+   "usd": 0.0002638
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1693,
+   "output_tokens": 167,
+   "status": "ok",
+   "usd": 0.0002656
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is allocated to ad_101 in Los Angeles (scope_860), the lowest cost_per_outcome among the qualifying arms in that scope at 6.62 USD, with paid pickup cancellation at 5.58 percent, under the 8 percent limit. The scope_859 ads were not funded because there was no room under the scope cap, and no budget is left unallocated."
+ },
+ "key": "996ce1779c617e48198343a2c281cc976fc52c026c1a2cfb63ef66d16f975853",
+ "label": "writer:case_342",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1693,
+  "output_tokens": 167
+ },
+ "usd": 0.0002656
+}

@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1573,
+   "output_tokens": 463,
+   "status": "parse_error",
+   "usd": 0.0004016
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2090,
+   "output_tokens": 687,
+   "status": "ok",
+   "usd": 0.0005652999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_201",
+   "element": "first sentence of the copy",
+   "proposed_change": "Test a cut that opens with the 00:34–00:35 segment.",
+   "reason": "That segment drew 63 CTA clicks from 9246 playbacks (0.68 per 100) versus 0.32 in the current opening, and the edit is funded only if qualifying outcomes improve.",
+   "reference": "See how JBL Soundgear Clips sit on the ear during an everyday workout."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_71",
+    "finding": "arm_01 produced 51 outcomes on $685.71 spend ($13.45 each), with an eligible Soundgear Clips return rate of 6.67% (20/300), which meets the 10% limit. arm_02 produced 69 outcomes on $685.71 ($9.94 each), with a return rate of 6.35% (20/315), which also meets the limit. Several elements differed with none identified, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $150 goes to ad_201 in California (scope_1094), the only funded line, because it reached 69 outcomes at $9.94 each on cost per outcome and its eligible Soundgear Clips return rate of 6.35% meets the 10% limit. ad_200 is not funded; the facts show no allocation for it. No budget is left unallocated ($0)."
+ },
+ "key": "f0b65fd12a978540d68af1a96beeeb8ed2f2de6d47aea1da3870aeb7f0f51578",
+ "label": "writer:case_71",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2090,
+  "output_tokens": 687
+ },
+ "usd": 0.0005652999999999999
+}

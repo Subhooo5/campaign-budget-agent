@@ -1,0 +1,29 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red twist disc",
+     "textured nubs pattern on disc surface",
+     "gray magnetic inserts on disc",
+     "white rim edge"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "d29715c17463404a298331c48cb129de26523d58b2856d0b7a0688b55db963b7",
+ "label": "media:media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 358,
+  "output_tokens": 95
+ },
+ "usd": 9.283000000000002e-05
+}

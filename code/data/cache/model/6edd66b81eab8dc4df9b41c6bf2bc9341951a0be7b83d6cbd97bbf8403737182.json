@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1264,
+   "output_tokens": 219,
+   "status": "ok",
+   "usd": 0.0097222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_33 gets 75 USD in Mumbai, where its confirmed cost per outcome is 3.08 USD and its eligible case return rate of 7.55 percent meets the 10 percent limit. ad_34 gets 35 USD in Delhi NCR at 5.95 USD per outcome, with a return rate of 7.76 percent that also meets the limit. No ad is excluded. 40 USD of the 150 USD budget stays unallocated because the plan places no further funding. No completed comparison in the facts lets one creative be credited for retained orders."
+ },
+ "key": "6edd66b81eab8dc4df9b41c6bf2bc9341951a0be7b83d6cbd97bbf8403737182",
+ "label": "writer:case_265",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1264,
+  "output_tokens": 219
+ },
+ "usd": 0.0097222
+}

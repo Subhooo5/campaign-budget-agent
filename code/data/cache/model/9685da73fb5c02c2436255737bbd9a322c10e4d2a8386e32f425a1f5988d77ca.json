@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1120,
+   "output_tokens": 741,
+   "status": "ok",
+   "usd": 0.0195862
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_93",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Find your size in the Nike Air Monarch IV today.\"",
+   "reason": "The peer ad opens with a direct, concrete action, and this idea borrows that framing without the discount the client has not offered, as a test against ad_93's current $6.19 cost per outcome.",
+   "reference": "Take up to 40% off select styles.",
+   "reference_source": "ad_95"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $125 goes to ad_92 in California because it has the lower confirmed cost per retained eligible Air Monarch IV order, at $4.54 against $6.19 for ad_93. It also passes the return-rate check, at 6.25% against the 10% limit. ad_93 also meets the limit at 7.35% but costs more per order, so it gets no new budget here. Nothing is left unallocated. New Balance results cannot set an engagement target, because the facts do not treat that peer ad as comparable."
+ },
+ "key": "9685da73fb5c02c2436255737bbd9a322c10e4d2a8386e32f425a1f5988d77ca",
+ "label": "writer:case_68",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1120,
+  "output_tokens": 741
+ },
+ "usd": 0.0195862
+}

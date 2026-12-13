@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['105']"
+   ],
+   "input_tokens": 1369,
+   "output_tokens": 243,
+   "status": "parse_error",
+   "usd": 0.0106222
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1658,
+   "output_tokens": 234,
+   "status": "ok",
+   "usd": 0.011598200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Next week's plan funds ad_131 in Texas with $70 and ad_132 in New York with $35, ranked on cost per verified first sandbox campaign published ($5.82 vs $8.15). Both ads pass the first sandbox publish failure rate limit of 10% (8.33% and 6.94%), and no ad or market is excluded. Of the $120 available, $15 stays unallocated to respect the shared cap now in effect for ad_131 and ad_132. The proposed test of ad_131 with the draft-to-publish step placed before the high-level benefit is awaiting approval and has no results yet."
+ },
+ "key": "4df39d47b181dfb1cd4db81b444c579db2c5d64c6973c193ebba1f81d0983870",
+ "label": "writer:case_207",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1658,
+  "output_tokens": 234
+ },
+ "usd": 0.011598200000000001
+}

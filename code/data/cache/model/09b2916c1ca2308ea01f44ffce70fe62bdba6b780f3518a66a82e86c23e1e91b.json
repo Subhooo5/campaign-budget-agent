@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.00018590000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget goes to ad_51 in the Northeast, because it is the only ad that passed the creative gate; ad_50 is not funded because no required element matched. The primary metric is net_value and the secondary check is late_gift_delivery_rate, which the funded ad meets at 4.92 against a limit of 8 (<=). No budget is left unallocated."
+ },
+ "key": "09b2916c1ca2308ea01f44ffce70fe62bdba6b780f3518a66a82e86c23e1e91b",
+ "label": "writer:case_407",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 961,
+  "output_tokens": 154
+ },
+ "usd": 0.00018590000000000005
+}

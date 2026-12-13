@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 953,
+   "status": "ok",
+   "usd": 0.0005810999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is allocated to ad_01 in New York City, which has a cost per outcome of 6.3 USD and a kit eligibility rejection rate of 9.09 percent, within the 12 percent limit. ad_05 has no allocation in this plan, and the facts give no reason for that. No budget is left unallocated, since unallocated budget is 0. The facts contain no past campaign report, so they cannot show whether that report is a usable benchmark for this client."
+ },
+ "key": "1062f4150a154aa97cfbe86b7d4c6f44b75982555c55d1c8a9b6c5dda76f4619",
+ "label": "writer:case_274",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 918,
+  "output_tokens": 953
+ },
+ "usd": 0.0005810999999999999
+}

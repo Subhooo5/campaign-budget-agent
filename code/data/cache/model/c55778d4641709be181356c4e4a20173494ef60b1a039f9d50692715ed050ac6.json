@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2674,
+   "output_tokens": 445,
+   "status": "ok",
+   "usd": 0.0198822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_132 in Texas gets 96 USD: it costs 4 USD per verified first sandbox publish and meets the 90% verification limit at 93.75%. The highest count, 17 for ad_133 in Texas, is not funded because its 80.95% misses the limit; Texas ad_131 is pending at the cutoff and ad_134 misses the limit. The overseas report is not in the facts and does not change the plan. In New York, ad_132 has no room under the scope cap and the other ads miss the limit or are pending, so 49 USD stays unallocated."
+ },
+ "key": "c55778d4641709be181356c4e4a20173494ef60b1a039f9d50692715ed050ac6",
+ "label": "writer:case_29",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2674,
+  "output_tokens": 445
+ },
+ "usd": 0.0198822
+}

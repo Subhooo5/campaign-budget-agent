@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 988,
+   "output_tokens": 251,
+   "status": "parse_error",
+   "usd": 0.00023710000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1282,
+   "output_tokens": 194,
+   "status": "ok",
+   "usd": 0.00023800000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is allocated to ad_102 in Los Angeles, the only funded scope, because its cost per fulfilled paid featured tiramisu drink order (4.33 USD) is lower than ad_101's (5.48 USD) and it meets the 8 percent paid pickup cancellation limit. Nothing is left unallocated and no other markets or ads are funded. The facts contain no Gong cha Vietnam data, so an engagement target cannot be set from them."
+ },
+ "key": "7de0dd9b41c08aa5e7b4f0c94962ea6282b8bb60318ed461e6b70f6dcf025d47",
+ "label": "writer:case_190",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1282,
+  "output_tokens": 194
+ },
+ "usd": 0.00023800000000000004
+}

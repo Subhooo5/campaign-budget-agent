@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1214,
+   "output_tokens": 292,
+   "status": "parse_error",
+   "usd": 0.0002802
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1549,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.00024320000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $145 budget is fully allocated: $82 goes to ad_113 in the Northeast and $63 to ad_114 on the West Coast, with nothing left unallocated. The objective is cost per outcome, with post publish verification failure rate as the secondary limit check at or below 10 percent. Both ads meet that limit, and no ads were excluded."
+ },
+ "key": "d6bca758f91b4a7bd2b8e1cfd45120a9b29217d0c823ca4dc40b4c2cbb27d4f5",
+ "label": "writer:case_143",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1549,
+  "output_tokens": 151
+ },
+ "usd": 0.00024320000000000003
+}

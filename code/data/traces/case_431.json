@@ -1,0 +1,67 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_431",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 84%.",
+   "source": "case_431",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_25",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_550"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Which Postman guide ad can we reserve against the signed US audience audit today?",
+   "source": "case_431"
+  },
+  {
+   "sentence": "Rank ads that pass the floor by cost per confirmed intended-guide download.",
+   "source": "case_431"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Which Postman guide ad can we reserve against the signed US audience audit today?",
+   "framing"
+  ],
+  [
+   "Rank ads that pass the floor by cost per confirmed intended-guide download.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_24",
+   "rank": 9.435454545454546,
+   "scope": "scope_550"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-02-20",
+  "brief": "campaign_05",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1151",
+   "delivery_1152",
+   "delivery_1153"
+  ],
+  "scopes": [
+   "scope_550",
+   "scope_551"
+  ]
+ },
+ "shared_cap_used": null
+}

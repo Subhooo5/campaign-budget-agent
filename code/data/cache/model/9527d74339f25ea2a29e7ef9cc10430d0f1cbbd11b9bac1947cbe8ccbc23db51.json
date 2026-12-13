@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1860,
+   "output_tokens": 680,
+   "status": "ok",
+   "usd": 0.0213262
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_376",
+    "finding": "arm_01 had 34 outcomes on $362.20 ($10.65 each) and a 0.00% live mode misrouting rate (0/275). arm_02 had 46 outcomes on $362.20 ($7.87 each) and a 0.00% misrouting rate (0/220). Both arms meet the <=2% limit. The arms differed in CTA label and media asset, so the result applies to the full ads and cannot be credited to a single element."
+   }
+  ],
+  "rationale": "All $140 goes to ad_205 in US Eastern: it costs $7.87 per first completed test-mode checkout on the assigned Payment Link and has a 0.00% live mode misrouting rate, within the <=2% limit. ad_204 is not funded because a higher-scoring candidate wins: it costs $10.65 per outcome, also at 0.00% misrouting. No budget is unallocated. The proposed follow-up tests only the ad_205 video opening, using a cut that opens on 00:24–00:25 (0.52 CTA clicks per 100 playbacks versus 0.23). Audience, placement, offer and CTA stay fixed."
+ },
+ "key": "9527d74339f25ea2a29e7ef9cc10430d0f1cbbd11b9bac1947cbe8ccbc23db51",
+ "label": "writer:case_376",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1860,
+  "output_tokens": 680
+ },
+ "usd": 0.0213262
+}

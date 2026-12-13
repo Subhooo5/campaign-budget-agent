@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 65,
+   "output_tokens": 39,
+   "status": "ok",
+   "usd": 3.3520000000000004e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "legible Salted Caramel Creme wrapper"
+  ]
+ },
+ "key": "cb4267f4673c4179a819131555498eea554a4916c86616f6687a7a4c0eaaab5d",
+ "label": "requirement:2a5ec3e4cf4e",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 65,
+  "output_tokens": 39
+ },
+ "usd": 3.3520000000000004e-05
+}

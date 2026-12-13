@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1559,
+   "output_tokens": 378,
+   "status": "ok",
+   "usd": 0.014082200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_01",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"First, confirm your dresser model is eligible, then request your free anchoring kit.\"",
+   "reason": "Putting the model check ahead of the request may help keep the kit eligibility rejection rate at or below 12% while lowering ad_01's $4.33 cost per outcome.",
+   "reference": "Check your model and request the free anchoring kit.",
+   "reference_source": "ad_01"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_01 receives $47 in New York City, where it costs $4.33 per confirmed eligible kit request and its 8.33% kit eligibility rejection rate meets the 12% limit. ad_05 receives $68 in Chicago at $6.07 per outcome with an 8.89% rejection rate. ad_05 is not funded in New York City despite its $3.25 cost because its 14.29% rejection rate misses the limit. The $51 left unallocated is held for the proposed New York test, estimated at $50, which fits the budget and can report by 2026-01-31."
+ },
+ "key": "e885694d547767ada4a4778d2d639c0966b5962bc5708da7b3c4be94f745dc55",
+ "label": "writer:case_50",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1559,
+  "output_tokens": 378
+ },
+ "usd": 0.014082200000000001
+}

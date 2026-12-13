@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1466,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.010210200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_114 in Northeast scope_788, where it has the lowest cost per verified first published working project at $5.25 and passes the verification failure check at 6.67% against the 10% limit. The scope breakdown matters: in scope_787 ad_113 is cheaper at $6.36 versus ad_114 at $10.98, but neither is funded there because there is no room under the scope cap. ad_113 in scope_788 costs $12.08, so it was not chosen. No budget is left unallocated."
+ },
+ "key": "69c0b7741d91bd3c8feebe7c2c04b8501f8fd5fe387190ea93900b99d515fa55",
+ "label": "writer:case_234",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1466,
+  "output_tokens": 203
+ },
+ "usd": 0.010210200000000001
+}

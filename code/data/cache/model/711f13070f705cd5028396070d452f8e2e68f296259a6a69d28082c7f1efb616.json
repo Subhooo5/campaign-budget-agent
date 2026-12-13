@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1545,
+   "output_tokens": 484,
+   "status": "parse_error",
+   "usd": 0.00040930000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2080,
+   "output_tokens": 377,
+   "status": "ok",
+   "usd": 0.00040930000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_456",
+    "finding": "arm_01 produced 69 outcomes on $775.44 ($11.24 each) with an eligible fold8 return rate of 7.46% (40/536), which meets the <=10% limit. arm_02 produced 93 outcomes on $775.44 ($8.34 each) with an eligible fold8 return rate of 6.56% (28/427), which also meets the limit. Both arms had the same spend, but several elements differed and none were isolated, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $160 is funded for ad_195 in California (scope_1303), with nothing unallocated and no ads left unfunded. The primary metric is cost per outcome, which is $8.34 for ad_195 against $11.24 for ad_194, and eligible fold8 return rate must stay at or below 10%; ad_195 measured 6.56% and meets that limit. The video opening cut at 00:03–00:05 is a proposal only and is not funded until qualifying outcomes improve."
+ },
+ "key": "711f13070f705cd5028396070d452f8e2e68f296259a6a69d28082c7f1efb616",
+ "label": "writer:case_456",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2080,
+  "output_tokens": 377
+ },
+ "usd": 0.00040930000000000003
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1484,
+   "output_tokens": 332,
+   "status": "parse_error",
+   "usd": 0.0003272
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1859,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.0002942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $145 budget is split $87 to ad_67 in Greater London and $58 to ad_68 in West Midlands, with no budget left unallocated, to minimize cost per fulfilled featured multipack order. ad_67 and ad_68 both meet the stock-related cancellation limit of 8 (5.33 and 4.88), while ad_70 misses it at 13.04 and is not funded. The proposed creative comparison is still awaiting approval and does not change today's spend."
+ },
+ "key": "120742b89c01294ce0d4c570d929e95e65a334178ffe30a933ad7028cd9b3168",
+ "label": "writer:case_404",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1859,
+  "output_tokens": 191
+ },
+ "usd": 0.0002942
+}

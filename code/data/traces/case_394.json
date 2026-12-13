@@ -1,0 +1,94 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_394",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The played portion must fit the slot and show the order-ahead message.",
+   "source": "ad-limit_773",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The played portion must fit the slot and show the order-ahead message.",
+   "source": "ad-limit_775",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "Publisher clearance now requires a visible working pickup-time selector.",
+   "source": "ad-limit_777",
+   "template": "l_req_now_requires"
+  },
+  {
+   "sentence": "Publisher clearance now requires a visible working pickup-time selector.",
+   "source": "ad-limit_778",
+   "template": "l_req_now_requires"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_192",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_896"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_192",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: working pickup-time selector"
+   ],
+   "matched_required": 0,
+   "scope": "scope_896"
+  },
+  {
+   "ad": "ad_193",
+   "excluded_reason": null,
+   "log": [
+    "working pickup-time selector (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_896"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_193",
+   "rank": 15.61684210526316,
+   "scope": "scope_896"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_773",
+   "ad-limit_775",
+   "ad-limit_777",
+   "ad-limit_778"
+  ],
+  "as_of": "2026-06-05",
+  "brief": "campaign_03",
+  "comparisons": [
+   "ab-test_394"
+  ],
+  "deliveries": [
+   "delivery_1687",
+   "delivery_1688",
+   "delivery_1689",
+   "delivery_1690",
+   "delivery_1691",
+   "delivery_1692"
+  ],
+  "scopes": [
+   "scope_895",
+   "scope_896",
+   "scope_897"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1256,
+   "output_tokens": 528,
+   "status": "parse_error",
+   "usd": 0.0004024
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1848,
+   "output_tokens": 353,
+   "status": "ok",
+   "usd": 0.00037410000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_72",
+   "element": "first sentence of the copy",
+   "proposed_change": "Amul Parlour Parbhani: Drop in to see the scoops and treats available in store.",
+   "reason": "This tests whether showing the correct parlour name first reduces location errors, while ad_72 currently has an invalid campaign code rate of 8 percent against the 10 percent limit.",
+   "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The plan funds $85 for ad_72 in Parbhani and $50 for ad_71 in Nashik, leaving $15 unallocated from the $150 budget. Both ads are judged on cost per outcome (ad_72 at 5.21 USD, ad_71 at 6.78 USD) with the invalid campaign code rate limit of 10 percent met by both arms. No budget was placed in unfunded items, and the remainder is not allocated in the facts."
+ },
+ "key": "58d1658d13467a4a50c25a108802fecf0db77e884a38414084f77cefb13d72f1",
+ "label": "writer:case_333",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1848,
+  "output_tokens": 353
+ },
+ "usd": 0.00037410000000000004
+}

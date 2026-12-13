@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 911,
+   "output_tokens": 210,
+   "status": "parse_error",
+   "usd": 0.00020890000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1164,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.00020620000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 150 budget goes to ad_118 in California, the only funded allocation, because it has the lower cost per retained eligible Soundgear Clips order at 4.69 versus 14.84 for ad_117 and meets the return-rate limit of 10 (its rate is 6). Nothing is left unallocated and no spend goes to ad_117 or other markets."
+ },
+ "key": "b1ca8a9aa9e1c5ae9cb985b3a2f28713a5ceaa2cc4a224e4a771c0fa373363eb",
+ "label": "writer:case_372",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1164,
+  "output_tokens": 154
+ },
+ "usd": 0.00020620000000000002
+}

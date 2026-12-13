@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 994,
+   "output_tokens": 363,
+   "status": "ok",
+   "usd": 0.011522200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_24",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Platform engineering leads: are your teams building the same API twice?\"",
+   "reason": "The test varies only the first line, so the result can be credited to that line, and it switches only if cost per qualifying outcome falls below $5.29 while failed guide delivery stays at or below 8%.",
+   "reference": "Teams building the same API twice?",
+   "reference_source": "ad_24"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_24 receives $110 in the United States because it delivers confirmed guide downloads at $5.29 per qualifying outcome, and its failed guide delivery rate of 5.56% meets the 8% limit. No ad is excluded from funding. The remaining $30 stays unallocated and is held for the proposed A/B test of ad_24's first line. That test uses the accelerated slot at an estimated $22, fits the budget and settles by 2026-02-25, while keeping audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "17cd4c1de7a9708d4ccf81055d4ffbb8ad838ee0166aa1876e1429f1b66303f0",
+ "label": "writer:case_433",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 994,
+  "output_tokens": 363
+ },
+ "usd": 0.011522200000000002
+}

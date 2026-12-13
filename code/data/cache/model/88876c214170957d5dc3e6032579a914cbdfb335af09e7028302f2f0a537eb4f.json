@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0001945
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 145 USD is funded in Greater London for ad_67, the lower cost per fulfilled featured multipack order at 5.55 USD, and it meets the stock-related cancellation limit of 8 percent at 4.44 percent. Nothing is left unallocated, and no other market or ad is funded because the facts contain no other allocation. The past campaign report is not used as a benchmark here because the facts contain no comparison or reference extract result to support it."
+ },
+ "key": "88876c214170957d5dc3e6032579a914cbdfb335af09e7028302f2f0a537eb4f",
+ "label": "writer:case_483",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 912,
+  "output_tokens": 181
+ },
+ "usd": 0.0001945
+}

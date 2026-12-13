@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1118,
+   "output_tokens": 229,
+   "status": "ok",
+   "usd": 0.009338200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We can commit $72 now to ad_29 in Dallas–Fort Worth, where its confirmed cost per outcome is $10.26 across 60 qualifying outcomes and its number transfer failure rate of 7.55% meets the 10% limit. ad_28 is not funded because its outcome was still pending at the cutoff, even though its 7.87% failure rate is within the limit. The remaining $73 stays unallocated because no other ad has a confirmed result to fund. No completed comparison exists yet, so the test should wait for ad_28's outcome to settle before any creative revision is judged."
+ },
+ "key": "75a9c88ae1812c7d0af99a75bf79aa4b3c9dbb0e14d4e0a716c02e5fc4e98643",
+ "label": "writer:case_366",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1118,
+  "output_tokens": 229
+ },
+ "usd": 0.009338200000000001
+}

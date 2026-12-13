@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1485,
+   "output_tokens": 315,
+   "status": "parse_error",
+   "usd": 0.0003188
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1843,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.0002861
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $145 budget funds ad_67 in Greater London with $52 and ad_68 in West Midlands with $83, leaving $10 unallocated. Both funded ads meet the stock related cancellation limit of 8 percent (5.33 and 4.88) and are ranked on cost per fulfilled featured multipack order. No comparison has been completed, and the proposed creative comparison is awaiting approval, so it does not change today's spend."
+ },
+ "key": "b65f7d50e7db5ef395fd2f6aadc81b199a23175c312919d2c6c51b790377fdc6",
+ "label": "writer:case_402",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1843,
+  "output_tokens": 178
+ },
+ "usd": 0.0002861
+}

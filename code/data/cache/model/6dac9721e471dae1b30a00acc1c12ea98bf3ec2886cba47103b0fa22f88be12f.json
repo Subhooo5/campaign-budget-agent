@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1020,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.00020130000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The program funds ad_132 in Texas with 107 USD, the only allocation, because it is the only ad in the facts with an allocation. The primary metric is max_confirmed_outcomes, and the secondary limit is first_sandbox_publish_failure_rate at 10 percent or less. Ad_131 has no allocation and is not funded, and the facts give no reason for that. The remaining 13 USD is unallocated."
+ },
+ "key": "6dac9721e471dae1b30a00acc1c12ea98bf3ec2886cba47103b0fa22f88be12f",
+ "label": "writer:case_247",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1020,
+  "output_tokens": 173
+ },
+ "usd": 0.00020130000000000001
+}

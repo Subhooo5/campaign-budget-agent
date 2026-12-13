@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Mumbai funds ad_36 with 82 USD, the only allocation in the plan, because it is the only Mumbai variant that meets the secondary limit of 9 percent compatible_case_return_rate (6.25 percent) while leading on cost_per_outcome at 3.4 USD. The other Mumbai variants are not funded because their secondary results miss the limit or are pending. 49 USD stays unallocated because no further variant qualifies under the scope cap."
+ },
+ "key": "997d28e9fba75e36a0404a8817dd7c6e29fe07d3ae5518afb81dd14f73d6b0c4",
+ "label": "writer:case_08",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3541,
+  "output_tokens": 187
+ },
+ "usd": 0.0004604
+}

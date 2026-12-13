@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_113 in West Coast is funded, at 65 USD. Its cost per outcome is 3.33 USD and its verification rate is 94, which meets the >= 94 limit under the plan's operator. Northeast is not funded because every ad misses the limit or is pending. In West Coast, ad_114 is pending and ad_115 and ad_116 miss the limit. 106 USD stays unallocated."
+ },
+ "key": "e6b8297f0bff5006ef48ab1cf68d80ed11988af465c14dc46fb285f3a3ce425a",
+ "label": "writer:case_25",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2408,
+  "output_tokens": 170
+ },
+ "usd": 0.006772
+}

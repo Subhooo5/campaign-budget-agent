@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1283,
+   "output_tokens": 952,
+   "status": "ok",
+   "usd": 0.0006170999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_641",
+    "finding": "The Telugu ad (ad_190) scored a cost_per_outcome of 3.23 across 224 outcomes on $723.84 spend, with a first-order delivery failure rate of 8.85 (80/904), which meets the limit of 10. The English ad (ad_85) scored 6.46 across 112 outcomes on $723.84, with a failure rate of 9.09 (72/792), which also meets the limit. The arms differed in copy language and CTA label (Learn More versus Shop Now), so the better result cannot be credited to the translation alone."
+   }
+  ],
+  "rationale": "The $120 is allocated to ad_190, the Telugu ad, in Hyderabad (scope_1460), because it had the lower cost_per_outcome at 3.23 versus 6.46 for ad_85, and both ads meet the first-order delivery failure limit of 10 (8.85 and 9.09). Nothing is left unfunded, and no budget remains unallocated (0)."
+ },
+ "key": "7a8e73fa8cfe08eb0e66c448dd01908374a65abb7154d367dd14de50151bc669",
+ "label": "writer:case_641",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1283,
+  "output_tokens": 952
+ },
+ "usd": 0.0006170999999999999
+}

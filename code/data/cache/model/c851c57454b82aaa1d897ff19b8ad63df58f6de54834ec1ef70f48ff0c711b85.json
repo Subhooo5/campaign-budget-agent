@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_139 in West Coast ($72) and Northeast ($79), the two cohorts with allocations, chosen for lowest cost_per_outcome (3.75 and 3.06) while meeting the workflow verification failure limit of 6 percent (5.88 and 5.56). Not funded: ad_140, ad_141 and ad_142 in the funded regions, either missing the limit or still pending at the cutoff. The full budget of 151 is allocated, so none is left unallocated."
+ },
+ "key": "c851c57454b82aaa1d897ff19b8ad63df58f6de54834ec1ef70f48ff0c711b85",
+ "label": "writer:case_31",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2941,
+  "output_tokens": 198
+ },
+ "usd": 0.00040590000000000005
+}

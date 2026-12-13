@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1073,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.0084382
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 160 USD goes to ad_41 in California, which has the lower confirmed cost per outcome at 4.44 USD and a return rate of 7.94 percent, within the 10 percent limit. ad_42 in Texas also meets the limit at 4.88 percent but costs more per outcome at 6.22 USD, so it receives no allocation. No ads are excluded, and no budget stays unallocated, so the full 160 USD is usable for retained Fold8 switcher orders."
+ },
+ "key": "a498792d369a245a513b96df7fd3ce53a4533339764216c1cef71a75678c4d8c",
+ "label": "writer:case_499",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1073,
+  "output_tokens": 193
+ },
+ "usd": 0.0084382
+}

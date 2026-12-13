@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1270,
+   "output_tokens": 315,
+   "status": "parse_error",
+   "usd": 0.0002973
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1628,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00025360000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $125 budget is fully allocated: ad_135 receives $72 in the Northeast and ad_136 receives $53 on the West Coast, with nothing unallocated and no ads excluded. Both arms target the primary metric of cost per outcome for first submitted reviews of passing agent changes, and both meet the first exercise test failure rate limit of 12 percent."
+ },
+ "key": "e42cf16a5a5c6a46c9462338ced802ede101b3d6b4c42f7ea1bdeb3bcd86effe",
+ "label": "writer:case_165",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1628,
+  "output_tokens": 156
+ },
+ "usd": 0.00025360000000000004
+}

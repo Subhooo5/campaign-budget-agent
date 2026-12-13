@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_60 in US Eastern ($88) and ad_59 in US Pacific ($69), the lowest cost per outcome among ads that meet the 89% two-channel publish limit in each region. Ad_60 Eastern meets the limit at 94.12% with cost per outcome 4.31; ad_59 Pacific meets it at 94.44% with cost per outcome 4.29. $3 stays unallocated because the facts give no further eligible allocation."
+ },
+ "key": "940366ef4a31e6100a9513fc96114f9b9a080d03bfd746a297b5105245131a15",
+ "label": "writer:case_14",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3292,
+  "output_tokens": 188
+ },
+ "usd": 0.0004360000000000001
+}

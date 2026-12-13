@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white sneaker with navy swoosh",
+     "navy and white sole",
+     "air cushion heel unit",
+     "white laces"
+    ],
+    "on_screen_text": [
+     "AIR"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "1132d8b1fca23f3696ca74443cd940348a48c2e2a9b8b93641089d66f96d81df",
+ "label": "media:media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 93
+ },
+ "usd": 0.0021446
+}

@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Atlanta's ad_82 receives the only funded allocation of 81 USD because it has the lowest confirmed cost per outcome that meets the substitution limit of 7 percent, with a substitution rate of 4.76 percent. Chicago receives no allocation because its scope has no room under the cap, and ad_81 misses the limit in both regions. The remaining 101 USD stays unallocated because no other ad has a confirmed secondary result that meets the limit."
+ },
+ "key": "ea304635ede59e38ad4316ddc21be04f445f7b3143b1d0140c036d4d1c2ff4f6",
+ "label": "writer:case_19",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2808,
+  "output_tokens": 186
+ },
+ "usd": 0.0003866
+}

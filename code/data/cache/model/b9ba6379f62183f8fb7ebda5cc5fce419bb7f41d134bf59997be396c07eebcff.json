@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1195,
+   "output_tokens": 1054,
+   "status": "ok",
+   "usd": 0.0006592999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_85 in Hyderabad with 60 USD and ad_86 in Pune with 35 USD, leaving 25 USD of the 120 USD budget unallocated. Ad_85 has the lower cost per outcome in its funded market at 3.83 USD, versus 7.12 USD for ad_86 in Pune, and both funded arms meet the first-order delivery failure limit of 10 percent (7.65 and 7.41). The facts contain no head-to-head comparison, so they do not show that one creative alone drives the result. Ad_86 also has Hyderabad results at 5.36 USD but no allocation there. The facts give no reason for the 25 USD remainder."
+ },
+ "key": "b9ba6379f62183f8fb7ebda5cc5fce419bb7f41d134bf59997be396c07eebcff",
+ "label": "writer:case_444",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1195,
+  "output_tokens": 1054
+ },
+ "usd": 0.0006592999999999999
+}

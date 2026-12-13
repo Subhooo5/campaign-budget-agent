@@ -1,0 +1,99 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1924,
+   "output_tokens": 563,
+   "status": "ok",
+   "usd": 0.0191466
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "View all"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "GitHub Copilot app window",
+     "GitHub octocat logo",
+     "prompt input box",
+     "sidebar navigation menu",
+     "pull request list"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "release-dashboard",
+     "release-api",
+     "Interactive",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Unsandboxed",
+     "Add project",
+     "Up next",
+     "Recently updated pull requests and issues across your connected repos.",
+     "View all",
+     "Replace static GitHub logo with waving octocat in session empty state #4705",
+     "Harden invertocat home UI coupling contract #5776",
+     "Rod Botas"
+    ],
+    "people": [],
+    "setting": "pastel gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "zoomed GitHub Copilot app interface",
+     "GitHub octocat logo",
+     "prompt input box",
+     "mouse cursor",
+     "pull request list"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "A single change, scaled",
+     "across the stack.",
+     "Ask anything, paste a URL, type / for commands, # for issues",
+     "Interactive",
+     "GPT-5.6 Sol",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Up next",
+     "Recently updated pull requests and issues across your connected rep",
+     "Replace static GitHub logo with waving octocat in session",
+     "github/github-app · RodBotas · 1 hour ago · +41 -8",
+     "Harden invertocat home UI coupling contract #5776",
+     "github/github-app · RodBotas · 1 day ago · +811 -124"
+    ],
+    "people": [],
+    "setting": "pastel gradient background"
+   }
+  ]
+ },
+ "key": "c27c184cf08dcaf3f665f61e5ef83ad0325ff3acc0914cdd7d035d5dd12ae6d2",
+ "label": "media:media/github/one-patch-every-repo-1029248403561261.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 563
+ },
+ "usd": 0.0191466
+}

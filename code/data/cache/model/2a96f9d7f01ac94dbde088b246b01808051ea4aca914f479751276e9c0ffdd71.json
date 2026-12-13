@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1066,
+   "output_tokens": 275,
+   "status": "parse_error",
+   "usd": 0.0002569
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1384,
+   "output_tokens": 150,
+   "status": "ok",
+   "usd": 0.00022620000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_28 in Dallas–Fort Worth with $131 of the $145 budget as the only allocation, because it has the higher confirmed outcome count among the scoped options and its transfer-failure rate of 7.69 percent meets the 10 percent limit. The remaining $14 stays unallocated because the facts record no other eligible allocation."
+ },
+ "key": "2a96f9d7f01ac94dbde088b246b01808051ea4aca914f479751276e9c0ffdd71",
+ "label": "writer:case_63",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1384,
+  "output_tokens": 150
+ },
+ "usd": 0.00022620000000000002
+}

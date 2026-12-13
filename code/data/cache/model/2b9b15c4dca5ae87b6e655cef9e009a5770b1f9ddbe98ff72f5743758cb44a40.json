@@ -1,0 +1,134 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Search Cadbury Secret Santa"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "Cadbury Secret Santa logo",
+     "stitched dashed border",
+     "white snowflake dots"
+    ],
+    "on_screen_text": [
+     "Cadbury",
+     "Secret Santa",
+     "Search Cadbury Secret Santa",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [],
+    "setting": "purple felt textured background"
+   },
+   {
+    "cta": [
+     "Search Cadbury Secret Santa"
+    ],
+    "frame_index": 1,
+    "objects": [
+     "Cadbury Secret Santa logo",
+     "stitched dashed border",
+     "white snowflake dots"
+    ],
+    "on_screen_text": [
+     "Cadbury",
+     "Secret Santa",
+     "Search Cadbury Secret Santa",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [],
+    "setting": "purple felt textured background"
+   },
+   {
+    "cta": [
+     "Search Cadbury Secret Santa"
+    ],
+    "frame_index": 2,
+    "objects": [
+     "Cadbury Secret Santa logo",
+     "stitched dashed border",
+     "white snowflake dots",
+     "paper-craft Santa illustration peeking from right edge"
+    ],
+    "on_screen_text": [
+     "Send a free gift",
+     "secretly to",
+     "someone special.",
+     "Cadbury",
+     "Secret Santa",
+     "Search Cadbury Secret Santa",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [
+     "cartoon Santa partially visible at right edge"
+    ],
+    "setting": "purple felt textured background"
+   },
+   {
+    "cta": [
+     "Search Cadbury Secret Santa"
+    ],
+    "frame_index": 3,
+    "objects": [
+     "Cadbury Secret Santa logo",
+     "stitched dashed border",
+     "white snowflake dots",
+     "paper-craft Santa illustration peeking from right edge"
+    ],
+    "on_screen_text": [
+     "Send a free gift",
+     "secretly to",
+     "someone special.",
+     "Cadbury",
+     "Secret Santa",
+     "Search Cadbury Secret Santa",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [
+     "cartoon Santa partially visible at right edge"
+    ],
+    "setting": "purple felt textured background"
+   },
+   {
+    "cta": [
+     "Search Cadbury Secret Santa"
+    ],
+    "frame_index": 4,
+    "objects": [
+     "Cadbury Secret Santa logo",
+     "stitched dashed border",
+     "white snowflake dots",
+     "paper-craft Santa illustration"
+    ],
+    "on_screen_text": [
+     "Send a free gift",
+     "secretly to",
+     "someone special.",
+     "Cadbury",
+     "Secret Santa",
+     "Search Cadbury Secret Santa",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [
+     "cartoon Santa peeking in from right"
+    ],
+    "setting": "purple felt textured background"
+   }
+  ]
+ },
+ "key": "2b9b15c4dca5ae87b6e655cef9e009a5770b1f9ddbe98ff72f5743758cb44a40",
+ "label": "media:media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 4783,
+  "output_tokens": 1197
+ },
+ "usd": 0.0217266
+}

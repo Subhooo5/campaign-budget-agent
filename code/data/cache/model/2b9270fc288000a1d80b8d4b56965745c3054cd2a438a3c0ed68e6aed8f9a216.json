@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 952,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.000193
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $60 of the $120 budget is funded for ad_47 in the West Coast (scope_722), which has the lower cost per outcome at 8.28 USD and meets the failed guide delivery limit at 5.73 percent against a maximum of 8. ad_46 in the Northeast is not funded because its ad limit is $0, and the remaining $60 stays unallocated because the facts give no approved place to put it."
+ },
+ "key": "2b9270fc288000a1d80b8d4b56965745c3054cd2a438a3c0ed68e6aed8f9a216",
+ "label": "writer:case_148",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 952,
+  "output_tokens": 170
+ },
+ "usd": 0.000193
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1279,
+   "output_tokens": 214,
+   "status": "ok",
+   "usd": 0.0096822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_01 receives $60 in New York City, where it has a confirmed cost per outcome of $3.56 and a kit eligibility rejection rate of 9.46%, within the 12% limit. ad_05 receives $35 in Chicago at a confirmed $6.62 per outcome with a 9.73% rejection rate, also within the limit. No ad is excluded and no comparison was completed, so these facts cannot credit one creative alone for verified kit requests. $25 stays unallocated because the plan places no more budget than the delivery-level results support."
+ },
+ "key": "92cfcf962b2a2d2c7a7cbe7eeccee45fc757544c5f54b0d1ceaae6f953feed1e",
+ "label": "writer:case_419",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1279,
+  "output_tokens": 214
+ },
+ "usd": 0.0096822
+}

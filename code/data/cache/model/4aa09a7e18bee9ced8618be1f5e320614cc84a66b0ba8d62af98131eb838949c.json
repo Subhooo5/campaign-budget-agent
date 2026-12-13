@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1252,
+   "output_tokens": 234,
+   "status": "parse_error",
+   "usd": 0.000255
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1550,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.0002538
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_09 in Twin Cities with 62 USD and ad_11 in Chicago with 35 USD against the 125 USD budget. Both allocations are chosen on the primary metric of max confirmed outcomes, and both arms meet the late gift fulfillment limit of 6 percent or less. The remaining 28 USD is unallocated because the facts show no further approved market with supporting delivery-level results."
+ },
+ "key": "4aa09a7e18bee9ced8618be1f5e320614cc84a66b0ba8d62af98131eb838949c",
+ "label": "writer:case_156",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1550,
+  "output_tokens": 172
+ },
+ "usd": 0.0002538
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 914,
+   "output_tokens": 358,
+   "status": "parse_error",
+   "usd": 0.0002832
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1315,
+   "output_tokens": 163,
+   "status": "ok",
+   "usd": 0.0002258
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_114 in the Northeast (scope_536), because ad_113 has the lower cost_per_outcome at 4.55 but misses the secondary limit with an 11 percent verification failure rate, while ad_114 meets the 10 percent limit at 8 percent. ad_113 is not funded because its secondary result misses the limit. No budget is left unallocated."
+ },
+ "key": "411f4709a62b8cbb90722e995bad6eceafee50fc62063307f0b425110508231b",
+ "label": "writer:case_408",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1315,
+  "output_tokens": 163
+ },
+ "usd": 0.0002258
+}

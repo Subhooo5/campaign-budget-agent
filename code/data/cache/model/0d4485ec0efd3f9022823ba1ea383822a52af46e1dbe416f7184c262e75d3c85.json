@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1074,
+   "output_tokens": 219,
+   "status": "ok",
+   "usd": 0.0089622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_123 in New York, which delivered confirmed net value of $4185.28 and a coastal collection return rate of 5% against the 8% limit. ad_124 tied on net value at $4185.28 and also met the limit at 4.84%, but it is not funded because a higher-scoring candidate won the creative gate. ad_123 is also the ad whose copy features Coastal Collection open-ear earbuds, so keep that product and collection line visible. No budget is left unallocated, and no completed test shows whether putting SKU availability first would help."
+ },
+ "key": "0d4485ec0efd3f9022823ba1ea383822a52af46e1dbe416f7184c262e75d3c85",
+ "label": "writer:case_610",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1074,
+  "output_tokens": 219
+ },
+ "usd": 0.0089622
+}

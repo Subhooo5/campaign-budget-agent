@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 910,
+   "output_tokens": 288,
+   "status": "parse_error",
+   "usd": 0.0002478
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1241,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00022390000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD is funded in Texas for ad_132, the arm with the lower cost_per_outcome at 3.56 USD versus 7.13 USD for ad_131, and both arms meet the first_sandbox_publish_failure_rate limit of 10 percent (ad_132 at 7.14, ad_131 at 7.85). Nothing is left unallocated, and no ad or market is unfunded in the facts."
+ },
+ "key": "fd0970bb386e04df5f506028080f17dee8c53b23871e08712af3f4d77f895dce",
+ "label": "writer:case_491",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1241,
+  "output_tokens": 174
+ },
+ "usd": 0.00022390000000000002
+}

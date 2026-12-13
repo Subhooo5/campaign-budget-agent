@@ -1,0 +1,102 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_101",
+   "disqualified": "",
+   "limit_id": "ad-limit_737",
+   "price": 135.0,
+   "projected": 21,
+   "rank": -0.3455555555555554,
+   "scope_id": "scope_340"
+  },
+  {
+   "ad_id": "ad_102",
+   "disqualified": "",
+   "limit_id": "ad-limit_739",
+   "price": 135.0,
+   "projected": 28,
+   "rank": -0.1925925925925926,
+   "scope_id": "scope_340"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_59",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The reservations are full-budget alternatives.",
+   "source": "case_59",
+   "template": "block_alternatives"
+  },
+  {
+   "sentence": "Use at most one and leave the budget unallocated if neither offers positive net value.",
+   "source": "case_59",
+   "template": "block_positive_net"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $135 booking.",
+   "source": "ad-limit_737",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $9.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_737",
+   "template": "l_contribution"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $135 booking.",
+   "source": "ad-limit_739",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $6.30 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_739",
+   "template": "l_contribution"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket.",
+   "source": "case_59"
+  },
+  {
+   "sentence": "Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling.",
+   "source": "case_59"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket.",
+   "framing"
+  ],
+  [
+   "Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling.",
+   "restates_rule"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_737",
+   "ad-limit_739"
+  ],
+  "as_of": "2026-07-24",
+  "brief": "campaign_22",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_831",
+   "delivery_832",
+   "delivery_833"
+  ],
+  "scopes": [
+   "scope_340",
+   "scope_341"
+  ]
+ },
+ "shared_cap_used": null
+}

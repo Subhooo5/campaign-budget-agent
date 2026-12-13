@@ -1,0 +1,53 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_275",
+ "creative_gate": [],
+ "directives": [],
+ "exclusions": [
+  {
+   "ad": "ad_75",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_257"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "The Renault dealer group needs a brief for one new still-image ad for Greater London.",
+   "source": "case_275"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "The Renault dealer group needs a brief for one new still-image ad for Greater London.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_76",
+   "rank": 6.315789473684211,
+   "scope": "scope_257"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-04-26",
+  "brief": "campaign_17",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_719",
+   "delivery_720",
+   "delivery_721"
+  ],
+  "scopes": [
+   "scope_257",
+   "scope_258"
+  ]
+ },
+ "shared_cap_used": null
+}

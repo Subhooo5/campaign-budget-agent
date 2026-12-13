@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 926,
+   "output_tokens": 245,
+   "status": "parse_error",
+   "usd": 0.00022790000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1214,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.00022970000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 is funded in Parbhani for ad_72, the only allocation, because it has the primary cost_per_outcome of 3.78 USD on 19 qualifying outcomes and meets the invalid_campaign_code_rate limit of 10 percent at 7.56 percent. Nashik ad_71 is not funded, and no allocation is listed for it, so the plan does not commit money there. Unallocated budget is 0 USD, so the entire $150 is committed today."
+ },
+ "key": "591f5aca874d9cf509de561673926c0ef315a1dcb35178505bfbb9820196ecf4",
+ "label": "writer:case_418",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1214,
+  "output_tokens": 191
+ },
+ "usd": 0.00022970000000000003
+}

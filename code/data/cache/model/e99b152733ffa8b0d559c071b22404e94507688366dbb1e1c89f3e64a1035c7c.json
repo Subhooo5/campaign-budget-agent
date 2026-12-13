@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1473,
+   "output_tokens": 406,
+   "status": "ok",
+   "usd": 0.0142982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_302",
+    "finding": "arm_01 (ad_117) produced 84 outcomes on $896.07 ($10.67 each) with a 9.32% return rate (55/590), which meets the <=10% limit. arm_02 (ad_181) produced 147 outcomes on $896.07 ($6.10 each), but its return rate is still pending, so only arm_01 is confirmed to meet the limit. Only the ad copy differed between the arms, and the CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. The difference in results can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "The full $150 goes to ad_117 in California (scope_229), where it delivered retained Soundgear Clips orders at $10.67 each and a confirmed 9.32% return rate that meets the <=10% limit. ad_181 has the lower cost per outcome at $6.10 but is not funded because its return rate was still pending at the cutoff. No budget is left unallocated. The facts list no approved creative recommendation, so the proposed edit is not cleared to run in California before the next flight."
+ },
+ "key": "e99b152733ffa8b0d559c071b22404e94507688366dbb1e1c89f3e64a1035c7c",
+ "label": "writer:case_302",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1473,
+  "output_tokens": 406
+ },
+ "usd": 0.0142982
+}

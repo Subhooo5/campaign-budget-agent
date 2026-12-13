@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 922,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.000189
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 is funded in Greater London for ad_75, which has the lower cost per outcome at 4.4 USD against 5.7 USD for ad_76 and meets the dealer no-show limit of 18 at 18 percent. Nothing is left unfunded and no budget stays unallocated, since the facts show zero unallocated budget. The client's question is answered directly: ad_75 earns the next $155."
+ },
+ "key": "9142a459e474a8f594355e8b4108be61c745d541fc428e1e75823dd708e14840",
+ "label": "writer:case_521",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 922,
+  "output_tokens": 168
+ },
+ "usd": 0.000189
+}

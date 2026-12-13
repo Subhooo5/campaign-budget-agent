@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 177 is funded for ad_107 in US Eastern (84) and ad_108 in US Pacific (93), with zero unallocated, chosen on the lowest cost per outcome among arms with a confirmed misrouting result within the limit of 4. Ad_108 in US Eastern and several other arms were not funded because their misrouting rate misses the limit, and others were not funded because their secondary result is still pending at the cutoff."
+ },
+ "key": "c5d4686d94d15a48e483f4cd5afe0ac533ff9f3f33d3fbc9e019bb67064a4818",
+ "label": "writer:case_24",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3100,
+  "output_tokens": 179
+ },
+ "usd": 0.0004123
+}

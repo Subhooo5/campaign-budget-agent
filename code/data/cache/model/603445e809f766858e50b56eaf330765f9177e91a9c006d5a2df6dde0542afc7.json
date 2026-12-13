@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1581,
+   "output_tokens": 390,
+   "status": "ok",
+   "usd": 0.014410200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_640",
+    "finding": "arm_01 (ad_85, English) produced 98 outcomes on $706.79 at $7.21 each, with a 9.09% first order delivery failure rate (60/660). arm_02 (ad_189, Telugu) produced 196 outcomes on $706.79 at $3.61 each, with a 9.09% failure rate (77/847). Both arms meet the <=10% limit. Only the copy language differed (en vs te), and the audience language setting was te-IN for both arms, so the difference can be credited to the copy language."
+   }
+  ],
+  "rationale": "All $120 goes to ad_189, the Telugu version, in Hyderabad because it delivered first paid, delivered, eligible app orders at $3.61 each versus $7.21 for ad_85, the English version. Both ads had a 9.09% first order delivery failure rate, which meets the <=10% limit. Nothing is left unfunded for a failed check and no budget stays unallocated. Because the test changed only the copy language, the team can credit the lower cost per outcome to the Telugu translation."
+ },
+ "key": "603445e809f766858e50b56eaf330765f9177e91a9c006d5a2df6dde0542afc7",
+ "label": "writer:case_640",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1581,
+  "output_tokens": 390
+ },
+ "usd": 0.014410200000000001
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1303,
+   "output_tokens": 427,
+   "status": "ok",
+   "usd": 0.0140382
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_77",
+    "finding": "arm_01 (ad_46): 78 outcomes on $720.12 ($9.23 each), failed guide delivery rate 7.14% (36/504), meets the <=8% limit. arm_02 (ad_158): 162 outcomes on $720.12 ($4.45 each), failed guide delivery rate 7.14% (48/672), meets the <=8% limit. Both arms meet the limit. Ad copy and CTA label both differed, with media asset, audience, language setting, market, placement and spend held fixed, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $120 goes to ad_158 in Northeast, which delivered confirmed AI factory guide downloads at $4.45 each versus $9.23 for ad_46, and both kept the failed guide delivery rate at 7.14%, within the <=8% limit. No ad is excluded and no budget stays unallocated. The test cannot credit a single creative edit: ad_158 and ad_46 differed in both ad copy and CTA label, so the win belongs to the full ad_158. The facts cover only Northeast, so they do not support repeating it in other markets."
+ },
+ "key": "0df2af322b685d7e0f7ec47c51a050517d26cb666ddf03c47a496f28d9296524",
+ "label": "writer:case_77",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1303,
+  "output_tokens": 427
+ },
+ "usd": 0.0140382
+}

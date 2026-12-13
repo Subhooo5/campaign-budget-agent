@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Seattle gets $81 on ad_16, which has the lowest cost per outcome among ads that meet the 14 percent seven-day uninstall limit: 3.94 USD with a 3.33 percent uninstall rate. ad_14 is cheaper at 3.37 USD but misses the limit at 18.42 percent, and ad_15 is pending. ad_15 at 5.85 USD would not beat ad_16's 3.94 USD even if it cleared. $84 stays unallocated."
+ },
+ "key": "1859f7b294fc88dc4d4e1203ee7e322688109d645825dd340c77f494605b6575",
+ "label": "writer:case_04",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 3002,
+  "output_tokens": 198
+ },
+ "usd": 0.011184
+}

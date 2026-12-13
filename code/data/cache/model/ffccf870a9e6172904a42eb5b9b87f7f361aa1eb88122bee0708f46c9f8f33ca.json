@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1024,
+   "output_tokens": 349,
+   "status": "parse_error",
+   "usd": 0.0002897
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1416,
+   "output_tokens": 141,
+   "status": "ok",
+   "usd": 0.00022490000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No budget is allocated: the Los Angeles pickup campaign has no funded allocation, and the full $135 stays unallocated because neither reservation offers positive net value. Both ads show negative net value against $988.47 spend, so neither is worth reserving, and both meet the 8 percent paid pickup cancellation limit."
+ },
+ "key": "ffccf870a9e6172904a42eb5b9b87f7f361aa1eb88122bee0708f46c9f8f33ca",
+ "label": "writer:case_470",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1416,
+  "output_tokens": 141
+ },
+ "usd": 0.00022490000000000002
+}

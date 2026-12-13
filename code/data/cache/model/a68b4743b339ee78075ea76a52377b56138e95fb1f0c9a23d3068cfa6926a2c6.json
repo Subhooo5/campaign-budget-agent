@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1482,
+   "output_tokens": 340,
+   "status": "parse_error",
+   "usd": 0.0003310000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1865,
+   "output_tokens": 194,
+   "status": "ok",
+   "usd": 0.0002963
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds $80 for ad_97 in Colorado (scope_1451) and $50 for ad_98 in Texas (scope_1452), using cost per outcome as the primary metric with seven-day uninstall rate at or below 10% as the secondary limit. ad_99 is not funded because its uninstall rate of 15 percent misses the limit; the full $130 is allocated, so nothing is left unallocated. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "a68b4743b339ee78075ea76a52377b56138e95fb1f0c9a23d3068cfa6926a2c6",
+ "label": "writer:case_631",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1865,
+  "output_tokens": 194
+ },
+ "usd": 0.0002963
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1143,
+   "output_tokens": 209,
+   "status": "ok",
+   "usd": 0.009038200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 160 USD goes to ad_81 in Atlanta because it has the higher confirmed net value, 404 USD versus 114.4 USD for ad_82. Both ads meet the substitution rate limit of 10 percent or less, with ad_81 at 8 percent and ad_82 at 7.23 percent. ad_81 is therefore the full placement with the highest positive contribution that stays within substitution limits. ad_82 is the alternative not chosen, and no budget is left unallocated because ad_81 offers positive net value."
+ },
+ "key": "393a7e4fe7d4b48e40350d2f2e71bcfa87991d05c290e2f5834f2b1a6102ec74",
+ "label": "writer:case_626",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1143,
+  "output_tokens": 209
+ },
+ "usd": 0.009038200000000001
+}

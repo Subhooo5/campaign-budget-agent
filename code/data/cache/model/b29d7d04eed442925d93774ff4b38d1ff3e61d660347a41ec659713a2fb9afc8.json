@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 922,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.0001895
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $62 allocation goes to ad_51 in the Midwest (scope_1018) to maximize net_value, and it meets the late gift delivery limit of 8 percent at 5.56. ad_50 in the Northeast receives no funding because its ad limit is $0, so the plan does not fund it. The remaining $63 stays unallocated because the facts give no comparison or approved scope that would justify placing it."
+ },
+ "key": "b29d7d04eed442925d93774ff4b38d1ff3e61d660347a41ec659713a2fb9afc8",
+ "label": "writer:case_557",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 922,
+  "output_tokens": 169
+ },
+ "usd": 0.0001895
+}

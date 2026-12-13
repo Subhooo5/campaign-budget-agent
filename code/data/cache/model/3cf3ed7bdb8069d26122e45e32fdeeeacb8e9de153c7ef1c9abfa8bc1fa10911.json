@@ -1,0 +1,48 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1924,
+   "output_tokens": 122,
+   "status": "ok",
+   "usd": 0.0103266
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "black screen"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "red phone case",
+     "dissolving particle effect",
+     "case logo emblem"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "3cf3ed7bdb8069d26122e45e32fdeeeacb8e9de153c7ef1c9abfa8bc1fa10911",
+ "label": "media:media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 122
+ },
+ "usd": 0.0103266
+}

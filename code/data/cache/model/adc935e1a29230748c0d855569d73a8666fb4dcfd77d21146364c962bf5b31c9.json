@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 970,
+   "output_tokens": 878,
+   "status": "ok",
+   "usd": 0.0005488
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ford Pro UK does not appear in the facts, so no engagement target can be set from this extract. ad_75 receives the full budget of 155 USD in Greater London, with a cost per outcome of 5.01 USD across 120 qualifying outcomes and a dealer no-show rate of 14.29 percent, within the 18 percent limit. ad_76 is not allocated any budget in this plan; its cost per outcome of 6.83 is shown for reference only. Unallocated budget is 0 because all 155 USD is assigned to ad_75."
+ },
+ "key": "adc935e1a29230748c0d855569d73a8666fb4dcfd77d21146364c962bf5b31c9",
+ "label": "writer:case_371",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 970,
+  "output_tokens": 878
+ },
+ "usd": 0.0005488
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1174,
+   "output_tokens": 235,
+   "status": "parse_error",
+   "usd": 0.0002477
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1452,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.00023350000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_67 in Greater London with 72 USD and ad_68 in West Midlands with 35 USD, since both are the approved arms with confirmed cost per fulfilled featured multipack order and both meet the stock-related cancellation limit of 8 percent or less. 38 USD stays unallocated because the facts show no further supported room for funding."
+ },
+ "key": "90472fe415c3a6d2b5ef06c402d0d1dba5c2af313281899c89a6d718b5723b59",
+ "label": "writer:case_430",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1452,
+  "output_tokens": 151
+ },
+ "usd": 0.00023350000000000004
+}

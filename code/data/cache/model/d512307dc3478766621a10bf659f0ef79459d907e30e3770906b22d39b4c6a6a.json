@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1019,
+   "output_tokens": 192,
+   "status": "ok",
+   "usd": 0.008202200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $140 can be committed today: it all goes to ad_24 in the United States, which delivered confirmed guide downloads at $5.38 each on 20 qualifying outcomes, versus $9.79 for ad_25. Both ads meet the secondary limit, with a failed guide delivery rate of 5.83 percent against the 8 percent ceiling, so ad_24 wins on cost per outcome. No option is excluded from funding and no budget is left unallocated."
+ },
+ "key": "d512307dc3478766621a10bf659f0ef79459d907e30e3770906b22d39b4c6a6a",
+ "label": "writer:case_421",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1019,
+  "output_tokens": 192
+ },
+ "usd": 0.008202200000000002
+}

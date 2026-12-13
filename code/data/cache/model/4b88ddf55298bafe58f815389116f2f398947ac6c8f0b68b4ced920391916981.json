@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1063,
+   "output_tokens": 217,
+   "status": "ok",
+   "usd": 0.008878200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We commit 67 USD to ad_61 in US Eastern, where its confirmed cost per outcome is 7.16 USD across 44 qualifying outcomes and its two-channel publication failure rate of 10.11 percent meets the 12 percent limit. ad_58 is not funded because its outcome was still pending at the cutoff, even though its failure rate of 10.32 percent meets the limit. The remaining 68 USD stays unallocated until ad_58 has a confirmed result. No completed comparison exists yet, so no creative revision can be credited."
+ },
+ "key": "4b88ddf55298bafe58f815389116f2f398947ac6c8f0b68b4ced920391916981",
+ "label": "writer:case_263",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1063,
+  "output_tokens": 217
+ },
+ "usd": 0.008878200000000001
+}

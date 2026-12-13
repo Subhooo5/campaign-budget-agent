@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_123 in Massachusetts at $86 and ad_124 in New York at $84. Both lead on net_value among ads meeting the coastal_collection_return_rate limit of 7 percent or less, with net_value of $536 for ad_123 and $620 for ad_124. Ads that missed the limit or had a pending return rate were not funded, and $27 stays unallocated. A per-order reversal dollar impact is not in the facts, so none is given."
+ },
+ "key": "2ef1852d012d567959917e229eaf1272fb18a9818ee4a1b76a8f9acded3ba90d",
+ "label": "writer:case_27",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2524,
+  "output_tokens": 187
+ },
+ "usd": 0.007174
+}

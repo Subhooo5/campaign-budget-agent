@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_132 in Texas is funded, at 96 USD. It has a cost per outcome of 4.0 USD and a sandbox_publish_verification_rate of 93.75 percent, which meets the 90 percent minimum. In Texas, ad_131 is pending, and ad_133 and ad_134 miss the limit. New York is not funded: ad_132 has no room under the scope cap, and the other ads are pending or miss the limit. 49 USD stays unallocated. The overseas signup report is not part of the facts and does not change the plan."
+ },
+ "key": "5051a65617d614fa65c38d37078cc97e543aa4dd0de60f4b4c930806c6b9a3da",
+ "label": "writer:case_29",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2532,
+  "output_tokens": 215
+ },
+ "usd": 0.00747
+}

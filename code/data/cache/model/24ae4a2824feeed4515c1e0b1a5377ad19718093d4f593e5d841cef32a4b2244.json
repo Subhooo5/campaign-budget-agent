@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1035,
+   "output_tokens": 329,
+   "status": "parse_error",
+   "usd": 0.0002808
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1407,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00023400000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget is funded in the Northeast for ad_55, the arm with the lower cost per outcome at 3.73 USD and a secondary share of 82.5 percent that meets the 80 percent limit. ad_54 is not funded because its secondary result of 77.5 percent misses the limit, even though its primary cost was 2.84 USD. No budget is left unallocated."
+ },
+ "key": "24ae4a2824feeed4515c1e0b1a5377ad19718093d4f593e5d841cef32a4b2244",
+ "label": "writer:case_209",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1407,
+  "output_tokens": 161
+ },
+ "usd": 0.00023400000000000002
+}

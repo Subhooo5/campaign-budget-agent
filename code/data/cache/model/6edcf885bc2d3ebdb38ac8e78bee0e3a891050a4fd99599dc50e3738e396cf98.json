@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 913,
+   "status": "ok",
+   "usd": 0.0005654
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_61 is funded with $67 in US Eastern (scope_459), where its cost per outcome is 7.16 USD across 44 qualifying outcomes and its two-channel publication failure rate is 10.11 percent, within the 12 percent limit. ad_58 is not funded because its outcome was pending at the cutoff, so its cost per outcome is unknown, though its 10.32 percent failure rate also meets the limit. The remaining 68 of the 135 budget is unallocated because the facts assign it to no ad. The facts do not support committing to a revised creative now."
+ },
+ "key": "6edcf885bc2d3ebdb38ac8e78bee0e3a891050a4fd99599dc50e3738e396cf98",
+ "label": "writer:case_263",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 961,
+  "output_tokens": 913
+ },
+ "usd": 0.0005654
+}

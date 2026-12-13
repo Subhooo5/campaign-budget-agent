@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1189,
+   "output_tokens": 523,
+   "status": "parse_error",
+   "usd": 0.00039319999999999996
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1755,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0002788
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_55 in Northeast with 65 USD and in West Coast with 35 USD, using cost per attended qualified demo as the primary metric and the qualified demo no-show rate limit of 20 percent or less as the secondary check. Both regions meet the limit. Ad_54 is not funded, and 30 USD of the 130 USD budget stays unallocated because the facts give no approved market with supporting delivery-level results for it."
+ },
+ "key": "4e4c390a38818869c97dcdb9304305b10637a4c62610b33e2dba1e7e1c74aac3",
+ "label": "writer:case_537",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1755,
+  "output_tokens": 181
+ },
+ "usd": 0.0002788
+}

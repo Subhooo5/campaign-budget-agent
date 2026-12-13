@@ -1,0 +1,110 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_41",
+   "disqualified": "",
+   "limit_id": "ad-limit_713",
+   "price": 150.0,
+   "projected": 11,
+   "rank": -11,
+   "scope_id": "scope_336"
+  },
+  {
+   "ad_id": "ad_42",
+   "disqualified": "",
+   "limit_id": "ad-limit_715",
+   "price": 71.0,
+   "projected": 7,
+   "rank": -7,
+   "scope_id": "scope_336"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_54",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Book at most one complete block at its signed amount.",
+   "source": "case_54",
+   "template": "block_one"
+  },
+  {
+   "sentence": "No partial blocks.",
+   "source": "case_54",
+   "template": "block_no_partial"
+  },
+  {
+   "sentence": "For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery.",
+   "source": "case_54",
+   "template": "block_projection"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $150 total, one market and ad.",
+   "source": "ad-limit_713",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_713",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_713",
+   "template": "l_no_partial"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $71 total, one market and ad.",
+   "source": "ad-limit_715",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_715",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_715",
+   "template": "l_no_partial"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Which signed booking supports more retained orders after you check the returns ceiling?",
+   "source": "case_54"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Which signed booking supports more retained orders after you check the returns ceiling?",
+   "framing"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_713",
+   "ad-limit_714",
+   "ad-limit_715"
+  ],
+  "as_of": "2026-03-26",
+  "brief": "campaign_09",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_825",
+   "delivery_826",
+   "delivery_827"
+  ],
+  "scopes": [
+   "scope_336",
+   "scope_337"
+  ]
+ },
+ "shared_cap_used": null
+}

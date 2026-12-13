@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 916,
+   "output_tokens": 237,
+   "status": "parse_error",
+   "usd": 0.00022290000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 186,
+   "status": "ok",
+   "usd": 0.00022540000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is allocated to ad_86 in Hyderabad (scope_778) because it has the lower cost per outcome, 4.16 USD against 9.56 USD for ad_85, on first paid delivered eligible app orders. Both ads meet the first-order delivery failure limit of 10 percent or less, with ad_86 at 7.73 and ad_85 at 6.9. No budget is left unallocated and no allocation is excluded."
+ },
+ "key": "fa9221d18a42ee1faa7ae4f8221bbb81774669087b4486dde0fef2b204e57169",
+ "label": "writer:case_214",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1196,
+  "output_tokens": 186
+ },
+ "usd": 0.00022540000000000003
+}

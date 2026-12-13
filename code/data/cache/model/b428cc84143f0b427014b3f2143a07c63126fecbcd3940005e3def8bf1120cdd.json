@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 882,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.000184
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The next $125 goes to ad_50 in the Northeast (scope_498), the only funded allocation, because it has the higher net_value of 8771.85 USD against a late gift delivery rate of 5.34 percent, which meets the limit of 8 percent. ad_51 is not funded, and the facts give no separate reason for that choice. The full $125 is allocated, so no budget is left unallocated."
+ },
+ "key": "b428cc84143f0b427014b3f2143a07c63126fecbcd3940005e3def8bf1120cdd",
+ "label": "writer:case_339",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 882,
+  "output_tokens": 166
+ },
+ "usd": 0.000184
+}

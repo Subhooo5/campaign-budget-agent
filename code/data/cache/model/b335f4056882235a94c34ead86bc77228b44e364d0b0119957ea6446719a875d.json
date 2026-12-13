@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1178,
+   "output_tokens": 190,
+   "status": "ok",
+   "usd": 0.0087982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_11 in Chicago receives $62 because it has 110 confirmed net fulfilled featured Apple units and a late gift fulfillment rate of 2.53%, within the 6% limit. ad_09 in Twin Cities is not funded because its ad limit is $0, even though it has 176 confirmed outcomes and a 1.96% late rate that meets the limit. Of the $125 budget, $63 stays unallocated because no other funded option is available to absorb it."
+ },
+ "key": "b335f4056882235a94c34ead86bc77228b44e364d0b0119957ea6446719a875d",
+ "label": "writer:case_462",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1178,
+  "output_tokens": 190
+ },
+ "usd": 0.0087982
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1234,
+   "output_tokens": 416,
+   "status": "ok",
+   "usd": 0.0135422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_438",
+    "finding": "arm_01 (ad_58): 72 outcomes on $597.90, $8.30 each, with an 11.24% two channel publication failure rate (60/534), which meets the <=12% limit. arm_02 (ad_163): 156 outcomes on $597.90, $3.83 each, with a 10.81% failure rate (72/666), which also meets the limit. The ad copy and CTA label differed, while the media asset, audience, language setting, market, placement and spend were held fixed. Because more than one element differed, no single element can be credited. The result applies to the full ads."
+   }
+  ],
+  "rationale": "All $135 goes to ad_163 in US Eastern, which had the lower cost per outcome ($3.83 vs $8.30 for ad_58) and a 10.81% two channel publication failure rate, within the <=12% limit. ad_58 also met the limit at 11.24% but cost more per outcome, so it receives no budget. No budget is left unallocated. The improvement cannot be credited to a single creative edit: the ad copy and CTA label both differed, so the result applies to ad_163 as a whole ad in US Eastern only."
+ },
+ "key": "93e97ffb3256a50e24a11a823b0c8db9662b28e67a5c081190dbf77572550402",
+ "label": "writer:case_438",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1234,
+  "output_tokens": 416
+ },
+ "usd": 0.0135422
+}

@@ -1,0 +1,75 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 254,
+   "output_tokens": 287,
+   "status": "ok",
+   "usd": 0.00018667000000000003
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "secondary_gate",
+    "limit_pct": 80,
+    "metric": "target_company_share_of_booked_demos",
+    "operator": ">=",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "d20a6e7b4cf80994062f7f14a99afcd158ced0a6181036f9a7c11d0d7e695246",
+ "label": "question:case_209",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 254,
+  "output_tokens": 287
+ },
+ "usd": 0.00018667000000000003
+}

@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1703,
+   "output_tokens": 252,
+   "status": "ok",
+   "usd": 0.0002963
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says the full $150 goes to ad_188 in Nashik, but the plan data contains no market or city for the allocation (scope_1453 only), so the Nashik claim is unsupported by the plan data.",
+   "Rationale says ad_188 is the Marathi copy, but the plan data does not link ad_188 to Marathi copy; the comparison data labels arm_02 as mr/hi copy without mapping it to ad_188 explicitly.",
+   "Rationale says ad_188 has lower cost per outcome and an 8.41% invalid campaign code rate; the data shows ad_188 at $4.28 and 8.41%, consistent, but the rationale describes the 8.41% as meeting the limit, which matches the data."
+  ]
+ },
+ "key": "30a5e373b114ecca2f94f93a00af965332d45d43e0f1326e77124abba61cd33c",
+ "label": "evaluator:case_638",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1703,
+  "output_tokens": 252
+ },
+ "usd": 0.0002963
+}

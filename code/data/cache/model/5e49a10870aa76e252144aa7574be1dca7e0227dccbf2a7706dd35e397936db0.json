@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1274,
+   "output_tokens": 416,
+   "status": "ok",
+   "usd": 0.013702200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_486",
+    "finding": "arm_01 (ad_63) got 91 outcomes on $614.18 at $6.75 each, with a 3.66% install eligibility rejection rate (15/410). arm_02 (ad_165) got 189 outcomes on $614.18 at $3.25 each, with a 4.35% rejection rate (24/552). Both arms meet the <=5% limit. The arms differed in ad copy and CTA label, while media asset, audience, language setting, market, placement and spend were held fixed. Because more than one element differed, no single element can be credited."
+   }
+  ],
+  "rationale": "All $140 goes to ad_165 in designated area A, which reached 189 eligible attributed first app opens at $3.25 each with a 4.35% install eligibility rejection rate, within the <=5% limit. ad_63 is not funded here because it cost $6.75 per outcome, though its 3.66% rejection rate also met the limit. The test changed both the ad copy and the CTA label, so the gain cannot be credited to a single creative edit; it applies to ad_165 as a whole, and the facts support it only in designated area A. No budget is left unallocated."
+ },
+ "key": "5e49a10870aa76e252144aa7574be1dca7e0227dccbf2a7706dd35e397936db0",
+ "label": "writer:case_486",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1274,
+  "output_tokens": 416
+ },
+ "usd": 0.013702200000000001
+}

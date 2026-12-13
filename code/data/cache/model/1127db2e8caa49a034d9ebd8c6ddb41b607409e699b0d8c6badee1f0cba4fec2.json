@@ -1,0 +1,109 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "hand holding Hershey's Salted Caramel Creme bar",
+     "chocolate bar with gold wrapper",
+     "black and white chrome nail art"
+    ],
+    "on_screen_text": [
+     "HERSHEY'S",
+     "Salted Caramel Creme",
+     "milk chocolate with salted caramel creme filling",
+     "KING SIZE"
+    ],
+    "people": [
+     "hand with chrome nail art holding bar"
+    ],
+    "setting": "blurred indoor background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "hand holding Hershey's Salted Caramel Creme bar",
+     "chocolate bar with gold wrapper",
+     "black and white chrome nail art"
+    ],
+    "on_screen_text": [
+     "HERSHEY'S",
+     "Salted Caramel Creme",
+     "milk chocolate with salted caramel creme filling",
+     "KING SIZE"
+    ],
+    "people": [
+     "hand with chrome nail art holding bar"
+    ],
+    "setting": "blurred indoor background"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "hand holding Hershey's Salted Caramel Creme bar",
+     "chocolate bar with gold wrapper",
+     "black and white chrome nail art"
+    ],
+    "on_screen_text": [
+     "HERSHEY'S",
+     "Salted Caramel Creme",
+     "milk chocolate with salted caramel creme filling",
+     "KING SIZE"
+    ],
+    "people": [
+     "hand with chrome nail art holding bar"
+    ],
+    "setting": "blurred indoor background"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "hand holding Hershey's Affogato bar",
+     "chocolate bar with purple wrapper",
+     "coffee cup illustration on wrapper",
+     "lavender nail art"
+    ],
+    "on_screen_text": [
+     "HERSHEY'S",
+     "Affogato",
+     "milk chocolate with espresso flavored caramel and vanilla creme filling",
+     "KING SIZE"
+    ],
+    "people": [
+     "hand with lavender nails holding bar"
+    ],
+    "setting": "blurred train interior background"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "train car metal poles",
+     "overhead lights"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in black top and skirt dancing with arm raised",
+     "woman in mint green top and grey sweatpants dancing centrally",
+     "woman in dark red outfit dancing with arm raised",
+     "partially visible person in yellow at left edge"
+    ],
+    "setting": "subway train car interior"
+   }
+  ]
+ },
+ "key": "1127db2e8caa49a034d9ebd8c6ddb41b607409e699b0d8c6badee1f0cba4fec2",
+ "label": "media:media/hersheys/creme-bars-6s-1071196952278470.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 3403,
+  "output_tokens": 762
+ },
+ "usd": 0.0007308299999999999
+}

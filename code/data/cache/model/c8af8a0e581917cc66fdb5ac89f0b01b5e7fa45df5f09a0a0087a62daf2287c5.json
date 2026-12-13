@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1517,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.00025558
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims ad_999 is funded with $120 in the same market, but the plan allocations only fund ad_58 ($83, scope_313) and ad_61 ($64, scope_314); ad_999 is not funded.",
+   "Rationale says ad_58 and ad_61 cost per outcome and figures are fine, but it states the failure-rate limit result for ad_61 in US Eastern is a miss, which matches; however it describes ad_61 in US Eastern cost as $3.3 while the stated cost per outcome is correct; no contradiction there."
+  ]
+ },
+ "key": "c8af8a0e581917cc66fdb5ac89f0b01b5e7fa45df5f09a0a0087a62daf2287c5",
+ "label": "evaluator:case_91:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1517,
+  "output_tokens": 196
+ },
+ "usd": 0.00025558
+}

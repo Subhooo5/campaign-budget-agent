@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1250,
+   "output_tokens": 395,
+   "status": "ok",
+   "usd": 0.0131862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_415",
+    "finding": "arm_01 recorded 84 outcomes on $584.94 ($6.96 each) with a 7.29% stock related cancellation rate (42/576). arm_02 recorded 138 outcomes on $584.94 ($4.24 each) with a 6.6% rate (42/636). Both arms meet the <=8% limit. Only the ad copy differed, with CTA label, media asset, audience, language setting, market, placement and spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $145 goes to ad_166 in Greater London, which delivered fulfilled featured multipack orders at $4.24 each versus $6.96 for ad_67, with a 6.6% stock related cancellation rate within the <=8% limit. ad_67 also met the limit (7.29%) but costs more per order, so it receives no allocation in this plan. No budget is left unallocated. The facts contain no separate proposed creative edit, so this plan cannot approve one; the tested copy difference is reflected by funding ad_166 in Greater London."
+ },
+ "key": "498f4430aeb7adca91af16648298d376b09e564c3691af9c1999d2d5d430a36d",
+ "label": "writer:case_415",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1250,
+  "output_tokens": 395
+ },
+ "usd": 0.0131862
+}

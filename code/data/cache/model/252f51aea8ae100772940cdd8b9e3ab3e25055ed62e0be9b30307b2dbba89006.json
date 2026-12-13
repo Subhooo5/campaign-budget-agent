@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We fund ad_107 in US Eastern with $84 and ad_108 in US Pacific with $93, using cost per outcome as the primary metric and a misrouting rate of 4 percent or less as the limit. Nothing is left unallocated. In US Eastern, ad_107 has a confirmed 0.0 percent misrouting rate, a confirmed zero (0 of 30), and a $3.0 cost per outcome. In US Pacific, ad_107 has a blank (pending) misrouting result, so it is not funded and is not treated as a pass. ad_108 is funded there at 3.57 percent. Ads that miss the limit or are pending are not funded."
+ },
+ "key": "252f51aea8ae100772940cdd8b9e3ab3e25055ed62e0be9b30307b2dbba89006",
+ "label": "writer:case_24",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2550,
+  "output_tokens": 253
+ },
+ "usd": 0.007886
+}

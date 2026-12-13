@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 924,
+   "output_tokens": 229,
+   "status": "parse_error",
+   "usd": 0.00021970000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00021940000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 budget goes to ad_123 in New York, the only funded allocation, because it is the only one in the facts and it is the primary-metric option for net value. Its secondary Coastal Collection return rate of 4.55 percent meets the limit of 8 percent or below. Nothing is left unallocated, and no ad is excluded. The facts do not include the past campaign report, so they cannot confirm it as a benchmark."
+ },
+ "key": "fbf5d696d59ac5e979ab5ec8f675a6977d83987e8f62796933f97fe2b2914164",
+ "label": "writer:case_364",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1196,
+  "output_tokens": 174
+ },
+ "usd": 0.00021940000000000005
+}

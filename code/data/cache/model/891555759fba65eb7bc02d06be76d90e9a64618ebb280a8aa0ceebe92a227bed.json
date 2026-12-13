@@ -1,0 +1,54 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Calico Critters dollhouse",
+     "red tiled roof dollhouse",
+     "arched window",
+     "wooden balcony",
+     "wall picture frame",
+     "paper snowflake decoration"
+    ],
+    "on_screen_text": [
+     "Calico Critters"
+    ],
+    "people": [],
+    "setting": "indoor room with blurred background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Calico Critters dollhouse",
+     "red roof dollhouse",
+     "arched balcony window",
+     "wooden balustrade balcony",
+     "wooden front door with lattice panel",
+     "arched multi-pane windows",
+     "small red-roofed entrance porch"
+    ],
+    "on_screen_text": [
+     "Calico Critters"
+    ],
+    "people": [
+     "toy figure on balcony",
+     "toy figure at doorway"
+    ],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "891555759fba65eb7bc02d06be76d90e9a64618ebb280a8aa0ceebe92a227bed",
+ "label": "media:media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 264
+ },
+ "usd": 0.00033392999999999997
+}

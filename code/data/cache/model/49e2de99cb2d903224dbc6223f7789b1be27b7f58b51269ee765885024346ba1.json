@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 67,
+   "output_tokens": 42,
+   "status": "ok",
+   "usd": 3.522e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "side-on view",
+   "blue open-ear clip",
+   "wearer moving"
+  ]
+ },
+ "key": "49e2de99cb2d903224dbc6223f7789b1be27b7f58b51269ee765885024346ba1",
+ "label": "requirement:0a9919752041",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 67,
+  "output_tokens": 42
+ },
+ "usd": 3.522e-05
+}

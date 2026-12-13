@@ -1,0 +1,95 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_236",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Seattle has one pickup slot left.",
+   "source": "case_236",
+   "template": "single_slot"
+  },
+  {
+   "sentence": "Keep the app order-ahead message and show a working pickup-time choice in the video itself.",
+   "source": "ad-limit_626",
+   "template": "l_req_keep_show"
+  },
+  {
+   "sentence": "Keep the app order-ahead message and show a working pickup-time choice in the video itself.",
+   "source": "ad-limit_629",
+   "template": "l_req_keep_show"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_12",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1179"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Which existing version can we book under the latest placement approval?",
+   "source": "case_236"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_12",
+   "excluded_reason": null,
+   "log": [
+    "working pickup-time choice (copy)",
+    "missing: app order-ahead message"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1179"
+  },
+  {
+   "ad": "ad_13",
+   "excluded_reason": null,
+   "log": [
+    "app order-ahead message (tag on_screen_text)",
+    "working pickup-time choice (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1179"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Which existing version can we book under the latest placement approval?",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_13",
+   "rank": 6.406923076923078,
+   "scope": "scope_1179"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_625",
+   "ad-limit_626",
+   "ad-limit_628",
+   "ad-limit_629"
+  ],
+  "as_of": "2026-06-04",
+  "brief": "campaign_03",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2097",
+   "delivery_2098",
+   "delivery_2099"
+  ],
+  "scopes": [
+   "scope_1179",
+   "scope_1180"
+  ]
+ },
+ "shared_cap_used": null
+}

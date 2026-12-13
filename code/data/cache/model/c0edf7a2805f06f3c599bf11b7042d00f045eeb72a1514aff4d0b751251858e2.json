@@ -1,0 +1,33 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy leatherette phone case",
+     "phone case with triple camera cutout",
+     "second phone case angled behind",
+     "side buttons on case",
+     "DA logo"
+    ],
+    "on_screen_text": [
+     "Simply Timeless",
+     "A Refined Silhouette of Rich Leatherette."
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "c0edf7a2805f06f3c599bf11b7042d00f045eeb72a1514aff4d0b751251858e2",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 126
+ },
+ "usd": 0.00011493000000000001
+}

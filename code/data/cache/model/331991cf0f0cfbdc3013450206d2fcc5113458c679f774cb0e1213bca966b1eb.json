@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1192,
+   "output_tokens": 372,
+   "status": "ok",
+   "usd": 0.000318
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_541",
+    "finding": "arm_01 produced 65 outcomes on $425.85 spend, a cost per outcome of $6.55, with a workflow verification failure rate of 10.87% (30/276), which meets the <=12% limit. arm_02 produced 120 outcomes on $425.85, a cost per outcome of $3.55, with a failure rate of 10.48% (55/525), which also meets the limit. The only varied element was the ad copy, and the CTA, media asset, audience, language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "The full $130 is allocated to ad_139 in the Northeast (scope_250) because it has the lower cost per outcome, $6.55, and it meets the workflow verification failure limit of 12% at 10.87%. Nothing is left unallocated and no ads are unfunded. The client's question is answered from the comparison: the new opening line, verified completion, and the design change question are covered in the findings."
+ },
+ "key": "331991cf0f0cfbdc3013450206d2fcc5113458c679f774cb0e1213bca966b1eb",
+ "label": "writer:case_541",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1192,
+  "output_tokens": 372
+ },
+ "usd": 0.000318
+}

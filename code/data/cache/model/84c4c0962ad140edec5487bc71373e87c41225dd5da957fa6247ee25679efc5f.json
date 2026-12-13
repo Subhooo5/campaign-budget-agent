@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1102,
+   "output_tokens": 227,
+   "status": "ok",
+   "usd": 0.009234200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $130 budget, $65 goes to ad_12 in Boston, which has a confirmed cost per first fulfilled order of $8.16 and a seven-day uninstall rate of 6.45%, within the 10% limit. ad_13 in Seattle has a lower cost per outcome of $5.59 and a 7.41% uninstall rate that also meets the limit, but it is not funded because its ad limit is $0. The remaining $65 stays unallocated because no other eligible ad can absorb it, so $65 in Boston is the additional spend usable for first fulfilled orders."
+ },
+ "key": "84c4c0962ad140edec5487bc71373e87c41225dd5da957fa6247ee25679efc5f",
+ "label": "writer:case_367",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1102,
+  "output_tokens": 227
+ },
+ "usd": 0.009234200000000001
+}

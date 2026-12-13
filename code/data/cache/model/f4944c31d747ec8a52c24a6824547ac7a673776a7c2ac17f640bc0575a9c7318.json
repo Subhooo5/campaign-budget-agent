@@ -1,0 +1,29 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "second sentence of the copy",
+   "proposed_change": "Test a single opening shot that starts with the 00:03–00:04 segment, keeping the copy unchanged.",
+   "reason": "That segment drew 36 CTA clicks from 690 playbacks (5.22 per 100) versus 1.19 in the current opening, so the edit is worth funding only if qualifying outcomes improve.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_01",
+    "finding": "arm_01 (media asset variant) had 12 outcomes on $72 at $6 each, with a 12% seven day uninstall rate (3 of 25), which misses the 10% limit. arm_02 had 8 outcomes on $72 at $9 each, with a 4% seven day uninstall rate (1 of 25), which meets the limit. Only the media asset differed, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "ad_13 gets $110 in Seattle, where it has the best cost per outcome of $6 with 15 outcomes and a confirmed seven day uninstall rate of 3.33%, within the 10% limit. ad_12 gets $55 in Boston at $9 per outcome with a 4 percent uninstall rate that meets the limit. The Seattle ad_12 uninstall result is still pending, so it cannot change today's booking, and $15 stays unallocated."
+ },
+ "key": "f4944c31d747ec8a52c24a6824547ac7a673776a7c2ac17f640bc0575a9c7318",
+ "label": "writer:case_01",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 2016,
+  "output_tokens": 519
+ },
+ "usd": 0.0006211
+}

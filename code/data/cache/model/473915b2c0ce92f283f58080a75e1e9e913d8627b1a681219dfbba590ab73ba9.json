@@ -1,0 +1,55 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 424,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.005626600000000001
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "ramp logo",
+     "spend dashboard card",
+     "progress bar",
+     "Opus 4.6 highest spend card",
+     "total tokens card",
+     "AI model logo"
+    ],
+    "on_screen_text": [
+     "ramp",
+     "AI costs.",
+     "Clearer ownership.",
+     "See spend by team, project or key where available.",
+     "$884K spent this week",
+     "Claude Opus 4.6",
+     "$598,400",
+     "Opus 4.6",
+     "Highest spend",
+     "984M",
+     "Total tokens consumed"
+    ],
+    "people": [],
+    "setting": "blurred green gradient background"
+   }
+  ]
+ },
+ "key": "473915b2c0ce92f283f58080a75e1e9e913d8627b1a681219dfbba590ab73ba9",
+ "label": "media:media/ramp/ai-cost-ownership-2699190287187759.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 187
+ },
+ "usd": 0.005626600000000001
+}

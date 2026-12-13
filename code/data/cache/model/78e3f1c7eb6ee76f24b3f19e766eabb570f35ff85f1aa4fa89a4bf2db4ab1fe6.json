@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1345,
+   "output_tokens": 208,
+   "status": "ok",
+   "usd": 0.0098262
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 of next week's budget is allocated: $75 to ad_139 in Northeast and $55 to ad_140 in West Coast, so $0 stays unallocated. ad_139 has the lower cost per first verified assigned workflow at $5.21, against $6.95 for ad_140, and both stay under the 12% workflow verification failure limit at 9.15% and 8.93%. No ad is excluded. The proposed test of ad_139 with one edited element (a result verification cue) is awaiting approval and has no results yet."
+ },
+ "key": "78e3f1c7eb6ee76f24b3f19e766eabb570f35ff85f1aa4fa89a4bf2db4ab1fe6",
+ "label": "writer:case_500",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1345,
+  "output_tokens": 208
+ },
+ "usd": 0.0098262
+}

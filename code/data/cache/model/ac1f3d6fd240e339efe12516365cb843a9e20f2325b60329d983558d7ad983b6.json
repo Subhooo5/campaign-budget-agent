@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1456,
+   "output_tokens": 309,
+   "status": "parse_error",
+   "usd": 0.0003129
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1808,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.0002811
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_01 in New York City ($81) and ad_05 in Chicago ($68) on cost per confirmed eligible kit request, since both meet the 12% kit rejection limit there. ad_05 in New York City is not funded because its 14.29% rejection rate misses the limit. The $17 balance is unallocated because the proposed model-check test costs $50, exceeding the $17 available, and it does not fit the budget."
+ },
+ "key": "ac1f3d6fd240e339efe12516365cb843a9e20f2325b60329d983558d7ad983b6",
+ "label": "writer:case_88",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1808,
+  "output_tokens": 175
+ },
+ "usd": 0.0002811
+}

@@ -1,0 +1,35 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "cordless drill",
+     "white dresser",
+     "lit table lamp",
+     "colorful building blocks"
+    ],
+    "on_screen_text": [
+     "Anchoring furniture",
+     "keeps homes safer"
+    ],
+    "people": [
+     "woman in red cardigan holding drill with arms crossed",
+     "toddler playing with blocks"
+    ],
+    "setting": "home bedroom with gray wall"
+   }
+  ]
+ },
+ "key": "230535907aa7f43b24a0a0178aed2ab0532e4a0b3560d718ce918593868ca3aa",
+ "label": "media:media/ikea/free-kit-family-context-1336231831609815.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 134
+ },
+ "usd": 0.0021586
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1167,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.0002055
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_97 in Colorado with 65 USD and ad_98 in Texas with 35 USD, judged on cost per outcome with the seven-day uninstall rate under the 10 percent limit. Both funded ads meet the limit. The remaining 30 USD is unallocated because the facts show no further approved market or supported delivery-level room for it."
+ },
+ "key": "92ad21f4b7894573ef991b15f175c073d2d3d4f4d725c1db41ce7b07284b3343",
+ "label": "writer:case_526",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1167,
+  "output_tokens": 152
+ },
+ "usd": 0.0002055
+}

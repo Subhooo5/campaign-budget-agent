@@ -1,0 +1,33 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1837,
+   "output_tokens": 361,
+   "status": "ok",
+   "usd": 0.00036420000000000007
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims ad_999 is funded with $120, but the plan's allocations only fund ad_58 ($83) and ad_61 ($64); ad_999 is not in the plan.",
+   "Rationale says ad_61 is not funded in US Eastern, but the plan does allocate ad_61 to scope_314 and the decision metrics show ad_61 in scope_313 as well; the claim that $64 is in US Pacific is consistent, but the stated ad_58 and ad_61 market placement is otherwise as in plan.",
+   "Rationale says ad_61's cost in US Eastern is $3.3 and that its failure rate misses the limit; plan data supports 3.30 and 14.75% failing the 12% limit, so this is consistent, but the claim that ad_58 is within the 12% limit at 9.43% is consistent as well.",
+   "Rationale says the proposed test is in US Eastern and that it costs $48 against $27 available; the plan's comparison has no comparison_id but the statement about fit is consistent with fits_budget false and $27 unallocated."
+  ]
+ },
+ "key": "8d097b83333bfaa08eeb5c38e17e6c41eb8a34bb05af2aff517eaa22fd84800b",
+ "label": "evaluator:case_91:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1837,
+  "output_tokens": 361
+ },
+ "usd": 0.00036420000000000007
+}

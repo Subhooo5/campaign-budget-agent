@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1513,
+   "output_tokens": 367,
+   "status": "parse_error",
+   "usd": 0.00034760000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1923,
+   "output_tokens": 335,
+   "status": "ok",
+   "usd": 0.0003726
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Greater London ad_75 receives $85 and West Midlands ad_76 receives $78, the approved rollout placements, because both meet the 18% dealer no-show limit on the cost-per-outcome objective; ad_76 in Greater London is not funded because its dealer no-show rate of 20.69% misses the limit. The proposed one-element test in Greater London is not fundable: it would cost $56 against $41 available, so the $41 remains unallocated."
+ },
+ "key": "d4ea1785410c13704d78c66338dacd5c6e1d4173c80daba624ce3927b7fdba4c",
+ "label": "writer:case_490",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1923,
+  "output_tokens": 335
+ },
+ "usd": 0.0003726
+}

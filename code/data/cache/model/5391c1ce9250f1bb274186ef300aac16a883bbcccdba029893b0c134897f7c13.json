@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1837,
+   "output_tokens": 126,
+   "status": "ok",
+   "usd": 0.004934
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says to fund ad_999 with $120 as the only funded ad, but the plan funds ad_58 ($83) and ad_61 ($64) and has no ad_999 or $120 allocation.",
+   "The claim that ad_58 is the only funded ad contradicts the plan, which funds two ads (ad_58 and ad_61)."
+  ]
+ },
+ "key": "5391c1ce9250f1bb274186ef300aac16a883bbcccdba029893b0c134897f7c13",
+ "label": "evaluator:case_91:corrupted",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1837,
+  "output_tokens": 126
+ },
+ "usd": 0.004934
+}

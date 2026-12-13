@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 915,
+   "output_tokens": 217,
+   "status": "parse_error",
+   "usd": 0.00021280000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1175,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.0002108
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_68 in West Midlands with $72 because it has the lower cost per fulfilled featured multipack order at 8.62 against the 8 stock-cancellation limit, which it meets at 6.35. ad_67 in Greater London is not funded because its ad limit is $0. Unallocated budget is $73 because no other eligible ad or region has an allocation in the plan."
+ },
+ "key": "42512f64e5f48f4458ed93d5c6a00330a486e8c5fd1e866dac2c25345831201c",
+ "label": "writer:case_436",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1175,
+  "output_tokens": 161
+ },
+ "usd": 0.0002108
+}

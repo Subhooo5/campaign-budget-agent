@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1288,
+   "output_tokens": 244,
+   "status": "ok",
+   "usd": 0.010318200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the 145 budget, 73 goes to ad_28 and 72 to ad_29 in Dallas–Fort Worth, with no budget left unallocated and nothing excluded. ad_29 has a confirmed cost per outcome of 9.32 USD from 60 qualifying outcomes, while ad_28 has 0 qualifying outcomes so its cost per outcome is unavailable; both keep number transfer failure rate within the 10% limit. The test on ad_28 remains proposed: switch only if an edit with one changed element lowers cost per qualifying outcome while failure rate stays at or below 10% after both arms settle."
+ },
+ "key": "bb8b2e1d36124547905610ab1352e5afbdd83e5fba7a5d21072f2ca29091f52b",
+ "label": "writer:case_168",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1288,
+  "output_tokens": 244
+ },
+ "usd": 0.010318200000000001
+}

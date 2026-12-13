@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1562,
+   "output_tokens": 300,
+   "status": "ok",
+   "usd": 0.00031900000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_627",
+    "finding": "arm_01 produced 47 outcomes on $419.46 for $8.92 each, with a 8.20% workflow verification failure rate (25/305), which meets the <=12% limit. arm_02 produced 64 outcomes on $419.46 for $6.55 each, with an 8.16% failure rate (24/294), which also meets the limit. No element was varied, so no single element can be credited and the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $130 goes to ad_203 in the Northeast (scope_1377), with nothing left unallocated and nothing unfunded. Cost per outcome is the primary metric, and workflow verification failure rate must stay at or below 12 percent. Both completed arms meet that limit, so the funded creative is cleared to run."
+ },
+ "key": "09ebfaef9d4e7df22de3b2f9b8966b32bc4942798ffdc7a06aab2957f014d251",
+ "label": "writer:case_627",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1562,
+  "output_tokens": 300
+ },
+ "usd": 0.00031900000000000006
+}

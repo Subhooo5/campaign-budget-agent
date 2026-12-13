@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1454,
+   "output_tokens": 402,
+   "status": "ok",
+   "usd": 0.0141422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_632",
+    "finding": "arm_01 recorded 48 outcomes on $461.32 ($9.61 each) with a 16.67% dealer no show rate (63/378), and arm_02 recorded 104 outcomes on $461.32 ($4.44 each) with a 17.14% dealer no show rate (72/420). Both arms meet the <=18% limit. Only the ad copy differed, with the CTA label, media asset, audience, audience language setting, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $155 goes to ad_168 in Greater London because it has the lower confirmed cost per outcome ($4.44 versus $9.61 for ad_75), and its 17.14% dealer no show rate meets the <=18% limit. ad_75 also meets the limit at 16.67% but costs more per attended test drive, so it receives no allocation. No budget is left unallocated. The comparison changed only the ad copy, so the improvement can be credited to that copy edit, but the facts only cover Greater London and give no other market where it has been tested."
+ },
+ "key": "5597b7b082216766a76bdbf9d5e068429478fda25fd2dad4476905760b3a3468",
+ "label": "writer:case_632",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1454,
+  "output_tokens": 402
+ },
+ "usd": 0.0141422
+}

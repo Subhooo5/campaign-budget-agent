@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1127,
+   "output_tokens": 1276,
+   "status": "ok",
+   "usd": 0.0007635
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_47",
+    "finding": "arm_01 had 48 outcomes at $9.44 each and an 11.24% two-channel publication failure rate (40 of 356), which meets the 12% limit. arm_02 had 104 outcomes at $4.36 each and a 10.75% failure rate (40 of 372), which also meets the limit. Only the ad copy differed, with CTA, media, audience, language, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $135 is allocated to ad_162 in US Eastern (scope_177), which had the lower cost per outcome at 4.36 versus 9.44 for ad_58, and both ads met the 12 percent two-channel publication failure limit. No budget is left unallocated and nothing is funded elsewhere. The credit for the copy edit can be claimed only for US Eastern, the one market in the test."
+ },
+ "key": "f4e647833e073541ade5c068245acd7074fa8b67ea0ffc588c64d1427fb7bf01",
+ "label": "writer:case_47",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1127,
+  "output_tokens": 1276
+ },
+ "usd": 0.0007635
+}

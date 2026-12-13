@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 941,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.00019240000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD is allocated to ad_21 in Greater London, the only funded placement, because it has the lowest primary cost per outcome at 8.11 USD against the 8 percent secondary limit, which it meets at 4 percent. Nothing is left unallocated (0 USD unallocated), and no placements were excluded. The facts do not support a Lindt engagement target, so that question cannot be answered from this plan."
+ },
+ "key": "fbea03682638931878863d10f19d30df2d0dc9fdb0210e929d2732d5a1b47e57",
+ "label": "writer:case_160",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 941,
+  "output_tokens": 171
+ },
+ "usd": 0.00019240000000000004
+}

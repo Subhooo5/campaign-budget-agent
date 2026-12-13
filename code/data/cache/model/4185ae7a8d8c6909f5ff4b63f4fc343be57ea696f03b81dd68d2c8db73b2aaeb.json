@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_38",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check your trade-in estimate for your current iPhone based on its model and condition.",
+   "reason": "Ad_38 is the variant funded in California with cost per outcome 3.28 and disqualification rate 5.26, so a tested wording change should be compared against that result.",
+   "reference": "Check the trade-in estimate for your current iPhone based on its model and condition."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Budget of 200 is split by market: ad_40 receives 66 in New York and ad_38 receives 98 in California, the lowest cost per outcome among eligible variants that meet the 12 percent disqualification limit. Ad_37 and ad_39 are not funded in either market because ad_37 misses the limit and ad_39's secondary result is pending at the cutoff. The remaining 36 is unallocated."
+ },
+ "key": "4185ae7a8d8c6909f5ff4b63f4fc343be57ea696f03b81dd68d2c8db73b2aaeb",
+ "label": "writer:case_09",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3147,
+  "output_tokens": 318
+ },
+ "usd": 0.00048650000000000006
+}

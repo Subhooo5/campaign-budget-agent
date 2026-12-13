@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1109,
+   "output_tokens": 221,
+   "status": "ok",
+   "usd": 0.009142200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD goes to ad_47 in the Northeast, the existing ad whose copy carries the cost and capacity sizing guide message. ad_47 and ad_46 both confirmed a cost per outcome of 3.88 USD, and both meet the 8% failed guide delivery limit (ad_47 at 6.12%, ad_46 at 5%). ad_46 is not funded because a higher-scoring candidate won the creative gate. No budget stays unallocated, and keeping ad_47's copy and Download CTA as shipped keeps the required message visible."
+ },
+ "key": "c4981a1fec2e389564a7d27f77e4a6f3f0eb70b76454414653325fb724752c7f",
+ "label": "writer:case_267",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1109,
+  "output_tokens": 221
+ },
+ "usd": 0.009142200000000001
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 909,
+   "output_tokens": 202,
+   "status": "parse_error",
+   "usd": 0.00020470000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1154,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.00020370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD goes to ad_58 in US Eastern because it has the lower cost per outcome at 3.77 USD and meets the two-channel publication failure limit of 12 percent at 10.42 percent. Nothing is left unallocated and no ads are unfunded. The past campaign report is not used here because the facts contain no benchmark data for this client."
+ },
+ "key": "4e551a4afb48af0a4a7209806e18ff4e67929208df9266ebf2875e97552fa7e1",
+ "label": "writer:case_587",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1154,
+  "output_tokens": 151
+ },
+ "usd": 0.00020370000000000002
+}

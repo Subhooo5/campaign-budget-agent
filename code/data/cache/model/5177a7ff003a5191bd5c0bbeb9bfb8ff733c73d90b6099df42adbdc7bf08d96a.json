@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1204,
+   "output_tokens": 772,
+   "status": "ok",
+   "usd": 0.0205422
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_102",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Your tiramisu tea moment is closer than you think: choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\"",
+   "reason": "The peer line's \"the magic isn't far away\" framing could add urgency to ad_102, which already leads at 3.92 USD per outcome, but only a client test can show whether it helps.",
+   "reference": "Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!",
+   "reference_source": "ad_105"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $135 goes to ad_102 in Los Angeles, which has the lowest confirmed cost per fulfilled paid featured tiramisu drink order (3.92 USD vs 4.97 USD for ad_101). Its paid pickup cancellation rate of 4.35% is within the 8% limit; ad_101 also meets the limit at 5.56% but costs more per outcome. No budget is left unallocated. Gong cha Vietnam's ad_105 is a peer ad for ideas only and is not comparable, so it cannot set an engagement target."
+ },
+ "key": "5177a7ff003a5191bd5c0bbeb9bfb8ff733c73d90b6099df42adbdc7bf08d96a",
+ "label": "writer:case_193",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1204,
+  "output_tokens": 772
+ },
+ "usd": 0.0205422
+}

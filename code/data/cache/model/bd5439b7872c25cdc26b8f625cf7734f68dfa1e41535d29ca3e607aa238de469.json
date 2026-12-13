@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1606,
+   "output_tokens": 222,
+   "status": "ok",
+   "usd": 0.0111502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $145, $52 goes to ad_67 in Greater London (cost per outcome $7.02, stock related cancellation rate 5.33%, within the 8% limit) and $83 goes to ad_68 in West Midlands ($10.54, 4.88%). ad_70 is not funded despite its $5.09 cost per outcome because its cancellation rate of 13.04% misses the 8% limit. $10 stays unallocated. The proposed comparison on whether retailer availability should appear before the festive montage is only awaiting approval, so it does not change today's spend."
+ },
+ "key": "bd5439b7872c25cdc26b8f625cf7734f68dfa1e41535d29ca3e607aa238de469",
+ "label": "writer:case_402",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1606,
+  "output_tokens": 222
+ },
+ "usd": 0.0111502
+}

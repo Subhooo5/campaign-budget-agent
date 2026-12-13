@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2600,
+   "output_tokens": 425,
+   "status": "ok",
+   "usd": 0.0191862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "New York funds ad_94 with $55 at 4.71 USD per retained order and a 5.56% return rate, and California funds ad_92 with $99 at 3.94 USD and a 5.88% return rate; both are under the 10% return ceiling (the plan does not state a cushion figure). Cheaper ads ad_93 in New York (17.39%) and ad_96 in California (18.18%) miss the limit. ad_96 in New York and ad_93 in California had return results pending at the cutoff, so they are not funded. All $154 is allocated, with 0 left unallocated."
+ },
+ "key": "65bfd3038148ac25cdec6eaea1223f51a5b6fe14ea73defd0edbc03dd026c2af",
+ "label": "writer:case_21",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2600,
+  "output_tokens": 425
+ },
+ "usd": 0.0191862
+}

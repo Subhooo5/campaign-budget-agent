@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 188,
+   "status": "ok",
+   "usd": 0.00020210000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD goes to ad_46 in the Northeast (scope_1238), chosen for the cost_per_outcome objective with failed_guide_delivery_rate at 4.08 percent against the 8 percent limit. Nothing is unfunded and no budget is held back, since unallocated_budget_usd is 0. Comparisons are empty, so no single-element effect can be credited and the past campaign report cannot be confirmed as a benchmark from these facts."
+ },
+ "key": "68b251515b91aef66a9de989e0d39789e0b729141fdd4656c7907ba86ace9cb3",
+ "label": "writer:case_325",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 953,
+  "output_tokens": 188
+ },
+ "usd": 0.00020210000000000003
+}

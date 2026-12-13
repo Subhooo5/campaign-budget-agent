@@ -1,0 +1,92 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_71",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+   "source": "ad-limit_815",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+   "source": "ad-limit_817",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The training-story slot needs the forward-facing outdoor running footage with the training caption.",
+   "source": "ad-limit_819",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The training-story slot needs the forward-facing outdoor running footage with the training caption.",
+   "source": "ad-limit_820",
+   "template": "l_req_needs"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_201",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1094"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_200",
+   "excluded_reason": null,
+   "log": [
+    "forward-facing outdoor running footage (tag objects)",
+    "training caption (tag on_screen_text)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1094"
+  },
+  {
+   "ad": "ad_201",
+   "excluded_reason": null,
+   "log": [
+    "forward-facing outdoor running footage (tag objects)",
+    "missing: training caption"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1094"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_200",
+   "rank": 13.445294117647059,
+   "scope": "scope_1094"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_815",
+   "ad-limit_817",
+   "ad-limit_819",
+   "ad-limit_820"
+  ],
+  "as_of": "2026-07-16",
+  "brief": "campaign_25",
+  "comparisons": [
+   "ab-test_71"
+  ],
+  "deliveries": [
+   "delivery_1978",
+   "delivery_1979",
+   "delivery_1980"
+  ],
+  "scopes": [
+   "scope_1094",
+   "scope_1095"
+  ]
+ },
+ "shared_cap_used": null
+}

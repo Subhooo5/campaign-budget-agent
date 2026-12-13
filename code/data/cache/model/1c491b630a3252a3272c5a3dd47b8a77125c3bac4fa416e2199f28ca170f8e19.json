@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1187,
+   "output_tokens": 910,
+   "status": "ok",
+   "usd": 0.0005865
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_437",
+    "finding": "arm_01 had 112 qualifying outcomes at $5.83 each, with a featured-bar substitution rate of 8.79% (64 of 728), which meets the limit of 10% or less. arm_02 had 184 qualifying outcomes at $3.55 each, and its secondary result is pending. Only the ad copy differed between the arms, with the CTA, media asset, audience, language setting, market, placement and arm spend held fixed, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "Funded: $160 on ad_127 in Northeast (scope_237), the only allocation, which meets the secondary limit at 8.79% against a limit of 10% on cost per outcome. Not funded: ad_183, because its featured-bar substitution result was still pending at the cutoff. Unallocated budget is 0 because the full $160 is assigned to ad_127. The facts do not say whether the proposed edit can be applied before the next flight."
+ },
+ "key": "1c491b630a3252a3272c5a3dd47b8a77125c3bac4fa416e2199f28ca170f8e19",
+ "label": "writer:case_437",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1187,
+  "output_tokens": 910
+ },
+ "usd": 0.0005865
+}

@@ -1,0 +1,53 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Calico Critters dollhouse with red roof",
+     "miniature rabbit figures",
+     "miniature cat figures",
+     "miniature squirrel figure",
+     "miniature bunny figures",
+     "wooden front door",
+     "potted hedges",
+     "flower planters",
+     "wooden fence"
+    ],
+    "on_screen_text": [
+     "Calico Critters"
+    ],
+    "people": [],
+    "setting": "outdoor grassy yard with trees"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Calico Critters dollhouse with red roof",
+     "wooden front door",
+     "small red mailbox",
+     "shelves with storage bins",
+     "hanging star decorations"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "girl with curly hair in beige top smiling at dollhouse",
+     "boy in light green sweater with mouth open looking at dollhouse"
+    ],
+    "setting": "bright indoor playroom"
+   }
+  ]
+ },
+ "key": "f641af5e7a376d8ed02723b57c2278579d5174ab47f4e614aa40725466e8f8ba",
+ "label": "media:media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 636,
+  "output_tokens": 286
+ },
+ "usd": 0.00021613
+}

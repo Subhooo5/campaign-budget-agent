@@ -1,0 +1,58 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 206,
+   "status": "ok",
+   "usd": 0.0055666000000000005
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Learn how to get"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "AT&T logo",
+     "yellow-green phone case",
+     "white phone",
+     "teal phone case",
+     "orange phone case",
+     "rings on fingers"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at",
+     "$25 mo",
+     "per line",
+     "for 4 lines",
+     "AT&T may temporarily slow data speeds if the network is busy.",
+     "Taxes & fees extra. Terms & rest's apply."
+    ],
+    "people": [
+     "four hands holding phones",
+     "hand in yellow sleeve"
+    ],
+    "setting": "solid blue background"
+   }
+  ]
+ },
+ "key": "10203159a1abd9710f3509db57bd3dafbb6481329604132267ac85e031bb6244",
+ "label": "media:media/att/bring-your-phone-still-1448495016928983.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 206
+ },
+ "usd": 0.0055666000000000005
+}

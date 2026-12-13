@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1615,
+   "output_tokens": 330,
+   "status": "ok",
+   "usd": 0.0003393
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_536",
+    "finding": "arm_01 produced 34 qualifying outcomes on $362.20 spend, a cost per outcome of $10.65, with live mode misrouting at 0 of 275 (0%), meeting the 2 percent limit. arm_02 produced 46 qualifying outcomes on $362.20 spend, a cost per outcome of $7.87, with live mode misrouting at 0 of 220 (0%), also meeting the limit. The CTA label and media asset both differed between arms, so the result cannot be credited to a single element and applies to the full ads."
+   }
+  ],
+  "rationale": "No allocations were funded, and the full $140 budget remains unallocated because the placement note in scope_1333 is open and no candidate shows the required elements. Both ad_204 and ad_205 are not funded for this reason, though each met the 2% live mode misrouting limit in the completed A/B test."
+ },
+ "key": "31f90abe7a2588a16a1595c673106b4cf3272b59b48a4169e5c9f8bfc8065803",
+ "label": "writer:case_536",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1615,
+  "output_tokens": 330
+ },
+ "usd": 0.0003393
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 944,
+   "output_tokens": 1084,
+   "status": "ok",
+   "usd": 0.0006492
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_75",
+   "element": "second sentence of the copy",
+   "proposed_change": "Get a closer look at the Kangoo E-Tech electric van before you book a test drive.",
+   "reason": "ad_75 is the only funded ad in Greater London, at 155 USD, with a confirmed cost_per_outcome of 6.27 and a dealer_no_show_rate of 14 within the 18 limit.",
+   "reference": "Get a closer look at the van before you book a test drive."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Only ad_75 is funded, with the full 155 USD budget in Greater London, because its confirmed cost_per_outcome is 6.27 USD and its dealer_no_show_rate is 14 percent, within the 18 percent limit. ad_76 is not funded: it shows the same 6.27 cost_per_outcome and meets the limit at 14.29 percent, but the plan allocates no budget to it. Unallocated budget is 0 USD, so nothing is held back."
+ },
+ "key": "acc9a0d8ad051c40ff8a29aef0694f2601c539e1ee7d2b9f353fec456fb5722a",
+ "label": "writer:case_625",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 944,
+  "output_tokens": 1084
+ },
+ "usd": 0.0006492
+}

@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1164,
+   "output_tokens": 508,
+   "status": "ok",
+   "usd": 0.0003832
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_181",
+   "element": "first sentence of the copy",
+   "proposed_change": "See how the clip sits around your ear before choosing a pair.",
+   "reason": "ad_181 has 147 qualifying outcomes at $6.10 each, but its secondary return-rate result is still pending, so this sentence should be tested until that check is complete.",
+   "reference": "See how the clip sits around your ear before choosing a pair."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_302",
+    "finding": "arm_01 had 84 qualifying outcomes on $896.07 spend, a cost per outcome of $10.67, and a 9.32% eligible Soundgear Clips return rate (55/590), which meets the <=10% limit. arm_02 had 147 qualifying outcomes on $896.07 spend, a cost per outcome of $6.10, and its secondary return-rate result is still pending. Only the ad copy differed between arms, so the difference can be credited to the copy, but arm_02's secondary limit check is not yet complete."
+   }
+  ],
+  "rationale": "The full $150 budget funds ad_117 in California (scope_229) because its cost per outcome is $10.67 and its eligible Soundgear Clips return rate of 9.32% meets the 10% limit. ad_181 is not funded because its secondary return-rate result was still pending at the cutoff, and no budget is left unallocated. The proposed creative edit cannot be applied yet based on this test alone."
+ },
+ "key": "06f24586b30d973ca0b7f20519b4c201290027313e3a8f7d3e2f1a66c91a5d46",
+ "label": "writer:case_302",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1164,
+  "output_tokens": 508
+ },
+ "usd": 0.0003832
+}

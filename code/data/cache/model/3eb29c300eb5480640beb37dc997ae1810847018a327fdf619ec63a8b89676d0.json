@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1019,
+   "output_tokens": 213,
+   "status": "ok",
+   "usd": 0.0086222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $145 budget, $72 goes to ad_68 in West Midlands, where cost per fulfilled featured multipack order is 8.62 USD and the stock-related cancellation rate of 6.35% meets the 8% limit. ad_67 in Greater London is not funded because its ad limit is $0, even though its cost per outcome is 5.75 USD and its cancellation rate of 5.56% also meets the limit. The remaining $73 stays unallocated because no other funded option can use it, so $72 is the additional spend that can be used."
+ },
+ "key": "3eb29c300eb5480640beb37dc997ae1810847018a327fdf619ec63a8b89676d0",
+ "label": "writer:case_436",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1019,
+  "output_tokens": 213
+ },
+ "usd": 0.0086222
+}

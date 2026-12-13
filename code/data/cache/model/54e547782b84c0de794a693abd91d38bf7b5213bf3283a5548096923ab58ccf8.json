@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 898,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.00018760000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 155 USD is funded in California for ad_37, the one funded ad, because it has the lowest cost_per_outcome at 5.31 USD across 150 qualifying outcomes and meets the invalid_estimate_rate limit of 8 percent at 5.41. Nothing is excluded and the full budget is allocated, so 0 USD is unallocated. No past campaign benchmark is used in these facts."
+ },
+ "key": "54e547782b84c0de794a693abd91d38bf7b5213bf3283a5548096923ab58ccf8",
+ "label": "writer:case_469",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 898,
+  "output_tokens": 170
+ },
+ "usd": 0.00018760000000000003
+}

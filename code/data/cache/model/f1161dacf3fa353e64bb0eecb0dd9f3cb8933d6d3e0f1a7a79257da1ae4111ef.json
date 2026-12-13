@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1253,
+   "output_tokens": 1015,
+   "status": "ok",
+   "usd": 0.0006455999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The current rollout funds $80 to ad_24 in United States and $45 to ad_25 in Canada, leaving $15 of the $140 budget unallocated because no other ads are funded or listed. Cost per outcome is the primary metric: ad_24 is at 5.69 USD and ad_25 at 8.14 USD, and both meet the failed guide delivery rate limit of 8 percent. The proposed finance-example test is awaiting approval and is not yet funded."
+ },
+ "key": "f1161dacf3fa353e64bb0eecb0dd9f3cb8933d6d3e0f1a7a79257da1ae4111ef",
+ "label": "writer:case_392",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1253,
+  "output_tokens": 1015
+ },
+ "usd": 0.0006455999999999999
+}

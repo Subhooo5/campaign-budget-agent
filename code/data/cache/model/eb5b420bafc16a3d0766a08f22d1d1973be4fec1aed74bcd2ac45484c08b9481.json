@@ -1,0 +1,33 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black polo shirt",
+     "white Nike swoosh logo on chest",
+     "two-button placket",
+     "black patterned shorts"
+    ],
+    "on_screen_text": [
+     "NIKE"
+    ],
+    "people": [
+     "young man with twisted hair facing camera, hand in pocket"
+    ],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "eb5b420bafc16a3d0766a08f22d1d1973be4fec1aed74bcd2ac45484c08b9481",
+ "label": "media:media/flipkart/apparel-first-order-2747340085716616.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 116
+ },
+ "usd": 0.00011873000000000001
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1297,
+   "output_tokens": 424,
+   "status": "ok",
+   "usd": 0.0139542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_251",
+    "finding": "arm_01 (ad_127): 98 outcomes on $596.40, $6.09 each, with an 8.79% featured bar substitution rate (40/455). arm_02 (ad_183): 161 outcomes on $596.40, $3.70 each, with an 8.77% featured bar substitution rate (35/399). Both arms meet the <=10% limit. Only the ad copy differed, with CTA label, media asset, audience, audience language setting, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $160 goes to ad_183 in Northeast, which had the lower cost per retained order with a featured Creme Bar ($3.70 vs $6.09 for ad_127) and kept its featured bar substitution rate at 8.77%, within the <=10% limit. ad_127 also met the limit at 8.79% but cost more per outcome, so it receives no allocation; no budget is left unallocated. The test isolated the ad copy, so ad_183's added opening line can be credited, and the facts list no open dependencies blocking use of ad_183's copy in Northeast for the next flight."
+ },
+ "key": "d7f88a0ec64d91d9bbd2a94d987cb99d6034aeceda2508dbbbb9cb8d1f93b27d",
+ "label": "writer:case_251",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1297,
+  "output_tokens": 424
+ },
+ "usd": 0.0139542
+}

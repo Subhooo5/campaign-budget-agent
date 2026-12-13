@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1098,
+   "output_tokens": 334,
+   "status": "parse_error",
+   "usd": 0.00028960000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1475,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0002413
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 budget is funded for ad_107 in US Eastern (scope_525), which has the lower cost per outcome at 6.95 and meets the first-attempt test-link share limit of 95 at 95.0. ad_108 is not funded because its secondary result of 91 misses the 95 limit, even though its primary cost per outcome was 5.31. No budget is left unallocated."
+ },
+ "key": "aef0f3a8429325680db5e88b2d0d1345ed4585e9a9e3a32bd5584ec7c64bec0b",
+ "label": "writer:case_382",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1475,
+  "output_tokens": 162
+ },
+ "usd": 0.0002413
+}

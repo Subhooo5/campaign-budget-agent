@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1175,
+   "output_tokens": 1505,
+   "status": "ok",
+   "usd": 0.0008828
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_632",
+    "finding": "ad_168 (arm_02) produced 104 outcomes on 461.32 spend at 4.44 per outcome, against 48 outcomes at 9.61 for ad_75 (arm_01). Dealer no-show rates were 17.14 for ad_168 and 16.67 for ad_75, and both meet the limit of 18 or below. Only the ad copy varied, with the CTA label, media asset, audience, language setting, market, placement and arm spend held fixed, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "All 155 is funded to ad_168 in Greater London, which had the lower cost per outcome, 4.44 against 9.61 for ad_75, and meets the dealer no-show limit of 18 or below at 17.14. Nothing is left unfunded or unallocated. The creative credit applies only to the Greater London test, so repeating it in other markets would need its own test."
+ },
+ "key": "04284f69130292d0c1667f715777af87ab3ca621deb98c8808663a792826b56f",
+ "label": "writer:case_632",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1175,
+  "output_tokens": 1505
+ },
+ "usd": 0.0008828
+}

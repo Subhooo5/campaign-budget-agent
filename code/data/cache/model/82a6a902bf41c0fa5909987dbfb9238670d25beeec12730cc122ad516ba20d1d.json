@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1445,
+   "output_tokens": 235,
+   "status": "ok",
+   "usd": 0.0107662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_09 in Twin Cities with $62 and ad_11 in Chicago with $35, the plan's choice on confirmed net fulfilled featured Apple units. In Twin Cities ad_09 had 187 confirmed outcomes against 121 for ad_11, with a late gift fulfillment rate of 2.41% versus 3.7%. In Chicago ad_11 had 88 confirmed outcomes at 3.45%. All results meet the 6% limit. No ad is left unfunded, and $28 of the $125 budget stays unallocated because the plan places no more in these approved markets."
+ },
+ "key": "82a6a902bf41c0fa5909987dbfb9238670d25beeec12730cc122ad516ba20d1d",
+ "label": "writer:case_156",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1445,
+  "output_tokens": 235
+ },
+ "usd": 0.0107662
+}

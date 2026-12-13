@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1239,
+   "output_tokens": 424,
+   "status": "ok",
+   "usd": 0.0137222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_471",
+    "finding": "arm_01 (ad_33): 112 outcomes on $981.60, $8.76 each, with an 8.74% eligible case return rate (72/824). arm_02 (ad_153): 184 outcomes on $981.60, $5.33 each, with a 9.20% eligible case return rate (64/696). Both arms meet the <=10% limit. Only the ad copy varied: ad_153 adds a first sentence prompting a model check before choosing a color. The CTA label, media asset, audience, language setting, market, placement and spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $150 goes to ad_153 in Mumbai, which had the lower confirmed cost per retained eligible Stack Leatherette order at $5.33 versus $8.76 for ad_33, while keeping its eligible case return rate at 9.2%, within the <=10% limit. No ad or market is excluded and no budget stays unallocated. The facts contain no proposed creative edit or recommendation, so this plan cannot confirm an edit for the next flight in Mumbai. What it supports is funding ad_153's existing copy."
+ },
+ "key": "6826b8112e83268cecb3d71efc6decf9403862d755f665e17cef4a5b9f28a73d",
+ "label": "writer:case_471",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1239,
+  "output_tokens": 424
+ },
+ "usd": 0.0137222
+}

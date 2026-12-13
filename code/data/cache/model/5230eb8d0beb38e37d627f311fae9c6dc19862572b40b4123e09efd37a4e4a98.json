@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1126,
+   "output_tokens": 186,
+   "status": "ok",
+   "usd": 0.0085102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of the $125 today: $62 goes to ad_93 in California, which has a confirmed cost per outcome of $8.2 from 10 qualifying outcomes and a return rate of 7.69%, within the 10% limit. ad_92 is not funded because its outcome was still pending at the cutoff, even though its return rate of 7.89% meets the limit. The remaining $63 stays unallocated because no other option has a confirmed outcome to justify funding."
+ },
+ "key": "5230eb8d0beb38e37d627f311fae9c6dc19862572b40b4123e09efd37a4e4a98",
+ "label": "writer:case_522",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1126,
+  "output_tokens": 186
+ },
+ "usd": 0.0085102
+}

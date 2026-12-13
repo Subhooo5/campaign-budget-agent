@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 949,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00018970000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_124 in New York with 77 USD, the only allocation, because it has confirmed net_value of 409.79 USD and its coastal_collection_return_rate of 5.83 percent meets the 8 percent limit. ad_123 is not funded because its outcome is pending at the cutoff, and the remaining 78 USD stays unallocated since no other option has confirmed results."
+ },
+ "key": "b757b113548a2ad9841d9a5a1b0692d5bdd40fde263c8d84be92297899aad89e",
+ "label": "writer:case_227",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 949,
+  "output_tokens": 164
+ },
+ "usd": 0.00018970000000000003
+}

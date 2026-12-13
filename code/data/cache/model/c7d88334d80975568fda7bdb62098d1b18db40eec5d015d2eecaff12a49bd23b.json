@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 794,
+   "output_tokens": 625,
+   "status": "ok",
+   "usd": 0.00039707999999999996
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The rationale says ad_63's ad limit is $0, but the plan data gives no $0 limit for ad_63. Its only listed limit is 5.0 percent on the install eligibility rejection rate."
+  ]
+ },
+ "key": "c7d88334d80975568fda7bdb62098d1b18db40eec5d015d2eecaff12a49bd23b",
+ "label": "evaluator:case_423",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 794,
+  "output_tokens": 625
+ },
+ "usd": 0.00039707999999999996
+}

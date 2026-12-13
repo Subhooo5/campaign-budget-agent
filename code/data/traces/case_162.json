@@ -1,0 +1,106 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_162",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route.",
+   "source": "ad-limit_686",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route.",
+   "source": "ad-limit_689",
+   "template": "l_req_needs"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_76",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1146"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "The Renault client is opening a Greater London consideration slot.",
+   "source": "case_162"
+  },
+  {
+   "sentence": "Use its signed creative and destination conditions to decide which existing unit to reserve.",
+   "source": "case_162"
+  },
+  {
+   "sentence": "Say what the caption and button need to retain.",
+   "source": "case_162"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_75",
+   "excluded_reason": null,
+   "log": [
+    "Learn More (cta)",
+    "electric trim caption (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1146"
+  },
+  {
+   "ad": "ad_76",
+   "excluded_reason": null,
+   "log": [
+    "electric trim caption (copy)",
+    "missing: Learn More"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1146"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "The Renault client is opening a Greater London consideration slot.",
+   "framing"
+  ],
+  [
+   "Use its signed creative and destination conditions to decide which existing unit to reserve.",
+   "restates_rule"
+  ],
+  [
+   "Say what the caption and button need to retain.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_75",
+   "rank": 6.328333333333333,
+   "scope": "scope_1146"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_685",
+   "ad-limit_686",
+   "ad-limit_688",
+   "ad-limit_689"
+  ],
+  "as_of": "2026-04-24",
+  "brief": "campaign_17",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2051",
+   "delivery_2052",
+   "delivery_2053"
+  ],
+  "scopes": [
+   "scope_1146",
+   "scope_1147"
+  ]
+ },
+ "shared_cap_used": null
+}

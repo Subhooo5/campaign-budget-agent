@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1256,
+   "output_tokens": 311,
+   "status": "parse_error",
+   "usd": 0.00029390000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1610,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.0002718
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $150 budget is fully allocated: $85 to ad_72 in Parbhani (scope_1437) and $65 to ad_71 in Nashik (scope_1438), chosen on cost per outcome for verified eligible in-store purchases, with both arms meeting the invalid campaign code limit of 10 percent or less. Nothing is left unallocated and no markets were left unfunded. The parlour-name test is proposed and awaiting approval, so it should not be treated as funded until approved."
+ },
+ "key": "c7b4d82f1f1311d906eda7c31e05b4abe6bf9bffa52b7c9752399514bec6e738",
+ "label": "writer:case_515",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1610,
+  "output_tokens": 196
+ },
+ "usd": 0.0002718
+}

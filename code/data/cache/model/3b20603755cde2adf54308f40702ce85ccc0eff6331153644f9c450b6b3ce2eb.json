@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1551,
+   "output_tokens": 996,
+   "status": "ok",
+   "usd": 0.0264102
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_92",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"See available sizes for the Nike Air Monarch IV and check your usual size before ordering.\"",
+   "reason": "ad_173's size line reached $5.65 per outcome but a 10.46% return rate, so a softer size prompt on ad_92 tests whether it can keep some of that gain while staying at or below the 10% limit.",
+   "reference": "Check available Air Monarch IV sizes before ordering.",
+   "reference_source": "ad_173"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_161",
+    "finding": "arm_01 (ad_92 copy) had 65 outcomes on $638.85, or $9.83 each, and a 9.35% return rate (50/535), which meets the <=10% limit. arm_02 (ad_173 copy) had 113 outcomes on $638.85, or $5.65 each, and a 10.46% return rate (57/545), which misses the limit. Only arm_01 meets the secondary limit. Only the ad copy differed, so the difference can be credited to the copy: ad_173 adds the sentence about checking available sizes before ordering."
+   }
+  ],
+  "rationale": "All $125 goes to ad_92 in California, which costs $9.83 per kept eligible Air Monarch IV order and has a 9.35% return rate, within the <=10% limit. ad_173 has the better sales result at $5.65 per order but is not funded because its 10.46% return rate misses the limit. The test shows that ad_173's copy, with the added size-check sentence, lowers cost but pushes returns over the limit. No budget is left unallocated ($0)."
+ },
+ "key": "3b20603755cde2adf54308f40702ce85ccc0eff6331153644f9c450b6b3ce2eb",
+ "label": "writer:case_161",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1551,
+  "output_tokens": 996
+ },
+ "usd": 0.0264102
+}

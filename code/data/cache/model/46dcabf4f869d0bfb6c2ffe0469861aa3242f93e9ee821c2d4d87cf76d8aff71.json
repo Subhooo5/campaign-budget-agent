@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1369,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.00023270000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds $125 of ad_50 in the Northeast under scope_749, the only allocation, with no unallocated budget left. ad_50 has the primary net_value of 2825.58 USD and a late_gift_delivery_rate of 3.57 percent, within the limit of 8 percent. ad_50 and ad_51 were not funded under scope_750 because there was no room under the scope cap."
+ },
+ "key": "46dcabf4f869d0bfb6c2ffe0469861aa3242f93e9ee821c2d4d87cf76d8aff71",
+ "label": "writer:case_183",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1369,
+  "output_tokens": 166
+ },
+ "usd": 0.00023270000000000002
+}

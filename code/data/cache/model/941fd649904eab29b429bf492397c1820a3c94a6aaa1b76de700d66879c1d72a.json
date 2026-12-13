@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_94 in New York ($55) and ad_92 in California ($99), using up the $154 budget with $0 unallocated. Among ads meeting the return-rate limit of 10 percent or less, these have the lowest cost per retained order: 4.71 in New York and 3.94 in California. ad_93 and ad_96 are not funded in either market, because their return rates miss the limit or are still pending. I did not calculate the cushion because it would be a new number."
+ },
+ "key": "941fd649904eab29b429bf492397c1820a3c94a6aaa1b76de700d66879c1d72a",
+ "label": "writer:case_21",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2399,
+  "output_tokens": 188
+ },
+ "usd": 0.006934
+}

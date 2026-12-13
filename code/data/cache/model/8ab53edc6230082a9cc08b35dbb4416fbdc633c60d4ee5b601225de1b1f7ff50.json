@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1222,
+   "output_tokens": 850,
+   "status": "ok",
+   "usd": 0.00056
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_21 in Greater London ($58) and ad_23 in West Midlands ($77), the two placements that meet the 8 percent secondary limit (5.88 and 6.25) with cost per outcome of 4.67 and 6.22. ad_23 in Greater London is not funded because its claim rate of 10.17 misses the limit. $46 of the $181 budget stays unallocated. The facts contain no timeline, booth-cut test or result, so they cannot confirm a result by the review date."
+ },
+ "key": "8ab53edc6230082a9cc08b35dbb4416fbdc633c60d4ee5b601225de1b1f7ff50",
+ "label": "writer:case_426",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1222,
+  "output_tokens": 850
+ },
+ "usd": 0.00056
+}

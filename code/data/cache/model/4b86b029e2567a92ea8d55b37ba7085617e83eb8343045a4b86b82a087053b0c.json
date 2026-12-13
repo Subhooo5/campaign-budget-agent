@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1434,
+   "output_tokens": 409,
+   "status": "ok",
+   "usd": 0.0142022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_123",
+    "finding": "arm_01 (ad_102) produced 78 outcomes on $606.06 ($7.77 each), with a 6.6% paid pickup cancellation rate (28/424). arm_02 (ad_176) produced 162 outcomes on $606.06 ($3.74 each), with a 7.5% rate (36/480). Both arms meet the <=8% limit. The arms differed in ad copy and CTA label, so no single element can be credited and the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $135 goes to ad_176 in Los Angeles, which had the lower cost per fulfilled paid featured tiramisu drink order ($3.74 vs $7.77 for ad_102), and both ads met the <=8% paid pickup cancellation limit (7.5% and 6.6%). No ad is excluded and no budget is left unallocated. The improvement cannot be credited to a single creative edit: ad_176 differed from ad_102 in both ad copy and CTA label. What you can claim is that ad_176 as a whole outperformed in Los Angeles. The facts do not show results in other markets."
+ },
+ "key": "4b86b029e2567a92ea8d55b37ba7085617e83eb8343045a4b86b82a087053b0c",
+ "label": "writer:case_123",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1434,
+  "output_tokens": 409
+ },
+ "usd": 0.0142022
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 958,
+   "output_tokens": 355,
+   "status": "parse_error",
+   "usd": 0.0002861
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1356,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.0002279
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_86 in Hyderabad (scope_530), which meets the 10 percent delivery failure limit at 8 percent, while its cost per outcome is 5.3 USD. ad_85 has a lower cost per outcome at 3.74 USD but misses the secondary limit at 11 percent, so it is not funded. No budget is left unallocated."
+ },
+ "key": "89e957d332991c7c87d4980a12f38a5447b1344ed6a4b44fb33555c803ba1d07",
+ "label": "writer:case_395",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1356,
+  "output_tokens": 159
+ },
+ "usd": 0.0002279
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1091,
+   "output_tokens": 362,
+   "status": "parse_error",
+   "usd": 0.00030290000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1496,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.0002509
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No budget is allocated: the US Eastern scope has 140 USD unallocated because neither ad_107 nor ad_108 meets the 94 percent first-attempt assigned test-link limit (93 and 92 percent respectively), so both are not funded. The primary metric, cost per outcome, was 4.17 USD for ad_107 and 5.65 USD for ad_108, but the secondary limit check blocks funding either ad."
+ },
+ "key": "313b67ce1c10ab5e8b11582649ba0185afc32482a40ed31c5eb2821b88fa09e5",
+ "label": "writer:case_429",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1496,
+  "output_tokens": 177
+ },
+ "usd": 0.0002509
+}

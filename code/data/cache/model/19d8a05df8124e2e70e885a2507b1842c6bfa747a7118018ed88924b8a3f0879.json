@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 893,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00021510000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1162,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.0002165
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 budget is allocated to ad_63 in designated area A, the only funded placement, because it has the lowest cost per eligible attributed first app open at 5.21 and meets the install eligibility rejection limit of 5 at 2.67 percent. ad_64 is not funded; the facts give no allocation for it, so the next spend should follow the designated area A result. Unallocated budget is 0 because the full budget is assigned."
+ },
+ "key": "19d8a05df8124e2e70e885a2507b1842c6bfa747a7118018ed88924b8a3f0879",
+ "label": "writer:case_484",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1162,
+  "output_tokens": 175
+ },
+ "usd": 0.0002165
+}

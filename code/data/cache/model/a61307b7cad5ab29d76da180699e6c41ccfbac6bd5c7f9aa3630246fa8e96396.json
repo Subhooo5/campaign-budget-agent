@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 985,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.00019580000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $62 of the $125 budget is funded for ad_11 in Chicago, which has the stronger confirmed count of 110 outcomes and a late gift fulfillment rate of 2.53 against the 6 limit. ad_09 in Twin Cities is not funded because its ad limit is $0. The remaining $63 stays unallocated because the facts show no other eligible funded scope or open test to receive it."
+ },
+ "key": "a61307b7cad5ab29d76da180699e6c41ccfbac6bd5c7f9aa3630246fa8e96396",
+ "label": "writer:case_462",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 985,
+  "output_tokens": 169
+ },
+ "usd": 0.00019580000000000002
+}

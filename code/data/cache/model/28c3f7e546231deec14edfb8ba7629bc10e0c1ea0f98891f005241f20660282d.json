@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1040,
+   "output_tokens": 421,
+   "status": "parse_error",
+   "usd": 0.0003273
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1504,
+   "output_tokens": 370,
+   "status": "ok",
+   "usd": 0.0003482
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_76",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+   "reason": "ad_76 has the lower cost per outcome at 6.32 USD and meets the 18 percent no-show limit at 13.64 percent, so its test-drive call to action is the copy to build on.",
+   "reference": "Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The plan funds ad_76 in Greater London with 130 USD of the 155 USD budget, because it has the lower cost per outcome (6.32 USD) and meets the dealer no-show limit of 18 percent (13.64 percent). ad_75 is not funded because its no-show rate of 33.33 percent misses the limit. The remaining 25 USD stays unallocated because the facts provide no other eligible ad or scope to fund."
+ },
+ "key": "28c3f7e546231deec14edfb8ba7629bc10e0c1ea0f98891f005241f20660282d",
+ "label": "writer:case_275",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1504,
+  "output_tokens": 370
+ },
+ "usd": 0.0003482
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1141,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0083102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 160 USD budget goes to ad_82 in Atlanta. It has the higher confirmed net value, 417.76 USD against 249.76 USD for ad_81. Its substitution rate of 7.23 percent also stays within the 10 percent limit. ad_81 also meets the limit at 8 percent, but only one full-budget reservation can be used, so the stronger option is funded. No budget is left unallocated."
+ },
+ "key": "6279a6b197844ee9482fb298d805666a3922942882172adb9473bb42f5eda058",
+ "label": "writer:case_343",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1141,
+  "output_tokens": 173
+ },
+ "usd": 0.0083102
+}

@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1591,
+   "output_tokens": 490,
+   "status": "parse_error",
+   "usd": 0.00041690000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2135,
+   "output_tokens": 567,
+   "status": "ok",
+   "usd": 0.0005098
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_195",
+   "element": "first sentence of the copy",
+   "proposed_change": "Test the copy line \"Explore what you can do on the Galaxy Z Fold8.\" with the video opening cut that starts at 00:03–00:05 while keeping the CTA \"Learn More\" fixed.",
+   "reason": "The 00:03–00:05 segment drew 62 CTA clicks from 7364 playbacks (0.84 per 100) versus 0.40 in the current opening, so the edit should be funded only if qualifying outcomes improve.",
+   "reference": "Explore what you can do on the Galaxy Z Fold8."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_216",
+    "finding": "arm_01 produced 69 outcomes on 775.44 USD (11.24 USD each) with a 7.46 percent eligible fold8 return rate (40 of 536), which meets the 10 or less limit. arm_02 produced 93 outcomes on 775.44 USD (8.34 USD each) with a 6.56 percent eligible fold8 return rate (28 of 427), which also meets the limit. Several elements differed with none identified, so the result cannot be credited to a single element and applies to the full ads."
+   }
+  ],
+  "rationale": "No budget is allocated: the allocations list is empty, so all $160 stays unallocated. ad_194 and ad_195 both show a cost per outcome of 11.24 and 8.34 USD and both meet the eligible fold8 return rate limit of 10 or less, but neither is funded because the placement note requirement is not shown in scope_1169. The placement dependency must be resolved before either ad goes live."
+ },
+ "key": "0c849abbffaac10072d8ee98059849f5136bff0fc104ca01765c80a1ec6fc292",
+ "label": "writer:case_216",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2135,
+  "output_tokens": 567
+ },
+ "usd": 0.0005098
+}

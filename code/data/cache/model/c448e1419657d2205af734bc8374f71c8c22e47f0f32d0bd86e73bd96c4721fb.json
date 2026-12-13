@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 943,
+   "output_tokens": 224,
+   "status": "parse_error",
+   "usd": 0.0002191
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1210,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.0002208
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 goes to ad_102 in Los Angeles because its cost per fulfilled paid featured tiramisu drink order is 4.34 USD, lower than ad_101's 5.69 USD, and it meets the paid pickup cancellation limit of 8 percent at 8 percent exactly. No budget is left unallocated and no other ads are funded, so nothing is excluded for a reason beyond the allocation."
+ },
+ "key": "c448e1419657d2205af734bc8374f71c8c22e47f0f32d0bd86e73bd96c4721fb",
+ "label": "writer:case_322",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1210,
+  "output_tokens": 174
+ },
+ "usd": 0.0002208
+}

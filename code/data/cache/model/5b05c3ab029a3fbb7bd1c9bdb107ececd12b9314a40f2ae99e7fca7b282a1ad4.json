@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 914,
+   "output_tokens": 431,
+   "status": "parse_error",
+   "usd": 0.00031969999999999996
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1388,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00023210000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 is funded in New York City for ad_01 (scope_547), since it has the lower primary cost_per_outcome of 4.18 USD against 7.59 USD for ad_05 and meets the kit_eligibility_rejection_rate limit of 12 percent with 9.52 percent. Nothing is left unallocated and no option is excluded, so the budget can be committed today."
+ },
+ "key": "5b05c3ab029a3fbb7bd1c9bdb107ececd12b9314a40f2ae99e7fca7b282a1ad4",
+ "label": "writer:case_422",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1388,
+  "output_tokens": 161
+ },
+ "usd": 0.00023210000000000003
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1260,
+   "output_tokens": 326,
+   "status": "parse_error",
+   "usd": 0.0003018
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1629,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.0002667
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $140 budget funds ad_107 in US Eastern with $80 and ad_108 in US Pacific with $45, with $15 left unallocated. Cost per outcome is the primary metric, and live mode misrouting rate at or below 2% is the secondary limit; both ads meet that limit with 0 percent. The $15 stays unallocated because the facts give no allocation for it, and the proposed test of the test-mode question is awaiting approval."
+ },
+ "key": "a7ae9e1c85561be610bd4847c2d2b6b8cae59c5aa3d371b8e4d5a0fa0b5cf2b0",
+ "label": "writer:case_416",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1629,
+  "output_tokens": 182
+ },
+ "usd": 0.0002667
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1708,
+   "output_tokens": 256,
+   "status": "ok",
+   "usd": 0.012238200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books $60 on ad_13 in Seattle and $60 on ad_12 in Boston, using the full $120 with $0 unallocated. The primary metric is confirmed first fulfilled app orders, checked against a seven-day uninstall rate limit of 10%. ad_13 in Seattle (23 outcomes, 8% uninstall) and ad_12 in Boston (18 outcomes, 8.33%) both meet the limit. ad_12 in Seattle is not funded: it had more outcomes (30) but a 12.07% uninstall rate misses the limit. The facts do not include the media plan's projected counts, so this plan does not choose among those booking options."
+ },
+ "key": "3e9b0954ad403b625eca98523b2e801d7ae8b254797653383d9b51dbc42dc69e",
+ "label": "writer:case_293",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1708,
+  "output_tokens": 256
+ },
+ "usd": 0.012238200000000001
+}

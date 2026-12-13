@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "beige phone case",
+     "three camera lenses with silver bezels",
+     "raised camera bezel",
+     "phone with silver camera module"
+    ],
+    "on_screen_text": [
+     "Elevated Protection",
+     "Raised Camera Bezel For Everyday Protection."
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "20e0362e744a22a249da7c75b005d33892c29e9de72146fcaaa9d3c4ca19fe13",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 119
+ },
+ "usd": 0.00011143000000000001
+}

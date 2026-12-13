@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 885,
+   "output_tokens": 328,
+   "status": "parse_error",
+   "usd": 0.0002653
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1256,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00022090000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 160 is allocated to ad_82 in Atlanta, the only funded placement, because its cost_per_outcome of 4.17 is the lowest on the primary metric. Its substitution_rate of 7.55 percent is within the 10 limit. Ad_81 is not funded; its cost_per_outcome is 9.6 and it has no allocation. No budget is unallocated."
+ },
+ "key": "85b0dff0cd02a3ca0a2e026278376f4fd4aaf94bf16c083cde2581d107a17eaa",
+ "label": "writer:case_215",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1256,
+  "output_tokens": 165
+ },
+ "usd": 0.00022090000000000003
+}

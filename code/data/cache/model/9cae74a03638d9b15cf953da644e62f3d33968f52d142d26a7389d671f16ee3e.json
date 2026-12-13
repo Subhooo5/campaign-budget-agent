@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1371,
+   "output_tokens": 427,
+   "status": "ok",
+   "usd": 0.0143102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_134",
+    "finding": "arm_01 (ad_21) produced 66 outcomes on $506.16 ($7.67 each) with a 7.27% rejected eligible area claim rate (48/660). arm_02 (ad_148) produced 150 outcomes on $506.16 ($3.37 each) with a 6.54% rate (42/642). Both arms meet the <=8% limit. The ad copy and the CTA label both differed, while the media asset, audience, language setting, market, placement and spend were held fixed. No single element can be credited, so the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $135 goes to ad_148 in Greater London, which had the lower cost per confirmed gift claim ($3.37 versus $7.67 for ad_21) and a 6.54% rejected eligible area claim rate, within the <=8% limit. ad_21 also met the limit at 7.27% but costs more per outcome, so it receives no budget. Nothing is left unallocated. The improvement cannot be credited to a single creative edit: the ad copy and the CTA label both changed, so the claim applies to ad_148 as a whole, and the facts only support repeating it in Greater London."
+ },
+ "key": "9cae74a03638d9b15cf953da644e62f3d33968f52d142d26a7389d671f16ee3e",
+ "label": "writer:case_134",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1371,
+  "output_tokens": 427
+ },
+ "usd": 0.0143102
+}

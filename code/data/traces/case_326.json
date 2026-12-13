@@ -1,0 +1,70 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_326",
+ "creative_gate": [
+  {
+   "ad": "ad_58",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "scheduled-post",
+    "preview",
+    "checklist"
+   ]
+  },
+  {
+   "ad": "ad_61",
+   "matched": [
+    "scheduled-post (copy)",
+    "preview (copy)",
+    "checklist (copy)"
+   ],
+   "score": 3,
+   "unmatched": []
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist.",
+   "source": "case_326",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_58",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1240"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_61",
+   "rank": 4.811999999999999,
+   "scope": "scope_1240"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-04-09",
+  "brief": "campaign_13",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2181",
+   "delivery_2182",
+   "delivery_2183"
+  ],
+  "scopes": [
+   "scope_1240",
+   "scope_1241"
+  ]
+ },
+ "shared_cap_used": null
+}

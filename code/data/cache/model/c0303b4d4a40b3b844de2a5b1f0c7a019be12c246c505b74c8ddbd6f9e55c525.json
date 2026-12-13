@@ -1,0 +1,46 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Read the guide"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "Postman logo",
+     "guide book cover",
+     "illustrated bank building icon",
+     "dollar coin icon",
+     "bar chart icon",
+     "hexagon check badge icon",
+     "orange button illustration"
+    ],
+    "on_screen_text": [
+     "POSTMAN",
+     "A faster way to tame",
+     "API sprawl.",
+     "Platform engineering",
+     "tips for a growing",
+     "API footprint.",
+     "Read the guide",
+     "POSTMAN",
+     "API Platform Engineering:",
+     "From API Sprawl to",
+     "Governed by Default"
+    ],
+    "people": [],
+    "setting": "peach gradient background"
+   }
+  ]
+ },
+ "key": "c0303b4d4a40b3b844de2a5b1f0c7a019be12c246c505b74c8ddbd6f9e55c525",
+ "label": "media:media/postman/api-platform-guide-908447204974668.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 199
+ },
+ "usd": 0.0032045999999999997
+}

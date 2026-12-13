@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1143,
+   "output_tokens": 490,
+   "status": "ok",
+   "usd": 0.00037210000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_97",
+   "element": "second sentence of the copy",
+   "proposed_change": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+   "reason": "The ad_174 arm, which led with the in-app availability line, reached 147 outcomes at $3.24 each against $5.68 for ad_97, though its seven day uninstall result is still pending.",
+   "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_85",
+    "finding": "arm_01 (ad_97 copy) produced 84 outcomes on $476.84 at $5.68 each, with a seven day uninstall rate of 9.47% (63/665), which meets the <=10% limit. arm_02 (ad_174 copy) produced 147 outcomes on $476.84 at $3.24 each, but its secondary result is pending, so it cannot yet be shown to meet the limit. The arms differed only in ad copy, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "All $130 is funded for ad_97 in Colorado, which has the lowest cost per outcome at $5.68 and a seven day uninstall rate of 9.47%, within the 10% limit. ad_174 is not funded because its secondary result was still pending at the cutoff, and no budget is left unallocated."
+ },
+ "key": "a485c872b4aed3fe33a9217a47fd1c1fde59fabc2bcf1da5ac4e8e645c28dca4",
+ "label": "writer:case_85",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1143,
+  "output_tokens": 490
+ },
+ "usd": 0.00037210000000000005
+}

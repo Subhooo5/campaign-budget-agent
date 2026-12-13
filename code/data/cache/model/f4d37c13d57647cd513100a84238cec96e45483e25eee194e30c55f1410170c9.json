@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "orange phone in clear case",
+     "black smartphone",
+     "yellow phone in silicone case",
+     "tablet with keyboard case on teal background",
+     "white round tracker with Apple logo on teal background"
+    ],
+    "on_screen_text": [
+     "Give the gift of whoa!"
+    ],
+    "people": [],
+    "setting": "studio cream background"
+   }
+  ]
+ },
+ "key": "f4d37c13d57647cd513100a84238cec96e45483e25eee194e30c55f1410170c9",
+ "label": "media:media/target/apple-holiday-assortment-1332346628909092.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 124
+ },
+ "usd": 0.00010293
+}

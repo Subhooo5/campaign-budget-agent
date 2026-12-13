@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 957,
+   "output_tokens": 307,
+   "status": "parse_error",
+   "usd": 0.000262
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1307,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.00022800000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No ad is funded in Greater London: both ad_21 and ad_23 are not funded because the placement note requirement is not shown in scope_1181, and the open dependency is that no candidate shows the required elements. The full budget of 135 USD stays unallocated for that reason. Both candidates meet the secondary limit of 8 percent on rejected eligible area claims, but neither can be booked until the placement note is met."
+ },
+ "key": "300ce35c982b836d99b556d03babf70e4098db27533d14eb4d9addcd73479363",
+ "label": "writer:case_237",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1307,
+  "output_tokens": 169
+ },
+ "usd": 0.00022800000000000004
+}

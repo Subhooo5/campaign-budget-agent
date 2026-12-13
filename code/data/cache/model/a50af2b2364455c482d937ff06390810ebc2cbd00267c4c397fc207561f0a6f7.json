@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "iced mint milk tea with tapioca pearls",
+     "mint drink topped with cookie crumbs",
+     "mint cookie shake with cookie crumbs",
+     "stacked chocolate sandwich cookies",
+     "open cookie showing cream",
+     "glitter teal ornament",
+     "red ribbon",
+     "red paper fan decoration",
+     "red ornament ball",
+     "blue star ornament",
+     "fresh mint leaves"
+    ],
+    "on_screen_text": [
+     "Mint"
+    ],
+    "people": [],
+    "setting": "light teal tabletop with holiday decorations"
+   }
+  ]
+ },
+ "key": "a50af2b2364455c482d937ff06390810ebc2cbd00267c4c397fc207561f0a6f7",
+ "label": "media:media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1224,
+  "output_tokens": 189
+ },
+ "usd": 0.004528600000000001
+}

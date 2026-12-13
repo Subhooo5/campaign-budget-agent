@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1173,
+   "output_tokens": 347,
+   "status": "ok",
+   "usd": 0.0003036
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_250",
+    "finding": "arm_01 produced 33 outcomes on $291.06 ($8.82 each) with an 18.75% qualified demo no-show rate (39/208), meeting the <=20% limit. arm_02 produced 75 outcomes on $291.06 ($3.88 each) with a 19.09% qualified demo no-show rate (21/110), also meeting the limit. Both arms met the secondary limit. Ad copy and CTA label differed, so the result cannot be credited to a single creative edit and applies to the full ads only."
+   }
+  ],
+  "rationale": "The full $130 budget is funded in Northeast (scope_175) with ad_161, optimizing cost per attended qualified Token Spend Management demo, with qualified demo no-show rate at or below 20% as the secondary limit check. Nothing is left unfunded and no budget is unallocated. A single creative edit cannot be credited because several elements differed between the arms."
+ },
+ "key": "c3b46c79c8ca8e77b6360bcd16d8b961db368691efc9328b7b21b3505aba68e8",
+ "label": "writer:case_250",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1173,
+  "output_tokens": 347
+ },
+ "usd": 0.0003036
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 989,
+   "output_tokens": 219,
+   "status": "ok",
+   "usd": 0.0002212
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_108 is funded, with 70 USD in US Eastern (scope_601), which is the amount the facts allocate; the remaining 70 USD of the 140 USD budget stays unallocated. ad_108 has a confirmed cost_per_outcome of 5.27 USD on 52 qualifying outcomes and meets the live_mode_misrouting_rate limit of 2 percent with 0 percent. ad_107 is not funded because its outcome was still pending at the cutoff, so no follow-up creative test is recommended based on the facts provided."
+ },
+ "key": "4d4534803464a2d3bff86708f8844116753d2776fea5f1977e7a7e7833e2876a",
+ "label": "writer:case_525",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 989,
+  "output_tokens": 219
+ },
+ "usd": 0.0002212
+}

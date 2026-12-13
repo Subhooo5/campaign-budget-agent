@@ -1,0 +1,71 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_257",
+ "creative_gate": [
+  {
+   "ad": "ad_63",
+   "matched": [
+    "battle-royale (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "first-session",
+    "explainer"
+   ]
+  },
+  {
+   "ad": "ad_64",
+   "matched": [
+    "first-session (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "battle-royale",
+    "explainer"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Battle Royale first-session explainer.",
+   "source": "case_257",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_63",
+   "rank": 7.748461538461538,
+   "scope": "scope_1192"
+  },
+  {
+   "ad": "ad_64",
+   "rank": 7.748461538461538,
+   "scope": "scope_1192"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-09-17",
+  "brief": "campaign_14",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2116",
+   "delivery_2117",
+   "delivery_2118"
+  ],
+  "scopes": [
+   "scope_1192",
+   "scope_1193"
+  ]
+ },
+ "shared_cap_used": null
+}

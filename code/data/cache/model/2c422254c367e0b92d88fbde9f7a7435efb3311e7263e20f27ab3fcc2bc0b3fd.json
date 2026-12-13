@@ -1,0 +1,50 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "ramp logo",
+     "AI token spend dashboard card",
+     "Cursor spend card with blue progress bar",
+     "output tokens stat card",
+     "total spend metric tile",
+     "price per million tokens metric tile"
+    ],
+    "on_screen_text": [
+     "ramp",
+     "AI spend changed.",
+     "Know why.",
+     "Trace changes by provider and model.",
+     "Insights",
+     "AI token spend",
+     "Overview",
+     "Briefing",
+     "API keys",
+     "People",
+     "Cursor",
+     "$1,090",
+     "2.46B",
+     "Output tokens",
+     "Total spend",
+     "$106K →",
+     "Price per million tokens",
+     "$9.51 →"
+    ],
+    "people": [],
+    "setting": "blurred green gradient background"
+   }
+  ]
+ },
+ "key": "2c422254c367e0b92d88fbde9f7a7435efb3311e7263e20f27ab3fcc2bc0b3fd",
+ "label": "media:media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 551
+ },
+ "usd": 0.00032743
+}

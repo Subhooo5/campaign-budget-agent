@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1543,
+   "output_tokens": 461,
+   "status": "parse_error",
+   "usd": 0.0003976
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2047,
+   "output_tokens": 324,
+   "status": "ok",
+   "usd": 0.00037950000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_28",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check which of your household's unlocked phones qualify before transferring your numbers.",
+   "reason": "The edited sentence is a test candidate only; the current ad_28 cost per outcome of 3.58 and failure rate of 7.55 percent remain the baseline to beat.",
+   "reference": "Review the terms before transferring your numbers."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_28 is funded in Dallas–Fort Worth at $69 and ad_29 in Houston at $75, chosen on the lowest cost per outcome (3.58 and 4.43) with the transfer failure rate at or below 10 percent. ad_29 is not funded in Dallas–Fort Worth because its 13.11 percent failure rate misses the limit; $71 stays unallocated, and the proposed test costs 64 against 71 available."
+ },
+ "key": "d0ea2117c9708a3e618dd426aac6e2db450447a921be4dda98f731e176e4d1b5",
+ "label": "writer:case_352",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2047,
+  "output_tokens": 324
+ },
+ "usd": 0.00037950000000000006
+}

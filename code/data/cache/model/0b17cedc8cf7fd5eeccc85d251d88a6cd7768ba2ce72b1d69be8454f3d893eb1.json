@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 930,
+   "output_tokens": 147,
+   "status": "ok",
+   "usd": 0.00017930000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_68 in Greater London because it has the lower cost per fulfilled featured multipack order (3.19 USD) and meets the stock-related cancellation limit of 8 percent at 6 percent. ad_67 is not funded because its secondary result of 9 percent misses the limit. No budget is left unallocated."
+ },
+ "key": "0b17cedc8cf7fd5eeccc85d251d88a6cd7768ba2ce72b1d69be8454f3d893eb1",
+ "label": "writer:case_360",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 930,
+  "output_tokens": 147
+ },
+ "usd": 0.00017930000000000002
+}

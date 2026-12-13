@@ -1,0 +1,53 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "reindeer with santa hat and glasses",
+     "reindeer with red bell collar",
+     "string lights",
+     "music notes",
+     "rubber boot",
+     "can held by man"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman with reindeer antlers headband in red jacket dancing",
+     "man in yellow sweater and blue pants holding can, arms outstretched"
+    ],
+    "setting": "illustrated party scene with string lights"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "large can with dBull label",
+     "oversized hand holding can in foreground",
+     "faded reindeer",
+     "music notes"
+    ],
+    "on_screen_text": [
+     "dBull"
+    ],
+    "people": [
+     "blurred foreground arm holding can",
+     "faded dancer with raised hands in background",
+     "faded man in yellow sweater in background"
+    ],
+    "setting": "faded illustrated party scene with string lights"
+   }
+  ]
+ },
+ "key": "1ce586f29c2f4ab71bb91b57f8551e51d8307d5404d47d23b67ee46faf76ab52",
+ "label": "media:media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 674
+ },
+ "usd": 0.00048373000000000003
+}

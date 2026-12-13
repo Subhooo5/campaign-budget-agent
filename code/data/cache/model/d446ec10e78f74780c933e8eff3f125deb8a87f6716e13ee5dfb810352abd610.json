@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1186,
+   "output_tokens": 234,
+   "status": "ok",
+   "usd": 0.00024078000000000004
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says 'Of the $160' but allocations total $150 (60+90) and unallocated_budget_usd is 10, implying a total of $160 is consistent; however the prose's total is not stated in plan data, so no contradiction there. Main issue: prose claims ad_81 is 'confirmed' and ad_82 'confirmed' on cost per fulfilled first grocery order, which is not stated in plan data; not checkable as contradiction. Substantive contradiction: prose states the comparison is 'still awaiting approval', while plan data status is 'proposed' with comparison_id null, which is consistent. No numeric or allocation contradictions found beyond these."
+  ]
+ },
+ "key": "d446ec10e78f74780c933e8eff3f125deb8a87f6716e13ee5dfb810352abd610",
+ "label": "evaluator:case_628",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 1186,
+  "output_tokens": 234
+ },
+ "usd": 0.00024078000000000004
+}

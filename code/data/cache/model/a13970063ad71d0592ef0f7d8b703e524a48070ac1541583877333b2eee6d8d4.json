@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Square logo",
+     "tablet on stand showing payment screen",
+     "card reader device on counter",
+     "tap shelf with beer taps",
+     "glassware on shelf"
+    ],
+    "on_screen_text": [
+     "Square",
+     "Switch to Square and get paid faster."
+    ],
+    "people": [
+     "smiling woman with glasses behind counter",
+     "woman with long hair facing counter in foreground",
+     "person in plaid shirt at right edge",
+     "woman seen from behind at left edge"
+    ],
+    "setting": "bar counter with taps"
+   }
+  ]
+ },
+ "key": "a13970063ad71d0592ef0f7d8b703e524a48070ac1541583877333b2eee6d8d4",
+ "label": "media:media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 174
+ },
+ "usd": 0.00013893
+}

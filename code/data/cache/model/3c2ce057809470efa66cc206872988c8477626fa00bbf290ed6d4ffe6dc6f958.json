@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Chagee branded takeaway cup",
+     "black cup lid",
+     "stacked polaroid-style photo frames",
+     "Chagee logo"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "velvety, full-bodied, smooth",
+     "tiramisu Base",
+     "Da Hong Pao tea",
+     "tea'ramisu Da Hong Pao",
+     "Milk tea"
+    ],
+    "people": [],
+    "setting": "textured white fabric background with polaroid frames"
+   }
+  ]
+ },
+ "key": "3c2ce057809470efa66cc206872988c8477626fa00bbf290ed6d4ffe6dc6f958",
+ "label": "media:media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 168
+ },
+ "usd": 0.0027186
+}

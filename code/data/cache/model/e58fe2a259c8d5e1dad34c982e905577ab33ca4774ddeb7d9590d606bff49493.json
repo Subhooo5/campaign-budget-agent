@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2721,
+   "output_tokens": 275,
+   "status": "ok",
+   "usd": 0.0166702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_28 in Houston with $78 (cost per outcome $5.62, port completion failure rate 7.14% within the 14% limit) and ad_31 in Dallas–Fort Worth with $65 (cost per outcome $5.08, failure rate 7.14%). Not funded: ad_29 and ad_30 in Houston and ad_28 in Dallas–Fort Worth miss the limit, and ad_31 in Houston and ad_29 in Dallas–Fort Worth were pending at the cutoff. The remaining $57 stays unallocated because no other ad qualifies. A combined household count and pooled failure rate are not in the facts, so billing gets the per-market figures: 13 and 13 households."
+ },
+ "key": "e58fe2a259c8d5e1dad34c982e905577ab33ca4774ddeb7d9590d606bff49493",
+ "label": "writer:case_07",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2721,
+  "output_tokens": 275
+ },
+ "usd": 0.0166702
+}

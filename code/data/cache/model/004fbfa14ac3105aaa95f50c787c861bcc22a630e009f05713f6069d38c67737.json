@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 920,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.0002108
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1175,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00020830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 is allocated to ad_41 in California (scope_333), chosen on cost_per_outcome, the primary metric, at 4.15 USD per outcome with 20 qualifying outcomes. Its eligible Fold8 return rate of 7.14 percent meets the 10 percent limit. Nothing is left unallocated, and no option is unfunded."
+ },
+ "key": "004fbfa14ac3105aaa95f50c787c861bcc22a630e009f05713f6069d38c67737",
+ "label": "writer:case_43",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1175,
+  "output_tokens": 156
+ },
+ "usd": 0.00020830000000000002
+}

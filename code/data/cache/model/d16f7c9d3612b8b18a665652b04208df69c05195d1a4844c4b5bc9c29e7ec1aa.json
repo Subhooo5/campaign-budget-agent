@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1356,
+   "output_tokens": 250,
+   "status": "ok",
+   "usd": 0.010710200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $150 budget, $85 goes to ad_72 in Parbhani and $65 to ad_71 in Nashik, ranked on cost per receipt-verified eligible in-store purchase: ad_72 at $5.11 and ad_71 at $6.65. Both stay within the 10% invalid campaign code rate limit, at 8% and 9.09%. No ad or market is left unfunded, and no budget stays unallocated. The parlour-name test is only proposed and awaiting approval. It would compare current ad_72 with ad_72 showing the correct parlour name first, holding audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "d16f7c9d3612b8b18a665652b04208df69c05195d1a4844c4b5bc9c29e7ec1aa",
+ "label": "writer:case_515",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1356,
+  "output_tokens": 250
+ },
+ "usd": 0.010710200000000001
+}

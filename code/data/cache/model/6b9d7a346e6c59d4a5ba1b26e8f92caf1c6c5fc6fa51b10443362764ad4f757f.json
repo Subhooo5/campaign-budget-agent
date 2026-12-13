@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 892,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0001925
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 160 is funded in California for ad_41 as the only allocation, with nothing held back, so unallocated_budget_usd is 0. Primary metric is cost_per_outcome at 4.44 with 273 qualifying outcomes; the secondary eligible_fold8_return_rate is 7.94 percent, within the 10 percent limit. No markets or ads are excluded, and no additional spend is identified beyond this allocation."
+ },
+ "key": "6b9d7a346e6c59d4a5ba1b26e8f92caf1c6c5fc6fa51b10443362764ad4f757f",
+ "label": "writer:case_499",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 892,
+  "output_tokens": 181
+ },
+ "usd": 0.0001925
+}

@@ -1,0 +1,42 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Discover more today"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "white electric van with open rear doors",
+     "illuminated cargo area",
+     "stacked cardboard boxes",
+     "delivery crate",
+     "open van door"
+    ],
+    "on_screen_text": [
+     "CLOCK IN,",
+     "FULLY CHARGED",
+     "Discover more today",
+     "ALL-ELECTRIC FORD",
+     "E-TRANSIT® CUSTOM™",
+     "READY SET Ford"
+    ],
+    "people": [
+     "woman in dark vest holding package",
+     "woman in white top and jeans holding tote"
+    ],
+    "setting": "city street at night"
+   }
+  ]
+ },
+ "key": "1df22d5ba22e134316e4409a5080f61ea55f8af7ccd4af29b2e3433c144b8b7c",
+ "label": "media:media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 193
+ },
+ "usd": 0.00015722999999999998
+}

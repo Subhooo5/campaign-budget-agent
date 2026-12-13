@@ -1,0 +1,41 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "decorated Christmas tree",
+     "gold star tree topper",
+     "red ribbon with Lindt logo",
+     "wrapped gift boxes with red bows",
+     "green gift box",
+     "red gift box",
+     "gold round gift box",
+     "red ornaments",
+     "gold ornaments",
+     "Lindt logo with gold lion emblem",
+     "holiday wreath"
+    ],
+    "on_screen_text": [
+     "Lindt",
+     "Chocolate Gifts",
+     "Delivered",
+     "to your Door"
+    ],
+    "people": [],
+    "setting": "red festive room with curtain and paneled wall"
+   }
+  ]
+ },
+ "key": "93cbc30ba72c875f156c6bb7eec2f8b81bc434171ef377b8678f87d8c58377a4",
+ "label": "media:media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 188
+ },
+ "usd": 0.0029186
+}

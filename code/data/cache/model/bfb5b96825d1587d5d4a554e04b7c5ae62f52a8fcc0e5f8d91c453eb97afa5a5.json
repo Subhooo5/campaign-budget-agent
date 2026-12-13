@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1274,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.009522200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We commit $77 to ad_76 in Greater London, where it has a confirmed cost per outcome of $11.59 across 66 attended eligible test drives and a dealer no-show rate of 15.93%, within the 18% limit. ad_75 is not funded because its outcome was still pending at the cutoff, even though its no-show rate of 15.57% meets the limit. The remaining $78 stays unallocated until there is confirmed evidence to fund it. No comparison has completed, so no test result can yet guide a creative revision."
+ },
+ "key": "bfb5b96825d1587d5d4a554e04b7c5ae62f52a8fcc0e5f8d91c453eb97afa5a5",
+ "label": "writer:case_83",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1274,
+  "output_tokens": 207
+ },
+ "usd": 0.009522200000000001
+}

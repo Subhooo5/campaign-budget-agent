@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartphone",
+     "black and white track jacket",
+     "Puma logo",
+     "white platform",
+     "studio backdrop"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman holding phone looking at camera"
+    ],
+    "setting": "photo studio with purple lighting"
+   }
+  ]
+ },
+ "key": "fde3e237d70efda4ff819530f77dd8b297171b137f4e50197b8f2acbcbb062a2",
+ "label": "media:media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 104
+ },
+ "usd": 0.0018586
+}

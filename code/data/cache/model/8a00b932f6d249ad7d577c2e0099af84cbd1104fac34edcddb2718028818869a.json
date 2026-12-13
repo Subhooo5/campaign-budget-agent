@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "orange Ford Ranger pickup truck",
+     "What Car? van of the year badge",
+     "2026 Ranger PHEV badge",
+     "Ready Set Ford logo"
+    ],
+    "on_screen_text": [
+     "DO MORE. BOOK A 72HR TEST DRIVE.",
+     "FORD RANGER® PLUG-IN HYBRID",
+     "READY SET Ford",
+     "Colour coded door handles not UK specification",
+     "WHAT CAR?",
+     "VAN OF THE YEAR 2026"
+    ],
+    "people": [],
+    "setting": "misty mountain landscape with wet road"
+   }
+  ]
+ },
+ "key": "8a00b932f6d249ad7d577c2e0099af84cbd1104fac34edcddb2718028818869a",
+ "label": "media:media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 207
+ },
+ "usd": 0.0028886
+}

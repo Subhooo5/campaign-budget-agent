@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 53,
+   "output_tokens": 35,
+   "status": "ok",
+   "usd": 3.032e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Da Hong Pao",
+   "Cap"
+  ]
+ },
+ "key": "f678689a95c3129230719bd005db7f621c791d6eb21f58ce47d148212ac62cae",
+ "label": "requirement:b0bd5df1b770",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 53,
+  "output_tokens": 35
+ },
+ "usd": 3.032e-05
+}

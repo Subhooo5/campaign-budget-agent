@@ -1,0 +1,67 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_389",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 75%.",
+   "source": "case_389",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_55",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_527"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Sales signed off on a minimum share of relevant companies in the booking sample.",
+   "source": "case_389"
+  },
+  {
+   "sentence": "Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings.",
+   "source": "case_389"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Sales signed off on a minimum share of relevant companies in the booking sample.",
+   "secondary_gate"
+  ],
+  [
+   "Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings.",
+   "secondary_gate"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_54",
+   "rank": 4.172666666666667,
+   "scope": "scope_527"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-01-15",
+  "brief": "campaign_12",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1116",
+   "delivery_1117",
+   "delivery_1118"
+  ],
+  "scopes": [
+   "scope_527",
+   "scope_528"
+  ]
+ },
+ "shared_cap_used": null
+}

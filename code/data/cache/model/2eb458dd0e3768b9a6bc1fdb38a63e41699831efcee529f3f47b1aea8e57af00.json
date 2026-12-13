@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 919,
+   "output_tokens": 163,
+   "status": "ok",
+   "usd": 0.00018620000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $125 is funded in the Northeast for ad_50, the only allocation, because it is the sole funded ad with net_value of 3359.5 and a late_gift_delivery_rate of 4.44 percent, under the 8 percent limit. No budget is left unallocated and nothing is excluded. The facts do not include a past campaign benchmark, so that comparison cannot be made from this plan."
+ },
+ "key": "2eb458dd0e3768b9a6bc1fdb38a63e41699831efcee529f3f47b1aea8e57af00",
+ "label": "writer:case_606",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 919,
+  "output_tokens": 163
+ },
+ "usd": 0.00018620000000000003
+}

@@ -1,0 +1,58 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_328",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The draft creative question is \u2018can the first shot show the ear fit while holding the use case fixed?\u2019 The test is awaiting approval.",
+   "source": "case_328",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_121",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1409"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_117",
+   "rank": 3.796818181818182,
+   "scope": "scope_1409"
+  },
+  {
+   "ad": "ad_118",
+   "rank": 5.568666666666666,
+   "scope": "scope_1410"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_541",
+   "ad-limit_542",
+   "ad-limit_543"
+  ],
+  "as_of": "2026-07-14",
+  "brief": "campaign_25",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2413",
+   "delivery_2414",
+   "delivery_2415"
+  ],
+  "scopes": [
+   "scope_1409",
+   "scope_1410"
+  ]
+ },
+ "shared_cap_used": null
+}

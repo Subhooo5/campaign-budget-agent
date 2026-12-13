@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 932,
+   "output_tokens": 206,
+   "status": "parse_error",
+   "usd": 0.000209
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1181,
+   "output_tokens": 150,
+   "status": "ok",
+   "usd": 0.00020590000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 is funded in Texas on ad_131, the lowest cost per verified first sandbox campaign published at $7.18, and its first-publish failure rate of 8.33% is within the 10% limit. Nothing is left unallocated and no other ads are funded. The past report cannot serve as a benchmark here because this review uses its own confirmed data."
+ },
+ "key": "212a568b61147bb2dd26284f8d1e3ca7e62566b7ddeefe66387d283de99dbc15",
+ "label": "writer:case_217",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1181,
+  "output_tokens": 150
+ },
+ "usd": 0.00020590000000000004
+}

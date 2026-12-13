@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "starlight over-ear headphones",
+     "orange headphones",
+     "lavender headphones",
+     "dark teal headphones",
+     "Apple logo"
+    ],
+    "on_screen_text": [
+     "AirPods Max 2"
+    ],
+    "people": [],
+    "setting": "plain light gray background"
+   }
+  ]
+ },
+ "key": "17fdd764d84ac0b77c25c357ec802090d3f484c4db7dbded5ddfbce7a7232906",
+ "label": "media:media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 105
+ },
+ "usd": 0.0018686
+}

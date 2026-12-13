@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 958,
+   "output_tokens": 367,
+   "status": "parse_error",
+   "usd": 0.0002921
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1368,
+   "output_tokens": 312,
+   "status": "ok",
+   "usd": 0.0003056
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_107",
+   "element": "second sentence of the copy",
+   "proposed_change": "Share your link, open it as a customer, and complete your first assigned test-mode checkout.",
+   "reason": "The success event is first_completed_assigned_test_mode_checkout, so the copy should name the assigned test-mode checkout.",
+   "reference": "Share your link, open it as a customer, and complete your first test checkout."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The full budget of 140 USD is funded for ad_107 in US Eastern because it has the lower cost per outcome, 4.35 USD, against the primary objective of cost_per_outcome. Its live-mode misrouting rate of 0 meets the limit of 2 percent or less. Nothing is excluded from funding, and no budget remains unallocated. Square is not part of this plan, so no Square engagement target is set."
+ },
+ "key": "9d1d656f2b53acb4c6faa7bd13a916c0b01ef442f20a8c774ba97dbc6d98d8ec",
+ "label": "writer:case_300",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1368,
+  "output_tokens": 312
+ },
+ "usd": 0.0003056
+}

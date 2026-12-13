@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1039,
+   "output_tokens": 333,
+   "status": "parse_error",
+   "usd": 0.0002832
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1415,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00023380000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget goes to ad_82 in Atlanta (scope_500), which has the higher primary net value of 417.76 USD versus 249.76 for ad_81, and both meet the substitution-rate limit of 10 percent or less. ad_81 is not funded because its net value is lower, and no budget is left unallocated since the funded ad has a confirmed positive result."
+ },
+ "key": "be1aaa72060d1bfbea843a033dd58c7fb83f56619b1e11ec070ff88b6790f08a",
+ "label": "writer:case_343",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1415,
+  "output_tokens": 159
+ },
+ "usd": 0.00023380000000000002
+}

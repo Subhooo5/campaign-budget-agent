@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 702,
+   "status": "ok",
+   "usd": 0.0004599
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No existing ad can be funded yet. Both ad_58 and ad_61 show cost_per_outcome of 5.54 USD and pass the secondary limit of 12 percent (9.68 and 8.2), but both are blocked by the creative gate because no required element matched, so the full 135 USD stays unallocated until a creative candidate passes."
+ },
+ "key": "0e8dfa9ffc37aae5e16e89d996e39d1d216c1dee4e2c44e18ccedbb12c5a8ac4",
+ "label": "writer:case_599",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 961,
+  "output_tokens": 702
+ },
+ "usd": 0.0004599
+}

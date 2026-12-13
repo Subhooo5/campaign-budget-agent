@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 932,
+   "output_tokens": 216,
+   "status": "parse_error",
+   "usd": 0.000214
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1191,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.00021290000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD is funded in Texas on ad_131 because it has the lower cost per outcome (7.54 USD) and its first sandbox publish failure rate of 8.33 percent meets the 10 percent limit. No ad was excluded and no budget is left unallocated. The past campaign report is not used here because the facts do not provide its figures, so this review's own decision metrics are the basis."
+ },
+ "key": "8b4f5219dd4c18cb94876266e065a295eb8f095a1346357881a87e0ac77e13be",
+ "label": "writer:case_534",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 162
+ },
+ "usd": 0.00021290000000000002
+}

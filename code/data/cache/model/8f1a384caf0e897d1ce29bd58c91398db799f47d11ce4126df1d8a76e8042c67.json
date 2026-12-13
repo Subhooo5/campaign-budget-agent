@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1232,
+   "output_tokens": 345,
+   "status": "parse_error",
+   "usd": 0.0003085
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1620,
+   "output_tokens": 179,
+   "status": "ok",
+   "usd": 0.00026430000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_21 in Greater London with 58 USD and ad_23 in West Midlands with 77 USD, optimizing cost per confirmed eligible gift claim while keeping the rejected eligible area claim rate at or below 8 percent. ad_23 in Greater London is not funded because its secondary result of 10.17 percent misses the limit. The remaining 46 USD stays unallocated because the facts provide no further supported placement."
+ },
+ "key": "8f1a384caf0e897d1ce29bd58c91398db799f47d11ce4126df1d8a76e8042c67",
+ "label": "writer:case_138",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1620,
+  "output_tokens": 179
+ },
+ "usd": 0.00026430000000000003
+}

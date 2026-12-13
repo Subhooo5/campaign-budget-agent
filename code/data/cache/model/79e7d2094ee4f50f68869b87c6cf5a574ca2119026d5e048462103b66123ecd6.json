@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 868,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00018660000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 is allocated to ad_37 in California, chosen on cost_per_outcome (8.33 USD) with invalid_estimate_rate at 4.6 percent, which meets the limit of 8 percent. ad_38 in New York is not funded and no comparison was completed. No budget remains unallocated (0). Additional spend cannot be confirmed as usable before the cutoff beyond this allocation."
+ },
+ "key": "79e7d2094ee4f50f68869b87c6cf5a574ca2119026d5e048462103b66123ecd6",
+ "label": "writer:case_567",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 868,
+  "output_tokens": 174
+ },
+ "usd": 0.00018660000000000004
+}

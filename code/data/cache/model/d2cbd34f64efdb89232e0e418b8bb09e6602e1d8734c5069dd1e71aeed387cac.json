@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1228,
+   "output_tokens": 61,
+   "status": "ok",
+   "usd": 0.003066
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The prose says the allocation is in \"Greater London\", but the plan data only identifies the scope as scope_1312 and names no market or region."
+  ]
+ },
+ "key": "d2cbd34f64efdb89232e0e418b8bb09e6602e1d8734c5069dd1e71aeed387cac",
+ "label": "evaluator:case_483",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1228,
+  "output_tokens": 61
+ },
+ "usd": 0.003066
+}

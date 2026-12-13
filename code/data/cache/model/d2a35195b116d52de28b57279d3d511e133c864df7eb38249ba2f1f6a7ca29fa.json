@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1814,
+   "output_tokens": 393,
+   "status": "ok",
+   "usd": 0.00037789999999999997
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says ad_61 in US Pacific has a 10% failure rate and the $5.45 cost is for US Pacific, which matches scope_314; however the prose says ad_61 is not funded in US Eastern and its $3.3 cost is lower, which matches scope_313 data. No contradiction there. The actual contradiction: prose states ad_58 gets $83 in US Eastern with cost per outcome $4.19 and failure rate 9.43%, consistent with data, but the rationale says ad_61 'stayed within the 12% failure limit in US Pacific at 10%' in creative recommendations, which is consistent. Main contradiction: the prose says the test 'costs an estimated $48, more than the $27 available', which matches data, but the plan's unallocated_budget_usd is 27 which is consistent. Final check: the prose claims ad_61's US Eastern cost is '$3.3' while the data reports cost_per_outcome 3.3 for scope_313, consistent. No verified contradiction beyond formatting; however the prose attributes the 14.75% failure rate to US Eastern for ad_61, which matches scope_313 data."
+  ]
+ },
+ "key": "d2a35195b116d52de28b57279d3d511e133c864df7eb38249ba2f1f6a7ca29fa",
+ "label": "evaluator:case_91",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1814,
+  "output_tokens": 393
+ },
+ "usd": 0.00037789999999999997
+}

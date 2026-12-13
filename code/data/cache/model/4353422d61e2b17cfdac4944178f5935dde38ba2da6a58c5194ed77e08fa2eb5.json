@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 57,
+   "output_tokens": 36,
+   "status": "ok",
+   "usd": 3.1219999999999996e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Telugu body copy",
+   "offer explanation"
+  ]
+ },
+ "key": "4353422d61e2b17cfdac4944178f5935dde38ba2da6a58c5194ed77e08fa2eb5",
+ "label": "requirement:babf8671fa02",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 57,
+  "output_tokens": 36
+ },
+ "usd": 3.1219999999999996e-05
+}

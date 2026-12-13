@@ -1,0 +1,40 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartwatch showing heart rate screen",
+     "smartwatch back with green sensor",
+     "two mesh metal watch bands",
+     "red heart graphic",
+     "Apple logo"
+    ],
+    "on_screen_text": [
+     "New",
+     "The most accurate",
+     "heart rate sensing",
+     "in a wearable.",
+     "WATCH SERIES 12",
+     "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of",
+     "heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026.",
+     "Visit http://apple.com/HRAccuracy",
+     "62"
+    ],
+    "people": [],
+    "setting": "plain light gray background"
+   }
+  ]
+ },
+ "key": "041822a1d6a0baa42e18bf96f7ce3123f8ddd29fe075121e001c5d1c10171da2",
+ "label": "media:media/target/apple-watch-series-12-1413050974101019.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 239
+ },
+ "usd": 0.0032086
+}

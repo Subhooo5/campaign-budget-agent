@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1316,
+   "output_tokens": 223,
+   "status": "ok",
+   "usd": 0.0100102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_46 gets $60 in the Northeast, where its confirmed cost per outcome of $3.6 beats ad_47's $5.26 there, and its failed guide delivery rate of 6.06% meets the 8% limit. ad_47 gets $35 on the West Coast at $7.26 per outcome, with a 4.84% failed delivery rate that also meets the limit. No ad was excluded, and $25 of the $120 budget stays unallocated because the plan does not assign it. No completed comparison isolates one element, so no single creative change can be credited for the downloads."
+ },
+ "key": "c21182e7def0df0985f14afdf27354440d2eed1557f4d6f9f1983804a35e80f1",
+ "label": "writer:case_396",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1316,
+  "output_tokens": 223
+ },
+ "usd": 0.0100102
+}

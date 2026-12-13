@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1012,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.0084142
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_81 in Atlanta, which has the lower confirmed cost per fulfilled eligible first grocery order at $3.99 versus $4.92 for ad_82, and its substitution rate of 6.25% meets the 10% limit. ad_82 also meets the limit at 7.94% but costs more per outcome, so it gets no allocation. No budget stays unallocated. The facts contain no past campaign report or comparable benchmark, so that report cannot be used as a benchmark for this client."
+ },
+ "key": "fd4b87df7ed20329fe84fe404b90676ce55a744965bbe2f121e87c9aefb6526d",
+ "label": "writer:case_198",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1012,
+  "output_tokens": 204
+ },
+ "usd": 0.0084142
+}

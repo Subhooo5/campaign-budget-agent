@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 903,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.00017760000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 150 is allocated to ad_117 in California, chosen on cost per retained eligible Soundgear Clips order, with the eligible return rate held at or under the 10 limit; it meets that limit at 7.41. Nothing is left unallocated, and no other ads or markets are funded because the plan has no comparisons or other allocations."
+ },
+ "key": "1e508060b46ba2668513fe91fd3bd7ad50529b97eca70ab5cf22cb27c60c082b",
+ "label": "writer:case_544",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 903,
+  "output_tokens": 149
+ },
+ "usd": 0.00017760000000000003
+}

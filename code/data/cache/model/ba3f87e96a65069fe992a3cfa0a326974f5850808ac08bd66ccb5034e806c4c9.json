@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1159,
+   "output_tokens": 227,
+   "status": "ok",
+   "usd": 0.0094622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books $138 on ad_29 in Dallas–Fort Worth, the single block chosen for the most confirmed completed households. Both client ads meet the number transfer failure rate limit of at most 10%: ad_28 at 7.69% and ad_29 at 7.46%. Historically ad_28 produced 88 qualifying outcomes and ad_29 produced 64, each on $447.08 of spend, and the program's block selection funds ad_29. The remaining $7 of the $145 budget stays unallocated because only one complete block can be booked and partial blocks are not allowed."
+ },
+ "key": "ba3f87e96a65069fe992a3cfa0a326974f5850808ac08bd66ccb5034e806c4c9",
+ "label": "writer:case_440",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1159,
+  "output_tokens": 227
+ },
+ "usd": 0.0094622
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1193,
+   "output_tokens": 199,
+   "status": "ok",
+   "usd": 0.009038200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 160 USD budget goes to ad_128 in the Northeast, because it has the higher confirmed net value (610.28 USD versus 341.88 USD for ad_127). Both ads meet the featured bar substitution rate limit of at most 10 percent, at 7.46 percent for ad_128 and 7.69 percent for ad_127. ad_127 is not reserved because the reservations are alternatives and only one can be used. No budget stays unallocated, since ad_128 shows positive net value."
+ },
+ "key": "d274f10d9d6cd0e2f7093b0417b216d50a4542c9e671f43c068c8bbfdf1f462c",
+ "label": "writer:case_291",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1193,
+  "output_tokens": 199
+ },
+ "usd": 0.009038200000000001
+}

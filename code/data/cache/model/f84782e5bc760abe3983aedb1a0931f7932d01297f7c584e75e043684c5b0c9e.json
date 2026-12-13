@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 908,
+   "output_tokens": 344,
+   "status": "parse_error",
+   "usd": 0.00027560000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1295,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.0002243
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget is funded in Colorado for ad_97 (scope_444), whose cost per outcome is 6.01 USD with a seven-day uninstall rate of 7.25 percent, which meets the 10 percent limit. Nothing is left unfunded and no budget stays unallocated, so the answer to committing the last $130 today is yes, with ad_97 as the only funded option."
+ },
+ "key": "f84782e5bc760abe3983aedb1a0931f7932d01297f7c584e75e043684c5b0c9e",
+ "label": "writer:case_238",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1295,
+  "output_tokens": 164
+ },
+ "usd": 0.0002243
+}

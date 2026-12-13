@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 951,
+   "output_tokens": 245,
+   "status": "parse_error",
+   "usd": 0.00023040000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1239,
+   "output_tokens": 192,
+   "status": "ok",
+   "usd": 0.00023270000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget is allocated to ad_41 in California (scope_1154), with no amount left unallocated and nothing excluded. Cost per outcome is the primary metric: ad_41 reached 6.18 USD with 195 qualifying outcomes, and its eligible Fold8 return rate of 7.69 percent meets the 10 percent limit. The facts contain no Google Pixel data or delivery_2064 extract, so those parts of the question cannot be answered here."
+ },
+ "key": "0c6f69369c4470a42eaebc370f834ebd21a92f74399471a64d234236c1ea35a8",
+ "label": "writer:case_176",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1239,
+  "output_tokens": 192
+ },
+ "usd": 0.00023270000000000002
+}

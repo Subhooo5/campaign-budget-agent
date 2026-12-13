@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 925,
+   "output_tokens": 246,
+   "status": "parse_error",
+   "usd": 0.00022830000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1214,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.00021020000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 goes to ad_82 in Atlanta, which has the lower cost per outcome at 8.32 USD and meets the substitution-rate limit of 10 at 8 percent. ad_81 is not funded because its substitution rate of 11 percent misses the limit, even though its cost per outcome is 5.88. No budget is left unallocated."
+ },
+ "key": "280e031bf08d559588d0fcaf6136c6f339d9874ee7dc215d78efd98a1d7e91f7",
+ "label": "writer:case_580",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1214,
+  "output_tokens": 152
+ },
+ "usd": 0.00021020000000000001
+}

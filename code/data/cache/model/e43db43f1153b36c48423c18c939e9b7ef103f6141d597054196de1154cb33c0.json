@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1886,
+   "output_tokens": 1211,
+   "status": "ok",
+   "usd": 0.0320502
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_217",
+   "element": "second clause of the copy (order of the offer and delivery cues)",
+   "proposed_change": "\"మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ముందుగా చూసి, యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూడండి.\"",
+   "reason": "This keeps the approved Telugu language, offer, audience, placement and Shop Now CTA fixed while testing whether leading with delivery to the PIN code lowers ad_217's $7.38 cost per outcome and keeps the failure rate at or below 10%.",
+   "reference": "యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+   "reference_source": "ad_217"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_455",
+    "finding": "arm_01 (English copy) got 93 outcomes on $509.04, or $5.47 each, with a 7.46% first order delivery failure rate (35/469). arm_02 (Telugu copy) got 69 outcomes on $509.04, or $7.38 each, with a 7.81% failure rate (35/448). Both arms meet the <=10% limit. Only the copy language differed (en vs te); the audience language setting was en-IN in both arms. Because exactly one element changed, the difference can be credited to the copy language."
+   }
+  ],
+  "rationale": "As of 2026-11-19, all $120 goes to ad_217 in Hyderabad, the Telugu version that can go live today. ad_216 had the lower cost per outcome ($5.47 vs $7.38), but it is not funded because the placement note requires Telugu body copy. Both ads meet the <=10% first order delivery failure limit (7.46% and 7.81%). No budget is left unallocated."
+ },
+ "key": "e43db43f1153b36c48423c18c939e9b7ef103f6141d597054196de1154cb33c0",
+ "label": "writer:case_455",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1886,
+  "output_tokens": 1211
+ },
+ "usd": 0.0320502
+}

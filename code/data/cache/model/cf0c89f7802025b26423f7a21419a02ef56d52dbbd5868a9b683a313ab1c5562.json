@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1581,
+   "output_tokens": 432,
+   "status": "ok",
+   "usd": 0.0003869
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_455",
+    "finding": "arm_01 (ad_216, English copy): 93 outcomes on $509.04 spend, $5.47 per outcome; first order delivery failure rate 7.46% (35/469), meets the <=10 limit. arm_02 (ad_217, Telugu copy): 69 outcomes on $509.04 spend, $7.38 per outcome; first order delivery failure rate 7.81% (35/448), meets the <=10 limit. Both arms meet the secondary limit. Only copy language varied, with audience, CTA, media, market, placement and spend held fixed, so the cost difference can be credited to copy language. The proposed one-element follow-up test on ad_216 has not run and has no result yet."
+   }
+  ],
+  "rationale": "No budget is allocated in this plan, so the full $120 stays unallocated because the placement note requirement is not shown in scope_1301 and no candidate meets it. Both Hyderabad ads (ad_216 and ad_217) are not funded for that reason. The completed A/B test on copy language found ad_216 at $5.47 per outcome and ad_217 at $7.38, with both meeting the 10 limit on first order delivery failure rate."
+ },
+ "key": "cf0c89f7802025b26423f7a21419a02ef56d52dbbd5868a9b683a313ab1c5562",
+ "label": "writer:case_455",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1581,
+  "output_tokens": 432
+ },
+ "usd": 0.0003869
+}

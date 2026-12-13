@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1186,
+   "output_tokens": 232,
+   "status": "parse_error",
+   "usd": 0.00024740000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1482,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.000246
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_124 in New York with 77 USD and in Massachusetts with 35 USD, because it has the highest net_value in New York (6110.72 USD) and meets the coastal_collection_return_rate limit of 8 percent in both markets. ad_123 is not funded because the facts include no allocation for it. The remaining 43 USD stays unallocated because the facts give no further approved room to spend it on."
+ },
+ "key": "9fa0663795affd81f92e732b13cc569716a8feaeb0bb91796a439ad0340f6dea",
+ "label": "writer:case_591",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1482,
+  "output_tokens": 170
+ },
+ "usd": 0.000246
+}

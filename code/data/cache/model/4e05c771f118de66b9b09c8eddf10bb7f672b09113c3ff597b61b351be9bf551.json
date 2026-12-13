@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1645,
+   "output_tokens": 439,
+   "status": "ok",
+   "usd": 0.0156462
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_28",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Have fewer than four eligible phones? Check which of your household's phones qualify for the advertised AT&T unlimited plan before you switch.\"",
+   "reason": "ad_28 already keeps its number transfer failure rate at 7.55%, within the 10% limit, so this edit tests only whether earlier eligibility checks lower its $3.58 cost per outcome.",
+   "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.",
+   "reference_source": "ad_28"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_28 receives $96 in Dallas–Fort Worth at $3.58 per qualifying outcome, with a 7.55% number transfer failure rate inside the 10% limit. ad_29 receives $75 in Houston at $4.43 per outcome and a 7.84% failure rate. ad_29 is not funded in Dallas–Fort Worth: its $2.82 cost is lower, but its 13.11% failure rate misses the limit. The proposed test of ad_28 with one edited element would cost $64, more than the $44 left over, so that $44 stays unallocated and the test is not run."
+ },
+ "key": "4e05c771f118de66b9b09c8eddf10bb7f672b09113c3ff597b61b351be9bf551",
+ "label": "writer:case_233",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1645,
+  "output_tokens": 439
+ },
+ "usd": 0.0156462
+}

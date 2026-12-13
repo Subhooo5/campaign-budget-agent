@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 989,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.0001977
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 block goes to ad_51 in the Northeast, since its net_value is 4278.95 against 3758.95 for ad_50, and both ads meet the late gift delivery limit of 8 percent or less (ad_51 at 4.84, ad_50 at 4.29). No other budget is held back, so unallocated_budget_usd is 0. Nothing else was funded, so no alternatives were excluded."
+ },
+ "key": "702c579acab5a5948f77e7c601f6a169b4ee33272edb3f7bf84d47368f1911c6",
+ "label": "writer:case_569",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 989,
+  "output_tokens": 172
+ },
+ "usd": 0.0001977
+}

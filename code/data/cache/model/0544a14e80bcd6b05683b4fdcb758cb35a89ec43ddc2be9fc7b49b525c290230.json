@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 884,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00017920000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 goes to ad_81 in Atlanta because it has the lower cost per outcome, $5.08 against $7.2 for ad_82, and its substitution rate of 10 percent meets the limit of 10 or below. No budget is left unallocated, and no ad is excluded since there are no not-funded items. No comparison was completed, so no single element can be credited."
+ },
+ "key": "0544a14e80bcd6b05683b4fdcb758cb35a89ec43ddc2be9fc7b49b525c290230",
+ "label": "writer:case_218",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 884,
+  "output_tokens": 156
+ },
+ "usd": 0.00017920000000000002
+}

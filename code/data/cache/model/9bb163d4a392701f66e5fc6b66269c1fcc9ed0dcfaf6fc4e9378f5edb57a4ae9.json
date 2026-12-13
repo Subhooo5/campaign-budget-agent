@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 986,
+   "output_tokens": 233,
+   "status": "ok",
+   "usd": 0.008890200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_71 in Nashik, which had the lower confirmed cost per verified eligible in-store purchase at $3.93 from 42 qualifying outcomes, with an invalid campaign code rate of 6.67% that meets the 10% limit. ad_72 in Parbhani also met the limit at 8% but cost more at $5.51 per outcome from 30 outcomes, so it receives no allocation. Directions taps are not the success event; only receipt-verified eligible purchases per campaign code count, which is why tap counts and the final result can disagree. No budget is left unallocated."
+ },
+ "key": "9bb163d4a392701f66e5fc6b66269c1fcc9ed0dcfaf6fc4e9378f5edb57a4ae9",
+ "label": "writer:case_604",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 986,
+  "output_tokens": 233
+ },
+ "usd": 0.008890200000000001
+}

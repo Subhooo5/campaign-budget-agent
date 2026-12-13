@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 889,
+   "output_tokens": 204,
+   "status": "parse_error",
+   "usd": 0.00020370000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1136,
+   "output_tokens": 153,
+   "status": "ok",
+   "usd": 0.00020290000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD goes to ad_68 in Greater London because it has the lower cost per outcome (4.43 USD against 11.62 USD for ad_67) on fulfilled featured multipack orders, and both arms meet the stock-related cancellation limit of 8 percent. Nothing is left unallocated and ad_67 receives no funding."
+ },
+ "key": "9fe4b3ecc6a4fb700a86ebbfbacdf4718b85f524e504487533037eb534060648",
+ "label": "writer:case_173",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1136,
+  "output_tokens": 153
+ },
+ "usd": 0.00020290000000000003
+}

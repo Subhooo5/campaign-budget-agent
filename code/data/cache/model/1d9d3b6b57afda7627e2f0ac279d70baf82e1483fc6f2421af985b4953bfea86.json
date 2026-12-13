@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 946,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00018990000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 USD is funded in the Northeast for ad_135, which has the primary cost_per_outcome of 5.6 USD and a first_exercise_test_failure_rate of 10 percent, within the 12 percent limit. Nothing else is funded, and no budget is left unallocated. The request asks about a past report, which this plan's facts do not cover, so no benchmark claim is made from it."
+ },
+ "key": "1d9d3b6b57afda7627e2f0ac279d70baf82e1483fc6f2421af985b4953bfea86",
+ "label": "writer:case_240",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 946,
+  "output_tokens": 165
+ },
+ "usd": 0.00018990000000000004
+}

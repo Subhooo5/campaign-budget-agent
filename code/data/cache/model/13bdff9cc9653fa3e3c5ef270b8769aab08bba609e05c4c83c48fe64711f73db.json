@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1510,
+   "output_tokens": 222,
+   "status": "parse_error",
+   "usd": 0.0002748
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1775,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.0002753
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_13 in Seattle with $62 and ad_12 in Boston with $58, using the full $120 budget with none left unallocated. The primary metric is confirmed max outcomes: Seattle ad_13 reached 23 and Boston ad_12 reached 18. Seattle ad_12 is not funded because its seven-day uninstall rate of 12.07 misses the 10 limit."
+ },
+ "key": "13bdff9cc9653fa3e3c5ef270b8769aab08bba609e05c4c83c48fe64711f73db",
+ "label": "writer:case_442",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1775,
+  "output_tokens": 170
+ },
+ "usd": 0.0002753
+}

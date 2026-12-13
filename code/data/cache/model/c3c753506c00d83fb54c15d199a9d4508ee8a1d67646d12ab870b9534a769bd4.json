@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1262,
+   "output_tokens": 528,
+   "status": "parse_error",
+   "usd": 0.000403
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1833,
+   "output_tokens": 373,
+   "status": "ok",
+   "usd": 0.00038260000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "opening of the copy, first sentence of the video opening",
+   "proposed_change": "Open the test with \"Order in the Starbucks app during 00:04–00:07 and choose a pickup time at a participating store.\"",
+   "reason": "The 00:04–00:07 segment drew 244 CTA clicks from 6772 playbacks (3.60 per 100) versus 0.90 in the current opening, so it is the element to bring forward if qualifying outcomes improve.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "No budget is allocated: the placement note requirement is not shown for scope_1179, so both ad_12 and ad_13 are not funded, and the full 130 USD stays unallocated. The primary metric is cost per outcome (6.41 USD for both ads), with seven day uninstall rate at or below the 10 percent limit as the secondary check; booking options for the one remaining Seattle pickup slot are not modelled."
+ },
+ "key": "c3c753506c00d83fb54c15d199a9d4508ee8a1d67646d12ab870b9534a769bd4",
+ "label": "writer:case_236",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1833,
+  "output_tokens": 373
+ },
+ "usd": 0.00038260000000000003
+}

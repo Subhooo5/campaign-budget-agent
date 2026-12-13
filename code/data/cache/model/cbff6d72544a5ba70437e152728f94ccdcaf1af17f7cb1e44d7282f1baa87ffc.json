@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1040,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.0074862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_25 earns the full $140 in the United States: its cost per outcome is $5.23 and its failed guide delivery rate of 6% meets the 8% cap. ad_24 is not funded because its failed guide delivery rate of 9% misses the 8% limit, even though its cost per outcome of $3.99 is lower. No budget stays unallocated."
+ },
+ "key": "cbff6d72544a5ba70437e152728f94ccdcaf1af17f7cb1e44d7282f1baa87ffc",
+ "label": "writer:case_231",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1040,
+  "output_tokens": 152
+ },
+ "usd": 0.0074862
+}

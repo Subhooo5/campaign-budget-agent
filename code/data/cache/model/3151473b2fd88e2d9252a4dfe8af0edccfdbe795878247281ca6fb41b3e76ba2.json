@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_128 in Midwest scope_22 at 78 USD and ad_127 in Northeast scope_81 at 76 USD, the two eligible placements with the lowest cost per outcome that meet the 9% featured bar substitution limit. The Midwest ad_127 and Northeast ad_128 placements miss the limit, and the ad_130 placements have pending secondary results, so none are funded. The remaining 23 USD stays unallocated because no other eligible placement is confirmed."
+ },
+ "key": "3151473b2fd88e2d9252a4dfe8af0edccfdbe795878247281ca6fb41b3e76ba2",
+ "label": "writer:case_28",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2843,
+  "output_tokens": 198
+ },
+ "usd": 0.00039610000000000003
+}

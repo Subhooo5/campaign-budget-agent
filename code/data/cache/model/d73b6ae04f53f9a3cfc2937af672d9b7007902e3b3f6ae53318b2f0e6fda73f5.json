@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1005,
+   "output_tokens": 218,
+   "status": "parse_error",
+   "usd": 0.0002223
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1266,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00022190000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 160 is funded in California for ad_41 at 150 under scope_336, chosen for its primary metric of 108 confirmed outcomes and its secondary eligible Fold8 return rate of 7.63 percent, which meets the 10 percent limit. The remaining 10 is unallocated because the facts contain no other funded or qualifying placement. No ad is excluded in the facts."
+ },
+ "key": "d73b6ae04f53f9a3cfc2937af672d9b7007902e3b3f6ae53318b2f0e6fda73f5",
+ "label": "writer:case_54",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1266,
+  "output_tokens": 165
+ },
+ "usd": 0.00022190000000000003
+}

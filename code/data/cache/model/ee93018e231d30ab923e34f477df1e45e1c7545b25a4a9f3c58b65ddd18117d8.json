@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1099,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.008382200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_51 in the Northeast, because it has the higher confirmed net value at $4278.95 versus $3758.95 for ad_50, and its late gift delivery rate of 4.84% is within the 8% limit. ad_50 also meets the limit at 4.29% but delivers lower net value, so ad_51 (Country Home playset) should lead. No budget is left unallocated, and there are no completed comparisons or open dependencies."
+ },
+ "key": "ee93018e231d30ab923e34f477df1e45e1c7545b25a4a9f3c58b65ddd18117d8",
+ "label": "writer:case_569",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1099,
+  "output_tokens": 185
+ },
+ "usd": 0.008382200000000001
+}

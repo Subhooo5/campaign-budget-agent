@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 940,
+   "output_tokens": 296,
+   "status": "parse_error",
+   "usd": 0.0002548
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1279,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.00022070000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_124 in New York (scope_394), since it is the only ad that meets the Coastal Collection return-rate limit of 8 percent, at 6 percent. ad_123 is not funded because its return rate of 9 percent misses the limit, even though its net value is higher. The unallocated budget is 0 because the entire $155 is assigned to ad_124."
+ },
+ "key": "b64f45af08ee0d40a183e5438c6251090c0568fcb4d92f09ec4f4f0dfc6da8d4",
+ "label": "writer:case_151",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1279,
+  "output_tokens": 160
+ },
+ "usd": 0.00022070000000000002
+}

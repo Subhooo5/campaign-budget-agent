@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1191,
+   "output_tokens": 490,
+   "status": "ok",
+   "usd": 0.00037690000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_183",
+   "element": "first sentence of the copy",
+   "proposed_change": "Look for the Affogato Creme Bar in your retailer’s current stock.",
+   "reason": "The ad_183 copy produced 161 outcomes at $3.7 each versus $6.09 for ad_127, and the test isolated the ad copy, so this sentence is the one to keep in the next flight.",
+   "reference": "Look for the Affogato Creme Bar in your retailer’s current stock."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_251",
+    "finding": "arm_01 (ad_127 copy) had 98 outcomes at $6.09 each with an 8.79% featured bar substitution rate (40/455), which meets the <=10% limit. arm_02 (ad_183 copy) had 161 outcomes at $3.7 each with an 8.77% substitution rate (35/399), which also meets the limit. Only the ad copy varied, so the difference in results can be credited to the copy."
+   }
+  ],
+  "rationale": "All $160 is funded in Northeast for ad_183 (scope_235), chosen on the lowest cost_per_outcome of $3.7 against ad_127 at $6.09, with the featured bar substitution rate of 8.77% meeting the <=10 limit. Nothing is left unfunded and no budget is unallocated, since the facts list no unfunded items and $0 unallocated."
+ },
+ "key": "a277d18552e50aa440193ded1c0c057a9c1d00cea17d8767c295255b7deb7b83",
+ "label": "writer:case_251",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 490
+ },
+ "usd": 0.00037690000000000005
+}

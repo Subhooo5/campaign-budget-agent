@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1434,
+   "output_tokens": 320,
+   "status": "ok",
+   "usd": 0.0003162
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_78",
+    "finding": "arm_01 produced 69 outcomes on $518.14 at $7.51 each, with a 7.14% eligible Air Monarch IV return rate (23/322), which meets the 10% or less limit. arm_02 produced 93 outcomes on $518.14 at $5.57 each, with a 7.02% return rate (28/399), which also meets the limit. Only the media asset varied, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "All $125 is allocated to ad_219 in California, the only funded placement, since the facts show no unfunded items and zero unallocated budget. Cost per outcome is the primary metric and the eligible Air Monarch IV return rate (limit 10% or less) is the secondary check; ad_219 shows $5.57 per outcome with a 7.02% return rate, which meets the limit."
+ },
+ "key": "90d02bbbc2b47192da7462e512271fb77ab66dea369187f78eb0818380ab2b78",
+ "label": "writer:case_78",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1434,
+  "output_tokens": 320
+ },
+ "usd": 0.0003162
+}

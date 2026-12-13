@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1619,
+   "output_tokens": 1824,
+   "status": "ok",
+   "usd": 0.0010867000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_536",
+    "finding": "arm_01: 34 outcomes on $362.20 at $10.65 each, with 0.00% live mode misrouting (0/275), meeting the <=2% limit. arm_02: 46 outcomes on $362.20 at $7.87 each, with 0.00% live mode misrouting (0/220), meeting the <=2% limit. The arms differed in CTA label and media asset, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "Nothing goes live today: allocations are empty and the placement note in scope_1333 excludes checkout capture, so ad_204 and ad_205 are not funded and the full $140 stays unallocated. The completed US Eastern A/B test showed cost per outcome of $10.65 for arm_01 versus $7.87 for arm_02, with both arms at 0.00% live mode misrouting, within the 2% limit, but the arms also differed in CTA label and media asset, so no single element can be credited. Keep the approved copy line 'Use the assigned Stripe Payment Link to complete a test-mode checkout.' fixed; the proposed 00:24–00:25 video opening test should wait until the checkout dependency is resolved."
+ },
+ "key": "029b5510a68691b36020223ebe53f9bcfe85bd8a114cd44a612c5382be7668c9",
+ "label": "writer:case_536",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1619,
+  "output_tokens": 1824
+ },
+ "usd": 0.0010867000000000001
+}

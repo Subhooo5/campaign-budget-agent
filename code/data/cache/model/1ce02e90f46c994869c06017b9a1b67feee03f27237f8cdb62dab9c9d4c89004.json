@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1023,
+   "output_tokens": 189,
+   "status": "ok",
+   "usd": 0.0081582
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 goes to ad_139 in the Northeast, which has the lower confirmed cost per outcome at $4.53 versus $6.04 for ad_140, and its workflow verification failure rate of 10.53% meets the 12% limit. ad_140 also meets the limit at 9.38% but costs more per outcome, so it gets no money. No budget is left unallocated. The facts include no past campaign report or comparable benchmark, so that report is not used to set this plan."
+ },
+ "key": "1ce02e90f46c994869c06017b9a1b67feee03f27237f8cdb62dab9c9d4c89004",
+ "label": "writer:case_314",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1023,
+  "output_tokens": 189
+ },
+ "usd": 0.0081582
+}

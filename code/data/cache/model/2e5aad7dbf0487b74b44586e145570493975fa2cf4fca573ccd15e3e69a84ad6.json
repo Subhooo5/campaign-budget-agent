@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1703,
+   "output_tokens": 247,
+   "status": "ok",
+   "usd": 0.0120382
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books the two-market bundle: $42 on ad_13 in Seattle and $58 on ad_12 in Boston, ranked by confirmed first fulfilled app orders and checked against the 10% seven-day uninstall limit. In Seattle, ad_13 had 23 confirmed orders at an 8% uninstall rate, and ad_12 in Boston had 18 at 8.33%. Both are within the limit. ad_12 is not funded in Seattle: its 30 orders came with a 12.07% uninstall rate, which misses the limit. The remaining $20 stays unallocated because the fixed booking options cannot be prorated."
+ },
+ "key": "2e5aad7dbf0487b74b44586e145570493975fa2cf4fca573ccd15e3e69a84ad6",
+ "label": "writer:case_442",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1703,
+  "output_tokens": 247
+ },
+ "usd": 0.0120382
+}

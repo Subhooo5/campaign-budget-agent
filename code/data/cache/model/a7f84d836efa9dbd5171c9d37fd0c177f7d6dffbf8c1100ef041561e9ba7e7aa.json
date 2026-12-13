@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "curved dark screen device",
+     "glowing teal oval light",
+     "green chat bubble",
+     "bronze metallic frame"
+    ],
+    "on_screen_text": [
+     "You're glowing",
+     "10:01 AM"
+    ],
+    "people": [],
+    "setting": "abstract 3D render with red-brown and pink background"
+   }
+  ]
+ },
+ "key": "a7f84d836efa9dbd5171c9d37fd0c177f7d6dffbf8c1100ef041561e9ba7e7aa",
+ "label": "media:media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 971,
+  "output_tokens": 114
+ },
+ "usd": 0.0032726
+}

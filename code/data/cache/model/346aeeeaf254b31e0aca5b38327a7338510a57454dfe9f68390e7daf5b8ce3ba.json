@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 886,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00019290000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $125 is funded in the Northeast for ad_50 (scope_1037), the only allocation, and it is the full budget with nothing left unallocated. The primary metric is net_value, which reached 7505.12 USD on 352 qualifying outcomes, and the late gift delivery rate of 5.19 percent is within the 8 percent limit. Nothing is unfunded, and no comparisons were completed, so the plan cannot show which arm wins."
+ },
+ "key": "346aeeeaf254b31e0aca5b38327a7338510a57454dfe9f68390e7daf5b8ce3ba",
+ "label": "writer:case_589",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 886,
+  "output_tokens": 183
+ },
+ "usd": 0.00019290000000000003
+}

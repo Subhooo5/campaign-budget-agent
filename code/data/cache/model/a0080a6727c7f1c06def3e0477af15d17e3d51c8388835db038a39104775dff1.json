@@ -1,0 +1,148 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "gray cap with gold patch",
+     "clear-framed glasses",
+     "red sign on wall"
+    ],
+    "on_screen_text": [
+     "I WAS"
+    ],
+    "people": [
+     "man in black shirt and gray cap facing camera, mouth open"
+    ],
+    "setting": "home room with cream wall and shelves"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "white browser header with small text",
+     "red sign on wall"
+    ],
+    "on_screen_text": [
+     "I USE"
+    ],
+    "people": [
+     "man in black shirt and gray cap facing camera, mouth open"
+    ],
+    "setting": "home room with cream wall and shelves"
+   },
+   {
+    "cta": [
+     "Pay with link"
+    ],
+    "frame_index": 2,
+    "objects": [
+     "Pay with link button",
+     "email input field",
+     "payment method selector",
+     "Card option with Visa and Mastercard logos",
+     "AU BECS Direct Debit option",
+     "WeChat option"
+    ],
+    "on_screen_text": [
+     "Pay with link",
+     "Or",
+     "Email",
+     "email@example.com",
+     "Payment method",
+     "Card",
+     "Card information",
+     "1234 1234 1234 1234",
+     "MM / YY",
+     "CVC",
+     "Cardholder name",
+     "Full name on card",
+     "Country or region",
+     "Australia",
+     "AU BECS Direct Debit",
+     "WeChat",
+     "CAN PAY"
+    ],
+    "people": [],
+    "setting": "online checkout form"
+   },
+   {
+    "cta": [
+     "Pay"
+    ],
+    "frame_index": 3,
+    "objects": [
+     "payment method selector",
+     "AU BECS Direct Debit form with BSB and account fields",
+     "WeChat option",
+     "Alipay option",
+     "Pay button",
+     "pointer cursor"
+    ],
+    "on_screen_text": [
+     "Or",
+     "Email",
+     "email@example.com",
+     "Payment method",
+     "Card",
+     "AU BECS Direct Debit",
+     "BSB number",
+     "018-800",
+     "Account number",
+     "000123456",
+     "Name on account",
+     "WeChat",
+     "Alipay",
+     "PREFER",
+     "Pay"
+    ],
+    "people": [],
+    "setting": "online checkout form"
+   },
+   {
+    "cta": [
+     "Continue with Alipay"
+    ],
+    "frame_index": 4,
+    "objects": [
+     "Pay with link button",
+     "payment method selector",
+     "Alipay selected",
+     "redirect notice icon",
+     "Continue with Alipay button",
+     "pointer cursor"
+    ],
+    "on_screen_text": [
+     "Pay with link",
+     "Or",
+     "Email",
+     "email@example.com",
+     "Payment method",
+     "Card",
+     "AU BECS Direct Debit",
+     "WeChat",
+     "Alipay",
+     "After submitting you will be redirected to securely complete your payment",
+     "EVEN",
+     "Continue with Alipay",
+     "Powered by stripe",
+     "Terms",
+     "Privacy"
+    ],
+    "people": [],
+    "setting": "online checkout form"
+   }
+  ]
+ },
+ "key": "a0080a6727c7f1c06def3e0477af15d17e3d51c8388835db038a39104775dff1",
+ "label": "media:media/stripe/share-a-payment-link-1683921193299585.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 4783,
+  "output_tokens": 785
+ },
+ "usd": 0.0008803299999999999
+}

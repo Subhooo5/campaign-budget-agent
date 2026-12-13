@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1132,
+   "output_tokens": 1223,
+   "status": "ok",
+   "usd": 0.0007375
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_438",
+    "finding": "arm_01: 72 outcomes on $597.90 ($8.30 each) with an 11.24% two channel publication failure rate (60/534), which meets the limit of 12%. arm_02: 156 outcomes on $597.90 ($3.83 each) with a 10.81% failure rate (72/666), which also meets the limit. Ad copy and CTA label both differed, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $135 goes to ad_163 in US Eastern (scope_179), with cost_per_outcome as the primary metric and a two channel publication failure rate at or below 12 percent as the secondary limit; ad_163 reached 3.83 per outcome and 10.81 percent failure. Nothing is left unfunded, and unallocated budget is $0. The single creative edit cannot be credited because ad copy and CTA label both changed, so the result applies to the full ads, and the facts only support repeating it in US Eastern."
+ },
+ "key": "1d7277b6ee05e1a4bdb4cb1e9bec78aa3f7e63d63998f5c39855a93d0991a76f",
+ "label": "writer:case_438",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1132,
+  "output_tokens": 1223
+ },
+ "usd": 0.0007375
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1652,
+   "output_tokens": 237,
+   "status": "ok",
+   "usd": 0.0116342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the 160 budget, 95 goes to ad_127 in Northeast (cost per outcome 4.73, substitution rate 7.98%) and 65 goes to ad_128 in Midwest (cost per outcome 7.27, substitution rate 7.62%), and both stay within the 10% featured bar substitution limit. ad_129 is not funded because its 15.38% substitution rate misses the limit, despite a lower cost per outcome of 3.38. No budget is left unallocated. The proposed isolated first-flavor shot comparison is only proposed and awaiting approval, so it does not change today's spend."
+ },
+ "key": "cc5b9bcde77d3e7c144c4c8b79fb5f20c40fa081da2dd784ae8d5da08e5b3429",
+ "label": "writer:case_100",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1652,
+  "output_tokens": 237
+ },
+ "usd": 0.0116342
+}

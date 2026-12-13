@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo E-Tech Electric van",
+     "Renault logo",
+     "blue brick building",
+     "green building"
+    ],
+    "on_screen_text": [
+     "RENAULT KANGOO",
+     "E-TECH ELECTRIC"
+    ],
+    "people": [],
+    "setting": "sunlit street with blue and green buildings"
+   }
+  ]
+ },
+ "key": "1d875b798777e74481007bc2e183d7aea4e3155f0159f36554a2e4364103e57a",
+ "label": "media:media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 123
+ },
+ "usd": 0.0020486
+}

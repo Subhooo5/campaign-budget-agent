@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1028,
+   "output_tokens": 235,
+   "status": "ok",
+   "usd": 0.0090982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD goes to ad_98 in Colorado, where it confirmed a cost per outcome of 4.5 USD per fulfilled first app order from a new install and a seven-day uninstall rate of 7.02 percent, within the 10 percent limit. ad_97 matched it at 4.5 USD and also met the limit at 7.41 percent, but the plan funds ad_98, whose copy keeps the first app order browsing wording visible. No completed comparison isolates moving the first-order cue earlier, so the facts cannot say whether it reduces low-intent installs. Nothing is left unallocated."
+ },
+ "key": "5b068086fc53a21a41295f437d76d6a2f8b56e900b66d2f0fec8cb1fa92821fa",
+ "label": "writer:case_157",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1028,
+  "output_tokens": 235
+ },
+ "usd": 0.0090982
+}

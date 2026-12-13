@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_599",
+ "creative_gate": [
+  {
+   "ad": "ad_58",
+   "matched": [
+    "calendar-first (copy)",
+    "no checklist (absent)"
+   ],
+   "score": 2,
+   "unmatched": [
+    "text",
+    "proof"
+   ]
+  },
+  {
+   "ad": "ad_61",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "calendar-first",
+    "text",
+    "proof",
+    "no checklist"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use calendar-first text proof with no checklist.",
+   "source": "case_599",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_61",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1358"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_58",
+   "rank": 5.542666666666666,
+   "scope": "scope_1358"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-04-09",
+  "brief": "campaign_13",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2342",
+   "delivery_2343",
+   "delivery_2344"
+  ],
+  "scopes": [
+   "scope_1358",
+   "scope_1359"
+  ]
+ },
+ "shared_cap_used": null
+}

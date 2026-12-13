@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1457,
+   "output_tokens": 370,
+   "status": "parse_error",
+   "usd": 0.00034350000000000006
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1870,
+   "output_tokens": 214,
+   "status": "ok",
+   "usd": 0.00030680000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_01 receives $47 in New York City and ad_05 receives $68 in Chicago, with cost per confirmed eligible kit request as the primary metric and kit eligibility rejection rate at or below 12% as the secondary limit. Ad_05 is not funded in New York City because its secondary result of 14.29 misses the limit. The remaining $51 is unallocated because the proposed comparison's estimated cost of $50 fits within available test funds and its result date of 2026-01-31 meets the use-by date, so that budget is held for the test."
+ },
+ "key": "c076e52d5a11f51c2b412e594e386ff0bdb378a748fef24f7a3b89654acfcbe7",
+ "label": "writer:case_50",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1870,
+  "output_tokens": 214
+ },
+ "usd": 0.00030680000000000003
+}

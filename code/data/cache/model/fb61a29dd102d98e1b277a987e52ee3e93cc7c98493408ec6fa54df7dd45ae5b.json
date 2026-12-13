@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1526,
+   "output_tokens": 292,
+   "status": "parse_error",
+   "usd": 0.00031140000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1861,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.0002904
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $60 goes to ad_41 in California and the $90 to ad_42 in Texas, chosen on cost per outcome (4.63 and 6.79 USD) with the eligible Fold8 return rate under the 10% limit (5.56% and 6.67%). ad_45 is not funded because its return rate of 15% misses the limit, and $10 stays unallocated. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "fb61a29dd102d98e1b277a987e52ee3e93cc7c98493408ec6fa54df7dd45ae5b",
+ "label": "writer:case_533",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1861,
+  "output_tokens": 183
+ },
+ "usd": 0.0002904
+}

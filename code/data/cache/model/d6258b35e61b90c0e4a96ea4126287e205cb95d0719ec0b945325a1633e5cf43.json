@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1133,
+   "output_tokens": 342,
+   "status": "ok",
+   "usd": 0.0002971
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_471",
+    "finding": "arm_01 had 112 outcomes on $981.60, a cost of $8.76 each, and an eligible case return rate of 8.74% (72/824), which meets the 10% limit. arm_02 had 184 outcomes on $981.60, a cost of $5.33 each, and an eligible case return rate of 9.20% (64/696), which also meets the 10% limit. The only varied element was the ad copy, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The plan funds ad_153 in Mumbai with the full $150 budget, and nothing is left unallocated. Cost per retained eligible Stack case order is the primary metric, and eligible case return rate at or below 10% is the secondary limit check. No ads are left unfunded. The request asks about applying a creative edit in Mumbai, which the facts do not directly confirm, so that question cannot be fully answered from the facts."
+ },
+ "key": "d6258b35e61b90c0e4a96ea4126287e205cb95d0719ec0b945325a1633e5cf43",
+ "label": "writer:case_471",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1133,
+  "output_tokens": 342
+ },
+ "usd": 0.0002971
+}

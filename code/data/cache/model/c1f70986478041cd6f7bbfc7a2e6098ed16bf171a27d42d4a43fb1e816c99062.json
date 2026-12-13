@@ -1,0 +1,73 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "phone showing review order screen",
+     "Iced Gingerbread Chai Latte cup",
+     "Iced Caffé Latte cup",
+     "gold star sparkle decorations"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[HAPPY MUSIC]",
+     "485★",
+     "Review order (2)",
+     "Label",
+     "Circle C Ecarpment",
+     "1.5 mi",
+     "Label",
+     "In store",
+     "5–8 mins",
+     "or reschedule",
+     "Iced Gingerbread Chai Latte",
+     "Grande 16 fl oz",
+     "310 calories",
+     "200★ item",
+     "$5.45",
+     "Iced Caffé Latte",
+     "Grande 16 fl oz",
+     "350 calories",
+     "200★ item",
+     "$5.25"
+    ],
+    "people": [],
+    "setting": "beige studio background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "phone showing review order screen",
+     "pink holiday cold drink with whipped cream and gold sprinkles",
+     "green straw drink with sprinkles",
+     "iced drink with foam",
+     "gold star sparkle decorations"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[HAPPY MUSIC]",
+     "485★",
+     "Review order (2)",
+     "Label",
+     "Circle C Ecarpment",
+     "1.5 mi"
+    ],
+    "people": [],
+    "setting": "beige studio background"
+   }
+  ]
+ },
+ "key": "c1f70986478041cd6f7bbfc7a2e6098ed16bf171a27d42d4a43fb1e816c99062",
+ "label": "media:media/starbucks/payment-and-rewards-1154833236943632.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 945
+ },
+ "usd": 0.00067443
+}

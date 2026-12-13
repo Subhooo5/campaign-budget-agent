@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1624,
+   "output_tokens": 510,
+   "status": "ok",
+   "usd": 0.0004302
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_197",
+   "element": "first sentence of the copy",
+   "proposed_change": "Confirm which of your household’s unlocked phones qualify before transferring four lines.",
+   "reason": "ad_197 produced 26 outcomes at $23.07 each versus 19 outcomes at $31.57 for ad_196, so the CTA-matched copy line is a candidate for a single-word wording test while the CTA stays fixed.",
+   "reference": "Check which of your household’s unlocked phones qualify before transferring four lines."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_127",
+    "finding": "arm_01 (CTA variant) produced 19 outcomes on $599.76 spend, a cost per outcome of $31.57, and a number transfer failure rate of 7.35% (25/340), which meets the <=10% limit. arm_02 produced 26 outcomes on $599.76, a cost per outcome of $23.07, and a number transfer failure rate of 6.45% (24/372), which also meets the <=10% limit. The only element varied was the CTA label, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "No allocations are funded because the placement note requirement is not shown in scope_1122 for either ad, so the full $145 budget stays unallocated until that dependency is resolved. The completed A/B test (ab-test_127) compared CTA labels; arm_02 showed lower cost per outcome and both arms met the 10% number transfer failure limit."
+ },
+ "key": "ca887bfd41ad6bd9c60beca0e8aae49c6152ad991dd0889465ae9dc858a779b9",
+ "label": "writer:case_127",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1624,
+  "output_tokens": 510
+ },
+ "usd": 0.0004302
+}

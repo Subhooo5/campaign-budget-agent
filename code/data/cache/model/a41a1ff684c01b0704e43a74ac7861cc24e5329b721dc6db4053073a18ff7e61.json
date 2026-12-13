@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 108,
+   "status": "ok",
+   "usd": 0.0036065999999999997
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo Van",
+     "Renault diamond logo",
+     "KANGOO VAN license plate"
+    ],
+    "on_screen_text": [
+     "RENAULT",
+     "KANGOO VAN"
+    ],
+    "people": [],
+    "setting": "studio grey gradient background"
+   }
+  ]
+ },
+ "key": "a41a1ff684c01b0704e43a74ac7861cc24e5329b721dc6db4053073a18ff7e61",
+ "label": "media:media/renault/discover-kangoo-28046608111677272.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 108
+ },
+ "usd": 0.0036065999999999997
+}

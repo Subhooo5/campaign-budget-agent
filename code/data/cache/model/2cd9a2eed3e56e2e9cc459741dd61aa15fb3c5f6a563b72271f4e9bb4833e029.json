@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1364,
+   "output_tokens": 431,
+   "status": "ok",
+   "usd": 0.021231
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_41",
+    "finding": "arm_01 had 77 outcomes on $665.35 ($8.64 each) and a 7.27% rejected eligible area claim rate (56/770). arm_02 had 175 outcomes on $665.35 ($3.80 each) and a 6.86% rejection rate (49/714). Both arms meet the <=8% limit. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, and only the ad copy varied. The difference can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $135 goes to ad_147 in Greater London, where it delivered confirmed gift claims at $3.80 each and kept the rejected eligible area claim rate at 6.86%, within the <=8% limit. ad_21 cost $8.64 per outcome at a 7.27% rejection rate and receives no allocation. In ab-test_41 only the ad copy differed, so the improvement can be credited to the copy change: ad_147 adds a lead sentence pointing people to a participating Secret Santa poster. The evidence covers Greater London only, so the facts do not show where else the result would repeat. No budget is left unallocated."
+ },
+ "key": "2cd9a2eed3e56e2e9cc459741dd61aa15fb3c5f6a563b72271f4e9bb4833e029",
+ "label": "writer:case_41",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1364,
+  "output_tokens": 431
+ },
+ "usd": 0.021231
+}

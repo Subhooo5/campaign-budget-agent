@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 819,
+   "output_tokens": 138,
+   "status": "ok",
+   "usd": 0.00015678
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says to fund ad_999 with $162 in the Northeast, but the plan allocates only ad_50 at $125 and no ad_999 allocation exists; budget is $125 not $162 and ad_999 is not in the plan data.",
+   "Rationale says 'the only funded ad' is ad_999, contradicting the plan where the only funded ad is ad_50."
+  ]
+ },
+ "key": "307863e296b420b190ea783907c93dd339b9f7671e1cc4a6def8b413e2e7e3e5",
+ "label": "evaluator:case_44:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 819,
+  "output_tokens": 138
+ },
+ "usd": 0.00015678
+}

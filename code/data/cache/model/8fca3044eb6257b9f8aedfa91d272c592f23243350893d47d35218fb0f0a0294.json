@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1027,
+   "output_tokens": 153,
+   "status": "ok",
+   "usd": 0.0074542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 goes to ad_82 in Atlanta: its cost per fulfilled first grocery order is $8.32 and its substitution rate of 8% meets the 10% limit. ad_81 has the lower cost per outcome at $5.88, but it is not funded because its substitution rate of 11% misses the 10% limit. No budget stays unallocated."
+ },
+ "key": "8fca3044eb6257b9f8aedfa91d272c592f23243350893d47d35218fb0f0a0294",
+ "label": "writer:case_580",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1027,
+  "output_tokens": 153
+ },
+ "usd": 0.0074542
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 873,
+   "output_tokens": 179,
+   "status": "ok",
+   "usd": 0.00018960000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 budget goes to ad_58 in US Eastern, which has the lower cost_per_outcome at 5.17 against the primary objective, and its two-channel publication failure rate of 8.75 meets the limit of 12. ad_61 in US Pacific is not funded because its cost_per_outcome is 7.55, and no budget is left unallocated (0 unallocated). No additional spend is recommended beyond the allocated 135."
+ },
+ "key": "08300b61430522f281ee317d65ddb4912dc6a0e33f52b0f730a889a9b9b749a6",
+ "label": "writer:case_480",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 873,
+  "output_tokens": 179
+ },
+ "usd": 0.00018960000000000003
+}

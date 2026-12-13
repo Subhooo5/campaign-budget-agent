@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1243,
+   "output_tokens": 403,
+   "status": "parse_error",
+   "usd": 0.00033860000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1710,
+   "output_tokens": 286,
+   "status": "ok",
+   "usd": 0.00032680000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_139",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run the assigned steps and check that the result matches the expected output in your practice organization.",
+   "reason": "The test asks whether a result verification cue improves completed practice runs, and ad_139 currently has a 9.15 percent verification failure rate against the 12 limit.",
+   "reference": "Run the assigned steps and check the result in your practice organization."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The plan funds ad_139 in Northeast with $75 and ad_140 in West Coast with $40, leaving $15 of the $130 budget unallocated. Primary metric is cost_per_outcome, with workflow_verification_failure_rate at or below 12% as the secondary limit check; both ads meet it, so both are funded."
+ },
+ "key": "be8cf169d4bb7a965deb07b3ddb7343a900ac331e0c28b34e877c331276395d1",
+ "label": "writer:case_221",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1710,
+  "output_tokens": 286
+ },
+ "usd": 0.00032680000000000003
+}

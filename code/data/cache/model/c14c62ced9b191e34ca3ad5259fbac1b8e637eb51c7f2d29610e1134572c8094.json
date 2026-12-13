@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1210,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.0002143
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_46 in Northeast with 60 USD and ad_47 in West Coast with 35 USD, using cost_per_outcome as the primary metric with failed_guide_delivery_rate at or below the 8 percent limit as the secondary check. Both funded ads meet the limit, and 25 USD stays unallocated because the facts do not support placing it in a further approved market."
+ },
+ "key": "c14c62ced9b191e34ca3ad5259fbac1b8e637eb51c7f2d29610e1134572c8094",
+ "label": "writer:case_396",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1210,
+  "output_tokens": 161
+ },
+ "usd": 0.0002143
+}

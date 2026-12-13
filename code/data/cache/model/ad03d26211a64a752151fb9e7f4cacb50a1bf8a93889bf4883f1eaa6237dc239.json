@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 947,
+   "output_tokens": 379,
+   "status": "parse_error",
+   "usd": 0.000297
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1369,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.0002357
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget is funded in the Northeast for ad_127 under scope_352, with no amount left unallocated. The primary metric is cost_per_outcome, which came in at 3.53 USD across 22 qualifying outcomes, and the featured_bar_substitution_rate secondary check reads 7.27 percent against a limit of 10 percent, so it passes. No other option is funded, and no budget is held back."
+ },
+ "key": "ad03d26211a64a752151fb9e7f4cacb50a1bf8a93889bf4883f1eaa6237dc239",
+ "label": "writer:case_74",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1369,
+  "output_tokens": 172
+ },
+ "usd": 0.0002357
+}

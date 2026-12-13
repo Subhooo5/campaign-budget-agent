@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1166,
+   "output_tokens": 331,
+   "status": "ok",
+   "usd": 0.0002949
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_48",
+    "finding": "arm_01 produced 44 outcomes on $342.36 ($7.78 each) with a qualified demo no-show rate of 18.75% (33/176), meeting the <=20% limit. arm_02 produced 100 outcomes on $342.36 ($3.42 each) with a rate of 19.20% (24/125), also meeting the limit. Only the ad copy differed, so the difference can be credited to the copy. The result applies to the Northeast market only."
+   }
+  ],
+  "rationale": "The full budget of $130 is funded in the Northeast for ad_160, the only allocation, with cost_per_outcome as the primary metric and qualified demo no-show rate at or below 20% as the secondary limit check. Nothing is left unfunded or unallocated, so no budget is held back. The client's question is answered by the comparison: the edit can be credited only in the Northeast test."
+ },
+ "key": "7325fb8252a4a9f3dd800eed68db9bcd2a2e4bbda411f680b4135cc69cfb6b5b",
+ "label": "writer:case_48",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1166,
+  "output_tokens": 331
+ },
+ "usd": 0.0002949
+}

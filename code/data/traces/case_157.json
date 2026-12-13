@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_157",
+ "creative_gate": [
+  {
+   "ad": "ad_97",
+   "matched": [
+    "first (copy)",
+    "app (copy)",
+    "order (copy)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "browsing"
+   ]
+  },
+  {
+   "ad": "ad_98",
+   "matched": [
+    "first (copy)",
+    "app (copy)",
+    "order (copy)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "browsing"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use first app order browsing wording and visual.",
+   "source": "case_157",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_98",
+   "rank": 4.5015789473684205,
+   "scope": "scope_1141"
+  },
+  {
+   "ad": "ad_97",
+   "rank": 4.5015789473684205,
+   "scope": "scope_1141"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-10-16",
+  "brief": "campaign_21",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2044",
+   "delivery_2045",
+   "delivery_2046"
+  ],
+  "scopes": [
+   "scope_1141",
+   "scope_1142"
+  ]
+ },
+ "shared_cap_used": null
+}

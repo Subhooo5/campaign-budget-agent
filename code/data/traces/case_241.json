@@ -1,0 +1,91 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_241",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The sponsor has cleared only the financial-services PDF and its matching cover.",
+   "source": "ad-limit_875",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The sponsor has cleared only the financial-services PDF and its matching cover.",
+   "source": "ad-limit_877",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The visible cover must be the general edition, with no \u201cfor Financial Services\u201d label.",
+   "source": "ad-limit_879",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The visible cover must be the general edition, with no \u201cfor Financial Services\u201d label.",
+   "source": "ad-limit_880",
+   "template": "l_req_must"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_210",
+   "reason": "placement note excludes for Financial Services label (tag on_screen_text)",
+   "scope": "scope_1186"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_210",
+   "excluded_reason": "placement note excludes for Financial Services label (tag on_screen_text)",
+   "log": [
+    "general edition cover (tag objects)",
+    "excluded present: for Financial Services label (tag on_screen_text)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1186"
+  },
+  {
+   "ad": "ad_211",
+   "excluded_reason": null,
+   "log": [
+    "general edition cover (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1186"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_211",
+   "rank": 8.21264705882353,
+   "scope": "scope_1186"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_875",
+   "ad-limit_877",
+   "ad-limit_879",
+   "ad-limit_880"
+  ],
+  "as_of": "2026-02-20",
+  "brief": "campaign_05",
+  "comparisons": [
+   "ab-test_241"
+  ],
+  "deliveries": [
+   "delivery_2107",
+   "delivery_2108",
+   "delivery_2109"
+  ],
+  "scopes": [
+   "scope_1186",
+   "scope_1187"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['10']"
+   ],
+   "input_tokens": 1214,
+   "output_tokens": 186,
+   "status": "parse_error",
+   "usd": 0.0088622
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1446,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.0096302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of it: $62 goes to ad_11 in Twin Cities, which has 12 confirmed outcomes and a late gift fulfillment rate of 3.54%, within the 6% limit. ad_09 is not funded because its outcome was still pending at the cutoff, even though its late gift fulfillment rate of 2.96% meets the limit. The remaining $63 stays unallocated because no other confirmed option qualifies today."
+ },
+ "key": "d63089bf473094426e4444f34472d7dbb0b5e05322bbbc4a65a31f9df9b7171e",
+ "label": "writer:case_597",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1446,
+  "output_tokens": 178
+ },
+ "usd": 0.0096302
+}

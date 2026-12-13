@@ -1,0 +1,93 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_192",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The training-story slot needs the forward-facing outdoor running footage with the training caption.",
+   "source": "ad-limit_821",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The training-story slot needs the forward-facing outdoor running footage with the training caption.",
+   "source": "ad-limit_823",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+   "source": "ad-limit_825",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+   "source": "ad-limit_826",
+   "template": "l_req_requires"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_200",
+   "excluded_reason": null,
+   "log": [
+    "blue open-ear clip (copy)",
+    "missing: side-on view",
+    "missing: wearer moving"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1161"
+  },
+  {
+   "ad": "ad_201",
+   "excluded_reason": null,
+   "log": [
+    "blue open-ear clip (copy)",
+    "missing: side-on view",
+    "missing: wearer moving"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1161"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_201",
+   "rank": 9.937826086956523,
+   "scope": "scope_1161"
+  },
+  {
+   "ad": "ad_200",
+   "rank": 13.445294117647059,
+   "scope": "scope_1161"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_821",
+   "ad-limit_823",
+   "ad-limit_825",
+   "ad-limit_826"
+  ],
+  "as_of": "2026-07-16",
+  "brief": "campaign_25",
+  "comparisons": [
+   "ab-test_192"
+  ],
+  "deliveries": [
+   "delivery_2072",
+   "delivery_2073",
+   "delivery_2074"
+  ],
+  "scopes": [
+   "scope_1161",
+   "scope_1162"
+  ]
+ },
+ "shared_cap_used": null
+}

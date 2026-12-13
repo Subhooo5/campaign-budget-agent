@@ -1,0 +1,57 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_487",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Require at least 9 confirmed outcomes before funding an unproven option.",
+   "source": "case_487",
+   "template": "min_outcomes"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_01",
+   "reason": "outcome pending at the cutoff",
+   "scope": "scope_576"
+  }
+ ],
+ "min_outcomes": [
+  {
+   "ad": "ad_05",
+   "confirmed": 11,
+   "passes": true,
+   "required": 9,
+   "scope": "scope_576"
+  }
+ ],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_05",
+   "rank": 8.122727272727273,
+   "scope": "scope_576"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_114"
+  ],
+  "as_of": "2026-01-27",
+  "brief": "campaign_01",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1190",
+   "delivery_1191"
+  ],
+  "scopes": [
+   "scope_576"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1175,
+   "output_tokens": 360,
+   "status": "ok",
+   "usd": 0.0003103
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_479",
+    "finding": "arm_01 produced 108 outcomes at $10.28 each with a 9.32% eligible Soundgear Clips return rate (44/472), which meets the 10% limit. arm_02 produced 189 outcomes at $5.87 each with an 8.74% return rate (54/618), which also meets the limit. Only the ad copy varied between arms, with CTA, media asset, audience, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "The full $150 budget is funded in California for ad_181 under scope_227, with no budget left unallocated. Cost per outcome is the primary metric, and the eligible Soundgear Clips return rate must stay at or below 10 percent as the secondary check. ad_117 is not funded and no other ads are funded. The A/B report covers retained orders, but the request asks to apply a creative edit before the next flight, which the facts do not support as a confirmed change."
+ },
+ "key": "38bb6d68e01fe9af16d943fdd041bab94ef94d8b9de00273aa5c61d10f4edabf",
+ "label": "writer:case_479",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1175,
+  "output_tokens": 360
+ },
+ "usd": 0.0003103
+}

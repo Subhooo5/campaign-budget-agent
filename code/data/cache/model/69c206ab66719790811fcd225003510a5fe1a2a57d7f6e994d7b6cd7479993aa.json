@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3158,
+   "output_tokens": 405,
+   "status": "ok",
+   "usd": 0.0210182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "In US Pacific, ad_58 has the most confirmed two-channel publishes (20) at $3.1 per outcome, but it does not qualify: its 80% publish success rate misses the 89% floor. Funding goes to ad_60 in US Eastern ($88; $4.31 per outcome, 94.12%) and ad_59 in US Pacific ($69; $4.29 per outcome, 94.44%), the lowest-cost ads that clear the floor. ad_58 and ad_61 miss the floor in both regions, and ad_59 (Eastern) and ad_62 (Pacific) had results still pending at the cutoff. The remaining $3 stays unallocated."
+ },
+ "key": "69c206ab66719790811fcd225003510a5fe1a2a57d7f6e994d7b6cd7479993aa",
+ "label": "writer:case_14",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3158,
+  "output_tokens": 405
+ },
+ "usd": 0.0210182
+}

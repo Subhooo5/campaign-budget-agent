@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 931,
+   "output_tokens": 747,
+   "status": "ok",
+   "usd": 0.00047940000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD is funded for ad_54 in the Northeast region, which had the lower primary cost_per_outcome of 4.6 USD against 5.75 USD for ad_55, and its qualified_demo_no_show_rate of 18.42 percent meets the 20 percent limit. Ad_55 receives no allocation, and no budget is left unallocated. The past campaign report is not in the facts, so the facts cannot confirm it as a usable benchmark for this client."
+ },
+ "key": "5834d7c0f1cf9005005d1b350eb80008c4b635dd34e15ea40c54eb7d98eb5023",
+ "label": "writer:case_133",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 931,
+  "output_tokens": 747
+ },
+ "usd": 0.00047940000000000005
+}

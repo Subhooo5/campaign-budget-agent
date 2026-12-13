@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_103 is funded, with $77 in Orange County, because it has the lowest confirmed cost per outcome that also meets the 9% paid pickup cancellation limit at 4.55%. Ad_102 is not funded in Orange County because its cancellation rate of 19.35% misses the limit, and no ad is funded in Los Angeles because its scope cap has no room. Of the $137 budget, $60 stays unallocated."
+ },
+ "key": "e0ef2a1afeef8983a16b9c8abcd4a0b42e5e93277f2e46c6c6af542a80a21fd0",
+ "label": "writer:case_23",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3677,
+  "output_tokens": 179
+ },
+ "usd": 0.00047000000000000004
+}

@@ -1,0 +1,412 @@
+{
+ "_note": "Hand labels for every queued sentence in the 37 sample questions (read 2026-12-13). Each lists the kinds that are correct; none of these sentences states a new gate, creative requirement or booking option.",
+ "labels": {
+  "case_01": {
+   "Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_02": {
+   "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_03": {
+   "Target has a Chicago holiday pickup slot open.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Then book the slot and account for the Twin Cities balance.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_04": {
+   "Store ops needs a Seattle Starbucks booking today.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Boston is closed for this buy.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_05": {
+   "Use the reviewed rejection counts and leave room where a booking cap binds.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_06": {
+   "Build it from the two approved deliveries and explain how that figure differs from the form-submission story.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Then split the $160 using each market's own failed-delivery check and cap.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_07": {
+   "Billing will credit a household after all four lines are active and the required ports are complete.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_08": {
+   "Explain what that would mean for release approval and show where the unused dollars sit today.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_10": {
+   "Use the approved return cohorts in both markets.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_11": {
+   "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_12": {
+   "Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_13": {
+   "Ramp needs a signed media plan before the demo-buy deadline.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Explain separately what blocks the Northeast and West Coast.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_14": {
+   "Reserve the new inventory for the prompts that actually clear the publication floor in the Eastern and Pacific audiences.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_15": {
+   "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_17": {
+   "One Amul market wants to lift the local creative straight into the other parlour's ad slot.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_18": {
+   "Use the approved Greater London and West Midlands reports.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_20": {
+   "Show the share of that ad's observed order starts that reached delivery in each approved scope, and build the two bookings from the paid, delivered result.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_21": {
+   "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_22": {
+   "Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_24": {
+   "Identify a concrete example of each reporting state and explain how the two states affect today's approval.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_25": {
+   "Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Apply the operator in the request and reserve the supported spend.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_26": {
+   "Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_27": {
+   "Pick the funded New York and Massachusetts variants and give the observed net contribution for each at the stated unit value.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_29": {
+   "Identify the highest verified-publish count in the archive and explain why that scope cannot get this money.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_33": {
+   "Meesho's first-order ad mentions free delivery alongside several incentives.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Propose an approved delivery-message test alongside the client-funded booking.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_35": {
+   "The cheaper West Midlands Renault dealer has stopped taking appointments.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_636": {
+   "First book the current Copilot ad with mature results up to the Northeast rollout cap.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ],
+   "Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  },
+  "case_637": {
+   "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.": [
+    "framing",
+    "outcome_definition",
+    "restates_rule",
+    "test_terms",
+    "test_question",
+    "test_condition",
+    "other"
+   ]
+  }
+ }
+}

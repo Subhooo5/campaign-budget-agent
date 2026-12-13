@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white leaping cat logo",
+     "silver boombox on wooden bench",
+     "red speaker cabinet",
+     "vintage metal fan",
+     "metal rolling cart",
+     "framed posters on wall",
+     "red sneakers",
+     "navy patterned tracksuit with orange stripes",
+     "red striped top and long red skirt"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red striped top and long red skirt standing",
+     "man in navy patterned tracksuit and cap seated on red speaker"
+    ],
+    "setting": "studio room with beige wall and props"
+   }
+  ]
+ },
+ "key": "447c0b366e2d87bf6095d0392e56e4b48e13fab800300106497c755660f4bea2",
+ "label": "media:media/puma/app-early-access-1829335934289583.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 292,
+  "output_tokens": 498
+ },
+ "usd": 0.00028773000000000004
+}

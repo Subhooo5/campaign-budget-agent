@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1085,
+   "output_tokens": 212,
+   "status": "ok",
+   "usd": 0.008866200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We can commit $65 now to ad_55 in the Northeast, where its confirmed cost per outcome is $9.86 across 50 qualifying outcomes and its qualified demo no-show rate of 18.06% meets the 20% limit. ad_54 is not funded because its outcome was still pending at the cutoff, even though its no-show rate of 17.65% meets the limit. The remaining $65 stays unallocated until ad_54 has a confirmed result. No comparison has completed, so there is no test result yet to justify revising the next creative."
+ },
+ "key": "ec9cc4d5e6114fa169e54676cf7340a173a90db292b7ba5617ead1a7e5eabcab",
+ "label": "writer:case_235",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1085,
+  "output_tokens": 212
+ },
+ "usd": 0.008866200000000001
+}

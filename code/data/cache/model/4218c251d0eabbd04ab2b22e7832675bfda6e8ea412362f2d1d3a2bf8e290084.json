@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1087,
+   "output_tokens": 310,
+   "status": "parse_error",
+   "usd": 0.0002765
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1440,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00024280000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget is allocated to ad_128 in the Northeast (scope_475), which has the higher primary net_value of 610.28 versus 341.88 for ad_127. Both arms meet the secondary limit of featured_bar_substitution_rate <= 10 percent, with ad_128 at 7.46 and ad_127 at 7.69. Nothing is unfunded and unallocated budget is 0."
+ },
+ "key": "4218c251d0eabbd04ab2b22e7832675bfda6e8ea412362f2d1d3a2bf8e290084",
+ "label": "writer:case_291",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1440,
+  "output_tokens": 172
+ },
+ "usd": 0.00024280000000000002
+}

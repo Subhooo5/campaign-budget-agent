@@ -1,0 +1,100 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_75",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Artwork must show a team, project or key-level ownership breakdown.",
+   "source": "ad-limit_638",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "Artwork must show a team, project or key-level ownership breakdown.",
+   "source": "ad-limit_641",
+   "template": "l_req_must"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_55",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1102"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button?",
+   "source": "case_75"
+  },
+  {
+   "sentence": "Say what visual cue must survive a refresh.",
+   "source": "case_75"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_54",
+   "excluded_reason": null,
+   "log": [
+    "team ownership breakdown (tag on_screen_text)",
+    "project ownership breakdown (tag on_screen_text)",
+    "key-level ownership breakdown (tag on_screen_text)"
+   ],
+   "matched_required": 3,
+   "scope": "scope_1102"
+  },
+  {
+   "ad": "ad_55",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: team ownership breakdown",
+    "missing: project ownership breakdown",
+    "missing: key-level ownership breakdown"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1102"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button?",
+   "framing"
+  ],
+  [
+   "Say what visual cue must survive a refresh.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_54",
+   "rank": 12.58,
+   "scope": "scope_1102"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_637",
+   "ad-limit_638",
+   "ad-limit_640",
+   "ad-limit_641"
+  ],
+  "as_of": "2026-01-15",
+  "brief": "campaign_12",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1989",
+   "delivery_1990",
+   "delivery_1991"
+  ],
+  "scopes": [
+   "scope_1102",
+   "scope_1103"
+  ]
+ },
+ "shared_cap_used": null
+}

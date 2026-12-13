@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1054,
+   "output_tokens": 232,
+   "status": "parse_error",
+   "usd": 0.00023420000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1329,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.00023420000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The California allocation of 125 USD goes to ad_92 for scope_389, which has the primary net_value of 4265.13 USD from 221 qualifying outcomes on 1480.87 USD spend and meets the secondary limit at 7.14 percent against a 10 percent maximum. The budget is fully allocated, so nothing is left unallocated; ad_93 is not funded in the facts and no reason for its exclusion is given."
+ },
+ "key": "f70f930006268edc071b023fc76caf3a1baccdd267827bca84d37179b8b24a79",
+ "label": "writer:case_145",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1329,
+  "output_tokens": 177
+ },
+ "usd": 0.00023420000000000003
+}

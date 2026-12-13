@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1021,
+   "output_tokens": 233,
+   "status": "parse_error",
+   "usd": 0.00023140000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1297,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.00023500000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_11 in Twin Cities with 62 of the 125 budget, since it has 12 confirmed qualifying outcomes and meets the late gift fulfillment limit of 6 at 3.54 percent. ad_09 is not funded because its outcome is still pending at the cutoff. The remaining 63 stays unallocated because the facts do not provide a funded option that meets the requirements, so this is not a full commitment of the $125 today."
+ },
+ "key": "170bfc79258a32a030b7165b8ce6f3997da09a7107e68c4bcd0ffb46d0efef00",
+ "label": "writer:case_597",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1297,
+  "output_tokens": 185
+ },
+ "usd": 0.00023500000000000002
+}

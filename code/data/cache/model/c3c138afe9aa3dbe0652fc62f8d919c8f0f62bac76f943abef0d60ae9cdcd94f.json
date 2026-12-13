@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "server racks",
+     "black server cabinets",
+     "gold-colored panels on racks",
+     "network cables",
+     "raised white floor grating",
+     "ceiling light fixtures"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "data center aisle"
+   }
+  ]
+ },
+ "key": "c3c138afe9aa3dbe0652fc62f8d919c8f0f62bac76f943abef0d60ae9cdcd94f",
+ "label": "media:media/nvidia/ai-factory-roi-1124811817134233.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 101
+ },
+ "usd": 0.00011123
+}

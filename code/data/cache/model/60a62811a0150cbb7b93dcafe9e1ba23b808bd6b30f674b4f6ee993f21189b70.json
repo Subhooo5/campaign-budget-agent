@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "orange phone with clear case",
+     "black phone with case",
+     "yellow-green phone with case",
+     "tablet with keyboard case",
+     "white AirTag tracker"
+    ],
+    "on_screen_text": [
+     "Give the gift of whoa!"
+    ],
+    "people": [],
+    "setting": "beige background with two green tiles"
+   }
+  ]
+ },
+ "key": "60a62811a0150cbb7b93dcafe9e1ba23b808bd6b30f674b4f6ee993f21189b70",
+ "label": "media:media/target/apple-holiday-assortment-1332346628909092.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 116
+ },
+ "usd": 0.0019786
+}

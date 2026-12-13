@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 948,
+   "output_tokens": 220,
+   "status": "parse_error",
+   "usd": 0.00021760000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1211,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00021590000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_76 in West Midlands with $77 of the $155 budget, optimizing cost per attended eligible test drive (primary) with dealer no-show rate at or below 18 percent as the secondary limit check. ad_75 in Greater London is not funded because its ad limit is $0. The remaining $78 stays unallocated because the facts give no further eligible funded scope for it."
+ },
+ "key": "afa6eb6416b36fa142f96ad7ddaf8a9fcba02e4cdb3fe973a553995738fd64b5",
+ "label": "writer:case_629",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1211,
+  "output_tokens": 164
+ },
+ "usd": 0.00021590000000000004
+}

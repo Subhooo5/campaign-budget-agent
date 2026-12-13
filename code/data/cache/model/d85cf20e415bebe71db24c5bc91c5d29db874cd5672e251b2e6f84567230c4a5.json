@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1545,
+   "output_tokens": 540,
+   "status": "parse_error",
+   "usd": 0.0004373
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2136,
+   "output_tokens": 412,
+   "status": "ok",
+   "usd": 0.00043240000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_216",
+    "finding": "arm_01: 69 qualifying outcomes on 775.44 USD spend, cost per outcome 11.24 USD; eligible fold8 return rate 7.46 percent (40 of 536), meets the 10 percent limit. arm_02: 93 qualifying outcomes on 775.44 USD spend, cost per outcome 8.34 USD; eligible fold8 return rate 6.56 percent (28 of 427), meets the 10 percent limit. Both arms held copy, CTA, media asset, audience, language setting, market, placement and arm spend fixed, and the facts list no varied elements, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "Budget of 160 USD goes to ad_195 in California (scope_1169), the only funded allocation, with all 160 allocated and nothing left unallocated. The primary metric is cost per outcome, and the eligible fold8 return rate must stay at or below 10 percent; ad_195 meets that limit in the completed comparison. ad_194 is not funded, and the facts give no reason beyond its absence from the allocations."
+ },
+ "key": "d85cf20e415bebe71db24c5bc91c5d29db874cd5672e251b2e6f84567230c4a5",
+ "label": "writer:case_216",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2136,
+  "output_tokens": 412
+ },
+ "usd": 0.00043240000000000005
+}

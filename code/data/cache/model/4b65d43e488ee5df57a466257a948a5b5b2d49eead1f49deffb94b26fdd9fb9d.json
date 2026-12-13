@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1512,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.017343
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 USD goes to ad_136 in Northeast scope_822, where it has the best cost per outcome at 3.11 USD and a first exercise test failure rate of 9.41 percent, within the 12 percent limit. The breakdown that matters is by scope: in scope_821, ad_135 was cheaper at 3.73 USD versus 6.22 USD, but neither ad there is funded because there is no room under the scope cap. Both ads meet the secondary limit in every scope, and 0 USD is left unallocated."
+ },
+ "key": "4b65d43e488ee5df57a466257a948a5b5b2d49eead1f49deffb94b26fdd9fb9d",
+ "label": "writer:case_289",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1512,
+  "output_tokens": 207
+ },
+ "usd": 0.017343
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1044,
+   "output_tokens": 302,
+   "status": "parse_error",
+   "usd": 0.0002682
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1389,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.0002302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 block is funded for ad_09 in Twin Cities, the only allocation in the plan, because it has the highest primary net_value of 4819.36 among the decision metrics and meets the late_gift_fulfillment_rate limit of 6 with 3.61. No budget is left unallocated (0 remaining), and no ads are excluded or unfunded in the facts."
+ },
+ "key": "c9206747778c7942c91da8da86e9ad11c29c53660e10fb7ceb11977349b88462",
+ "label": "writer:case_36",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1389,
+  "output_tokens": 157
+ },
+ "usd": 0.0002302
+}

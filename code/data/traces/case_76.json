@@ -1,0 +1,49 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_76",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 88%.",
+   "source": "case_76",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_21",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_353"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_23",
+   "rank": 6.427499999999999,
+   "scope": "scope_353"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-11",
+  "brief": "campaign_04",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_850",
+   "delivery_851",
+   "delivery_852"
+  ],
+  "scopes": [
+   "scope_353",
+   "scope_354"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1759,
+   "output_tokens": 261,
+   "status": "ok",
+   "usd": 0.0125422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_102 gets $68 in Los Angeles at a confirmed cost per outcome of $5.05 with a paid pickup cancellation rate of 4.17%, within the 8% limit, and ad_101 gets $71 in Orange County at $7.07 with 6.67%, also within the limit. ad_101 in Los Angeles is not funded because its 10.71% cancellation rate misses the 8% limit, even though its cost per outcome is lower at $3.79. The proposed Los Angeles test of ad_102 against a version with one edited element (such as a larger product crop) is estimated at $54 but only $37 is available, so it does not fit the budget and $37 stays unallocated."
+ },
+ "key": "75185f0ed739a5398afdf7a0327f9dfc4a302af75e4f0ca231efd94df344e4fe",
+ "label": "writer:case_122",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1759,
+  "output_tokens": 261
+ },
+ "usd": 0.0125422
+}

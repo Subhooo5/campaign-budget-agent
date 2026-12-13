@@ -1,0 +1,57 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_113",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "A useful comparison requires at least $24 of media per arm.",
+   "source": "case_113",
+   "template": "test_price"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_61",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_311"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_58",
+   "rank": 4.1923076923076925,
+   "scope": "scope_311"
+  },
+  {
+   "ad": "ad_61",
+   "rank": 5.45,
+   "scope": "scope_312"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_45",
+   "ad-limit_46"
+  ],
+  "as_of": "2026-04-07",
+  "brief": "campaign_13",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_786",
+   "delivery_787",
+   "delivery_788"
+  ],
+  "scopes": [
+   "scope_311",
+   "scope_312"
+  ]
+ },
+ "shared_cap_used": null
+}

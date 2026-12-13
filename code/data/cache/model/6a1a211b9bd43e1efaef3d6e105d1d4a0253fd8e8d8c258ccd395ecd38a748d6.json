@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 951,
+   "output_tokens": 241,
+   "status": "parse_error",
+   "usd": 0.00022840000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1235,
+   "output_tokens": 189,
+   "status": "ok",
+   "usd": 0.0002308
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_127 in the Northeast (scope_1284), the only funded allocation, with no budget left unallocated. Cost per outcome is the primary metric, at 4.66 USD from 198 qualifying outcomes, and the featured-bar substitution rate of 8.11 percent meets the 10 percent limit. Nothing is left unfunded, and no comparison has been run, so the past campaign report cannot be confirmed as a benchmark here."
+ },
+ "key": "6a1a211b9bd43e1efaef3d6e105d1d4a0253fd8e8d8c258ccd395ecd38a748d6",
+ "label": "writer:case_413",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1235,
+  "output_tokens": 189
+ },
+ "usd": 0.0002308
+}

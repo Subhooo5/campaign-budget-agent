@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1384,
+   "output_tokens": 206,
+   "status": "parse_error",
+   "usd": 0.0002542
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1633,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0002571
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The 135 USD allocation goes to ad_21 in Greater London, the only funded placement, because it is the most efficient qualified option under the cost_per_outcome objective. The only allocation is in scope_706 and is funded in that scope; ad_21 and ad_23 in scope_707 were not funded because of the scope cap. Unallocated budget is 0 USD, so none is held back."
+ },
+ "key": "193bc17205a727680baad9a36b84fc527e773e72849f0ceb6943d77014c60611",
+ "label": "writer:case_117",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1633,
+  "output_tokens": 162
+ },
+ "usd": 0.0002571
+}

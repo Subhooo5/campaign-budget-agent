@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_23 in Greater London with $74 and ad_21 in West Midlands with $87, the two placements with the lowest cost per outcome that meet the 11% gift claim rejection limit; $21 stays unallocated. Ad_19 in Greater London and ad_23 in West Midlands are not funded because their rejection rates exceed the limit, and ad_22 and ad_19 in West Midlands are not funded because their secondary results were still pending at cutoff."
+ },
+ "key": "65027ee10a8a753ebda85729ed8f1a1ec035097a533bc8f5eb0c087070936da5",
+ "label": "writer:case_05",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3603,
+  "output_tokens": 190
+ },
+ "usd": 0.00046810000000000005
+}

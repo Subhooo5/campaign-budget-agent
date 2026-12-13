@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1643,
+   "output_tokens": 541,
+   "status": "ok",
+   "usd": 0.0176782
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_218",
+   "element": "copy sentence",
+   "proposed_change": "\"Check your size in the Nike Air Monarch IV before you order to get the right fit.\"",
+   "reason": "A fit-focused sentence may support retained orders while the image, audience, placement, offer and CTA stay fixed, and the switch should happen only if the edited version lowers cost from $7.51 and keeps the return rate at or below 10%.",
+   "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+   "reference_source": "ad_218"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_588",
+    "finding": "arm_01 recorded 69 outcomes on $518.14 ($7.51 each) and a 7.14% return rate (23/322). arm_02 recorded 93 outcomes on $518.14 ($5.57 each) and a 7.02% return rate (28/399). Both arms meet the <=10% limit. Only the media asset differed, with copy, CTA, audience, market, placement and spend held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "All $125 goes to ad_218 in California, which is confirmed at $7.51 per retained eligible Air Monarch IV order with a 7.14% return rate that meets the <=10% limit. ad_219 has the lower cost at $5.57 and a 7.02% return rate, but it is not funded because its placement note requirement is not shown. No budget stays unallocated. The facts give no timestamp or image detail to cite, so ad_218 is the creative that can go live today."
+ },
+ "key": "3be3304f7dcf963c394fda4bc110c4eee27d9c5902ea39c90f134667006cc4ca",
+ "label": "writer:case_588",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1643,
+  "output_tokens": 541
+ },
+ "usd": 0.0176782
+}

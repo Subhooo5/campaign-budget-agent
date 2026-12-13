@@ -1,0 +1,51 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "DraftKings logo",
+     "NFL shield logo",
+     "winning lineup badge",
+     "lineup screen mockup",
+     "football field graphic"
+    ],
+    "on_screen_text": [
+     "DRAFT KINGS",
+     "Official Daily Fantasy Partner of the NFL",
+     "THIS PLAYER WON",
+     "$50,000",
+     "WITH ONE $3 LINEUP",
+     "Could your lineup be next?",
+     "Play for BIG weekly prizes.",
+     "Winning lineup for NFL Play-Action contest!",
+     "NFL $750K Play-Action Contest",
+     "WINNING LINEUP!",
+     "FANTASY POINTS 243.64",
+     "GAMBLING PROBLEM? CALL 1-800-GAMBLER or",
+     "877-8-HOPENY/text HOPENY (467369) (NY). Help is available for",
+     "problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+     "18+ in most eligible states, age varies by jurisdiction. Eligibility restrictions apply. Void",
+     "where prohibited. See terms at draftkings.com.",
+     "*Prize won in an NFL Classic contest on 10/11/20. As of 11/10/20, the average net winnings for",
+     "NFL Classic contests with a $3 entry fee over the last 30 days is $0.47.",
+     "Paid performance is not an indicator of future results.",
+     "See https://www.draftkings.com/average-results for details on average results."
+    ],
+    "people": [],
+    "setting": "football field graphic background"
+   }
+  ]
+ },
+ "key": "6d67064113f883049a392bf5c05628e476f93f1e3588541c591b680f2888dd9e",
+ "label": "media:media/draftkings/football-season-app-1321092556798997.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 950,
+  "output_tokens": 945
+ },
+ "usd": 0.00057703
+}

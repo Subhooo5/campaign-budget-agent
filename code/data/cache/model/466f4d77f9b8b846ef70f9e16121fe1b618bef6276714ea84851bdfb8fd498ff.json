@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1223,
+   "output_tokens": 247,
+   "status": "parse_error",
+   "usd": 0.0002586
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1513,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.0002596
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with 72 USD and in Houston with 35 USD, optimizing cost per outcome with the number transfer failure rate kept at or below the 10 percent limit. Both funded markets meet the limit, and ad_29 has the lower cost per outcome in Dallas–Fort Worth at 4.12 USD. The remaining 38 USD stays unallocated because the facts show no further approved delivery-level support for it."
+ },
+ "key": "466f4d77f9b8b846ef70f9e16121fe1b618bef6276714ea84851bdfb8fd498ff",
+ "label": "writer:case_546",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1513,
+  "output_tokens": 191
+ },
+ "usd": 0.0002596
+}

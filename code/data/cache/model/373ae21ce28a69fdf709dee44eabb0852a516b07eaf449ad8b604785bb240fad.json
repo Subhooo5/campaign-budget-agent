@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1128,
+   "output_tokens": 326,
+   "status": "ok",
+   "usd": 0.0002886
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_347",
+    "finding": "arm_01 produced 66 outcomes on $475.92 at $7.21 each, with an invalid estimate rate of 7.02% (28/399), which meets the <=8% limit. arm_02 produced 150 outcomes on $475.92 at $3.17 each, with an invalid estimate rate of 6.8% (35/515), which also meets the limit. Ad copy and CTA label both differed between the arms, so the single-element credit cannot be claimed and the result applies to the full ads."
+   }
+  ],
+  "rationale": "The full $155 budget goes to ad_155 in California, where cost_per_outcome is the primary metric and invalid_estimate_rate at or below 8 is the secondary limit check. Nothing is unfunded and no budget is left unallocated. The facts do not support crediting a single creative edit, so the claim cannot be limited to one element."
+ },
+ "key": "373ae21ce28a69fdf709dee44eabb0852a516b07eaf449ad8b604785bb240fad",
+ "label": "writer:case_347",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1128,
+  "output_tokens": 326
+ },
+ "usd": 0.0002886
+}

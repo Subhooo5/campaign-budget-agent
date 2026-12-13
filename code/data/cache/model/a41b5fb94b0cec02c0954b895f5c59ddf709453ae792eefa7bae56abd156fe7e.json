@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "purple metallic balloons",
+     "gold metallic balloons",
+     "balloon bunch"
+    ],
+    "on_screen_text": [
+     "s-100891401"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "a41b5fb94b0cec02c0954b895f5c59ddf709453ae792eefa7bae56abd156fe7e",
+ "label": "media:media/meesho/returning-shopper-offer-1452758810354364.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 351,
+  "output_tokens": 221
+ },
+ "usd": 0.00015513
+}

@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 1702,
+   "output_tokens": 520,
+   "status": "parse_error",
+   "usd": 0.0174942
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2278,
+   "output_tokens": 524,
+   "status": "ok",
+   "usd": 0.019878200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_207",
+   "element": "video opening",
+   "proposed_change": "\"Test a cut that opens with the 00:02–00:03 segment.\"",
+   "reason": "That segment drew 38 CTA clicks from 5192 playbacks (0.73 per 100) versus 0.33 in the current opening; switch only if cost per qualifying outcome falls and the failure rate stays at or below 12%.",
+   "reference": "Open the assigned starter repository, run the tests, then submit your first review.",
+   "reference_source": "ad_207"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_379",
+    "finding": "arm_01 had 31 outcomes on $473.16 ($15.26 each) with an 8.96% first exercise test failure rate (36/402). arm_02 had 42 outcomes on $473.16 ($11.27 each) with an 8.70% failure rate (36/414). Both arms meet the <=12% limit. The arms differed in CTA label and media asset, so the result applies to the full ads and cannot be credited to a single element."
+   }
+  ],
+  "rationale": "All $125 goes to ad_207 in the Northeast, which had the lower confirmed cost per outcome ($11.27 vs $15.26) with an 8.7% first exercise test failure rate, within the <=12% limit. ad_206 is not funded because its placement note requirement was not shown. No budget is left unallocated. The proposed follow-up tests one edited element of ad_207, with audience, placement, offer, CTA and spend per arm held fixed."
+ },
+ "key": "40ec5eb9b677003c101a6e285a771635dbcacae269aeba263e225c3925f38c0c",
+ "label": "writer:case_379",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2278,
+  "output_tokens": 524
+ },
+ "usd": 0.019878200000000002
+}

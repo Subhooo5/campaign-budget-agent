@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1599,
+   "output_tokens": 1557,
+   "status": "ok",
+   "usd": 0.0009511999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_126",
+    "finding": "arm_01 had 39 outcomes on 801.90 USD (20.56 each) with a 7.35 percent post publish verification failure rate (45/612), meeting the 10 percent limit. arm_02 had 53 outcomes on 801.90 USD (15.13 each) with a 6.45 percent failure rate (36/558), also meeting the limit. The facts do not identify which elements differed, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "Nothing is funded yet: all 145 USD stays unallocated because the placement note in scope_1120 excludes the build workflow, so neither ad_198 nor ad_199 can go live today. Northeast readouts show ad_199 at 15.13 per outcome versus 20.56 for ad_198, and both meet the 10 percent verification limit, but these results do not clear the placement dependency. The video-segment 00:03–00:05 cut is only a proposed test, to be funded only if qualifying outcomes improve."
+ },
+ "key": "206ecbc3fc415315580519ae3d11af7b7e69f66b04845e9d6ef41dd855a245ec",
+ "label": "writer:case_126",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1599,
+  "output_tokens": 1557
+ },
+ "usd": 0.0009511999999999999
+}

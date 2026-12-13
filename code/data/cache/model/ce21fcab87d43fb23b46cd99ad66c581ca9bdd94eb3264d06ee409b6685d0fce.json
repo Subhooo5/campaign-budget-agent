@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1016,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.00021640000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is funded in the Twin Cities for ad_09 (scope_1318), the only allocation, because it leads on confirmed net fulfilled featured Apple unit outcomes (320) and its late gift fulfillment rate of 2.7 percent meets the 6 percent limit. ad_11 is not funded and no other region or ad is included; no budget is left unallocated. The facts do not cover Best Buy, engagement targets, or delivery_2290, so those parts of the question cannot be answered."
+ },
+ "key": "ce21fcab87d43fb23b46cd99ad66c581ca9bdd94eb3264d06ee409b6685d0fce",
+ "label": "writer:case_494",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1016,
+  "output_tokens": 204
+ },
+ "usd": 0.00021640000000000003
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1060,
+   "output_tokens": 194,
+   "status": "ok",
+   "usd": 0.0084062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_58 in US Eastern, the existing ad that can be funded under the placement review. It confirmed a cost per outcome of $5.54 and a two-channel publication failure rate of 9.68%, within the 12% limit. ad_61 is not funded because of the creative gate: no required element matched. Its copy points to the scheduled post preview and adds a checklist, so the calendar-first wording in ad_58 is what should stay visible. No budget is left unallocated."
+ },
+ "key": "4eeb323cde1623c8502f89ed8e9a767253b26083334b65ead7a2fe8a3a7dab7a",
+ "label": "writer:case_599",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1060,
+  "output_tokens": 194
+ },
+ "usd": 0.0084062
+}

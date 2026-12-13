@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00022110000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1222,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.000222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 is funded for ad_46 in the Northeast (scope_1315), the only allocation, because it has the lower cost per outcome of 4.8 USD against the primary objective and meets the failed guide delivery limit of 8 percent at 4.08 percent. Nothing is left unallocated, and no other ad or market is funded. The past campaign report is not used as a benchmark here since the facts contain no comparison for it."
+ },
+ "key": "bf01943641c2a1a37a19184095b24fd4b0ab9e6065905f69cc928ef2a48eb3c2",
+ "label": "writer:case_485",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1222,
+  "output_tokens": 174
+ },
+ "usd": 0.000222
+}

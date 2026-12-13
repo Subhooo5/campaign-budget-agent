@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1927,
+   "output_tokens": 702,
+   "status": "ok",
+   "usd": 0.0220342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_71",
+    "finding": "arm_01 had 51 outcomes on $685.71 ($13.45 each) and a 6.67% return rate (20/300). arm_02 had 69 outcomes on $685.71 ($9.94 each) and a 6.35% return rate (20/315). Both arms meet the <=10% limit. No varied element was recorded, and the copy and CTA were held fixed, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "The full $150 goes to ad_200 in California (scope_1094), confirmed at $13.45 per retained Soundgear Clips order, with a 6.67% return rate inside the <=10% limit. ad_201 is not funded because, per the placement note, a higher-scoring candidate wins, even though it showed $9.94 per outcome and a 6.35% return rate. No budget is unallocated. As the next test, try a cut of ad_200 that opens with the 00:03–00:04 segment (0.79 CTA clicks per 100 playbacks versus 0.36). Keep the audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "f81a84c288cbed7fbb12d9f2922daa700813a2a046d80787925d7df47a3e23eb",
+ "label": "writer:case_71",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1927,
+  "output_tokens": 702
+ },
+ "usd": 0.0220342
+}

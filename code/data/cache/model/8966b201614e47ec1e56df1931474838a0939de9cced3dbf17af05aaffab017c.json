@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "CHAGEE milk tea cup with cocoa-dusted cap",
+     "polaroid-style photo frame",
+     "small photo of swirling tea",
+     "CHAGEE logo"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "layered, creamy, indulgent",
+     "Silky cap & cocoa dusting",
+     "Da Hong Pao tea",
+     "tiramisu Base",
+     "tea'ramisu Da Hong Pao",
+     "Milk tea with Cap"
+    ],
+    "people": [],
+    "setting": "textured gray paper background with polaroid collage"
+   }
+  ]
+ },
+ "key": "8966b201614e47ec1e56df1931474838a0939de9cced3dbf17af05aaffab017c",
+ "label": "media:media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 198
+ },
+ "usd": 0.0030185999999999998
+}

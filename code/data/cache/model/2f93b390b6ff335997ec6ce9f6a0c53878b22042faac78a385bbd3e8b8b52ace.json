@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 941,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00019090000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Seattle receives 65 of the 130 budget for ad_12, which has a confirmed cost per outcome of 5.99 USD and a seven-day uninstall rate of 7.84 percent, within the 10 percent limit. ad_13 is not funded because its outcome is still pending at the cutoff, and the remaining 65 USD stays unallocated until ad_13 or another option produces confirmed results."
+ },
+ "key": "2f93b390b6ff335997ec6ce9f6a0c53878b22042faac78a385bbd3e8b8b52ace",
+ "label": "writer:case_87",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 941,
+  "output_tokens": 168
+ },
+ "usd": 0.00019090000000000003
+}

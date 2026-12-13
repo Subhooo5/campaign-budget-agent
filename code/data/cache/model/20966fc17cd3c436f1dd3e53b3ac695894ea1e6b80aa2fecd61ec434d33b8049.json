@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1206,
+   "output_tokens": 360,
+   "status": "ok",
+   "usd": 0.00031340000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_317",
+    "finding": "arm_01 produced 52 outcomes on $475.56 at $9.15 each, with a 8.57% number transfer failure rate (24/280) that meets the limit of 10%. arm_02 produced 108 outcomes on $475.56 at $4.40 each, with a 8.73% number transfer failure rate (44/504) that also meets the limit. Only the ad copy differed, so the difference can be credited to the copy. This result applies to Dallas–Fort Worth only and does not show the edit would work in other markets."
+   }
+  ],
+  "rationale": "The plan funds $145 on ad_151 in Dallas–Fort Worth, the only allocation, using cost per outcome as the primary metric with the number transfer failure rate at or below 10% as the secondary limit check. No budget is left unallocated and nothing else is funded or excluded. The account team's claim is not confirmed by the facts, which show only the ad copy comparison in Dallas–Fort Worth."
+ },
+ "key": "20966fc17cd3c436f1dd3e53b3ac695894ea1e6b80aa2fecd61ec434d33b8049",
+ "label": "writer:case_317",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1206,
+  "output_tokens": 360
+ },
+ "usd": 0.00031340000000000003
+}

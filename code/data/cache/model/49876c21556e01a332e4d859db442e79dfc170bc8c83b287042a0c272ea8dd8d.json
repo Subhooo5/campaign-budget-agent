@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1227,
+   "output_tokens": 227,
+   "status": "ok",
+   "usd": 0.0097342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We commit $67 to ad_101 in Los Angeles, where its confirmed cost per outcome is $10.01 across 48 fulfilled paid featured tiramisu drink orders and its paid pickup cancellation rate of 5.94% meets the 8% limit. ad_102 is not funded because its outcome was still pending at the cutoff, even though its cancellation rate of 5.56% meets the limit. The remaining $68 stays unallocated until ad_102 has a settled result. No comparison is complete, so the facts do not yet support crediting a creative change or redesigning the test."
+ },
+ "key": "49876c21556e01a332e4d859db442e79dfc170bc8c83b287042a0c272ea8dd8d",
+ "label": "writer:case_232",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1227,
+  "output_tokens": 227
+ },
+ "usd": 0.0097342
+}

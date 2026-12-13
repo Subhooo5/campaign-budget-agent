@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1271,
+   "output_tokens": 480,
+   "status": "parse_error",
+   "usd": 0.0003799
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1794,
+   "output_tokens": 342,
+   "status": "ok",
+   "usd": 0.0003632
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $120 is fully allocated: $70 to ad_85 in Hyderabad and $50 to ad_86 in Pune, with no budget left unallocated and nothing unfunded. Both ads are judged on cost per qualifying outcome, with first order delivery failure kept at or below the 10% limit, and both meet that limit. The PIN-code wording test is proposed and awaiting approval, so it has no results yet."
+ },
+ "key": "6b39555a1b0ddccb4448448d3bb6d690510d8e17f9a776499892778409345909",
+ "label": "writer:case_383",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1794,
+  "output_tokens": 342
+ },
+ "usd": 0.0003632
+}

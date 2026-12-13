@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1089,
+   "output_tokens": 216,
+   "status": "parse_error",
+   "usd": 0.00022970000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1348,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00022960000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_127 in the Northeast with the full 160 USD budget, since it has the higher net_value (308.56 USD) of the two completed arms and meets the featured_bar_substitution_rate limit of 10 percent (7.69 measured). ad_128 is not funded; it also meets the limit but has a lower net_value of 201.46 USD. No budget remains unallocated."
+ },
+ "key": "5bdf3352d57e9c7c35aa3216f31ed4cc83242a5899d47af90e2d3aa440ea62e9",
+ "label": "writer:case_518",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1348,
+  "output_tokens": 164
+ },
+ "usd": 0.00022960000000000002
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2691,
+   "output_tokens": 456,
+   "status": "ok",
+   "usd": 0.0201702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Placement order: first the ad-specific London top-up, $30 to ad_69 in Greater London, the cheapest qualifying ad there at $3.62 per fulfilled multipack order with a 5.88% cancellation rate within the 10% limit. Second, the West Midlands buy, $89 to ad_70 ($4.56, 5.26%). Third, the other London booking, $45 to ad_70 ($6.64, 8.33%). ad_68 in Greater London and ad_67 in West Midlands miss the 10% limit, and ad_67 in Greater London and ad_69 in West Midlands are unfunded because their cancellation results were pending at the cutoff, so $36 of the $200 budget remains unallocated."
+ },
+ "key": "0b4cea1a7b7be015b0aeba3b39515027c17cd0ad77f748aa122b0ff8544191b2",
+ "label": "writer:case_16",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2691,
+  "output_tokens": 456
+ },
+ "usd": 0.0201702
+}

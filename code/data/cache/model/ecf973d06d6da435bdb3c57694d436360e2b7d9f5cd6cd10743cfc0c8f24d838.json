@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1651,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.00026448000000000004
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims ad_213 has lower confirmed cost per outcome and that ad_212 was the comparison ad, but the plan data's allocation and metrics are consistent with this; however the rationale states 'No ad or market is left unfunded', while the plan funds only ad_213 in scope_1281 and has no allocation for ad_212 or scope_1282 (Chicago), which is an unfunded market with no cap set and no recorded exclusion reason; the claim that no market is left unfunded contradicts the allocations."
+  ]
+ },
+ "key": "ecf973d06d6da435bdb3c57694d436360e2b7d9f5cd6cd10743cfc0c8f24d838",
+ "label": "evaluator:case_409",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1651,
+  "output_tokens": 187
+ },
+ "usd": 0.00026448000000000004
+}

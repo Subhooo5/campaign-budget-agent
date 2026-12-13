@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 940,
+   "output_tokens": 237,
+   "status": "parse_error",
+   "usd": 0.0002253
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1220,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.00022730000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds $130 of ad_13 in Seattle, the only allocation, with no budget left unallocated. ad_13 has the lower cost per outcome at 4.42 USD against 5.53 USD for ad_12, and both meet the secondary limit of 10 percent or less for seven-day uninstalls. Nothing is unfunded, and the Dunkin' and delivery_2218 questions are outside these facts, so no engagement target is set from them."
+ },
+ "key": "3e579e3808f620c7e208845ad38f5b69ea8172be87e72c72a60c488c15cb2678",
+ "label": "writer:case_377",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1220,
+  "output_tokens": 185
+ },
+ "usd": 0.00022730000000000002
+}

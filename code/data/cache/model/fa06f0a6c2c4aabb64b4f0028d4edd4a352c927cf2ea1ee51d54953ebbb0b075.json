@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 151 budget goes to ad_139 in West Coast (72) and Northeast (79), because it has the lowest cost per outcome among ads that meet the workflow verification failure limit of 6 percent or less (3.75 and 3.06, with failure rates of 5.88 and 5.56). ad_141 is cheaper in West Coast at 3.7 but misses the limit at 20. ad_140 and ad_142 are held back where results are pending or miss the limit. Nothing is unallocated."
+ },
+ "key": "fa06f0a6c2c4aabb64b4f0028d4edd4a352c927cf2ea1ee51d54953ebbb0b075",
+ "label": "writer:case_31",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2549,
+  "output_tokens": 199
+ },
+ "usd": 0.007344
+}

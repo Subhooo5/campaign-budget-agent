@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1153,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.008398200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD is funded to ad_139 in the Northeast, which has a confirmed cost per outcome of 6.66 USD and a confirmed practice-organization share of 83.33%, meeting the 82% limit. ad_140 shows a lower cost per outcome of 5.18 USD, but its audited practice-organization share was still pending at the cutoff, so it is deferred and not funded. No budget remains unallocated."
+ },
+ "key": "04a9e5d20cb16b7b5b05745fe27dc31f6f74f1d8a5d8b0a9269450f99960e292",
+ "label": "writer:case_189",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1153,
+  "output_tokens": 175
+ },
+ "usd": 0.008398200000000001
+}

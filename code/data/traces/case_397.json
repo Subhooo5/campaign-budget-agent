@@ -1,0 +1,100 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_397",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The commuter-story placement must introduce the bar with the train rider visibly holding it.",
+   "source": "ad-limit_869",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "An isolated pack shot cannot fill this reservation.",
+   "source": "ad-limit_869",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The commuter-story placement must introduce the bar with the train rider visibly holding it.",
+   "source": "ad-limit_871",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "An isolated pack shot cannot fill this reservation.",
+   "source": "ad-limit_871",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second.",
+   "source": "ad-limit_873",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second.",
+   "source": "ad-limit_874",
+   "template": "l_req_requires"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_208",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1277"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_208",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: Salted Caramel Creme wrapper"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1277"
+  },
+  {
+   "ad": "ad_209",
+   "excluded_reason": null,
+   "log": [
+    "Salted Caramel Creme wrapper (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1277"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_209",
+   "rank": 10.552533333333335,
+   "scope": "scope_1277"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_869",
+   "ad-limit_871",
+   "ad-limit_873",
+   "ad-limit_874"
+  ],
+  "as_of": "2026-05-07",
+  "brief": "campaign_27",
+  "comparisons": [
+   "ab-test_397"
+  ],
+  "deliveries": [
+   "delivery_2232",
+   "delivery_2233",
+   "delivery_2234"
+  ],
+  "scopes": [
+   "scope_1277",
+   "scope_1278"
+  ]
+ },
+ "shared_cap_used": null
+}

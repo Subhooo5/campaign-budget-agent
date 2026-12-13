@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 958,
+   "output_tokens": 858,
+   "status": "ok",
+   "usd": 0.0005376
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_107 in US Eastern with 140 USD, the full budget, with cost_per_outcome at 4.75 USD across 90 qualifying outcomes and live_mode_misrouting_rate at 0.0 percent against a limit of 2.0 percent. Ad_108 is not funded, and no budget is left unallocated. The facts do not include a Square engagement target, peer creative, or delivery_2057, so those questions cannot be answered from this plan."
+ },
+ "key": "40f74fdbed426f1abc388346a7b0b19b1822bb6cede396ea66a8c06fbc42d5ae",
+ "label": "writer:case_170",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 958,
+  "output_tokens": 858
+ },
+ "usd": 0.0005376
+}

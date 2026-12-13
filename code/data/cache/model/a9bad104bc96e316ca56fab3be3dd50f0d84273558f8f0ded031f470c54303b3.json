@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1147,
+   "output_tokens": 377,
+   "status": "ok",
+   "usd": 0.000316
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_528",
+    "finding": "arm_01 (ad copy with the single-sentence version) produced 84 outcomes on $486.92 at $5.80 each, with a 9.47% seven day uninstall rate (63/665), which meets the <=10% limit. arm_02 (the two-line version with the drop line) produced 147 outcomes on $486.92 at $3.31 each, with an 8.85% seven day uninstall rate (70/791), which also meets the limit. Only the ad copy varied, with CTA, media, audience, market, placement and spend held fixed, so the difference in results can be credited to the copy."
+   }
+  ],
+  "rationale": "All $130 is funded in Colorado for ad_174 (scope_211), chosen on cost per outcome with the seven day uninstall rate limit of 10% checked as a secondary test. Nothing is left unfunded and no budget is held back. The A/B comparison shows ad_174 at $3.31 per outcome against $5.80 for ad_97, and both arms meet the uninstall limit."
+ },
+ "key": "a9bad104bc96e316ca56fab3be3dd50f0d84273558f8f0ded031f470c54303b3",
+ "label": "writer:case_528",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1147,
+  "output_tokens": 377
+ },
+ "usd": 0.000316
+}

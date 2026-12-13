@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1484,
+   "output_tokens": 321,
+   "status": "parse_error",
+   "usd": 0.0003217
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1848,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.0002861
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_58 in US Eastern with $45 and ad_61 in US Pacific with $64, both chosen on cost per first confirmed two-channel cross-post, and leaves $65 unallocated. ad_61 is not funded in US Eastern because its two-channel publication failure rate of 14.75 misses the 12 limit. The proposed one-element test costs 48 and fits the $65 available, so the budget supports it."
+ },
+ "key": "9d489c69dfe15a35b90ca73bcd2445851c7177d4f085895a3b3a38a92123aff9",
+ "label": "writer:case_113",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1848,
+  "output_tokens": 177
+ },
+ "usd": 0.0002861
+}

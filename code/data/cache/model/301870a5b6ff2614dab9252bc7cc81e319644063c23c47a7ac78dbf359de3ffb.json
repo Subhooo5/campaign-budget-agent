@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1311,
+   "output_tokens": 504,
+   "status": "ok",
+   "usd": 0.015610200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books one block: $142 for ad_76 in Greater London, aimed at confirmed attended Kangoo E-Tech test drives. On $432.6 of historical spend each, ad_76 delivered 100 confirmed outcomes and ad_75 delivered 130. Both meet the dealer no-show limit of 18% (ad_76 at 15.31%, ad_75 at 15.66%). The plan funds only ad_76 and lists no not-funded reason for ad_75. The remaining $13 of the $155 budget is unallocated because only one complete block can be booked and partial blocks are not allowed."
+ },
+ "key": "301870a5b6ff2614dab9252bc7cc81e319644063c23c47a7ac78dbf359de3ffb",
+ "label": "writer:case_197",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1311,
+  "output_tokens": 504
+ },
+ "usd": 0.015610200000000001
+}

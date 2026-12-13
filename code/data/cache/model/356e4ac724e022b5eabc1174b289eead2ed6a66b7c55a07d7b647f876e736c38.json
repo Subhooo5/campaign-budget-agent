@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1483,
+   "output_tokens": 416,
+   "status": "ok",
+   "usd": 0.014538200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_411",
+    "finding": "arm_01 had 84 outcomes on $640.80, or $7.63 each, with a 9.09% first order delivery failure rate (60/660). arm_02 had 168 outcomes on $640.80, or $3.81 each, with a 9.09% first order delivery failure rate (66/726). Both arms meet the <=10% limit. Only the ad copy differed between the arms. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $120 goes to ad_171 in Hyderabad, which had the lower cost per outcome at $3.81 versus $7.63 for ad_85, and both met the <=10% first order delivery failure rate limit at 9.09%. ad_85 receives no allocation because it costs more per outcome, and no budget is left unallocated. The test changed only the ad copy, so the improvement can be credited to that copy edit, the added opening line asking people to check delivery for their PIN code. The facts cover Hyderabad only, so they do not show whether the result would repeat in other markets."
+ },
+ "key": "356e4ac724e022b5eabc1174b289eead2ed6a66b7c55a07d7b647f876e736c38",
+ "label": "writer:case_411",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1483,
+  "output_tokens": 416
+ },
+ "usd": 0.014538200000000001
+}

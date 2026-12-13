@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_36 in Mumbai (scope_119) is funded, at $82, because it has the lowest cost per outcome among ads that meet the limit: $3.4 with a compatible_case_return_rate of 6.25 against the <= 9 limit. The other Mumbai ads miss the limit or are pending, and Delhi NCR gets nothing: no ad there qualifies or has room. $49 stays unallocated. The extra-return stress test can't be answered, since the facts give no recalculated rate."
+ },
+ "key": "a4e9a5dc5f228a7a2dfb6bd4515fe0aada63e25b005610f14c980d0f1bcdcfcc",
+ "label": "writer:case_08",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 3017,
+  "output_tokens": 201
+ },
+ "usd": 0.011244
+}

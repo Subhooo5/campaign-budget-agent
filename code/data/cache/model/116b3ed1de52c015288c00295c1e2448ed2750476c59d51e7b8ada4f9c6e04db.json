@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 54,
+   "output_tokens": 30,
+   "status": "ok",
+   "usd": 2.88e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "financial-services PDF"
+  ]
+ },
+ "key": "116b3ed1de52c015288c00295c1e2448ed2750476c59d51e7b8ada4f9c6e04db",
+ "label": "requirement:ce63b7e3eb6d",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 54,
+  "output_tokens": 30
+ },
+ "usd": 2.88e-05
+}

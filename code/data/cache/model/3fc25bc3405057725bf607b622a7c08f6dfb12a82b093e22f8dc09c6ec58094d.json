@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1185,
+   "output_tokens": 388,
+   "status": "ok",
+   "usd": 0.0003253
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_107",
+    "finding": "arm_01 (ad_41 copy) had 80 outcomes on $582.48 ($7.28 each) and an eligible Fold8 return rate of 8.70% (48/552), meeting the limit of 10% or less. arm_02 (ad_156 copy) had 168 outcomes on $582.48 ($3.47 each) and an eligible Fold8 return rate of 8.55% (80/936), also meeting the limit. Both arms held the CTA, media, audience, language, market, placement and spend fixed, and only the ad copy varied, so the difference in results can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $160 is funded in California for ad_156 (allocation scope_160), with cost per outcome as the primary metric and eligible Fold8 return rate at or below 10% as the secondary limit check. No budget is left unallocated and nothing is excluded. ad_156 has the lower cost per outcome at $3.47 versus $7.28 for ad_41, and it also meets the secondary limit, so it earns the booking."
+ },
+ "key": "3fc25bc3405057725bf607b622a7c08f6dfb12a82b093e22f8dc09c6ec58094d",
+ "label": "writer:case_107",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1185,
+  "output_tokens": 388
+ },
+ "usd": 0.0003253
+}

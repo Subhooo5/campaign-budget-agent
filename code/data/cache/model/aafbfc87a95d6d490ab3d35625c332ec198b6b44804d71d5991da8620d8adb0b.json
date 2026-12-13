@@ -1,0 +1,49 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "rolling suitcase",
+     "white curved sculptural structure",
+     "ceiling light fixtures",
+     "yellow shoes"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in dark t-shirt and jeans running and smiling",
+     "background travelers walking"
+    ],
+    "setting": "airport terminal interior"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "dash camera mounted on windshield",
+     "car infotainment screen",
+     "steering wheel",
+     "rearview mirror"
+    ],
+    "on_screen_text": [
+     "actually be illegal"
+    ],
+    "people": [
+     "driver seen from behind"
+    ],
+    "setting": "car driving at night through tunnel"
+   }
+  ]
+ },
+ "key": "aafbfc87a95d6d490ab3d35625c332ec198b6b44804d71d5991da8620d8adb0b",
+ "label": "media:media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 221
+ },
+ "usd": 0.00031242999999999993
+}

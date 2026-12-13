@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1459,
+   "output_tokens": 508,
+   "status": "ok",
+   "usd": 0.0004127
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_212",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check your dresser model before you request IKEA’s free wall-anchoring kit, then confirm your eligibility.",
+   "reason": "The proposed follow-up test compares one creative element at a time against the current ad_212, which has a cost_per_outcome of 19.15 and a kit eligibility rejection rate of 9.8%, both within the stated limits.",
+   "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_305",
+    "finding": "arm_01 had 49 outcomes on $689.43 at $14.07 each, with a kit eligibility rejection rate of 8.82% (42/476), which meets the <=12% limit. arm_02 had 36 outcomes on $689.43 at $19.15 each, with a rejection rate of 9.80% (35/357), which also meets the limit. The only varied element was the media asset, so the cost difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "All $120 remains unallocated because no placement note in scope_1229 shows the required elements, so neither ad_212 nor ad_213 can go live today. The completed comparison ab-test_305 supports only that the media asset differed, and it reports arm_01 at $14.07 per outcome versus arm_02 at $19.15, both under the 12% kit eligibility rejection limit."
+ },
+ "key": "b7bf9e0241bf7fcc01cce88ed56507c6be62451fb2bed5c3040cfce6e60e5f16",
+ "label": "writer:case_305",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1459,
+  "output_tokens": 508
+ },
+ "usd": 0.0004127
+}

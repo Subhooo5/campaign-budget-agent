@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1558,
+   "output_tokens": 233,
+   "status": "ok",
+   "usd": 0.011178200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_01 gets $81 in New York City at $4.33 per confirmed eligible kit request, with a kit eligibility rejection rate of 8.33%, within the 12% limit. ad_05 gets $68 in Chicago at $6.07, with a rejection rate of 8.89%. ad_05 is not funded in New York City: its $3.25 cost is lower, but its 14.29% rejection rate misses the limit. The $17 balance cannot buy the model-check opening test in New York City, which costs $50, so it stays unallocated even though a result by 2026-01-31 would meet the deadline."
+ },
+ "key": "3fc89e9abf343a203336a559cdedbbdc5d5bee459dab17c5f50e501c46269b3c",
+ "label": "writer:case_88",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1558,
+  "output_tokens": 233
+ },
+ "usd": 0.011178200000000001
+}

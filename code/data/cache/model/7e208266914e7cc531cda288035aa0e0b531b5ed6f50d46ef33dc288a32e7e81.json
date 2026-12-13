@@ -1,0 +1,88 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 248,
+   "output_tokens": 293,
+   "status": "parse_error",
+   "usd": 0.00018907000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 614,
+   "output_tokens": 295,
+   "status": "ok",
+   "usd": 0.00022667000000000002
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "small-fleet owner",
+     "the image",
+     "what the ad should say"
+    ]
+   },
+   {
+    "index": 2,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "7e208266914e7cc531cda288035aa0e0b531b5ed6f50d46ef33dc288a32e7e81",
+ "label": "question:case_275",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 614,
+  "output_tokens": 295
+ },
+ "usd": 0.00022667000000000002
+}

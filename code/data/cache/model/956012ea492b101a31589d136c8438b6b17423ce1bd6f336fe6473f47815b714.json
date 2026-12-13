@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1057,
+   "output_tokens": 289,
+   "status": "parse_error",
+   "usd": 0.000263
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1389,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.0002357
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 USD is funded to ad_93 in California (scope_504) because it has the higher net value, 2902.86 USD, against 2164.41 USD for ad_92, and both ads meet the secondary return-rate limit of 10 percent (ad_93 at 7 percent, ad_92 at 7.14 percent). Nothing is left unfunded, so the unallocated budget is 0 USD."
+ },
+ "key": "956012ea492b101a31589d136c8438b6b17423ce1bd6f336fe6473f47815b714",
+ "label": "writer:case_346",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1389,
+  "output_tokens": 168
+ },
+ "usd": 0.0002357
+}

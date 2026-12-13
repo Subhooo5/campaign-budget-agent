@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1605,
+   "output_tokens": 538,
+   "status": "ok",
+   "usd": 0.0004423
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_206",
+   "element": "first sentence of the copy",
+   "proposed_change": "Test a cut that opens with the 00:02–00:02 segment, paired with the line \"Open the assigned starter repository, run the tests, then submit your first review.\"",
+   "reason": "That segment drew 28 CTA clicks from 4565 playbacks (0.61 per 100) versus 0.29 in the current opening, so the edit is funded only if qualifying outcomes improve.",
+   "reference": "Open the assigned starter repository, run the tests, then submit your first review."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_246",
+    "finding": "arm_01 produced 42 outcomes on $473.16 for $11.27 each, with a 8.7% first exercise test failure rate (36/414), which meets the <=12% limit. arm_02 produced 31 outcomes on $473.16 for $15.26 each, with an 8.96% first exercise test failure rate (36/402), which also meets the <=12% limit. Both arms met the secondary limit. The CTA label and media asset both differed, so the result cannot be credited to a single element and applies to the full ads."
+   }
+  ],
+  "rationale": "No allocations are funded because the placement note requirement is not shown for ad_206 and the placement note excludes laptop for ad_207 in scope_1190, so the full $125 budget stays unallocated. The completed A/B test compared two arms with cost per outcome and a first exercise test failure rate limit of 12%, but the open placement dependency blocks any go-live decision today."
+ },
+ "key": "3440f1f613b19c479902319281052d577555ed02e54771184b142aca980a0298",
+ "label": "writer:case_246",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1605,
+  "output_tokens": 538
+ },
+ "usd": 0.0004423
+}

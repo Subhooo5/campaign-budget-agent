@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1605,
+   "output_tokens": 511,
+   "status": "ok",
+   "usd": 0.0004288
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_206",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run the tests at 00:02 in the video, then submit your first review.",
+   "reason": "The 00:02 segment drew 28 CTA clicks from 4565 playbacks (0.61 per 100) versus 0.29 in the current opening, so the cut is worth testing only if qualifying outcomes improve.",
+   "reference": "run the tests, then submit your first review."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_379",
+    "finding": "arm_01 (ad_206 side) had 31 outcomes on $473.16 for $15.26 each and a 8.96 percent first exercise test failure rate (36/402), meeting the <=12 limit. arm_02 (ad_207 side) had 42 outcomes on $473.16 for $11.27 each and an 8.7 percent failure rate (36/414), also meeting the limit. Both arms share the same copy language, audience, market, placement and spend, but the CTA label and media asset differed, so no single element can be credited and the result applies to the full ads."
+   }
+  ],
+  "rationale": "No ad is funded: allocations are empty and the full $125 stays unallocated because the placement note requirement is not shown in scope_1268, with no candidate showing the required elements. The existing ad_206 and ad_207 results (cost per outcome 15.26 and 11.27 USD) both meet the first exercise test failure limit of 12 percent, but neither can go live yet."
+ },
+ "key": "fa6ca3e098456a4d3e366d9a38251779c05397edd106642773cdb2e391e8c11c",
+ "label": "writer:case_379",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1605,
+  "output_tokens": 511
+ },
+ "usd": 0.0004288
+}

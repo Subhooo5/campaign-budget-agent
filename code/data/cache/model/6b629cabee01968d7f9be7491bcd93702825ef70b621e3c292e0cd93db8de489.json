@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 855,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.00017988
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says the primary metric is confirmed first fulfilled app orders, but the plan's primary metric is max_confirmed_outcomes (count), not first fulfilled app orders.",
+   "Prose says ad_13 is not booked because only one fixed block fits and partial blocks are not allowed, but the plan data does not record that rule; this is an explanation not supported by the plan's recorded exclusions (none recorded) and is not a numeric contradiction, so it is not listed as a contradiction."
+  ]
+ },
+ "key": "6b629cabee01968d7f9be7491bcd93702825ef70b621e3c292e0cd93db8de489",
+ "label": "evaluator:case_477",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 855,
+  "output_tokens": 177
+ },
+ "usd": 0.00017988
+}

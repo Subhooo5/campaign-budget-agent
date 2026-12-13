@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 64,
+   "output_tokens": 43,
+   "status": "ok",
+   "usd": 3.6299999999999995e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Same phones",
+   "unpriced bring-your-own-phone creative"
+  ]
+ },
+ "key": "b56162b1ab70fe80fc91c2b33ec970b52956d2814700222c9dd5fd91490a3d80",
+ "label": "requirement:f1f8718a3db7",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 64,
+  "output_tokens": 43
+ },
+ "usd": 3.6299999999999995e-05
+}

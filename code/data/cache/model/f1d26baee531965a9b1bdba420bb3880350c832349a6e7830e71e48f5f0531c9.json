@@ -1,0 +1,35 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "curvy sage green sofa",
+     "open laptop",
+     "round green cushion",
+     "LinkedIn logo",
+     "wristwatch"
+    ],
+    "on_screen_text": [
+     "Cut the",
+     "bull$pend."
+    ],
+    "people": [
+     "man in red sweater reclining with laptop"
+    ],
+    "setting": "modern office lounge with wood floor"
+   }
+  ]
+ },
+ "key": "f1d26baee531965a9b1bdba420bb3880350c832349a6e7830e71e48f5f0531c9",
+ "label": "media:media/linkedin/designed-to-work-1117316390974202.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 124
+ },
+ "usd": 0.0020586
+}

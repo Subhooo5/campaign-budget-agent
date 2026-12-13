@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1181,
+   "output_tokens": 183,
+   "status": "parse_error",
+   "usd": 0.00022240000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1410,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.0002448
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_63 is funded in designated area A with 70 USD, and ad_64 is funded in designated area B with 35 USD, using 70 and 35 of the 140 USD budget. The primary metric is cost per eligible attributed first app open, and both funded ads meet the install eligibility rejection rate limit of 5 percent or less. The remaining 35 USD stays unallocated because the facts contain no further approved room with confirmed results to support it."
+ },
+ "key": "11ba619a8e2a05f016d584cb5226e8cf6cca7a035e8e14f2b922b59b58e0fe82",
+ "label": "writer:case_552",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1410,
+  "output_tokens": 182
+ },
+ "usd": 0.0002448
+}

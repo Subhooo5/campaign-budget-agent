@@ -1,0 +1,47 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red-roofed toy house",
+     "nine animal figurines",
+     "green toy trees",
+     "wooden picket fence",
+     "flower planters",
+     "Calico Critters logo"
+    ],
+    "on_screen_text": [
+     "Calico Critters®"
+    ],
+    "people": [],
+    "setting": "miniature toy village with grass and blue sky"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "red-roofed toy house",
+     "white table"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "girl with curly hair smiling",
+     "boy in green sweater with open mouth"
+    ],
+    "setting": "bright children's playroom"
+   }
+  ]
+ },
+ "key": "b15de13b3b3238ae0acea258ea4b9df18cd8146276eeb42de0a78ee726f825e7",
+ "label": "media:media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 636,
+  "output_tokens": 204
+ },
+ "usd": 0.0035026
+}

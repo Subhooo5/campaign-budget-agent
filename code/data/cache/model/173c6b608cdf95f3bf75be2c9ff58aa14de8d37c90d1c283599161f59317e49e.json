@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 988,
+   "output_tokens": 176,
+   "status": "ok",
+   "usd": 0.00019960000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is funded in Los Angeles for ad_102, the arm with the lower primary cost per outcome of 3.92 USD over 152 qualifying outcomes. Both arms meet the paid pickup cancellation limit of 8 percent, with ad_102 at 4.35 percent. ad_101 is not funded because its primary cost is higher at 4.97 USD. No budget is left unallocated."
+ },
+ "key": "173c6b608cdf95f3bf75be2c9ff58aa14de8d37c90d1c283599161f59317e49e",
+ "label": "writer:case_193",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 988,
+  "output_tokens": 176
+ },
+ "usd": 0.00019960000000000003
+}

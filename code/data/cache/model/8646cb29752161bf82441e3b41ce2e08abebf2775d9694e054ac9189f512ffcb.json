@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1600,
+   "output_tokens": 236,
+   "status": "ok",
+   "usd": 0.0114062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_97 in Colorado with $80 and ad_98 in Texas with $50, using all $130 with 0 unallocated. ad_97 costs $5.36 per fulfilled first app order with a 7.69% seven-day uninstall rate, and ad_98 costs $8.24 with 6.76%, so both meet the 10% limit. ad_99 is not funded: its $3.83 cost per outcome is lower, but its 15% uninstall rate misses the limit. The proposed comparison on moving the first-order cue earlier is still awaiting approval and has no results, so it should not change today's spend."
+ },
+ "key": "8646cb29752161bf82441e3b41ce2e08abebf2775d9694e054ac9189f512ffcb",
+ "label": "writer:case_631",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1600,
+  "output_tokens": 236
+ },
+ "usd": 0.0114062
+}

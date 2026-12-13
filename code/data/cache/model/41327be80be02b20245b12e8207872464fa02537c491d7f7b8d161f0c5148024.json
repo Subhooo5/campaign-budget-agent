@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1540,
+   "output_tokens": 538,
+   "status": "ok",
+   "usd": 0.0004358
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_216",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check the first-order offer in the app and shop styles delivered to your PIN code.",
+   "reason": "ad_216 has the lower cost per outcome at $5.47 and meets the 10% delivery failure limit at 7.46%, so a single-element edit of its second sentence can be tested against the current version.",
+   "reference": "Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_388",
+    "finding": "arm_01 (ad_217, Telugu copy): 69 qualifying outcomes on $509.04 spend, $7.38 per outcome; first order delivery failure rate 7.81% (35/448), meets the 10% limit. arm_02 (ad_216, English copy): 93 qualifying outcomes on $509.04 spend, $5.47 per outcome; first order delivery failure rate 7.46% (35/469), meets the 10% limit. Only copy language differed, so the difference in results can be credited to the copy language. The audience language setting was held at en-IN for both arms."
+   }
+  ],
+  "rationale": "All $120 goes to ad_216 in Hyderabad (scope_1273) because it has the lower cost per outcome at $5.47 versus $7.38 for ad_217, and both meet the first order delivery failure limit of 10% (7.46% and 7.81%). No budget is left unallocated and nothing is excluded. The follow-up test of one creative element is proposed but not yet run."
+ },
+ "key": "41327be80be02b20245b12e8207872464fa02537c491d7f7b8d161f0c5148024",
+ "label": "writer:case_388",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1540,
+  "output_tokens": 538
+ },
+ "usd": 0.0004358
+}

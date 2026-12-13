@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 177 is fully committed: ad_41 receives 74 in Texas and 103 in California, the only arm that meets the fold8 switcher return limit of 8 in both markets (7.14 and 6.67). ad_42, ad_43 and ad_45 are not funded because their secondary results miss the limit or are still pending at the cutoff. Zero budget is unallocated, so no placement has room from an extra dollar under the facts provided."
+ },
+ "key": "08423b5160b03dac54367e5a405aa6323bcb2dffe6e2b61a25fd960bb342c2ac",
+ "label": "writer:case_10",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3058,
+  "output_tokens": 181
+ },
+ "usd": 0.0004091
+}

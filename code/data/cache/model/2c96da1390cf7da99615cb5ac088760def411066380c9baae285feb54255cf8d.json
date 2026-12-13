@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1513,
+   "output_tokens": 359,
+   "status": "parse_error",
+   "usd": 0.0003436
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1915,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.0003063
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget is split $95 to ad_81 in Atlanta (scope_1403) and $65 to ad_82 in Chicago (scope_1404), with nothing unallocated. Each funded ad meets the substitution-rate limit of 10% (6.67% and 7.89%), and cost per outcome is the primary metric. ad_84 is not funded in Atlanta because its substitution rate of 14.95% misses the limit. The proposed ZIP-check comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "2c96da1390cf7da99615cb5ac088760def411066380c9baae285feb54255cf8d",
+ "label": "writer:case_313",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1915,
+  "output_tokens": 204
+ },
+ "usd": 0.0003063
+}

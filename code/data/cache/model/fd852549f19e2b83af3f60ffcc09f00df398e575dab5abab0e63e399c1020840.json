@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1006,
+   "output_tokens": 208,
+   "status": "ok",
+   "usd": 0.0084702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $160 goes to ad_81 in Atlanta, leaving 0 unallocated. ad_81 has a confirmed cost per outcome of $5.43 across 21 qualifying outcomes, and its substitution rate of 7.89% meets the 10% limit. ad_82 also meets the limit at 7.53% with 12 outcomes, but its cost per outcome of $9.51 is higher, so it receives no allocation in this plan. Both ads clear the 10-confirmed-outcome requirement."
+ },
+ "key": "fd852549f19e2b83af3f60ffcc09f00df398e575dab5abab0e63e399c1020840",
+ "label": "writer:case_114",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1006,
+  "output_tokens": 208
+ },
+ "usd": 0.0084702
+}

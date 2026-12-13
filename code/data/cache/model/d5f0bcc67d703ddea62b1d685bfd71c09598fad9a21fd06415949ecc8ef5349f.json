@@ -1,0 +1,29 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_13",
+   "element": "opening shot of the video, which accompanies the first line of the copy",
+   "proposed_change": "Test a cut that opens with the 00:03–00:04 segment.",
+   "reason": "That segment drew 36 CTA clicks from 690 playbacks (5.22 per 100) versus 1.19 in the current opening; fund the edit only if qualifying outcomes improve.",
+   "reference": "On a tight break?"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_01",
+    "finding": "arm_01 produced 12 outcomes on $72 ($6 each) but its seven day uninstall rate was 12.00% (3/25), missing the <=10% limit. arm_02 produced 8 outcomes on $72 ($9 each) with a 4.00% uninstall rate (1/25), meeting the limit. Only the media asset differed, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "The $180 funds ad_13 in Seattle ($110) and ad_12 in Boston ($55), leaving $15 unallocated. Both are chosen on cost per outcome, with the seven day uninstall rate (<=10%) as the limit check. ad_13 in Seattle costs $6 per outcome and meets the limit at 3.33%; ad_12 in Boston costs $9 and meets it at 4.0%. Boston's cheaper video, ad_13, is not funded because its 12.0% uninstall rate misses the limit. ad_12 in Seattle is not funded because its secondary result was pending at the cutoff."
+ },
+ "key": "d5f0bcc67d703ddea62b1d685bfd71c09598fad9a21fd06415949ecc8ef5349f",
+ "label": "writer:case_01",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2606,
+  "output_tokens": 886
+ },
+ "usd": 0.014328
+}

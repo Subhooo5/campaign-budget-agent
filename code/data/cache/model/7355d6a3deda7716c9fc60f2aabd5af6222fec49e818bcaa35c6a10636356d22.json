@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 917,
+   "output_tokens": 211,
+   "status": "parse_error",
+   "usd": 0.00021
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1171,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00020940000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD is allocated to ad_46 in the Northeast, the only funded line, because its cost per outcome of 5.85 USD is the primary metric and its failed guide delivery rate of 5.56 percent meets the limit of 8 percent or less. Nothing is left unallocated (0 USD), and no additional spend is available beyond this allocation before the cutoff."
+ },
+ "key": "7355d6a3deda7716c9fc60f2aabd5af6222fec49e818bcaa35c6a10636356d22",
+ "label": "writer:case_400",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1171,
+  "output_tokens": 159
+ },
+ "usd": 0.00020940000000000002
+}

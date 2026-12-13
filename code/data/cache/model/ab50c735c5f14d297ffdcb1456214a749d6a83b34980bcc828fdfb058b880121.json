@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 921,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.00020140000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD is funded in the Northeast market (scope_1207) on ad_139, the only allocation, so nothing is left unallocated and nothing is excluded. The primary metric is cost_per_outcome at 4.51 USD, and ad_139 meets the secondary limit of at most 12 percent workflow verification failure at 10.53 percent. The facts contain no comparison or past-campaign benchmark data, so they cannot confirm whether the older report is usable for this client."
+ },
+ "key": "ab50c735c5f14d297ffdcb1456214a749d6a83b34980bcc828fdfb058b880121",
+ "label": "writer:case_277",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 921,
+  "output_tokens": 193
+ },
+ "usd": 0.00020140000000000004
+}

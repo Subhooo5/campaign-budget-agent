@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1703,
+   "output_tokens": 75,
+   "status": "ok",
+   "usd": 0.004156
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The rationale says the $150 goes to ad_188 \"in Nashik\", but the plan data gives only scope_1453 and names no market or city, so Nashik is unsupported."
+  ]
+ },
+ "key": "43e87402a6837a2c96c7d2fdb9dad05506859a7a9cc52e3078f5ea459f4bfa10",
+ "label": "evaluator:case_638",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1703,
+  "output_tokens": 75
+ },
+ "usd": 0.004156
+}

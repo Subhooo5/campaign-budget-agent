@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1162,
+   "output_tokens": 326,
+   "status": "ok",
+   "usd": 0.000292
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_501",
+    "finding": "arm_01 had 78 outcomes on $516.84 ($6.63 each) with a 3.66% install eligibility rejection rate (12/328), meeting the <=5% limit. arm_02 had 162 outcomes on $516.84 ($3.19 each) with a 3.74% rejection rate (12/321), also meeting the limit. Only the ad copy differed between arms, so the difference can be credited to that copy edit."
+   }
+  ],
+  "rationale": "The full $140 is funded for ad_164 in designated area A (scope_181), with cost per eligible attributed first app open as the primary metric and install eligibility rejection rate at or below 5 percent as the secondary limit check. No budget is left unallocated and nothing is excluded. The client asked whether a single creative edit explains the improvement; the facts support crediting the copy change only within this comparison."
+ },
+ "key": "69d948beff901a509799a43f4aeae8fd22ac8a59b80832942d9dbc08c7a75303",
+ "label": "writer:case_501",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1162,
+  "output_tokens": 326
+ },
+ "usd": 0.000292
+}

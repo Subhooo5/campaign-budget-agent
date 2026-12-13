@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 953,
+   "errors": [],
+   "input_tokens": 2719,
+   "output_tokens": 106,
+   "status": "ok",
+   "usd": 0.017761
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "dark open-ear earbud",
+     "round gold-framed mirror",
+     "orange wrist bracelet"
+    ],
+    "on_screen_text": [
+     "The Anker"
+    ],
+    "people": [
+     "smiling man in navy t-shirt"
+    ],
+    "setting": "light gray wall background"
+   }
+  ]
+ },
+ "key": "f871dcd4b7c511a371b70c0c0de71de8c6356c1e9f0a89817aded3d1765f144b",
+ "label": "media:media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 2719,
+  "output_tokens": 106
+ },
+ "usd": 0.017761
+}

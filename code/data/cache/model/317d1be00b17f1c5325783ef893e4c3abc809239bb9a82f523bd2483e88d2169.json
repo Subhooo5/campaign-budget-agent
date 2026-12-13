@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1186,
+   "output_tokens": 460,
+   "status": "ok",
+   "usd": 0.0142302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books one complete block: $150 to ad_41 in California, scoped to scope_336. On historical delivery, ad_41 recorded 108 confirmed outcomes with a return rate of 7.63% and ad_42 recorded 156 with 7.41%, so both stay within the 10% returns ceiling. The plan gives no allocation to ad_42, and the facts do not state a reason. The remaining $10 of the $160 budget stays unallocated, consistent with booking one complete block and no partial blocks."
+ },
+ "key": "317d1be00b17f1c5325783ef893e4c3abc809239bb9a82f523bd2483e88d2169",
+ "label": "writer:case_54",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1186,
+  "output_tokens": 460
+ },
+ "usd": 0.0142302
+}

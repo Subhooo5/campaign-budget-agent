@@ -1,0 +1,41 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "exploded camera control button layers",
+     "matte glass layer",
+     "metal frame layer",
+     "silicone layer",
+     "printed circuit board layer",
+     "silicone coating layer",
+     "red phone case edge",
+     "logo"
+    ],
+    "on_screen_text": [
+     "Always In Control",
+     "Intuitive Camera Control For Effortless Interaction.",
+     "Matte Glass",
+     "Metal Frame",
+     "Silicone",
+     "Printed Circuit Board",
+     "Silicone Coating"
+    ],
+    "people": [],
+    "setting": "light gray studio background"
+   }
+  ]
+ },
+ "key": "5685fbb8f97f0cc86a4257c801eac032a9f4d60d773e267b09d7cd45af8f9d71",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 179
+ },
+ "usd": 0.0028286
+}

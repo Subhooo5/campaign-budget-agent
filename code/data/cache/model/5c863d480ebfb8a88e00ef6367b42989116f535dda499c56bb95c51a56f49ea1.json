@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2209,
+   "output_tokens": 777,
+   "status": "ok",
+   "usd": 0.024662200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_01",
+    "finding": "arm_01: 12 outcomes on $72 ($6 each) with a 12% seven day uninstall rate (3/25), missing the <=10% limit. arm_02: 8 outcomes on $72 ($9 each) with 4% (1/25), meeting the limit. Only the media asset differed, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "Seattle funds ad_13 with $110 at $6 per outcome and a 3.33% seven day uninstall rate, within the <=10% limit; Boston funds ad_12 with $55 at $9 per outcome and 4%. The cheaper Boston ad_13 ($6) is not funded because its 12% uninstall rate misses the limit. Seattle ad_12 is not funded because its uninstall result was pending at the cutoff, so it cannot pass the limit check today. $15 stays unallocated; next, test an ad_13 cut that opens with the 00:03–00:04 segment (5.22 CTA clicks per 100 playbacks vs 1.19)."
+ },
+ "key": "5c863d480ebfb8a88e00ef6367b42989116f535dda499c56bb95c51a56f49ea1",
+ "label": "writer:case_01",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2209,
+  "output_tokens": 777
+ },
+ "usd": 0.024662200000000002
+}

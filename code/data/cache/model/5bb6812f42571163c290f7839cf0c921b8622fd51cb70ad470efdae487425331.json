@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1214,
+   "output_tokens": 226,
+   "status": "ok",
+   "usd": 0.009662200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 145 budget is committed in the Northeast: 73 to ad_113 and 72 to ad_114, with nothing unallocated and no ad left unfunded. ad_114 has a confirmed cost per outcome of 9.1 USD from 50 qualifying outcomes, while ad_113 has 0 qualifying outcomes so its cost per outcome is unavailable. Both ads meet the 10% limit on post publish verification failure rate (7.41% and 7.48%). For the next creative, a test of ad_113 against a version with one edited element is proposed, not yet run."
+ },
+ "key": "5bb6812f42571163c290f7839cf0c921b8622fd51cb70ad470efdae487425331",
+ "label": "writer:case_124",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1214,
+  "output_tokens": 226
+ },
+ "usd": 0.009662200000000001
+}

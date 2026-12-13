@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1369,
+   "output_tokens": 223,
+   "status": "ok",
+   "usd": 0.0102222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 is allocated: $70 to ad_131 in Texas and $50 to ad_132 in New York, with $0 left unallocated. ad_131 has the lower cost per verified first sandbox campaign published at $6.5, versus $9.1 for ad_132, and both keep first sandbox publish failure rate within the 10% limit (8.33% and 6.94%). Nothing is excluded. The proposed test would compare current ad_131 with a version that moves the draft-to-publish step before the high-level benefit. It is awaiting approval, so no results are reported yet."
+ },
+ "key": "7b8c24a648c8cc8ae96a6c991559845baa5d7bad3191ac105278f8c01db60783",
+ "label": "writer:case_495",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1369,
+  "output_tokens": 223
+ },
+ "usd": 0.0102222
+}

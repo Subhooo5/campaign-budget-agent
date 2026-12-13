@@ -1,0 +1,74 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_595",
+ "creative_gate": [
+  {
+   "ad": "ad_71",
+   "matched": [
+    "panchvati (copy)",
+    "nashik (copy)",
+    "parlour (copy)",
+    "storefront (tag objects)"
+   ],
+   "score": 4,
+   "unmatched": []
+  },
+  {
+   "ad": "ad_72",
+   "matched": [
+    "parlour (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "panchvati",
+    "nashik",
+    "storefront"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Panchvati, Nashik parlour wording and storefront creative.",
+   "source": "case_595",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_72",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1356"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_71",
+   "rank": 5.195,
+   "scope": "scope_1355"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-05-21",
+  "brief": "campaign_16",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2339",
+   "delivery_2340",
+   "delivery_2341"
+  ],
+  "scopes": [
+   "scope_1355",
+   "scope_1356",
+   "scope_1357"
+  ]
+ },
+ "shared_cap_used": null
+}

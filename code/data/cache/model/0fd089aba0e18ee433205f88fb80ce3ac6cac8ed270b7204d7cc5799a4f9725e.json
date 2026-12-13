@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference_source must be one of ['ad_85', 'ad_86', 'ad_88', 'ad_91']"
+   ],
+   "input_tokens": 1266,
+   "output_tokens": 886,
+   "status": "parse_error",
+   "usd": 0.0230702
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1739,
+   "output_tokens": 391,
+   "status": "ok",
+   "usd": 0.015062200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_85",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Another reason to try Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\"",
+   "reason": "ad_85 already leads on cost per outcome at 5.3 USD, so testing a curiosity-style opener on it changes only the first sentence while keeping the client's own first-order offer.",
+   "reference": "Another reason to try Meesho?",
+   "reference_source": "ad_91"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All 120 USD goes to ad_85 in Hyderabad, which has the lower confirmed cost per first paid delivered eligible app order at 5.3 USD versus 6.54 USD for ad_86, and a first-order delivery failure rate of 6.25 percent, within the 10 percent limit. ad_86 also meets the limit at 6.9 percent but costs more per order, so it receives no allocation. No budget is unallocated. Meesho ads can inspire copy ideas, but their results are not a benchmark, so they cannot set a target for the next test."
+ },
+ "key": "0fd089aba0e18ee433205f88fb80ce3ac6cac8ed270b7204d7cc5799a4f9725e",
+ "label": "writer:case_331",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1739,
+  "output_tokens": 391
+ },
+ "usd": 0.015062200000000001
+}

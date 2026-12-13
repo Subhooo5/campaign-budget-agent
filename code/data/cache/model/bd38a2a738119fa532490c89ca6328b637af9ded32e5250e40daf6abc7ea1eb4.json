@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_128 in the Midwest (78 USD) and ad_127 in the Northeast (76 USD), each the lowest cost per outcome among ads that meet the featured bar substitution limit of 9 percent or less. In the Midwest ad_128 costs 4.1 USD per outcome with 4.76 percent substitution; in the Northeast ad_127 costs 2.7 USD with 4.76 percent. ad_127 in the Midwest and ad_128 in the Northeast miss the limit, and ad_130 is pending in both regions. 23 USD stays unallocated."
+ },
+ "key": "bd38a2a738119fa532490c89ca6328b637af9ded32e5250e40daf6abc7ea1eb4",
+ "label": "writer:case_28",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2502,
+  "output_tokens": 232
+ },
+ "usd": 0.00758
+}

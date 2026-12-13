@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 926,
+   "output_tokens": 341,
+   "status": "parse_error",
+   "usd": 0.00027590000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1310,
+   "output_tokens": 147,
+   "status": "ok",
+   "usd": 0.00021730000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_135 in the Northeast (scope_478), which has the lower cost per outcome at 4.47 USD against 5.78 for ad_136 and meets the first exercise test failure rate limit of 12 at 12 percent. No budget is left unallocated and nothing else is funded, since no other arms were eligible."
+ },
+ "key": "721542bf51e853fe872a07653cd5983d831be391e8903df1f04f03c804621587",
+ "label": "writer:case_299",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1310,
+  "output_tokens": 147
+ },
+ "usd": 0.00021730000000000002
+}

@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1605,
+   "output_tokens": 842,
+   "status": "ok",
+   "usd": 0.0235462
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_219",
+   "element": "copy sentence",
+   "proposed_change": "\"Check your size and see the Nike Air Monarch IV pictured here before ordering.\"",
+   "reason": "ad_219's media asset produced $5.57 per outcome with a 7.02% return rate, so testing one copy edit that points to the approved shoe image, while the media, CTA, audience, placement and offer stay fixed, can show whether copy lowers cost further within the 10% limit.",
+   "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+   "reference_source": "ad_219"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_78",
+    "finding": "arm_01 (ad_218) had 69 outcomes on $518.14, or $7.51 each, with a 7.14% eligible Air Monarch IV return rate (23/322). arm_02 (ad_219) had 93 outcomes on $518.14, or $5.57 each, with a 7.02% return rate (28/399). Both arms meet the <=10% limit. Only the media asset differed; copy, CTA, audience, market, placement and spend were held fixed. The lower cost per outcome can therefore be credited to ad_219's media asset."
+   }
+  ],
+  "rationale": "All $125 goes to ad_219 in California because it has the lower confirmed cost per outcome at $5.57 versus $7.51 for ad_218. Its eligible Air Monarch IV return rate of 7.02% also meets the <=10% limit. Nothing is excluded, and no budget stays unallocated. ad_219 can go live today with its approved copy line \"See available sizes for the Nike Air Monarch IV before ordering.\" and the \"Shop Now\" CTA."
+ },
+ "key": "b552eab77d56f60dad0b457a552ae3bf783f1221cd2a535b9d3a24831694f20b",
+ "label": "writer:case_78",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1605,
+  "output_tokens": 842
+ },
+ "usd": 0.0235462
+}

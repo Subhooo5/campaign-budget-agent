@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white wireless earbuds",
+     "earbud with mesh speaker grille",
+     "earbud stem marked R",
+     "charging port on earbud stem"
+    ],
+    "on_screen_text": [
+     "R"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "420b17d4b66bfab2cb130bd4a34e12af9430887c4a1a081b6470af81b734e5e2",
+ "label": "media:media/target/airpods-max-product-still-1136690552479592.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 99
+ },
+ "usd": 0.00011023000000000001
+}

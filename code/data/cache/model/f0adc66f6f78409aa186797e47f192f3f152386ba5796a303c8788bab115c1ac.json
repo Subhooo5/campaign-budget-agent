@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1023,
+   "output_tokens": 195,
+   "status": "ok",
+   "usd": 0.008278200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_46 in the Northeast, which has the lower confirmed cost per outcome at $5.85 against $8.78 for ad_47 in the West Coast. ad_46 also meets the failed guide delivery limit of 8% or less, at 5.56%. ad_47 also meets the limit at 5.73% but costs more per confirmed guide download, so it receives no allocation. No budget is left unallocated, and there are no open dependencies blocking use of this spend."
+ },
+ "key": "f0adc66f6f78409aa186797e47f192f3f152386ba5796a303c8788bab115c1ac",
+ "label": "writer:case_400",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1023,
+  "output_tokens": 195
+ },
+ "usd": 0.008278200000000001
+}

@@ -1,0 +1,92 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_612",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Reserve only the unpriced bring-your-own-phone creative with the \u201cSame phones\u201d proposition visible.",
+   "source": "ad-limit_797",
+   "template": "l_req_reserve_only"
+  },
+  {
+   "sentence": "Reserve only the unpriced bring-your-own-phone creative with the \u201cSame phones\u201d proposition visible.",
+   "source": "ad-limit_799",
+   "template": "l_req_reserve_only"
+  },
+  {
+   "sentence": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+   "source": "ad-limit_801",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+   "source": "ad-limit_802",
+   "template": "l_req_cleared_only"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_196",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1371"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_196",
+   "excluded_reason": null,
+   "log": [
+    "four-line qualifier (copy)",
+    "missing: starting monthly price"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1371"
+  },
+  {
+   "ad": "ad_197",
+   "excluded_reason": null,
+   "log": [
+    "starting monthly price (tag on_screen_text)",
+    "four-line qualifier (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1371"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_197",
+   "rank": 23.067692307692308,
+   "scope": "scope_1371"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_797",
+   "ad-limit_799",
+   "ad-limit_801",
+   "ad-limit_802"
+  ],
+  "as_of": "2026-03-13",
+  "brief": "campaign_06",
+  "comparisons": [
+   "ab-test_612"
+  ],
+  "deliveries": [
+   "delivery_2360",
+   "delivery_2361",
+   "delivery_2362"
+  ],
+  "scopes": [
+   "scope_1371",
+   "scope_1372"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1499,
+   "output_tokens": 312,
+   "status": "parse_error",
+   "usd": 0.0003187
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1854,
+   "output_tokens": 163,
+   "status": "ok",
+   "usd": 0.00027969999999999997
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_92 is funded in California with $52 and ad_93 in New York with $70, chosen on the lower cost per outcome among metrics that meet the return-rate limit of 10%. Ad_93 in California is not funded because its return rate of 13.11% misses the limit. The proposed test in California costs an estimated $60 against $62 available, so it fits, and $62 stays unallocated."
+ },
+ "key": "e97635ee3c30d2976b2d1d356713b72b745ceceaa9ccc48c4d5679f0eb7b9087",
+ "label": "writer:case_121",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1854,
+  "output_tokens": 163
+ },
+ "usd": 0.00027969999999999997
+}

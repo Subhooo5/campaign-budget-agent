@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1206,
+   "output_tokens": 507,
+   "status": "ok",
+   "usd": 0.0003869
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_09",
+   "element": "opening line of the copy",
+   "proposed_change": "Check holiday pickup availability for this Apple Watch before you order.",
+   "reason": "The A/B comparison isolated ad copy, and the variant with this added line produced 154 outcomes against 91 for the variant without it, though its secondary result is still pending.",
+   "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_128",
+    "finding": "arm_01 produced 91 outcomes on $814.87 spend with a 5.49% late gift fulfillment rate (35 of 637), which meets the 6% limit. arm_02 produced 154 outcomes on $814.87 spend, but its secondary result is still pending, so it cannot be confirmed to meet the limit. The only varied element was the ad copy, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "The full $125 budget is funded for ad_09 in Twin Cities, which has the highest confirmed outcome count (91) and meets the late gift fulfillment limit at 5.49% against a 6% maximum. ad_145 is not funded because its secondary result was still pending at the cutoff, so it cannot be shown to meet the limit. No budget is left unallocated. The proposed copy edit is for the Twin Cities test and can be applied, since ad_09 is the funded ad."
+ },
+ "key": "071aef4d3cb1dc686335ea9f540bc768a629b798cea2419f913aeee67c6d6966",
+ "label": "writer:case_128",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1206,
+  "output_tokens": 507
+ },
+ "usd": 0.0003869
+}

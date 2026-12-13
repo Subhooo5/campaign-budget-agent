@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1028,
+   "output_tokens": 455,
+   "status": "ok",
+   "usd": 0.0134982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_124 in New York, ranked on net value: it ties ad_123 at $4185.28, and its coastal collection return rate of 4.84% is lower than ad_123's 5%. Both ads stay within the 8% limit, no ad is listed as unfunded, and $0 is unallocated. The facts include no test of moving SKU availability ahead of the collection message, so that effect is unknown. Please check placement eligibility before shipping: ad_124's copy promotes QuietComfort Headphones, not open-ear earbuds."
+ },
+ "key": "2b6edd6dd86afab9645fdc05fedb740ed28f68a056337425f88997614690ba1c",
+ "label": "writer:case_610",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1028,
+  "output_tokens": 455
+ },
+ "usd": 0.0134982
+}

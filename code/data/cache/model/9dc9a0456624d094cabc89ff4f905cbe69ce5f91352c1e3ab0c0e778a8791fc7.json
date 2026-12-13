@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 968,
+   "output_tokens": 827,
+   "status": "ok",
+   "usd": 0.0005231
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Greater London funds ad_23 with 67 of the 135 budget, based on cost_per_outcome of 8.13 USD and a rejected eligible area claim rate of 6.06 percent, which is within the 8 percent limit. ad_21 is not funded because its outcome was pending at the cutoff, so no follow-up creative test is committed from these facts. The remaining 68 stays unallocated because the plan names no other funded ad."
+ },
+ "key": "9dc9a0456624d094cabc89ff4f905cbe69ce5f91352c1e3ab0c0e778a8791fc7",
+ "label": "writer:case_432",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 968,
+  "output_tokens": 827
+ },
+ "usd": 0.0005231
+}

@@ -1,0 +1,114 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "three amazon grocery paper bags",
+     "door mat",
+     "potted shrub",
+     "wall lantern",
+     "open white door"
+    ],
+    "on_screen_text": [
+     "amazon grocery"
+    ],
+    "people": [
+     "woman in dark top and jeans at doorway"
+    ],
+    "setting": "house front doorstep"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "phone showing amazon grocery app",
+     "green phone case",
+     "amazon grocery bag with vegetables"
+    ],
+    "on_screen_text": [
+     "amazon",
+     "Low prices, every day.",
+     "amazon grocery"
+    ],
+    "people": [
+     "hand holding phone"
+    ],
+    "setting": "blurred outdoor background"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "phone showing amazon grocery app",
+     "green phone case",
+     "amazon grocery bag with produce and chips"
+    ],
+    "on_screen_text": [
+     "amazon",
+     "Low prices, every day.",
+     "amazon grocery"
+    ],
+    "people": [
+     "hand holding phone"
+    ],
+    "setting": "blurred outdoor background"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "sandwiches",
+     "bowl of apples",
+     "plate of strawberries",
+     "oranges",
+     "green grapes",
+     "cucumber",
+     "juice boxes",
+     "jar of spread",
+     "cutting board"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "smiling woman in black top",
+     "girl in blue jersey laughing",
+     "child in blue jersey at left edge"
+    ],
+    "setting": "kitchen table"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "sandwiches",
+     "bowl of apples",
+     "plate of strawberries",
+     "oranges",
+     "green grapes",
+     "cucumber",
+     "juice boxes",
+     "jar of spread",
+     "cutting board"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "smiling woman in black top",
+     "girl in blue jersey at left",
+     "girl in blue jersey eating"
+    ],
+    "setting": "kitchen table"
+   }
+  ]
+ },
+ "key": "2118b725b3200298aeb2ab556bf0fb7c1940d2dab5af9bf86d0994177182652c",
+ "label": "media:media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 3403,
+  "output_tokens": 591
+ },
+ "usd": 0.0150985
+}

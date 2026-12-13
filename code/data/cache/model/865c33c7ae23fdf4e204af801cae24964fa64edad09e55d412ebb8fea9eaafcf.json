@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1576,
+   "output_tokens": 234,
+   "status": "ok",
+   "usd": 0.011270200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $120 budget, $70 goes to ad_85 in Hyderabad and $35 to ad_86 in Pune, ranked on cost per first paid delivered eligible app order ($2.19 and $2.82), and both keep first order delivery failure rate within the 10% limit (7.97% and 7.79%). No ad is excluded. The remaining $15 stays unallocated. The proposed test is a two-arm comparison of current ad_85 against ad_85 with one edited element stating PIN-code eligibility. It switches only if cost per outcome falls and delivery failure stays at or below 10%."
+ },
+ "key": "865c33c7ae23fdf4e204af801cae24964fa64edad09e55d412ebb8fea9eaafcf",
+ "label": "writer:case_523",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1576,
+  "output_tokens": 234
+ },
+ "usd": 0.011270200000000001
+}

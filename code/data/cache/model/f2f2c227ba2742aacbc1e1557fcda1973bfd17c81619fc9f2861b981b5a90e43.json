@@ -1,0 +1,50 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "rolling suitcase",
+     "white curved sculpture",
+     "ceiling light strips",
+     "yellow boots"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman with curly hair facing camera",
+     "distant travelers walking"
+    ],
+    "setting": "airport terminal concourse"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "dash cam",
+     "windshield",
+     "navigation screen",
+     "rearview mirror",
+     "seat headrest"
+    ],
+    "on_screen_text": [
+     "actually be illegal"
+    ],
+    "people": [
+     "person seated in front seat"
+    ],
+    "setting": "inside car at night"
+   }
+  ]
+ },
+ "key": "f2f2c227ba2742aacbc1e1557fcda1973bfd17c81619fc9f2861b981b5a90e43",
+ "label": "media:media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 200
+ },
+ "usd": 0.006038600000000001
+}

@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1605,
+   "output_tokens": 497,
+   "status": "parse_error",
+   "usd": 0.0004218
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2156,
+   "output_tokens": 493,
+   "status": "ok",
+   "usd": 0.00047490000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_202",
+   "element": "CTA label",
+   "proposed_change": "Test a cut that opens with the 00:05–00:06 segment.",
+   "reason": "That segment drew 35 CTA clicks from 4128 playbacks (0.85 per 100) versus 0.39 in the current opening, and the edit should be funded only if qualifying outcomes improve.",
+   "reference": "Download"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_627",
+    "finding": "arm_01 (ad_202): 47 qualifying outcomes on $419.46 spend, $8.92 per outcome; workflow verification failure rate 8.2 (25/305), meets the <=12 limit. arm_02 (ad_203): 64 qualifying outcomes on $419.46 spend, $6.55 per outcome; workflow verification failure rate 8.16 (24/294), meets the <=12 limit. Several elements differ and none were identified, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "No money is allocated: the full $130 budget stays unallocated because the placement note requirement is not shown in scope_1377 for ad_202 or ad_203, so neither is funded. The completed ab-test_627 showed ad_202 at $8.92 per outcome and ad_203 at $6.55 per outcome, with both workflow verification failure rates (8.2 and 8.16) at or below the 12 limit."
+ },
+ "key": "057b471fa31878159d492bd7ca1e30cc87474b36de3ebae3ed16c6fa92bf7540",
+ "label": "writer:case_627",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2156,
+  "output_tokens": 493
+ },
+ "usd": 0.00047490000000000005
+}

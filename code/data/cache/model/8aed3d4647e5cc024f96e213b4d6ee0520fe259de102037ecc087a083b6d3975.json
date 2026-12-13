@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 990,
+   "output_tokens": 186,
+   "status": "ok",
+   "usd": 0.0079662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_123 in New York, which delivered confirmed net value of $9821.9 USD from 253 qualifying outcomes while keeping its coastal collection return rate at 4.76%, within the 8% limit. ad_124 in Massachusetts also met the limit at 4.35% with net value of $7049.9 USD, but it receives no allocation in this plan. No ads are excluded and no budget is left unallocated, so $0 remains."
+ },
+ "key": "8aed3d4647e5cc024f96e213b4d6ee0520fe259de102037ecc087a083b6d3975",
+ "label": "writer:case_468",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 990,
+  "output_tokens": 186
+ },
+ "usd": 0.0079662
+}

@@ -1,0 +1,33 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "over-ear headphones in stacked color layers",
+     "cream headphones",
+     "pink headband layer",
+     "lavender headband layer",
+     "dark green headband layer",
+     "white headband layer"
+    ],
+    "on_screen_text": [
+     "AirPods Max 2"
+    ],
+    "people": [],
+    "setting": "plain light grey background"
+   }
+  ]
+ },
+ "key": "7ec70950dd8984ab69e9d1986be85fd30ab56b77a260e27b1c85ffbcd5de85a9",
+ "label": "media:media/target/airpods-max-sound-waves-3648227128660176.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 117
+ },
+ "usd": 9.943e-05
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1251,
+   "output_tokens": 203,
+   "status": "parse_error",
+   "usd": 0.00023940000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1497,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.00023800000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_11 in Twin Cities with 62 and in Chicago with 35, since it is the variant funded in both approved markets and it meets the late gift fulfillment limit of 6 in each. The 28 left unallocated is the budget that remains after these two allocations against the 125 total. ad_09 is not funded because the facts show no allocation for it."
+ },
+ "key": "aeba3ba3a4bd15fbb114992e6e721c40f24d89afa2ec63e2938a5becc083f70c",
+ "label": "writer:case_512",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1497,
+  "output_tokens": 151
+ },
+ "usd": 0.00023800000000000004
+}

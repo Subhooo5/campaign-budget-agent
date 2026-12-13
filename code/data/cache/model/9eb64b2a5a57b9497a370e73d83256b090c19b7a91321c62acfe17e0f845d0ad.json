@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Nothing is funded yet, so the full 200 USD remains unallocated and nothing can be committed as a funded allocation today. Northeast arms ad_54, ad_55 and ad_57 miss the qualified_demo_no_show_rate limit of 15 (results of 25, 28.57 and 25 percent), and ad_56 is still pending. West Coast arms ad_54 through ad_57 all have secondary results pending at the cutoff. The Northeast candidate to revisit before the deadline is ad_56, which would need a confirmed qualified_demo_no_show_rate at or below 15."
+ },
+ "key": "9eb64b2a5a57b9497a370e73d83256b090c19b7a91321c62acfe17e0f845d0ad",
+ "label": "writer:case_13",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2496,
+  "output_tokens": 943
+ },
+ "usd": 0.0007339
+}

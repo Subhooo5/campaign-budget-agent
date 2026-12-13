@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1241,
+   "output_tokens": 230,
+   "status": "ok",
+   "usd": 0.0098502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 140 USD goes to ad_24 in the United States (scope_984), which has the lowest confirmed cost per outcome at 2.73 USD across 138 qualifying outcomes, with a failed guide delivery rate of 6.35 percent, within the 8 percent limit. The breakdown that matters is by scope and region: ad_24 in scope_985 costs 4.18 USD per outcome and ad_25 in Canada costs 3.49 USD, both within the limit. ad_24 in scope_985 is not funded because there is no room under the scope cap. No budget remains unallocated."
+ },
+ "key": "13cacd0d0720dbcd9a453c7c56bfe29355ab212f44bf97a1abdafad1c82d17e8",
+ "label": "writer:case_519",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1241,
+  "output_tokens": 230
+ },
+ "usd": 0.0098502
+}

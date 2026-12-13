@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 922,
+   "output_tokens": 232,
+   "status": "parse_error",
+   "usd": 0.000221
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1197,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.0002225
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 USD is funded for New York scope_1213 on ad_123, the only allocation, because it is the sole funded ad and the plan targets net value from retained Coastal Collection orders. ad_123 meets the secondary limit of 8 percent or less at 4.55 percent, and nothing was left unallocated or excluded. The client's question about the past campaign report cannot be answered from these facts, so no benchmark claim is made."
+ },
+ "key": "5abf40f48ccf6155b6204db7fa76ed7fe4a0a0d0da98731dbb90fd1aad1d32d8",
+ "label": "writer:case_285",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1197,
+  "output_tokens": 180
+ },
+ "usd": 0.0002225
+}

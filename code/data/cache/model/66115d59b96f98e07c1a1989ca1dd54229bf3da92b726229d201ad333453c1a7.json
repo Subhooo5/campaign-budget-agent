@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 996,
+   "output_tokens": 212,
+   "status": "ok",
+   "usd": 0.0085102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_67 in Greater London, which has the lower confirmed cost per fulfilled featured multipack order at $5.06 versus $9.56 for ad_68, while its stock-related cancellation rate of 5.35% stays within the 8% limit. The breakdown that matters is by ad within Greater London: both ads had equal spend of $430.25, and ad_68 also met the limit at 5.33% but delivered each fulfilled order at a higher cost. No ads or markets are excluded and no budget is left unallocated."
+ },
+ "key": "66115d59b96f98e07c1a1989ca1dd54229bf3da92b726229d201ad333453c1a7",
+ "label": "writer:case_603",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 996,
+  "output_tokens": 212
+ },
+ "usd": 0.0085102
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 941,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00021390000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1198,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.00021260000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 150 USD is allocated to ad_72 in Parbhani (scope_1297), the only funded placement, because its cost_per_outcome is 5.09 USD and its invalid_campaign_code_rate of 8 percent is within the 10 percent limit. ad_71 in Nashik is not funded since no allocation was made to it, and no budget remains unallocated."
+ },
+ "key": "3d5fbedbaa14d2d29dbc30ae92ce5b07e316f5642cffe763323880cb9866ce63",
+ "label": "writer:case_452",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1198,
+  "output_tokens": 160
+ },
+ "usd": 0.00021260000000000002
+}

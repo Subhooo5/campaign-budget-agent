@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1480,
+   "output_tokens": 338,
+   "status": "ok",
+   "usd": 0.0003298
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_588",
+    "finding": "arm_01 produced 69 outcomes on $518.14 spend ($7.51 each) with an eligible air monarch iv return rate of 7.14% (23/322), which meets the <=10% limit. arm_02 produced 93 outcomes on $518.14 spend ($5.57 each) with an eligible air monarch iv return rate of 7.02% (28/399), which also meets the <=10% limit. Only the media asset varied, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "No budget is allocated: the $125 budget stays unallocated because the only California placement under scope_1353 has no candidate showing the required placement note, so both ad_218 and ad_219 are not funded. The completed ab-test_588 gives cost per outcome of $7.51 for arm_01 and $5.57 for arm_02, with both arms meeting the eligible return rate limit of <=10%."
+ },
+ "key": "601cad0ad1ef5dcb2be47b609d6bb1d04293e292ca2ec8dab1743559ba09ad47",
+ "label": "writer:case_588",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1480,
+  "output_tokens": 338
+ },
+ "usd": 0.0003298
+}

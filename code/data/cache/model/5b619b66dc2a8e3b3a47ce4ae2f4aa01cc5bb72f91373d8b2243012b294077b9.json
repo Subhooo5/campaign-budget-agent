@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 512,
+   "output_tokens": 88,
+   "status": "ok",
+   "usd": 0.0039986
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white leather sneaker",
+     "navy swoosh logo",
+     "AIR heel label",
+     "white laces"
+    ],
+    "on_screen_text": [
+     "AIR"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "5b619b66dc2a8e3b3a47ce4ae2f4aa01cc5bb72f91373d8b2243012b294077b9",
+ "label": "media:media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 88
+ },
+ "usd": 0.0039986
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1160,
+   "output_tokens": 201,
+   "status": "ok",
+   "usd": 0.008946200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_09 in Twin Cities (scope_683), which delivered 38 confirmed net fulfilled featured Apple units against 22 for ad_11 at the same spend of $188.62. Both ads meet the late gift fulfillment limit of 6% or less (ad_09 at 3.28%, ad_11 at 3.36%), so the deciding breakdown is confirmed outcomes per ad within Twin Cities. No ad is excluded and no budget is left unallocated."
+ },
+ "key": "37f159e92702bef5356c580f6b5f9e90a380c89d41a15b6952981625c382121b",
+ "label": "writer:case_90",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1160,
+  "output_tokens": 201
+ },
+ "usd": 0.008946200000000001
+}

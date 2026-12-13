@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1260,
+   "output_tokens": 321,
+   "status": "parse_error",
+   "usd": 0.0002993
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1624,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.0002627
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $140 is fully allocated: $80 to ad_107 in US Eastern and $60 to ad_108 in US Pacific, with no budget left unallocated and nothing held back. Both ads are funded on cost per outcome, the primary metric, and both meet the live mode misrouting limit of 2 or less (0 percent each). The proposed test of showing test mode before the first payment interaction is awaiting approval and has not started."
+ },
+ "key": "5b8e15799f7fc94fa6974ee4d2c1c85ee1a7d872e0d65b1c080ee788826d236d",
+ "label": "writer:case_386",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1624,
+  "output_tokens": 175
+ },
+ "usd": 0.0002627
+}

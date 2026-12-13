@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1029,
+   "output_tokens": 197,
+   "status": "ok",
+   "usd": 0.008342200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $155 budget, $77 goes to ad_124 in Massachusetts, where net value is confirmed at $7624.68 and the coastal collection return rate of 4.35% meets the 8% limit. ad_123 in New York is not funded because its ad limit is $0, even though its net value of $10648.68 and return rate of 4.76% are strong. The remaining $78 stays unallocated because no other funded ad or market can use it, so $77 is the additional spend you can actually put to work now."
+ },
+ "key": "5d63a538a6dccb77dbb253c764d9365588756064e36e2b4880f50aed4164a952",
+ "label": "writer:case_492",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1029,
+  "output_tokens": 197
+ },
+ "usd": 0.008342200000000001
+}

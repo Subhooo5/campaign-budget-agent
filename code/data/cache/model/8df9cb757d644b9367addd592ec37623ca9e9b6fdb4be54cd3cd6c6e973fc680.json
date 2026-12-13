@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1028,
+   "output_tokens": 292,
+   "status": "parse_error",
+   "usd": 0.0002616
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1363,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.0002246
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget goes to ad_54 in the Northeast region (scope_527), which has the lowest cost per outcome at 4.17 USD and meets the 75% limit for target company share of booked demos at 75 percent. ad_55 is not funded because its secondary result of 72 percent misses the 75 percent limit. No budget is left unallocated."
+ },
+ "key": "8df9cb757d644b9367addd592ec37623ca9e9b6fdb4be54cd3cd6c6e973fc680",
+ "label": "writer:case_389",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1363,
+  "output_tokens": 151
+ },
+ "usd": 0.0002246
+}

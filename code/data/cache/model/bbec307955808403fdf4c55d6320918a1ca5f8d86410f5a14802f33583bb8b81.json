@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 955,
+   "output_tokens": 218,
+   "status": "parse_error",
+   "usd": 0.00021730000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1216,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.00021740000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 goes to ad_108 in US Eastern because its cost per outcome is 5.15 USD, and it meets the live-mode misrouting limit of 2% with a value of 0. ad_107 is not funded because its misrouting value of 3 misses the limit, even though its cost per outcome is 3.79 USD. No budget is left unallocated (unallocated_budget_usd 0)."
+ },
+ "key": "bbec307955808403fdf4c55d6320918a1ca5f8d86410f5a14802f33583bb8b81",
+ "label": "writer:case_542",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1216,
+  "output_tokens": 166
+ },
+ "usd": 0.00021740000000000003
+}

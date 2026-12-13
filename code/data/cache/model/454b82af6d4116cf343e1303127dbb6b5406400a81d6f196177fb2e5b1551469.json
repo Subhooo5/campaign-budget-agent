@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1163,
+   "output_tokens": 389,
+   "status": "parse_error",
+   "usd": 0.0003236
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1595,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.0002633
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_34 in Mumbai with 75 USD and in Delhi NCR with 35 USD, since it has the lowest cost per retained eligible case order in Mumbai and meets the 10 percent return limit in both markets. ad_33 is not funded because its Mumbai cost per outcome is higher and it was not allocated budget. The remaining 40 USD stays unallocated because the facts do not show further delivery support in the approved markets."
+ },
+ "key": "454b82af6d4116cf343e1303127dbb6b5406400a81d6f196177fb2e5b1551469",
+ "label": "writer:case_575",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1595,
+  "output_tokens": 182
+ },
+ "usd": 0.0002633
+}

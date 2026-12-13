@@ -1,0 +1,28 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1337,
+   "output_tokens": 16,
+   "status": "ok",
+   "usd": 0.00014758000000000002
+  }
+ ],
+ "data": {
+  "consistent": true,
+  "issues": []
+ },
+ "key": "42d50f0f4f86b09b23b809bbc4e5c7ef511008a702552fe558756111c7667f67",
+ "label": "evaluator:case_437",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1337,
+  "output_tokens": 16
+ },
+ "usd": 0.00014758000000000002
+}

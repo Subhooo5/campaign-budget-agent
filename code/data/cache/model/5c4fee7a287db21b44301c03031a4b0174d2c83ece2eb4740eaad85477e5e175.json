@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 987,
+   "output_tokens": 220,
+   "status": "ok",
+   "usd": 0.0086342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 160 USD goes to ad_82 in Atlanta, which had the lowest cost per fulfilled eligible first grocery order at 4.17 USD across 115 qualifying outcomes, with a substitution rate of 7.55 percent within the 10 percent limit. ad_81 in Atlanta also met the limit at 7.32 percent but cost 9.6 USD per outcome, so it gets no new spend. The breakdown that matters is cost per outcome by ad within Atlanta, checked against the substitution rate limit. No budget is left unallocated."
+ },
+ "key": "5c4fee7a287db21b44301c03031a4b0174d2c83ece2eb4740eaad85477e5e175",
+ "label": "writer:case_215",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 987,
+  "output_tokens": 220
+ },
+ "usd": 0.0086342
+}

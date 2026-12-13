@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 909,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.0001957
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Boston receives the full $65 allocation for ad_12, the only funded ad, because its cost per outcome is 8.16 USD and its seven-day uninstall rate of 6.45 percent meets the 10 percent limit. Seattle's ad_13 is not funded because its ad limit is $0, even though its cost per outcome is 5.59 USD. The remaining $65 stays unallocated because the facts assign no ad with a positive limit to that amount."
+ },
+ "key": "ed86c62c18401dfbe3bbf349b88886601904ad860ee7830e9a707b2b207e831d",
+ "label": "writer:case_367",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 909,
+  "output_tokens": 184
+ },
+ "usd": 0.0001957
+}

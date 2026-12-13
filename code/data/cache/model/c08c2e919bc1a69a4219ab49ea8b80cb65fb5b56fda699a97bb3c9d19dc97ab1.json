@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1263,
+   "output_tokens": 534,
+   "status": "parse_error",
+   "usd": 0.0004061
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1840,
+   "output_tokens": 704,
+   "status": "ok",
+   "usd": 0.0005488
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_131",
+   "element": "first sentence of the copy",
+   "proposed_change": "Take your first campaign from draft to published: use the sandbox exercise to publish it, then see the high-level benefit.",
+   "reason": "This tests the draft-to-publish step appearing before the benefit, the question the proposed comparison addresses, and it keeps the 10 percent failure limit as the check.",
+   "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The plan funds $70 for ad_131 in Texas and $35 for ad_132 in New York, leaving $15 of the $120 unallocated. ad_131 has cost per outcome 5.82 USD with 126 qualifying outcomes, and ad_132 has 8.15 USD with 90, both meeting the first sandbox publish failure limit of 10 percent (8.33 and 6.94). No budget is funded outside these two ads."
+ },
+ "key": "c08c2e919bc1a69a4219ab49ea8b80cb65fb5b56fda699a97bb3c9d19dc97ab1",
+ "label": "writer:case_207",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1840,
+  "output_tokens": 704
+ },
+ "usd": 0.0005488
+}

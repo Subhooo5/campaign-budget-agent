@@ -1,0 +1,92 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_127",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+   "source": "ad-limit_791",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+   "source": "ad-limit_793",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "Reserve only the unpriced bring-your-own-phone creative with the \u201cSame phones\u201d proposition visible.",
+   "source": "ad-limit_795",
+   "template": "l_req_reserve_only"
+  },
+  {
+   "sentence": "Reserve only the unpriced bring-your-own-phone creative with the \u201cSame phones\u201d proposition visible.",
+   "source": "ad-limit_796",
+   "template": "l_req_reserve_only"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_197",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1122"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_196",
+   "excluded_reason": null,
+   "log": [
+    "unpriced bring-your-own-phone creative (copy)",
+    "\"Same phones\" proposition (tag on_screen_text)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1122"
+  },
+  {
+   "ad": "ad_197",
+   "excluded_reason": null,
+   "log": [
+    "unpriced bring-your-own-phone creative (copy)",
+    "missing: \"Same phones\" proposition"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1122"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_196",
+   "rank": 31.566315789473684,
+   "scope": "scope_1122"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_791",
+   "ad-limit_793",
+   "ad-limit_795",
+   "ad-limit_796"
+  ],
+  "as_of": "2026-03-13",
+  "brief": "campaign_06",
+  "comparisons": [
+   "ab-test_127"
+  ],
+  "deliveries": [
+   "delivery_2018",
+   "delivery_2019",
+   "delivery_2020"
+  ],
+  "scopes": [
+   "scope_1122",
+   "scope_1123"
+  ]
+ },
+ "shared_cap_used": null
+}

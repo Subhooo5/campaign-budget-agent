@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 is funded on ad_27: $74 in the United States (scope_02) and $86 in Canada (scope_104), the only arms whose guide delivery failure rate meets the 7 percent limit in both markets. Cost per outcome is the primary metric, and nothing is left unallocated because the other ads either miss the secondary limit or are still pending at the cutoff."
+ },
+ "key": "868baf1413a1ab6639446bf144052e1c10714923b0297ea12698cf974b7b8657",
+ "label": "writer:case_06",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3075,
+  "output_tokens": 156
+ },
+ "usd": 0.00039830000000000003
+}

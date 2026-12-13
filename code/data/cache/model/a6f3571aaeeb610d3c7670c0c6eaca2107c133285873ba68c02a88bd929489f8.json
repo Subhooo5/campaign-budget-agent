@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_139",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run the assigned steps, then confirm the output is verified in your practice organization.",
+   "reason": "ad_139 meets the 6 failure-rate limit at 5, so testing a clearer verification sentence against it checks whether cost per outcome (currently 4.21) can fall while the rate stays within the limit.",
+   "reference": "Run the assigned steps and check the result in your practice organization."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_139 is funded at $90 in the Northeast. It has the lower-risk profile: cost per outcome is 4.21 and its workflow verification failure rate is 5, within the 6 limit. ad_142 has a lower cost per outcome of 3.64 but is not funded because its failure rate of 8.33 misses the 6 limit. The remaining $60 stays unallocated and is available for the test, which is estimated at $50."
+ },
+ "key": "a6f3571aaeeb610d3c7670c0c6eaca2107c133285873ba68c02a88bd929489f8",
+ "label": "writer:case_636",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 334
+ },
+ "usd": 0.005954
+}

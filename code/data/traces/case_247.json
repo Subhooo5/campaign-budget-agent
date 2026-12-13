@@ -1,0 +1,118 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_132",
+   "disqualified": "",
+   "limit_id": "ad-limit_733",
+   "price": 107.0,
+   "projected": 17,
+   "rank": -17,
+   "scope_id": "scope_451"
+  },
+  {
+   "ad_id": "ad_131",
+   "disqualified": "",
+   "limit_id": "ad-limit_731",
+   "price": 53.0,
+   "projected": 12,
+   "rank": -12,
+   "scope_id": "scope_451"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_247",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Book at most one complete block at its signed amount.",
+   "source": "case_247",
+   "template": "block_one"
+  },
+  {
+   "sentence": "No partial blocks.",
+   "source": "case_247",
+   "template": "block_no_partial"
+  },
+  {
+   "sentence": "For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery.",
+   "source": "case_247",
+   "template": "block_projection"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $53 total, one market and ad.",
+   "source": "ad-limit_731",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_731",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_731",
+   "template": "l_no_partial"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $107 total, one market and ad.",
+   "source": "ad-limit_733",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_733",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_733",
+   "template": "l_no_partial"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise.",
+   "source": "case_247"
+  },
+  {
+   "sentence": "Which signed block should it reserve to get more organizations to their first verified sandbox publish?",
+   "source": "case_247"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise.",
+   "framing"
+  ],
+  [
+   "Which signed block should it reserve to get more organizations to their first verified sandbox publish?",
+   "framing"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_731",
+   "ad-limit_732",
+   "ad-limit_733"
+  ],
+  "as_of": "2026-08-27",
+  "brief": "campaign_28",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1000",
+   "delivery_1001",
+   "delivery_1002"
+  ],
+  "scopes": [
+   "scope_451",
+   "scope_452"
+  ]
+ },
+ "shared_cap_used": null
+}

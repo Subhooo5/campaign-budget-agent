@@ -1,0 +1,75 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 247,
+   "output_tokens": 304,
+   "status": "ok",
+   "usd": 0.00019447
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "secondary_gate",
+    "limit_pct": null,
+    "metric": "target_company_share_of_booked_demos",
+    "operator": ">=",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "secondary_gate",
+    "limit_pct": 75,
+    "metric": "target_company_share_of_booked_demos",
+    "operator": ">=",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "d1175d66e1137b50cda3dde5162bab89ed373d35d8c5406c17b9b79436dae641",
+ "label": "question:case_389",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 247,
+  "output_tokens": 304
+ },
+ "usd": 0.00019447
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1139,
+   "output_tokens": 935,
+   "status": "ok",
+   "usd": 0.0005941999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_458",
+    "finding": "arm_01 (ad_50 copy) had 98 qualifying outcomes, net_value 1819.72 USD on 728.28 USD spend, and a 7.14 percent late gift delivery rate (43 of 602), which meets the 8 percent limit. arm_02 (ad_159 copy) had 161 qualifying outcomes, net_value 3457.72 USD on 728.28 USD spend, and a 7.08 percent late gift delivery rate (48 of 678), which also meets the limit. Only the ad copy differed between the arms, so the difference in results can be credited to the copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_159 in the Northeast (scope_169), with nothing left unallocated and no other ads funded. Net value from retained eligible playset orders is the primary metric, and late gift delivery rate must stay at or below 8 percent. The facts do not say whether the proposed creative edit can be applied before the next flight, so that timing question stays open."
+ },
+ "key": "5337dd4fc84b9d1e8ab66befed01c736d1e22ab666746155a69aff36e28a7fd9",
+ "label": "writer:case_458",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1139,
+  "output_tokens": 935
+ },
+ "usd": 0.0005941999999999999
+}

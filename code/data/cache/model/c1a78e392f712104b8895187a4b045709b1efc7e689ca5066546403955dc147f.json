@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 828,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.00017798000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says to fund ad_999 with $182 as the only funded ad, but the plan allocates only to ad_67 at $145 and does not fund ad_999.",
+   "Prose says all 145 USD goes to ad_67, which matches allocation, but the claim of an additional funded ad_999 at $182 contradicts the plan's single allocation.",
+   "Prose claims ad_68 receives no allocation (consistent), while the rationale's ad_999 funding claim and $182 amount are not supported by the plan data."
+  ]
+ },
+ "key": "c1a78e392f712104b8895187a4b045709b1efc7e689ca5066546403955dc147f",
+ "label": "evaluator:case_483:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 828,
+  "output_tokens": 180
+ },
+ "usd": 0.00017798000000000003
+}

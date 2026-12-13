@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1010,
+   "output_tokens": 245,
+   "status": "parse_error",
+   "usd": 0.00023630000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1298,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.0002391
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_42 in California with 151 USD of the 160 USD budget, since it delivers 130 confirmed outcomes and its eligible Fold8 return rate of 7.41 is within the 10 percent limit. ad_41 is not funded because the facts show no allocation for it; ad_41 also meets the limit with 190 outcomes, so the choice rests on the allocation the program made. The remaining 9 USD stays unallocated because the facts give no complete block that fits it."
+ },
+ "key": "9ef234640f76195cdb74db4629863c6c14a4f4d730532882bceef3e2e26a79fa",
+ "label": "writer:case_307",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1298,
+  "output_tokens": 193
+ },
+ "usd": 0.0002391
+}

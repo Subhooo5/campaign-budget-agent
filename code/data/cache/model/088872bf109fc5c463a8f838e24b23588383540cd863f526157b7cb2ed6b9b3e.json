@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1509,
+   "output_tokens": 338,
+   "status": "parse_error",
+   "usd": 0.0003327
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1890,
+   "output_tokens": 194,
+   "status": "ok",
+   "usd": 0.0002988
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_81 in Atlanta with 60 USD and ad_82 in Chicago with 90 USD, the two approved markets, ranked by cost per qualifying outcome (lower is better) with substitution rate kept at or below the 10 limit. ad_84 is not funded in Atlanta because its substitution rate misses the limit. The remaining 10 USD stays unallocated, and the proposed ZIP-check comparison is awaiting approval so it does not change today's spend."
+ },
+ "key": "088872bf109fc5c463a8f838e24b23588383540cd863f526157b7cb2ed6b9b3e",
+ "label": "writer:case_628",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1890,
+  "output_tokens": 194
+ },
+ "usd": 0.0002988
+}

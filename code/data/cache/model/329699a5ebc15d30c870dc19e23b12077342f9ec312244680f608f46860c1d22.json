@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 983,
+   "output_tokens": 775,
+   "status": "ok",
+   "usd": 0.0004986
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_55 is the only funded ad, with a $108 allocation in the Northeast under scope_1115 from a $130 budget. Its cost_per_outcome is 13.15 USD on 24 qualifying outcomes, and its qualified_demo_no_show_rate of 16.98 percent meets the 20 percent limit. ad_54 is not funded because the placement note requirement was not shown. The facts contain no artwork or CTA sign-off record, and $22 remains unallocated with no reason given."
+ },
+ "key": "329699a5ebc15d30c870dc19e23b12077342f9ec312244680f608f46860c1d22",
+ "label": "writer:case_103",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 983,
+  "output_tokens": 775
+ },
+ "usd": 0.0004986
+}

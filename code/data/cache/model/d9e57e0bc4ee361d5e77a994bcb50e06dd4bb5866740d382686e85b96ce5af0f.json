@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 892,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.0001805
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD goes to ad_67 in Greater London, the lowest cost per fulfilled featured multipack order at 5.06 USD. Its stock-related cancellation rate of 5.35 percent meets the limit of 8 percent or less. Nothing is left unallocated, and no other ad or market was funded, so no reason for exclusion is needed."
+ },
+ "key": "d9e57e0bc4ee361d5e77a994bcb50e06dd4bb5866740d382686e85b96ce5af0f",
+ "label": "writer:case_603",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 892,
+  "output_tokens": 157
+ },
+ "usd": 0.0001805
+}

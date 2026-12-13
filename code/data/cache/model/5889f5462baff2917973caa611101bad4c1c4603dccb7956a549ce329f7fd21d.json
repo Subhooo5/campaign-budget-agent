@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1299,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.0093422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_75 in Greater London with 139 of the 155 budget, booked as one complete block at its signed amount, on the primary metric max_confirmed_outcomes, and it meets the dealer_no_show_rate ceiling of 18 at 15.66. ad_76 also meets the ceiling at 15.31 but is not funded because only one block can be booked. The remaining 16 stays unallocated because partial blocks are not allowed. No ads are listed as excluded."
+ },
+ "key": "5889f5462baff2917973caa611101bad4c1c4603dccb7956a549ce329f7fd21d",
+ "label": "writer:case_586",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1299,
+  "output_tokens": 193
+ },
+ "usd": 0.0093422
+}

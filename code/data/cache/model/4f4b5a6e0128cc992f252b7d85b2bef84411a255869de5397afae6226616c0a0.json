@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1016,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0075902
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_114 in the Northeast because it meets the post-publish verification failure rate limit of 10% at 8%, with a confirmed cost per outcome of $6.17 per verified first published working project. ad_113 is not funded: its cost per outcome is lower at $4.55, but its failure rate of 11% misses the 10% limit. No budget stays unallocated."
+ },
+ "key": "4f4b5a6e0128cc992f252b7d85b2bef84411a255869de5397afae6226616c0a0",
+ "label": "writer:case_408",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1016,
+  "output_tokens": 162
+ },
+ "usd": 0.0075902
+}

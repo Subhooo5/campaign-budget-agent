@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1032,
+   "output_tokens": 601,
+   "status": "ok",
+   "usd": 0.0004165
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The program funds ad_76 in Greater London with 142 USD, the only allocation, to maximize confirmed outcomes, which stand at 100, and its dealer no-show rate of 15.31 percent meets the limit of 18 percent or less. Ad_75 is not funded in the plan. The facts give no signed booking windows or block quotes, so this plan cannot project which reservation would bring in more attended drives. The remaining 13 USD stays unallocated because no further block is funded in the facts."
+ },
+ "key": "c5ee4d9af2590c23fa4395cf6195ca1475c5affeb0624c454a9dfce76c3af6e4",
+ "label": "writer:case_197",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1032,
+  "output_tokens": 601
+ },
+ "usd": 0.0004165
+}

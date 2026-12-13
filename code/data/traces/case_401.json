@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_401",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_46 and ad_47 together.",
+   "source": "case_401",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-08-12 was $128.",
+   "source": "case_401",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-08-18 is $120.",
+   "source": "case_401",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018should the sizing guide show its audience more explicitly?\u2019 The test is awaiting approval.",
+   "source": "case_401",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_46",
+   "rank": 4.52125,
+   "scope": "scope_1423"
+  },
+  {
+   "ad": "ad_47",
+   "rank": 6.028333333333333,
+   "scope": "scope_1424"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_569",
+   "ad-limit_570",
+   "ad-limit_571"
+  ],
+  "as_of": "2026-08-19",
+  "brief": "campaign_10",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2428",
+   "delivery_2429"
+  ],
+  "scopes": [
+   "scope_1423",
+   "scope_1424"
+  ]
+ },
+ "shared_cap_used": 120.0
+}

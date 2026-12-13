@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['0']"
+   ],
+   "input_tokens": 2630,
+   "output_tokens": 260,
+   "status": "parse_error",
+   "usd": 0.0160062
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2936,
+   "output_tokens": 250,
+   "status": "ok",
+   "usd": 0.017030200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No ad is funded today, so nothing can be committed now and the full 200 USD budget stays unallocated. In the West Coast, all four ads (ad_54, ad_55, ad_56, ad_57) have confirmed cost per outcome but their qualified demo no-show rate was still pending at the cutoff. In the Northeast, ad_54 (25%), ad_55 (28.57%) and ad_57 (25%) miss the 15% no-show limit, while ad_56 is still pending. ad_56 is the Northeast ad to revisit: at 8.12 USD per outcome it would need a confirmed no-show rate at or below 15% to be considered."
+ },
+ "key": "a0d4b9395ca39867488498059fc1fc8d04097d4bcc06aa3b28d815eb43dbda4f",
+ "label": "writer:case_13",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2936,
+  "output_tokens": 250
+ },
+ "usd": 0.017030200000000002
+}

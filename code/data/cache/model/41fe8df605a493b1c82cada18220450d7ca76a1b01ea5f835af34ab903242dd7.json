@@ -1,0 +1,47 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1543,
+   "output_tokens": 500,
+   "status": "parse_error",
+   "usd": 0.0004171
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2107,
+   "output_tokens": 336,
+   "status": "parse_error",
+   "usd": 0.0003915000000000001
+  },
+  {
+   "attempt": 3,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1922,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.00030150000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Rollout funds ad_102 in Los Angeles ($51) and ad_101 in Orange County ($71), since both meet the 8% paid pickup cancellation limit there, while ad_101 is not funded in Los Angeles because its cancellation rate misses the limit. The remaining $54 is held unallocated because the proposed one-element test in Los Angeles costs $54 and fits the budget, with the decision rule set on cost per fulfilled featured tiramisu drink order."
+ },
+ "key": "41fe8df605a493b1c82cada18220450d7ca76a1b01ea5f835af34ab903242dd7",
+ "label": "writer:case_446",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1922,
+  "output_tokens": 193
+ },
+ "usd": 0.00030150000000000006
+}

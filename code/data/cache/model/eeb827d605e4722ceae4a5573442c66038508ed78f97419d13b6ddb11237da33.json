@@ -1,0 +1,71 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 191,
+   "output_tokens": 252,
+   "status": "ok",
+   "usd": 0.00016287000000000002
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "test_question",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "PDF",
+     "CTA",
+     "placement"
+    ]
+   },
+   {
+    "index": 3,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "eeb827d605e4722ceae4a5573442c66038508ed78f97419d13b6ddb11237da33",
+ "label": "question:case_459",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 191,
+  "output_tokens": 252
+ },
+ "usd": 0.00016287000000000002
+}

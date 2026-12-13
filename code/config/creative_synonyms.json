@@ -1,0 +1,8 @@
+{
+  "_note": "Explicit spelling variants used by the creative gate (CONTRACT §8). Keys and values are lowercase; each value is an alternative wording for the key element.",
+  "close-up": ["closeup"],
+  "walkthrough": ["walk-through"],
+  "storefront": ["shopfront", "store-front"],
+  "unboxing": ["unbox"],
+  "headphones": ["headphone"]
+}

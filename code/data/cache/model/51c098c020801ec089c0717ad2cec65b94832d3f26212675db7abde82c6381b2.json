@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1279,
+   "output_tokens": 212,
+   "status": "ok",
+   "usd": 0.0096422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_51: $62 in the Northeast and $35 in the Midwest. It posts the highest net value in the Northeast at $4230.4 versus $2982.4 for ad_50, and $2323.84 in the Midwest, with late gift delivery rates of 5.45% and 5.43%, both within the 8% limit. ad_50 also meets the limit at 5.88% but trails ad_51 in the Northeast, so it gets no allocation there. $28 of the $125 budget stays unallocated because the plan places no further spend."
+ },
+ "key": "51c098c020801ec089c0717ad2cec65b94832d3f26212675db7abde82c6381b2",
+ "label": "writer:case_472",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1279,
+  "output_tokens": 212
+ },
+ "usd": 0.0096422
+}

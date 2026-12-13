@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1486,
+   "output_tokens": 610,
+   "status": "ok",
+   "usd": 0.0184302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_457",
+    "finding": "arm_01 (ad_71) got 48 outcomes on $352.23, or $7.34 each, with a 9.17% invalid campaign code rate (30/327). arm_02 (ad_167) got 81 outcomes on $352.23, or $4.35 each, with an 8.41% invalid campaign code rate (27/321). Both arms meet the <=10% limit. Only the ad copy differed: ad_167 adds the opening line about visiting the Panchvati parlour. CTA, media, audience, language, market, placement and spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $150 goes to ad_167 in Nashik because it has the lower confirmed cost per verified in-store purchase ($4.35 vs $7.34 for ad_71), and its invalid campaign code rate of 8.41% stays within the <=10% limit. ad_71 also meets the limit at 9.17% but costs more per outcome, so it gets nothing, and no budget is left unallocated. The test changed only the ad copy, so ad_167's added opening line can be credited for the difference. The facts contain no storefront artwork clearance or display requirement, so this plan cannot confirm either one."
+ },
+ "key": "cc71de41acf37939678a30c553d787692bbcdf1771aa86018f88bff3deb87cd4",
+ "label": "writer:case_457",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1486,
+  "output_tokens": 610
+ },
+ "usd": 0.0184302
+}

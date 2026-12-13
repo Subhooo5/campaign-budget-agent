@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1210,
+   "output_tokens": 557,
+   "status": "ok",
+   "usd": 0.0004123
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_47 in Northeast at $60 and West Coast at $35 from the $120 budget. Cost per outcome is the primary metric, and failed guide delivery rate must stay at or below 8 percent; both placements meet that limit. ad_46 is not funded, and $25 remains unallocated because the facts show no funded placement for it."
+ },
+ "key": "ad0af9e0029d7a8cd4abab7f09aaadd1aa1e5d6be9925370603f5636b9bec4a0",
+ "label": "writer:case_441",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1210,
+  "output_tokens": 557
+ },
+ "usd": 0.0004123
+}

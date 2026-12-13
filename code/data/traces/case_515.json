@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_515",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_72 and ad_71 together.",
+   "source": "case_515",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-05-12 was $158.",
+   "source": "case_515",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-05-18 is $150.",
+   "source": "case_515",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018would showing the correct parlour name first reduce location errors?\u2019 The test is awaiting approval.",
+   "source": "case_515",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_72",
+   "rank": 5.114230769230769,
+   "scope": "scope_1437"
+  },
+  {
+   "ad": "ad_71",
+   "rank": 6.6485,
+   "scope": "scope_1438"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_597",
+   "ad-limit_598",
+   "ad-limit_599"
+  ],
+  "as_of": "2026-05-19",
+  "brief": "campaign_16",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2445",
+   "delivery_2446"
+  ],
+  "scopes": [
+   "scope_1437",
+   "scope_1438"
+  ]
+ },
+ "shared_cap_used": 150.0
+}

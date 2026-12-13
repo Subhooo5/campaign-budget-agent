@@ -1,0 +1,123 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "amazon grocery paper bag",
+     "second amazon grocery paper bag",
+     "third amazon grocery paper bag",
+     "door mat",
+     "potted shrub",
+     "wall lantern"
+    ],
+    "on_screen_text": [
+     "amazon grocery",
+     "amazon grocery",
+     "amazon grocery"
+    ],
+    "people": [
+     "woman in navy top and jeans stepping out of doorway"
+    ],
+    "setting": "front porch doorway"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "hand holding phone",
+     "phone showing amazon app",
+     "green promotional banner",
+     "grocery bag illustration"
+    ],
+    "on_screen_text": [
+     "amazon",
+     "Low prices, every day.",
+     "amazon grocery"
+    ],
+    "people": [
+     "person holding phone"
+    ],
+    "setting": "outdoor blurred background"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "hand holding phone",
+     "phone showing amazon app",
+     "green promotional banner",
+     "grocery bag illustration",
+     "produce illustration",
+     "app navigation bar"
+    ],
+    "on_screen_text": [
+     "amazon",
+     "Low prices, every day.",
+     "amazon grocery"
+    ],
+    "people": [
+     "person holding phone"
+    ],
+    "setting": "outdoor blurred background"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "dining table",
+     "sandwiches",
+     "fruit bowl with apples",
+     "strawberries",
+     "oranges",
+     "grapes",
+     "juice boxes",
+     "jars",
+     "cucumber",
+     "cutting board"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in black button top seated at table",
+     "girl in light blue jersey on left",
+     "girl in light blue jersey smiling on right"
+    ],
+    "setting": "dining room table"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "dining table",
+     "sandwiches",
+     "fruit bowl with apples",
+     "strawberries",
+     "oranges",
+     "grapes",
+     "juice boxes",
+     "cucumber",
+     "cutting board",
+     "drink bottle"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in black button top seated at table",
+     "girl in light blue jersey on left",
+     "girl with hair up eating in light blue jersey on right"
+    ],
+    "setting": "dining room table"
+   }
+  ]
+ },
+ "key": "e28227ef66ffde9c65f0b3ae2715611ccfd4120841763cd8602121089bb9db91",
+ "label": "media:media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 3403,
+  "output_tokens": 656
+ },
+ "usd": 0.0007874249999999999
+}

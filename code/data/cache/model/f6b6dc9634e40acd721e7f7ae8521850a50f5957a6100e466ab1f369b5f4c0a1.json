@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1588,
+   "output_tokens": 1476,
+   "status": "ok",
+   "usd": 0.0009095999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_612",
+    "finding": "arm_01 produced 26 qualifying outcomes on $599.76 spend, or $23.07 each, with a number transfer failure rate of 6.45% (24 of 372), which meets the 10% limit. arm_02 produced 19 outcomes on $599.76, or $31.57 each, with a failure rate of 7.35% (25 of 340), which also meets the limit. Only the CTA label varied, with copy, ad copy, media asset, audience, market, placement and arm spend held fixed, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "Fund the full $145 in Dallas–Fort Worth to ad_197 with the Shop Now CTA, since it has the lower cost per outcome at $23.07 versus $31.57 for ad_196 and its number transfer failure rate of 6.45% meets the 10% limit. Nothing is withheld, and the $0 unallocated budget reflects that the full amount is assigned. The video-opening cut stays unfunded until qualifying outcomes improve in the follow-up test, and the completed test varied only the CTA label, so that difference can be credited to it."
+ },
+ "key": "f6b6dc9634e40acd721e7f7ae8521850a50f5957a6100e466ab1f369b5f4c0a1",
+ "label": "writer:case_612",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1588,
+  "output_tokens": 1476
+ },
+ "usd": 0.0009095999999999999
+}

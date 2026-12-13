@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1395,
+   "output_tokens": 244,
+   "status": "ok",
+   "usd": 0.010746200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan commits the full $135 in Los Angeles: $67 to ad_101 and $68 to ad_102, with nothing left unallocated and no ad excluded. ad_101 has a confirmed cost per fulfilled paid featured tiramisu drink order of $11.25 from 48 qualifying outcomes, and its paid pickup cancellation rate of 5.94% meets the 8% limit. ad_102 has 0 qualifying outcomes so far, so its cost per outcome is unavailable, though its cancellation rate of 5.56% meets the limit. A one-element creative test on ad_102 is proposed, not completed."
+ },
+ "key": "2285129ea1f29487164e4fd3004512add6837eb24fa6c55bb48fb97b737da2a1",
+ "label": "writer:case_482",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1395,
+  "output_tokens": 244
+ },
+ "usd": 0.010746200000000001
+}

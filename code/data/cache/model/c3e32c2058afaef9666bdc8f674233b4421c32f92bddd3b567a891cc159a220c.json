@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black earbud held in hand",
+     "navy t-shirt with white lettering",
+     "gold circular wall light"
+    ],
+    "on_screen_text": [
+     "The Anker"
+    ],
+    "people": [
+     "smiling man in navy t-shirt holding earbud toward camera"
+    ],
+    "setting": "blurred indoor room with light wall"
+   }
+  ]
+ },
+ "key": "c3e32c2058afaef9666bdc8f674233b4421c32f92bddd3b567a891cc159a220c",
+ "label": "media:media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 2719,
+  "output_tokens": 120
+ },
+ "usd": 0.000451025
+}

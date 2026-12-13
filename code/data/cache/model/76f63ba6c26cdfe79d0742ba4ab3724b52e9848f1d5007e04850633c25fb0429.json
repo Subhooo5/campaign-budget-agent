@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1366,
+   "output_tokens": 241,
+   "status": "ok",
+   "usd": 0.0105702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_42 with 80 USD in California and 35 USD in Texas, chosen on cost per outcome (6.16 USD in California, 18.32 USD in Texas) while keeping the eligible Fold8 return rate within the 10% limit (6.25% and 7.25%). ad_41 also meets the limit in California at 7.06% but costs more per outcome at 10.77 USD, so it receives no allocation. No completed comparison isolates a single creative element, so the deck's credit to one creative cannot be confirmed here. 45 USD of the 160 USD budget stays unallocated because the plan places no further spend."
+ },
+ "key": "76f63ba6c26cdfe79d0742ba4ab3724b52e9848f1d5007e04850633c25fb0429",
+ "label": "writer:case_584",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1366,
+  "output_tokens": 241
+ },
+ "usd": 0.0105702
+}

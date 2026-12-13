@@ -1,0 +1,90 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_126",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "For the workflow-results slot, viewers must see the populated weekly shift schedule.",
+   "source": "ad-limit_803",
+   "template": "l_req_viewers_must"
+  },
+  {
+   "sentence": "For the workflow-results slot, viewers must see the populated weekly shift schedule.",
+   "source": "ad-limit_805",
+   "template": "l_req_viewers_must"
+  },
+  {
+   "sentence": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+   "source": "ad-limit_807",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+   "source": "ad-limit_808",
+   "template": "l_req_requires"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_198",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1120"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_198",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: original group-chat problem"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1120"
+  },
+  {
+   "ad": "ad_199",
+   "excluded_reason": null,
+   "log": [
+    "original group-chat problem (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1120"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_199",
+   "rank": 15.130188679245283,
+   "scope": "scope_1120"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_803",
+   "ad-limit_805",
+   "ad-limit_807",
+   "ad-limit_808"
+  ],
+  "as_of": "2026-02-06",
+  "brief": "campaign_24",
+  "comparisons": [
+   "ab-test_126"
+  ],
+  "deliveries": [
+   "delivery_2015",
+   "delivery_2016",
+   "delivery_2017"
+  ],
+  "scopes": [
+   "scope_1120",
+   "scope_1121"
+  ]
+ },
+ "shared_cap_used": null
+}

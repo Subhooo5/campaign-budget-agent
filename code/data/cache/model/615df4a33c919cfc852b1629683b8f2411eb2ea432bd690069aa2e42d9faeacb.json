@@ -1,0 +1,61 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1372,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.0095986
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "cream armchair",
+     "bookshelf",
+     "wall artwork"
+    ],
+    "on_screen_text": [
+     "SAMSUNG",
+     "presents"
+    ],
+    "people": [
+     "woman with long hair gesturing",
+     "blurred person in foreground"
+    ],
+    "setting": "living room with bookshelves"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "cream armchair",
+     "bookshelf",
+     "wall artwork"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman with long hair speaking",
+     "blurred person in foreground"
+    ],
+    "setting": "living room with bookshelves"
+   }
+  ]
+ },
+ "key": "615df4a33c919cfc852b1629683b8f2411eb2ea432bd690069aa2e42d9faeacb",
+ "label": "media:media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 196
+ },
+ "usd": 0.0095986
+}

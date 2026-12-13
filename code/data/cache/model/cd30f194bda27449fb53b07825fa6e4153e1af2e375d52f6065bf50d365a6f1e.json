@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1008,
+   "output_tokens": 337,
+   "status": "parse_error",
+   "usd": 0.0002821
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1388,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.00023660000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No budget is allocated: the full 135 USD stays unallocated because the placement note requirement is not shown in scope_1323 and no candidate shows the required elements. ad_101 is not funded because its paid pickup cancellation rate of 8.91 percent misses the limit of 8 percent. ad_102 meets the secondary limit at 5.88 percent but is still not funded because of the missing placement note requirement."
+ },
+ "key": "cd30f194bda27449fb53b07825fa6e4153e1af2e375d52f6065bf50d365a6f1e",
+ "label": "writer:case_513",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1388,
+  "output_tokens": 170
+ },
+ "usd": 0.00023660000000000003
+}

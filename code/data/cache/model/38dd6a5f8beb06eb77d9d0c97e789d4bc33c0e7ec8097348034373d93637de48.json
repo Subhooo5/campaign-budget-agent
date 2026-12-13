@@ -1,0 +1,100 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 338,
+   "output_tokens": 393,
+   "status": "parse_error",
+   "usd": 0.00024807000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 822,
+   "output_tokens": 730,
+   "status": "ok",
+   "usd": 0.00046497
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "secondary_gate",
+    "limit_pct": 94,
+    "metric": "first_attempt_assigned_test_link_share",
+    "operator": ">=",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 6,
+    "kind": "secondary_gate",
+    "limit_pct": 0,
+    "metric": "live_mode_misrouting_rate",
+    "operator": "<=",
+    "required_elements": []
+   },
+   {
+    "index": 7,
+    "kind": "secondary_gate",
+    "limit_pct": null,
+    "metric": "first_attempt_assigned_test_link_share",
+    "operator": ">=",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "38dd6a5f8beb06eb77d9d0c97e789d4bc33c0e7ec8097348034373d93637de48",
+ "label": "question:case_429",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 822,
+  "output_tokens": 730
+ },
+ "usd": 0.00046497
+}

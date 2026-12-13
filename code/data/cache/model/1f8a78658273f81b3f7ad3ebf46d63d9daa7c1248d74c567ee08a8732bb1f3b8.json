@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 917,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.000191
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD is funded for ad_68 in Greater London, because it is the ad that meets the stock-related cancellation limit of 8 percent or less while the cost per fulfilled featured multipack order is measured as the primary metric. No other ad is funded, and no budget is left unallocated. The facts do not show a comparison of the festive montage against retailer availability, so that ordering question cannot be answered from the data."
+ },
+ "key": "1f8a78658273f81b3f7ad3ebf46d63d9daa7c1248d74c567ee08a8732bb1f3b8",
+ "label": "writer:case_171",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 917,
+  "output_tokens": 173
+ },
+ "usd": 0.000191
+}

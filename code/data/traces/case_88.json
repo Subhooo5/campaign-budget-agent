@@ -1,0 +1,87 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_88",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met.",
+   "source": "case_88",
+   "template": "test_deadline_cannot_meet"
+  },
+  {
+   "sentence": "The separate New York test slot is January 28.",
+   "source": "ad-limit_13",
+   "template": "l_test_slot_date"
+  },
+  {
+   "sentence": "The agreed media floor is $22 for each arm and the experiment readout setup is $6 once.",
+   "source": "ad-limit_13",
+   "template": "l_test_floor"
+  },
+  {
+   "sentence": "Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day.",
+   "source": "ad-limit_13",
+   "template": "l_test_book"
+  },
+  {
+   "sentence": "Allow two days after delivery for fulfillment and eligibility reports.",
+   "source": "ad-limit_13",
+   "template": "l_test_review_days"
+  },
+  {
+   "sentence": "Compute the result date by adding full delivery days and then full review days to the start date.",
+   "source": "ad-limit_13",
+   "template": "l_test_result_date"
+  },
+  {
+   "sentence": "The start date is day zero.",
+   "source": "ad-limit_13",
+   "template": "l_test_day_zero"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_05",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_289"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_01",
+   "rank": 4.333333333333333,
+   "scope": "scope_289"
+  },
+  {
+   "ad": "ad_05",
+   "rank": 6.066666666666666,
+   "scope": "scope_290"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_12",
+   "ad-limit_13"
+  ],
+  "as_of": "2026-01-27",
+  "brief": "campaign_01",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_753",
+   "delivery_754",
+   "delivery_755"
+  ],
+  "scopes": [
+   "scope_289",
+   "scope_290"
+  ]
+ },
+ "shared_cap_used": null
+}

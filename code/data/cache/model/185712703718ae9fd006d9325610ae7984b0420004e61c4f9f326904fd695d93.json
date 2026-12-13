@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 968,
+   "output_tokens": 235,
+   "status": "parse_error",
+   "usd": 0.00022710000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1246,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.00022840000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 USD is funded for ad_75 in Greater London, the only allocation, because it meets the dealer no-show secondary limit of 18 percent at 14 percent with a cost per outcome of 6.33 USD. ad_76 is not funded because the placement note requirement is not shown, though its cost per outcome is also 6.33 and its no-show rate of 14.29 percent also meets the limit. No budget is left unallocated."
+ },
+ "key": "185712703718ae9fd006d9325610ae7984b0420004e61c4f9f326904fd695d93",
+ "label": "writer:case_162",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1246,
+  "output_tokens": 182
+ },
+ "usd": 0.00022840000000000002
+}

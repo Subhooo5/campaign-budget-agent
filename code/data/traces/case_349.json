@@ -1,0 +1,59 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_349",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 80%.",
+   "source": "case_349",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_24",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_507"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Postman\u2019s acquisition lead needs to justify the next US guide buy.",
+   "source": "case_349"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Postman\u2019s acquisition lead needs to justify the next US guide buy.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_25",
+   "rank": 7.0120000000000005,
+   "scope": "scope_507"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-02-20",
+  "brief": "campaign_05",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1086",
+   "delivery_1087",
+   "delivery_1088"
+  ],
+  "scopes": [
+   "scope_507",
+   "scope_508"
+  ]
+ },
+ "shared_cap_used": null
+}

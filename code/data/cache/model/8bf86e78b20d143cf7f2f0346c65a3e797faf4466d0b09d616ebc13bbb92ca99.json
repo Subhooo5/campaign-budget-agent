@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1425,
+   "output_tokens": 428,
+   "status": "ok",
+   "usd": 0.0145462
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_80",
+    "finding": "arm_01 (ad_107) produced 42 first completed assigned test-mode checkouts on $369.90, at $8.81 each, with a 0.99% live mode misrouting rate (3/303). arm_02 (ad_178) produced 84 on $369.90, at $4.40 each, with a 0.95% misrouting rate (3/315). Both arms meet the <=2% limit. The arms differed in ad copy and CTA label, with media asset, audience, language setting, market, placement and spend held fixed. Because more than one element differed, no single element can be credited and the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $140 goes to ad_178 in US Eastern because it had the lower cost per outcome at $4.40 versus $8.81 for ad_107, and both kept live mode misrouting within the <=2% limit (0.95% and 0.99%). No ad or market is excluded and no budget stays unallocated. The improvement cannot be credited to a single creative edit: the ads differed in both ad copy and CTA label, so the claim applies to ad_178 as a whole ad in US Eastern, not to one edit that could be repeated elsewhere."
+ },
+ "key": "8bf86e78b20d143cf7f2f0346c65a3e797faf4466d0b09d616ebc13bbb92ca99",
+ "label": "writer:case_80",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1425,
+  "output_tokens": 428
+ },
+ "usd": 0.0145462
+}

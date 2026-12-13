@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1576,
+   "output_tokens": 256,
+   "status": "ok",
+   "usd": 0.0117102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 of the $120 budget is allocated for next week: $70 to ad_85 in Hyderabad and $50 to ad_86 in Pune. Both are funded on cost per first paid delivered eligible app order (ad_85 at $2.12, ad_86 at $2.72), and both pass the first-order delivery failure limit of 10% (7.97% and 7.79%). Nothing is excluded and no budget stays unallocated. The proposed PIN-code test on ad_85 is awaiting approval; it would hold audience, placement, offer, CTA and spend per arm fixed and switch only if cost per outcome falls while delivery failure stays at or below 10%."
+ },
+ "key": "474ea93234495f945caec38e6c70e0e8a6b13da8bdaedad2bb942ad195e83abb",
+ "label": "writer:case_383",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1576,
+  "output_tokens": 256
+ },
+ "usd": 0.0117102
+}

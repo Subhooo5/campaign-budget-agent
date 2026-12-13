@@ -1,0 +1,45 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "yellow-green smartphone",
+     "white smartphone",
+     "teal smartphone",
+     "orange smartphone",
+     "AT&T logo"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at",
+     "$25 mo",
+     "per line",
+     "for 4 lines",
+     "AT&T may temporarily slow data speeds if the network is busy.",
+     "Taxes & fees extra. Terms & rest's apply."
+    ],
+    "people": [
+     "hand holding yellow-green phone",
+     "hand holding white phone",
+     "hand holding teal phone",
+     "hand holding orange phone"
+    ],
+    "setting": "solid blue background"
+   }
+  ]
+ },
+ "key": "bb86d3bda96e9ff3ccd08715c960b9d525ed355a396668753c2bd83ba1ca1a12",
+ "label": "media:media/att/bring-your-phone-still-1448495016928983.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 216
+ },
+ "usd": 0.0029786
+}

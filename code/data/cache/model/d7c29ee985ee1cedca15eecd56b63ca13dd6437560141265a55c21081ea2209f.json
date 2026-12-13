@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2708,
+   "output_tokens": 224,
+   "status": "ok",
+   "usd": 0.015598200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_27: $74 in the United States and $86 in Canada, so no budget stays unallocated. ad_27 is the only ad meeting the 7% guide delivery failure limit in both markets (5.26% in the United States, 5% in Canada), with cost per confirmed guide download of $2.83 and $2.84. The facts give no single combined cost-per-download figure, so we report each market separately. ad_24, ad_25 and ad_26 are not funded because their failure rate misses the limit or was still pending at the cutoff, even where cost per download was lower."
+ },
+ "key": "d7c29ee985ee1cedca15eecd56b63ca13dd6437560141265a55c21081ea2209f",
+ "label": "writer:case_06",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2708,
+  "output_tokens": 224
+ },
+ "usd": 0.015598200000000001
+}

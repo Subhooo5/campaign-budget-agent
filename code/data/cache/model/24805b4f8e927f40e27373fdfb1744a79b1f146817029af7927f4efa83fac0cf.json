@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 875,
+   "output_tokens": 234,
+   "status": "parse_error",
+   "usd": 0.00021730000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1152,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0002185
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 USD is allocated to ad_38 in California, the arm with the lower cost per outcome (3.91 USD versus 12.39 USD for ad_37). The primary metric is cost per first completed eligible trade-in estimate, and the secondary check is invalid estimate rate at or below 8 percent, which ad_38 meets at 6.06 percent. Ad_37 was not funded, and no budget was left unallocated."
+ },
+ "key": "24805b4f8e927f40e27373fdfb1744a79b1f146817029af7927f4efa83fac0cf",
+ "label": "writer:case_351",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1152,
+  "output_tokens": 181
+ },
+ "usd": 0.0002185
+}

@@ -1,0 +1,76 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartphone showing order review screen",
+     "Iced Gingerbread Chai Latte listing",
+     "Iced Caffé Latte listing",
+     "gold star decorations",
+     "drink thumbnail images"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[HAPPY MUSIC]",
+     "485★",
+     "Review order (2)",
+     "Label",
+     "Circle C Ecarpment",
+     "1.5 mi",
+     "In store",
+     "5–8 mins",
+     "or reschedule",
+     "Iced Gingerbread Chai Latte",
+     "Grande 16 fl oz",
+     "$5.45",
+     "310 calories",
+     "200★ item",
+     "$5.45",
+     "Iced Caffé Latte",
+     "Grande 16 fl oz",
+     "$5.25",
+     "350 calories",
+     "200★ item",
+     "$5.25"
+    ],
+    "people": [],
+    "setting": "beige background with gold stars"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "three holiday Starbucks drinks",
+     "red holiday cup with whipped cream",
+     "frappuccino-style cup with straw and sprinkles",
+     "cup with Starbucks logo",
+     "smartphone showing order review screen",
+     "gold star decorations"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[HAPPY MUSIC]",
+     "485★",
+     "Review order (2)",
+     "Label",
+     "Circle C Ecarpment",
+     "1.5 mi"
+    ],
+    "people": [],
+    "setting": "faded beige background with gold stars"
+   }
+  ]
+ },
+ "key": "76c3608683a968b651c9d00c993b571a5aaef09e197e1116240f81280cbb043e",
+ "label": "media:media/starbucks/payment-and-rewards-1154833236943632.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 465
+ },
+ "usd": 0.008688600000000001
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1020,
+   "output_tokens": 234,
+   "status": "parse_error",
+   "usd": 0.00023180000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1297,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.00023250000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds only ad_75 in Greater London with 139 USD under scope_638, the single allocation in the facts, and leaves 16 USD of the 155 USD budget unallocated. The primary metric is confirmed outcomes, and ad_75 meets the dealer no-show limit of 18 percent at 15.66 percent. Ad_76 is not funded in this plan, and the facts give no reason beyond its absence from the allocations."
+ },
+ "key": "fde5e3cdef8dbeb20a8437a30d426ae76b3eab82c689663ee41d104d282522db",
+ "label": "writer:case_586",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1297,
+  "output_tokens": 180
+ },
+ "usd": 0.00023250000000000004
+}

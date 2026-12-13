@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_581",
+ "creative_gate": [
+  {
+   "ad": "ad_67",
+   "matched": [
+    "festive (file name)",
+    "get-together (copy)",
+    "multipack (copy)",
+    "video (media type)"
+   ],
+   "score": 4,
+   "unmatched": []
+  },
+  {
+   "ad": "ad_68",
+   "matched": [
+    "festive (file name)",
+    "multipack (copy)",
+    "video (media type)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "get-together"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use festive get-together multipack video.",
+   "source": "case_581",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_68",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1344"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_67",
+   "rank": 4.483529411764706,
+   "scope": "scope_1344"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-18",
+  "brief": "campaign_15",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2325",
+   "delivery_2326",
+   "delivery_2327"
+  ],
+  "scopes": [
+   "scope_1344",
+   "scope_1345"
+  ]
+ },
+ "shared_cap_used": null
+}

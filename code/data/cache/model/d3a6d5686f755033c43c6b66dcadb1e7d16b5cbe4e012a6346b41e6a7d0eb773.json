@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1330,
+   "output_tokens": 270,
+   "status": "ok",
+   "usd": 0.00027388
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says ad_114 in scope_788 has the lowest cost per outcome at $5.25, but ad_113 in scope_787 is $6.36 and ad_114 in scope_787 is $10.98; the $5.25 figure is indeed the lowest overall, so this is consistent. However, the prose states ad_113 in scope_787 costs $6.36 versus ad_114 at $10.98, which matches the data.",
+   "Prose says the verification failure check for ad_114 is 6.67% against the 10% limit, which matches scope_788 data; no contradiction there.",
+   "Prose claims ad_114 is in Northeast scope_788 and the allocation is $145 to scope_788, which matches; the claim that all $145 goes to ad_114 matches allocations_json."
+  ]
+ },
+ "key": "d3a6d5686f755033c43c6b66dcadb1e7d16b5cbe4e012a6346b41e6a7d0eb773",
+ "label": "evaluator:case_234",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1330,
+  "output_tokens": 270
+ },
+ "usd": 0.00027388
+}

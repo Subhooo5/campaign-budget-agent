@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_94 is funded in New York with 55 USD and ad_92 in California with 99 USD, chosen for the lowest cost_per_outcome among arms meeting the air_monarch_return_rate limit of 10 percent. ad_93 and ad_96 are not funded in one or both markets because their secondary results miss the limit or are pending at the cutoff; the full 154 USD budget is allocated."
+ },
+ "key": "4cf681edc5c6a8bdb3683aca3b73706467b1fb5bf288de6ba00bccca5f950ed0",
+ "label": "writer:case_21",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2662,
+  "output_tokens": 167
+ },
+ "usd": 0.0003625
+}

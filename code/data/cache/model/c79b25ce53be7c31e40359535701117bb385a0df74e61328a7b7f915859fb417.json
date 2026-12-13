@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 898,
+   "output_tokens": 223,
+   "status": "parse_error",
+   "usd": 0.00021410000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1164,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.00021470000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $155 is funded in California for ad_37 because it has the lowest cost per first completed eligible trade-in estimate (5.47 USD) and meets the invalid estimate rate limit of 8 percent (value 5.41). Nothing is left unallocated, and no other market or ad is funded because the facts show no other allocation. The past campaign report is not used as a benchmark here since the facts contain no comparison of it."
+ },
+ "key": "c79b25ce53be7c31e40359535701117bb385a0df74e61328a7b7f915859fb417",
+ "label": "writer:case_607",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1164,
+  "output_tokens": 171
+ },
+ "usd": 0.00021470000000000001
+}

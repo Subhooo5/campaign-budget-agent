@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1237,
+   "output_tokens": 385,
+   "status": "ok",
+   "usd": 0.0129342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_166",
+    "finding": "arm_01 had 99 outcomes on $1050.30 ($10.61 each) and an 8.80% post publish verification failure rate (99/1125). arm_02 had 225 outcomes on $1050.30 ($4.67 each) and an 8.54% failure rate (63/738). Both arms meet the <=10% limit. Only the ad copy differed. The CTA label, media asset, audience, language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $145 goes to ad_179 in the Northeast, which has the lower cost per outcome ($4.67 vs $10.61 for ad_113) and an 8.54% post publish verification failure rate, within the <=10% limit. ad_113 also meets the limit but costs more per outcome, so it receives no allocation. No budget is left unallocated. You can credit the ad copy change, which was the only element that differed in the test. The facts cover only the Northeast, so they do not show where else the result would repeat."
+ },
+ "key": "80cb1df3ea1a70b9cf2871ee92bc4883844bb3a67c1465ba3db02adb3dc3412c",
+ "label": "writer:case_166",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1237,
+  "output_tokens": 385
+ },
+ "usd": 0.0129342
+}

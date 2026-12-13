@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1277,
+   "output_tokens": 335,
+   "status": "parse_error",
+   "usd": 0.000308
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1655,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.0002683
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $120 is fully allocated: $70 to ad_46 in Northeast (scope_1423) and $50 to ad_47 in West Coast (scope_1424), with no unallocated budget and no unfunded ads. Cost per outcome is the primary metric and the failed guide delivery rate limit of 8 percent is the secondary check; both funded ads meet it. The second variant test is only proposed and awaits approval, so it is not yet running."
+ },
+ "key": "51a2ccca13582bc954e9f51dc1b79126377cdee6cb092fc187f9e0f4cedfa04d",
+ "label": "writer:case_401",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1655,
+  "output_tokens": 180
+ },
+ "usd": 0.0002683
+}

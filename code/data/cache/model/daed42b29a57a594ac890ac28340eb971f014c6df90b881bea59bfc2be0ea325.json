@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 875,
+   "output_tokens": 313,
+   "status": "parse_error",
+   "usd": 0.0002568
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1231,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.00021590000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 155 USD is funded in California for ad_37, the only allocated ad, because it has the lowest cost per first completed eligible trade-in estimate at 5.7 USD across 120 qualifying outcomes. Its invalid estimate rate of 5.67 percent meets the limit of 8 percent or less. No budget is unallocated, and no ads are excluded."
+ },
+ "key": "daed42b29a57a594ac890ac28340eb971f014c6df90b881bea59bfc2be0ea325",
+ "label": "writer:case_362",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1231,
+  "output_tokens": 160
+ },
+ "usd": 0.00021590000000000004
+}

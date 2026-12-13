@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 910,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.00019030000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 budget is allocated to ad_63 in designated area A (scope_605) because it has the lower confirmed cost per outcome, 4.72 USD against 8.26 USD for ad_64, and it meets the install eligibility rejection limit of 5 percent at 2.31 percent. No budget is left unallocated and no option is excluded. Ad_64 was not funded, since the facts show no allocation for it."
+ },
+ "key": "6e2c5b9c7f9a89918ccdad4b635f55979157c14cebd388e1478a4e1bde028745",
+ "label": "writer:case_535",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 910,
+  "output_tokens": 173
+ },
+ "usd": 0.00019030000000000002
+}

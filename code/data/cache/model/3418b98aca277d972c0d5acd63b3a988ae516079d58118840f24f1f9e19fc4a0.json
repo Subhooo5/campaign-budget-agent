@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1154,
+   "output_tokens": 868,
+   "status": "ok",
+   "usd": 0.0005621999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Both ad_107 and ad_108 are funded with 70 USD each in US Eastern, using the full 140 USD budget with 0 unallocated, and nothing is excluded. ad_108 has a confirmed cost per outcome of 5.11 USD from 52 qualifying outcomes, while ad_107 has no qualifying outcomes, so its cost per outcome is unavailable. Both arms meet the live mode misrouting limit of 2 percent. The creative comparison is only proposed, so no single-element result can be credited yet."
+ },
+ "key": "3418b98aca277d972c0d5acd63b3a988ae516079d58118840f24f1f9e19fc4a0",
+ "label": "writer:case_578",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1154,
+  "output_tokens": 868
+ },
+ "usd": 0.0005621999999999999
+}

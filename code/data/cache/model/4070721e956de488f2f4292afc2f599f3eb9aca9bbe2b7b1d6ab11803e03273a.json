@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 1694,
+   "output_tokens": 1106,
+   "status": "parse_error",
+   "usd": 0.029182200000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2285,
+   "output_tokens": 561,
+   "status": "ok",
+   "usd": 0.0206462
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_199",
+   "element": "video opening",
+   "proposed_change": "Test a cut that opens with the 00:03–00:05 segment, keeping this copy line, the audience, placement, offer, CTA and spend per arm fixed.",
+   "reason": "That segment drew 52 CTA clicks from 8121 playbacks (0.64 per 100) versus 0.30 in the current opening, so switch only if cost per qualifying outcome drops and the failure rate stays at or below 10%.",
+   "reference": "Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+   "reference_source": "ad_199"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_126",
+    "finding": "arm_01 recorded 39 outcomes on $801.90 ($20.56 each) with a 7.35% post publish verification failure rate (45/612). arm_02 recorded 53 outcomes on $801.90 ($15.13 each) with a 6.45% rate (36/558). Both arms meet the <=10% limit. The facts list no single element that differed between the arms, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $145 goes to ad_199 in the Northeast (scope_1120) because it has the lower confirmed cost per verified first published working project, $15.13, and a post publish verification failure rate of 6.45%, within the <=10% limit. ad_198 also meets the limit at 7.35%, but it is not funded because the placement note requirement was not shown. No budget stays unallocated. ad_199 is the creative that can go live today, and its follow-up test changes only the video opening."
+ },
+ "key": "4070721e956de488f2f4292afc2f599f3eb9aca9bbe2b7b1d6ab11803e03273a",
+ "label": "writer:case_126",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2285,
+  "output_tokens": 561
+ },
+ "usd": 0.0206462
+}

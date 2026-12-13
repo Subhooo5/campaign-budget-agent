@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1207,
+   "output_tokens": 396,
+   "status": "ok",
+   "usd": 0.013034200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_09",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Give an Apple Watch Series 12 this holiday, and they get new ways to track their health.\"",
+   "reason": "ad_09 led with 200 confirmed outcomes, so testing a gift-framed opening on it builds on the strongest client ad without using the peer ad as a benchmark.",
+   "reference": "When you give a Garmin, they get new ways to track their health and wellness.",
+   "reference_source": "ad_10"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All 125 USD goes to ad_09 in Twin Cities, which led on confirmed outcomes with 200 versus 160 for ad_11, with a late gift fulfillment rate of 2.7 percent, inside the 6 percent limit. ad_11 also met the limit at 4 percent but had fewer confirmed outcomes, so it receives no allocation; nothing is listed as not funded and no budget stays unallocated. Best Buy's ad_10 is a peer ad, so the facts give no basis to use it as an engagement benchmark or target; it can inspire ideas only."
+ },
+ "key": "a14a171f3d31621d2b674dfcd88b8aed8593ecb6dbe5fdb64a9c628c9736887b",
+ "label": "writer:case_131",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1207,
+  "output_tokens": 396
+ },
+ "usd": 0.013034200000000001
+}

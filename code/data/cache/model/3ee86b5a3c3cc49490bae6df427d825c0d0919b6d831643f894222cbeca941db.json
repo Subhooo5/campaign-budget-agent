@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1034,
+   "output_tokens": 195,
+   "status": "ok",
+   "usd": 0.0083222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $120 goes to ad_131 in Texas today, so no budget stays unallocated. ad_131 has the lower confirmed cost per outcome at $5.82 from 19 qualifying outcomes, against $11.05 from 10 for ad_132. Its first sandbox publish failure rate of 7.28% meets the 10% limit. ad_132 also meets the limit at 8.14% but costs more per verified first sandbox campaign published, so it receives no allocation."
+ },
+ "key": "3ee86b5a3c3cc49490bae6df427d825c0d0919b6d831643f894222cbeca941db",
+ "label": "writer:case_149",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1034,
+  "output_tokens": 195
+ },
+ "usd": 0.0083222
+}

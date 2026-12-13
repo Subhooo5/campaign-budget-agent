@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1583,
+   "output_tokens": 709,
+   "status": "parse_error",
+   "usd": 0.0005255999999999999
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2343,
+   "output_tokens": 607,
+   "status": "ok",
+   "usd": 0.0005505999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_192",
+   "element": "second sentence of the copy",
+   "proposed_change": "Order in the Starbucks app and choose a pickup time at a participating store, then install now to get your first order.",
+   "reason": "The Install Now CTA variant (ad_193) produced 38 outcomes at $15.62 each versus $21.19 for the Learn More variant, so a testable install-focused sentence is worth a single-element follow-up test.",
+   "reference": "Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_394",
+    "finding": "arm_01 (CTA Learn More, ad_192): 38 outcomes on $593.44 at $15.62 each; seven day uninstall rate 6.54 percent (35/535), meets the <=10 limit. arm_02 (CTA Install Now, ad_193): 28 outcomes on $593.44 at $21.19 each; seven day uninstall rate 5.13 percent (16/312), meets the <=10 limit. Only the CTA label varied, with copy, media, audience, market, placement and spend held fixed, so the difference can be credited to the CTA label. Note that the decision metrics list the 38-outcome result under ad_193 and the 28-outcome result under ad_192, which conflicts with the arm labels and should be verified before rollout."
+   }
+  ],
+  "rationale": "No ads are funded and no allocations exist, so the full $130 stays unallocated because the placement note requirement for scope_896 is not shown in any candidate. ad_193 (CTA Install Now) had the better primary result at $15.62 per outcome versus $21.19 for ad_192, and both meet the seven day uninstall limit of 10 percent, but neither can go live today."
+ },
+ "key": "5d0e407c36be7a493a7849bc40847072d129276547c7f27b441da90fca99ae68",
+ "label": "writer:case_394",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2343,
+  "output_tokens": 607
+ },
+ "usd": 0.0005505999999999999
+}

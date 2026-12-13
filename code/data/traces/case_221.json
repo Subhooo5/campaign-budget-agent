@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_221",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_139 and ad_140 together.",
+   "source": "case_221",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-11-04 was $138.",
+   "source": "case_221",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-11-10 is $115.",
+   "source": "case_221",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018can a result verification cue improve completed practice runs?\u2019 The test is awaiting approval.",
+   "source": "case_221",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_139",
+   "rank": 5.975,
+   "scope": "scope_1396"
+  },
+  {
+   "ad": "ad_140",
+   "rank": 7.966666666666667,
+   "scope": "scope_1397"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_517",
+   "ad-limit_518",
+   "ad-limit_519"
+  ],
+  "as_of": "2026-11-11",
+  "brief": "campaign_30",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2395",
+   "delivery_2396"
+  ],
+  "scopes": [
+   "scope_1396",
+   "scope_1397"
+  ]
+ },
+ "shared_cap_used": 115.0
+}

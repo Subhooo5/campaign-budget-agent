@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1479,
+   "output_tokens": 373,
+   "status": "parse_error",
+   "usd": 0.0003472
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1895,
+   "output_tokens": 213,
+   "status": "ok",
+   "usd": 0.0003088
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 155 is split as 57 to ad_37 in California and 88 to ad_38 in New York, with 10 left unallocated. ad_37 is funded on cost per outcome of 7.04 with an invalid estimate rate of 6.25 against the limit of 8, and ad_38 is funded at 11.14 with 5.59 meeting the limit. ad_154 is not funded because its invalid estimate rate of 13.4 misses the 8 limit. The proposed comparison is awaiting approval, so it should not change today's spend."
+ },
+ "key": "96c62fab68e5ed3f831aa853aa70eeb642d596ca8115523f328f8bc171177fa3",
+ "label": "writer:case_465",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1895,
+  "output_tokens": 213
+ },
+ "usd": 0.0003088
+}

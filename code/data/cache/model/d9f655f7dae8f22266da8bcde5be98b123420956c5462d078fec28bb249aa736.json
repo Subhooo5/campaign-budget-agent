@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1016,
+   "output_tokens": 287,
+   "status": "parse_error",
+   "usd": 0.00025790000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1346,
+   "output_tokens": 180,
+   "status": "ok",
+   "usd": 0.0002374
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_29 receives the single allocation of 72 USD in Dallas–Fort Worth (scope_517) because its primary cost_per_outcome is confirmed at 10.26 USD and its number transfer failure rate of 7.55 percent meets the limit of 10 percent or less. ad_28 is not funded because its outcome is still pending at the cutoff, and the remaining 73 USD of the 145 USD budget stays unallocated."
+ },
+ "key": "d9f655f7dae8f22266da8bcde5be98b123420956c5462d078fec28bb249aa736",
+ "label": "writer:case_366",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1346,
+  "output_tokens": 180
+ },
+ "usd": 0.0002374
+}

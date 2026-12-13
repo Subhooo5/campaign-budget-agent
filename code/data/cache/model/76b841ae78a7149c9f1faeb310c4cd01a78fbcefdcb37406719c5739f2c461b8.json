@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white dresser tipping forward",
+     "open drawers with clothes",
+     "stuffed animal toy",
+     "table lamp with white shade",
+     "green glass vase",
+     "dried branches decor",
+     "small framed photo",
+     "pink scarf"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red cardigan pointing at camera",
+     "woman in floral top and maroon pants"
+    ],
+    "setting": "studio with gray background"
+   }
+  ]
+ },
+ "key": "76b841ae78a7149c9f1faeb310c4cd01a78fbcefdcb37406719c5739f2c461b8",
+ "label": "media:media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 148
+ },
+ "usd": 0.0022986
+}

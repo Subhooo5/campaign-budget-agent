@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1383,
+   "output_tokens": 240,
+   "status": "ok",
+   "usd": 0.010618200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We fund ad_21 in Greater London with $67, where it has the lower confirmed cost per outcome at $6.47 against $11.32 for ad_23, and a rejected eligible-area claim rate of 4.08%, within the 8% limit. ad_23 receives $35 in West Midlands, where it costs $19.24 per confirmed gift claim with a 6.12% rejection rate, also within the limit. No ad is excluded, and $33 of the $135 budget stays unallocated because the plan places no more where the delivery-level results support it. The facts contain no completed comparison, so no single creative element can be credited for the claims."
+ },
+ "key": "ab1e946f0db1c4c95c2e903fcd876360a665595a23bd0bd0b2f57f275e6c85ce",
+ "label": "writer:case_330",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1383,
+  "output_tokens": 240
+ },
+ "usd": 0.010618200000000001
+}

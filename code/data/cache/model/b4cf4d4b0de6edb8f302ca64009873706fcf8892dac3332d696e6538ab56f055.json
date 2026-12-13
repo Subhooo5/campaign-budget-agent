@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1515,
+   "output_tokens": 308,
+   "status": "parse_error",
+   "usd": 0.0003183
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1866,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00027990000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_13 in Seattle with $62 and ad_12 in Boston with $58, giving 23 and 18 confirmed qualifying outcomes respectively, with the 10% uninstall limit met in both markets. Seattle ad_12 is not funded because its seven-day uninstall rate misses the limit, and the full $120 is allocated so $0 remains unallocated."
+ },
+ "key": "b4cf4d4b0de6edb8f302ca64009873706fcf8892dac3332d696e6538ab56f055",
+ "label": "writer:case_293",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1866,
+  "output_tokens": 161
+ },
+ "usd": 0.00027990000000000003
+}

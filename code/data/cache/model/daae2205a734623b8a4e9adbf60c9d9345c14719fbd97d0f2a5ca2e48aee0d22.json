@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 928,
+   "output_tokens": 364,
+   "status": "parse_error",
+   "usd": 0.0002876
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1335,
+   "output_tokens": 312,
+   "status": "ok",
+   "usd": 0.00030230000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_123",
+   "element": "first sentence of the copy",
+   "proposed_change": "Looking for open-ear Coastal Collection earbuds? Check availability for Bose Sport Open Earbuds.",
+   "reason": "The funded ad_123 has a 5 percent coastal_collection_return_rate within the 8 percent limit, but no completed comparison shows whether leading with availability performs better, so this wording is only a proposal to test.",
+   "reference": "Looking for the open-ear option?"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The full budget of 155 USD goes to ad_123 in New York, the only funded allocation, because it has the primary net_value of 4185.28 USD confirmed and its coastal_collection_return_rate of 5 percent is within the 8 percent limit. Nothing else is funded, and no budget is left unallocated (0 USD)."
+ },
+ "key": "daae2205a734623b8a4e9adbf60c9d9345c14719fbd97d0f2a5ca2e48aee0d22",
+ "label": "writer:case_610",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1335,
+  "output_tokens": 312
+ },
+ "usd": 0.00030230000000000003
+}

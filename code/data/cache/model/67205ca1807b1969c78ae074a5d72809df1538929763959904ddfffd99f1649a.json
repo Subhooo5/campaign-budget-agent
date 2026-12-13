@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1146,
+   "output_tokens": 711,
+   "status": "ok",
+   "usd": 0.0190902
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_23",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Claim a free bar and we'll send it to them in secret, no cost to you.\"",
+   "reason": "ad_23 costs $11.35 per confirmed claim against $8.11 for ad_21, so it could test a line that says clearly that the gift is sent for them, the way the peer ad does, while keeping to the free-gift offer the client already makes.",
+   "reference": "Wrapped, ready and delivered straight to their door.",
+   "reference_source": "ad_20"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $135 goes to ad_21 in Greater London, which has the lower confirmed cost per confirmed free-gift claim at $8.11 versus $11.35 for ad_23. Its rejected eligible-area claim rate of 4% is within the 8% limit. ad_23 also meets the limit at 5.77% but costs more per claim, so it receives no budget, and none of the budget is left unallocated. Lindt's ad_20 is not comparable in the facts, so it cannot set an engagement target and can only inspire ideas."
+ },
+ "key": "67205ca1807b1969c78ae074a5d72809df1538929763959904ddfffd99f1649a",
+ "label": "writer:case_160",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1146,
+  "output_tokens": 711
+ },
+ "usd": 0.0190902
+}

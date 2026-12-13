@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1764,
+   "output_tokens": 676,
+   "status": "ok",
+   "usd": 0.0208622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_216",
+    "finding": "arm_01 had 69 outcomes on $775.44 ($11.24 each) and a 7.46% eligible Fold8 return rate (40/536). arm_02 had 93 outcomes on $775.44 ($8.34 each) and a 6.56% return rate (28/427). Both arms meet the 10% or lower limit. The facts list no specific varied element, so no single element can be credited and the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $160 goes to ad_195 in California, which had the lower cost per qualifying outcome ($8.34) and a 6.56% eligible Fold8 return rate, within the 10% limit. ad_194 is not funded because the placement note requirement was not shown. No budget stays unallocated. The observed difference applies to the full ad, not one element, so a follow-up on ad_195 should isolate the video opening by testing a cut that opens with the 00:03–00:05 segment and keeping audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "88256a441e33026364a01c5d7814b17b4801f2c64fd5575613feb55c1345d320",
+ "label": "writer:case_216",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1764,
+  "output_tokens": 676
+ },
+ "usd": 0.0208622
+}

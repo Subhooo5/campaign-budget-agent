@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 752,
+   "input_tokens": 51,
+   "output_tokens": 51,
+   "status": "ok",
+   "usd": 0.0001246
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "team ownership breakdown",
+   "project ownership breakdown",
+   "key-level ownership breakdown"
+  ]
+ },
+ "key": "ee76bd4d932dea5a206deddfb89c122c102b2c8db7433b7541e0323d8a9fbb47",
+ "label": "requirement:e3a85154b614",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 752,
+  "input_tokens": 51,
+  "output_tokens": 51
+ },
+ "usd": 0.0001246
+}

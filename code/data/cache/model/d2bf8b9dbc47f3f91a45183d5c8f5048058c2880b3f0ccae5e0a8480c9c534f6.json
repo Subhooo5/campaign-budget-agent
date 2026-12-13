@@ -1,0 +1,50 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 232,
+   "status": "ok",
+   "usd": 0.0060866
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "two smartwatches with milanese loop bands",
+     "watch screen showing heart rate 62",
+     "watch back with green sensor lights",
+     "Apple logo"
+    ],
+    "on_screen_text": [
+     "New",
+     "The most accurate",
+     "heart rate sensing",
+     "in a wearable.",
+     "WATCH SERIES 12",
+     "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of",
+     "heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026.",
+     "Visit http://apple.com/HRAccuracy"
+    ],
+    "people": [],
+    "setting": "studio light gray background"
+   }
+  ]
+ },
+ "key": "d2bf8b9dbc47f3f91a45183d5c8f5048058c2880b3f0ccae5e0a8480c9c534f6",
+ "label": "media:media/target/apple-watch-series-12-1413050974101019.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 232
+ },
+ "usd": 0.0060866
+}

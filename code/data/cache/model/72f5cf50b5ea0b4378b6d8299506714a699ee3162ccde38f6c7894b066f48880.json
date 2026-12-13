@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1222,
+   "output_tokens": 337,
+   "status": "ok",
+   "usd": 0.0003035
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_565",
+    "finding": "arm_01 (ad_131) had 55 outcomes on $615.9 spend, $11.2 per outcome, and an 8.89% first sandbox publish failure rate (28/315), meeting the 10% limit. arm_02 (ad_184) had 110 outcomes on $615.9 spend, $5.6 per outcome, and an 8.77% failure rate (50/570), also meeting the limit. Only ad copy differed, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "Texas funds ad_184 with the full $120 budget, since its cost per verified first sandbox campaign is $5.6 against $11.2 for ad_131 and both meet the 10% first-publish failure limit (8.77% versus 8.89%). No budget is left unallocated and no ad is excluded. The comparison varied only the ad copy, so the difference can be credited to the copy."
+ },
+ "key": "72f5cf50b5ea0b4378b6d8299506714a699ee3162ccde38f6c7894b066f48880",
+ "label": "writer:case_565",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1222,
+  "output_tokens": 337
+ },
+ "usd": 0.0003035
+}

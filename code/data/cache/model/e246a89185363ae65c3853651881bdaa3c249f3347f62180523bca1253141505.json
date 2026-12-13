@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 56,
+   "output_tokens": 39,
+   "status": "ok",
+   "usd": 3.262e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "forward-facing outdoor running footage",
+   "training caption"
+  ]
+ },
+ "key": "e246a89185363ae65c3853651881bdaa3c249f3347f62180523bca1253141505",
+ "label": "requirement:c696e0586ae4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 56,
+  "output_tokens": 39
+ },
+ "usd": 3.262e-05
+}

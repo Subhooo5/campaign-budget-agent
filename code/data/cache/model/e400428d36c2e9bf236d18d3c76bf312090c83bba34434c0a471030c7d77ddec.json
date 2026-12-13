@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1631,
+   "output_tokens": 228,
+   "status": "ok",
+   "usd": 0.0113702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $160, $95 goes to ad_81 in Atlanta and $65 to ad_82 in Chicago, judged on cost per fulfilled eligible first grocery order ($4.1 and $5.9) with substitution rate at or below the 10% limit (6.67% and 7.89%). ad_84 in Atlanta is not funded: its $3.04 cost is lower, but its 14.95% substitution rate misses the limit. No budget stays unallocated. The ZIP-check comparison on ad_81 is only proposed and awaiting approval, so it should not change today's spend."
+ },
+ "key": "e400428d36c2e9bf236d18d3c76bf312090c83bba34434c0a471030c7d77ddec",
+ "label": "writer:case_313",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1631,
+  "output_tokens": 228
+ },
+ "usd": 0.0113702
+}

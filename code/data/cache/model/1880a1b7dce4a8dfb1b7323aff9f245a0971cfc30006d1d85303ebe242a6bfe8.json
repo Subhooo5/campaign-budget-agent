@@ -1,0 +1,34 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "croissant sandwich in Dunkin' paper wrap",
+     "Dunkin' iced coffee cup with orange straw",
+     "orange straw",
+     "silver chain necklace with charm"
+    ],
+    "on_screen_text": [
+     "trying Dunkin's",
+     "$6 Meal Deal"
+    ],
+    "people": [
+     "young man with dark hair and beard holding sandwich and iced coffee, looking down"
+    ],
+    "setting": "outdoor building entrance with beige doors"
+   }
+  ]
+ },
+ "key": "1880a1b7dce4a8dfb1b7323aff9f245a0971cfc30006d1d85303ebe242a6bfe8",
+ "label": "media:media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 2056,
+  "output_tokens": 166
+ },
+ "usd": 0.00029813
+}

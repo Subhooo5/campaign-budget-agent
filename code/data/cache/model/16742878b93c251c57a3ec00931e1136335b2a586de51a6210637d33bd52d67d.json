@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 53,
+   "output_tokens": 36,
+   "status": "ok",
+   "usd": 3.082e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [
+   "for Financial Services label"
+  ],
+  "required_elements": [
+   "general edition cover"
+  ]
+ },
+ "key": "16742878b93c251c57a3ec00931e1136335b2a586de51a6210637d33bd52d67d",
+ "label": "requirement:e595bbed6437",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 53,
+  "output_tokens": 36
+ },
+ "usd": 3.082e-05
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1004,
+   "output_tokens": 224,
+   "status": "ok",
+   "usd": 0.0087822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_34 in Delhi NCR receives $75, judged on cost per retained eligible case order (6.89 USD) and checked against the eligible case return rate limit of 10 percent, which it meets at 7.14 percent. ad_33 in Mumbai is not funded because its ad limit is $0, even though it shows a cost per outcome of 4.46 USD and a return rate of 5.71 percent. The remaining $75 of the $150 budget stays unallocated because no other funded scope can use it, so the usable additional spend before the cutoff is the $75 on ad_34."
+ },
+ "key": "9f42f47fdaed4fea19ef5c2ef1b6e091bfa9cae8b6df9354eb411a4def829c2d",
+ "label": "writer:case_335",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1004,
+  "output_tokens": 224
+ },
+ "usd": 0.0087822
+}

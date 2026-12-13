@@ -1,0 +1,58 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_195",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The draft creative question is \u2018could an isolated first-flavor shot improve qualified orders?\u2019 The test is awaiting approval.",
+   "source": "case_195",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_129",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1390"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_127",
+   "rank": 4.9795,
+   "scope": "scope_1390"
+  },
+  {
+   "ad": "ad_128",
+   "rank": 7.660769230769231,
+   "scope": "scope_1391"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_505",
+   "ad-limit_506",
+   "ad-limit_507"
+  ],
+  "as_of": "2026-05-05",
+  "brief": "campaign_27",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2387",
+   "delivery_2388",
+   "delivery_2389"
+  ],
+  "scopes": [
+   "scope_1390",
+   "scope_1391"
+  ]
+ },
+ "shared_cap_used": null
+}

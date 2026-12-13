@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1319,
+   "output_tokens": 407,
+   "status": "ok",
+   "usd": 0.020571
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_76",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Book a Kangoo E-Tech electric test drive with a participating Renault dealer and try it on the route your fleet runs every workday.\"",
+   "reason": "ad_76 already meets the 18 percent no-show limit at 13.64 percent, so the test borrows only ad_77's idea of trying the van in real use, without promising any extended-drive offer the dealer group has not confirmed.",
+   "reference": "Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+   "reference_source": "ad_77"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_76 receives 130 USD in Greater London because it has the lower confirmed cost per attended eligible test drive at 6.32 USD and its dealer no-show rate of 13.64 percent meets the 18 percent limit. ad_75 is not funded: its cost per outcome is 10 USD, but its dealer no-show rate of 33.33 percent misses the limit. The remaining 25 USD stays unallocated because no other client ad in the facts qualifies for funding."
+ },
+ "key": "4ee7ab91f276c7f1a8d2fefbbcff3d59fad990e495cd30bff00faeb9a853db6b",
+ "label": "writer:case_275",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1319,
+  "output_tokens": 407
+ },
+ "usd": 0.020571
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 207,
+   "status": "parse_error",
+   "usd": 0.00023590000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1446,
+   "output_tokens": 155,
+   "status": "ok",
+   "usd": 0.00023490000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_108 in US Eastern with 70 and in US Pacific with 35, since it meets the live_mode_misrouting_rate limit of 2 in both markets and has the primary cost_per_outcome results shown. ad_107 is not funded because no allocation was made to it. The unallocated budget of 35 remains because the facts show no further approved room for it."
+ },
+ "key": "d4543a059188157b91e56d63d97e4a647cf6f4fc6669ee9ffbe3405b5e67e035",
+ "label": "writer:case_258",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1446,
+  "output_tokens": 155
+ },
+ "usd": 0.00023490000000000002
+}

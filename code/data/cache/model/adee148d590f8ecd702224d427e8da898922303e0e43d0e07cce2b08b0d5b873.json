@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 864,
+   "output_tokens": 199,
+   "status": "parse_error",
+   "usd": 0.0001987
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1106,
+   "output_tokens": 144,
+   "status": "ok",
+   "usd": 0.00019540000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 150 is funded on ad_33 in Mumbai, which is the only allocation, so no spend is left unallocated. Cost per outcome is the primary metric, with the eligible case return rate limit of 10 as the secondary check. ad_33 meets that limit, and no other ad is funded or not funded in the facts."
+ },
+ "key": "adee148d590f8ecd702224d427e8da898922303e0e43d0e07cce2b08b0d5b873",
+ "label": "writer:case_574",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1106,
+  "output_tokens": 144
+ },
+ "usd": 0.00019540000000000003
+}

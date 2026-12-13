@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1249,
+   "output_tokens": 248,
+   "status": "ok",
+   "usd": 0.0102422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 is committed in Northeast: $65 to ad_54 and $65 to ad_55, with nothing left unallocated and no ad excluded. ad_55 has a confirmed cost per outcome of $10.63 across 30 qualifying outcomes, while ad_54 has 0 qualifying outcomes so its cost per outcome is unavailable. Both ads meet the qualified demo no show limit of 20% (17.65% and 18.06%). A test of ad_54 with one edited element is proposed, not completed; switch only if the edit lowers cost per qualifying outcome and no show rate stays at or below 20% after both arms settle."
+ },
+ "key": "5f7048b3d2480d32e6262f779398c4136fe31fc8e3b1eb7685c21cb4ed1ffcfa",
+ "label": "writer:case_119",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1249,
+  "output_tokens": 248
+ },
+ "usd": 0.0102422
+}

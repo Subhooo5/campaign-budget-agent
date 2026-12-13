@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1375,
+   "output_tokens": 215,
+   "status": "parse_error",
+   "usd": 0.00025780000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1633,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00025560000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 budget is allocated to ad_123 in New York under scope_935, the only funded allocation, because net_value is the primary metric and coastal_collection_return_rate (5.77 against a limit of 8) is the secondary check it meets. ad_124 and ad_123 in scope_936 are not funded because that scope has no room under its cap, and no budget is left unallocated."
+ },
+ "key": "15d3505f2dcad779ff28267f330c231d6c7d25b75758eca8d1591dace4ff8fba",
+ "label": "writer:case_460",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1633,
+  "output_tokens": 159
+ },
+ "usd": 0.00025560000000000003
+}

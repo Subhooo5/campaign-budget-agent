@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funding goes to ad_99 in Texas (78 USD) and ad_100 in Colorado (78 USD), judged on cost per outcome with a seven-day uninstall rate limit of 8 or less percent. Texas funding is ad_99 at 3.88 USD with a 3.12 percent uninstall rate. ad_100 in Texas is not funded because its uninstall rate is 18.37 percent. ad_97 is not funded in either market because its uninstall result is pending, and ad_98 in Colorado misses the limit at 18.18 percent. 44 USD stays unallocated."
+ },
+ "key": "68a675e5a67db52f40e8b927ab071803187475b9e8765bfc29c648e9004e0b74",
+ "label": "writer:case_22",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2430,
+  "output_tokens": 231
+ },
+ "usd": 0.007426
+}

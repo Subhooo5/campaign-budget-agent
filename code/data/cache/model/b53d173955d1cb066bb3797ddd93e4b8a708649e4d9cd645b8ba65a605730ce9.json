@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1190,
+   "output_tokens": 343,
+   "status": "ok",
+   "usd": 0.0003033
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_424",
+    "finding": "arm_01 (ad_46 copy) produced 52 outcomes at $10.47 each with a 7.14% failed guide delivery rate (24/336), which meets the <=8% limit. arm_02 (ad_157 copy) produced 108 outcomes at $5.04 each with a 7.07% failed guide delivery rate (28/396), which also meets the <=8% limit. Only the ad copy varied; the CTA, media, audience, market, placement and spend were held fixed, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full budget of $120 is funded in the Northeast on ad_157, the variant with the lower cost per outcome, $5.04, while the secondary limit of failed guide delivery at most 8% is met. Nothing is left unfunded and the unallocated budget is $0. The client can claim a copy-driven difference in Northeast only, not a broader result."
+ },
+ "key": "b53d173955d1cb066bb3797ddd93e4b8a708649e4d9cd645b8ba65a605730ce9",
+ "label": "writer:case_424",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1190,
+  "output_tokens": 343
+ },
+ "usd": 0.0003033
+}

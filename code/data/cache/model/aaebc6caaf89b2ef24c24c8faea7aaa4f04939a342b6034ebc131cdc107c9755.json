@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "burgundy earbud",
+     "crystal-embellished accessory clipped to earbud",
+     "hand holding earbud"
+    ],
+    "on_screen_text": [
+     "ANKER"
+    ],
+    "people": [
+     "person with hand near ear"
+    ],
+    "setting": "close-up ear, blurred background"
+   }
+  ]
+ },
+ "key": "aaebc6caaf89b2ef24c24c8faea7aaa4f04939a342b6034ebc131cdc107c9755",
+ "label": "media:media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 2719,
+  "output_tokens": 109
+ },
+ "usd": 0.00044552500000000006
+}

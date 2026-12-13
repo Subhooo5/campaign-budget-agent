@@ -1,0 +1,54 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Cadbury Secret Santa Postal Service sign",
+     "purple shop front window with string lights",
+     "Cadbury Secret Santa logo on window",
+     "white window ledge"
+    ],
+    "on_screen_text": [
+     "Cadbury",
+     "Secret Santa",
+     "Postal Service",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number.",
+     "Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [],
+    "setting": "purple Christmas postal service booth"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Cadbury Secret Santa Postal Service sign",
+     "purple shop front window with string lights",
+     "purple window blind partly lowered",
+     "Christmas tree inside window",
+     "white window ledge"
+    ],
+    "on_screen_text": [
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number.",
+     "Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [
+     "person in dark suit and bow tie behind window"
+    ],
+    "setting": "purple Christmas postal service booth"
+   }
+  ]
+ },
+ "key": "60e34605a892df00432ba8a83c5fdcd364b318c6496483c2d2fee8ef0f8aa165",
+ "label": "media:media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 2576,
+  "output_tokens": 654
+ },
+ "usd": 0.00059413
+}

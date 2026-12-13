@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1528,
+   "output_tokens": 625,
+   "status": "parse_error",
+   "usd": 0.0004781
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2196,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.00033390000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $160 is split $95 to ad_127 in Northeast and $65 to ad_128 in Midwest, with nothing unallocated. Ad_127 was chosen for Northeast because its cost per outcome of 4.73 USD meets the featured bar substitution limit of 10 percent at 7.98. Ad_129 was not funded because its substitution rate of 15.38 misses that limit despite a lower cost of 3.38 USD. The proposed comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "5dd10ba7b74380da1145083bbf40d91a522cf831eb7b46717f2e98e21458ebd4",
+ "label": "writer:case_100",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2196,
+  "output_tokens": 203
+ },
+ "usd": 0.00033390000000000004
+}

@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "blue Bose sport open earbud in ear",
+     "navy jacket with hood",
+     "Bose logo",
+     "blue earbud charging case"
+    ],
+    "on_screen_text": [
+     "Flex a cool hue",
+     "BOSE",
+     "Sport Open Earbuds"
+    ],
+    "people": [
+     "young man with freckles in navy jacket and green shirt touching earbud",
+     "close-up of man's ear wearing earbud"
+    ],
+    "setting": "studio blue background"
+   }
+  ]
+ },
+ "key": "174bc5775b05c198035726edfb1abe43dafe3c060f8a896d4f0ccaaa10ec361e",
+ "label": "media:media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 159
+ },
+ "usd": 0.00013143
+}

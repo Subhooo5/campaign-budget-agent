@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "CHAGEE cup with cocoa-dusted cream cap",
+     "tea close-up photo",
+     "Da Hong Pao tea photo",
+     "CHAGEE logo"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "layered, creamy, indulgent",
+     "silky cap & cocoa dusting",
+     "Da Hong Pao tea",
+     "tiramisu base",
+     "tea'ramisu Da Hong Pao",
+     "Milk tea with Cap"
+    ],
+    "people": [],
+    "setting": "light grey paper background with polaroid-style photo layout"
+   }
+  ]
+ },
+ "key": "1e47a409ee54772b0a0c0d21552ddd90aec072d7dd51176408534e7661b042a7",
+ "label": "media:media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 197
+ },
+ "usd": 0.00015043
+}

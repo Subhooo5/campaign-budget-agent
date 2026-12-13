@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Nothing is funded today, so no amount can be committed and the full 200 USD stays unallocated. West Coast is blocked because the no-show rate for ad_54, ad_55, ad_56 and ad_57 is still pending at the cutoff. Northeast is blocked because ad_54, ad_55 and ad_57 miss the 15 percent no-show limit, and ad_56 is pending. ad_56 could be revisited if its no-show rate confirms at 15 percent or lower."
+ },
+ "key": "c4070ef6029d5e61c0882fdddfa4c372636bcda5208d39c37522f01446fe1c11",
+ "label": "writer:case_13",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2742,
+  "output_tokens": 195
+ },
+ "usd": 0.00769
+}

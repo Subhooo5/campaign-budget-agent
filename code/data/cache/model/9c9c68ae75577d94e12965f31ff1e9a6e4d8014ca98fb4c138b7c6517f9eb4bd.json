@@ -1,0 +1,42 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "CHAGEE logo",
+     "tea'ramisu Matcha Latte cup with whipped topping",
+     "tea'ramisu Matcha Latte cup with brown cap",
+     "clear plastic cup with green matcha layer",
+     "green cup with chocolate-brown cap",
+     "polaroid-style photo frame"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "tea'ramisu Matcha Latte",
+     "(earthy, creamy, smooth)",
+     "tiramisu base",
+     "Matcha tea base",
+     "Silky cap",
+     "(layered, creamy, indulgent)",
+     "with Cap",
+     "1",
+     "2"
+    ],
+    "people": [],
+    "setting": "brown studio backdrop with beige border"
+   }
+  ]
+ },
+ "key": "9c9c68ae75577d94e12965f31ff1e9a6e4d8014ca98fb4c138b7c6517f9eb4bd",
+ "label": "media:media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 238
+ },
+ "usd": 0.00017093000000000002
+}

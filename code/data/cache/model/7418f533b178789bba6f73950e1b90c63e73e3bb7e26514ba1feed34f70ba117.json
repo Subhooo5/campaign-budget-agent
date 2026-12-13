@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 983,
+   "output_tokens": 225,
+   "status": "parse_error",
+   "usd": 0.00022360000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1251,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00022390000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_55 is funded with 65 USD in the Northeast (scope_442) because its cost per attended qualified demo is 9.86 USD, and its no-show rate of 18.06 percent meets the 20 percent limit. ad_54 is not funded because its outcome is still pending at the cutoff, so no decision is made on it yet. The remaining 65 USD stays unallocated until ad_54 has a settled result."
+ },
+ "key": "7418f533b178789bba6f73950e1b90c63e73e3bb7e26514ba1feed34f70ba117",
+ "label": "writer:case_235",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1251,
+  "output_tokens": 172
+ },
+ "usd": 0.00022390000000000002
+}

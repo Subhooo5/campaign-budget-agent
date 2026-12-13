@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1193,
+   "output_tokens": 808,
+   "status": "ok",
+   "usd": 0.0005360999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_117 with $75 in California, where cost per outcome is 3.62 and the eligible Soundgear Clips return rate is 7.59 percent against a limit of 10. It also funds ad_118 with $35 in Florida, where cost per outcome is 7.7 and the return rate is 7.28 percent, which also meets the limit. The facts record no comparison between the two ads, so the deck's credit for one creative cannot be confirmed. The remaining $40 of the $150 budget is unallocated, and the facts give no reason for it."
+ },
+ "key": "b9b51de4706527010278047ee783ce01d5ba77e237ef3229181afe416a5898a5",
+ "label": "writer:case_505",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1193,
+  "output_tokens": 808
+ },
+ "usd": 0.0005360999999999999
+}

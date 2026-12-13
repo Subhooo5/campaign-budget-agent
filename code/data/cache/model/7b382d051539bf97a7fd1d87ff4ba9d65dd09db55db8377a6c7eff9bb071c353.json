@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1134,
+   "output_tokens": 199,
+   "status": "ok",
+   "usd": 0.008802200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of the $130 can be committed today: $65 goes to ad_12 in Seattle, which has a confirmed cost per outcome of $5.99 across 13 qualifying outcomes and a seven-day uninstall rate of 7.84%, within the 10% limit. ad_13 is not funded because its outcome was still pending at the cutoff, even though its uninstall rate of 7.38% meets the limit. The remaining $65 stays unallocated because no other option has a confirmed result to fund."
+ },
+ "key": "7b382d051539bf97a7fd1d87ff4ba9d65dd09db55db8377a6c7eff9bb071c353",
+ "label": "writer:case_87",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1134,
+  "output_tokens": 199
+ },
+ "usd": 0.008802200000000001
+}

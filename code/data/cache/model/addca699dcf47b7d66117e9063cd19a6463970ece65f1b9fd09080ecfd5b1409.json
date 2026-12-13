@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1573,
+   "output_tokens": 379,
+   "status": "ok",
+   "usd": 0.0003596
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_192",
+    "finding": "arm_01 (ad_201 side) produced 69 outcomes on $685.71 spend, a cost per outcome of $9.94, and a 6.35% eligible soundgear clips return rate (20/315), which meets the 10% limit. arm_02 (ad_200 side) produced 51 outcomes on $685.71, a cost per outcome of $13.45, and a 6.67% return rate (20/300), which also meets the limit. No element was varied between the arms, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $150 goes to ad_201 in California (scope_1161), the only funded line, because it has the lower cost per outcome at $9.94 versus $13.45 for ad_200 and meets the eligible Soundgear Clips return-rate limit of 10% or less at 6.35%. Nothing is left unallocated, and ad_200 is not funded since its primary result is higher. The single video-opening edit is only a proposed follow-up test and is not funded yet."
+ },
+ "key": "addca699dcf47b7d66117e9063cd19a6463970ece65f1b9fd09080ecfd5b1409",
+ "label": "writer:case_192",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1573,
+  "output_tokens": 379
+ },
+ "usd": 0.0003596
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1092,
+   "output_tokens": 220,
+   "status": "ok",
+   "usd": 0.0090542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_55 is funded with 108 USD in the Northeast; both ad_55 and ad_54 have a confirmed cost per outcome of 13.15 USD and both meet the qualified demo no-show limit of 20 percent or lower (16.98 percent for ad_55, 17.74 percent for ad_54). ad_54 is not funded because a higher-scoring candidate wins the placement. 22 USD stays unallocated because no further eligible placement is funded in the plan. The facts do not cover artwork or sign-off checks, so this plan does not assess them."
+ },
+ "key": "684c5bc96724022ef6615badba10e067766343272107e09e29b292411e4288c2",
+ "label": "writer:case_103",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1092,
+  "output_tokens": 220
+ },
+ "usd": 0.0090542
+}

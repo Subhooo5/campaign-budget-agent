@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_04 is funded in Chicago at $77 and ad_05 in New York City at $77, which leaves $17 unallocated. Both were the cheapest confirmed cost_per_outcome results that met the 8 percent kit_request_rejection_rate limit in their market. Ad_02 and ad_04 in Chicago and New York are held back because their secondary results were still pending at the cutoff, and other ads missed the limit."
+ },
+ "key": "cbaa36e3468e4ea37afeab5a2bfdb2be2376034f753ccdc88deb9a0edd77ffb6",
+ "label": "writer:case_02",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3698,
+  "output_tokens": 176
+ },
+ "usd": 0.0004706
+}

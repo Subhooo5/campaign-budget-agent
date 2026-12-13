@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 946,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.00021390000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1202,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.0002135
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD is funded in Los Angeles for ad_101, the only allocated ad, with cost per outcome at 4.4 USD as the primary metric and the paid pickup cancellation rate at 5.17 percent, within the 8 percent limit, as the secondary check. Nothing is left unfunded and no budget is unallocated. ad_102 is not funded in the plan."
+ },
+ "key": "161479f0518603253da9633e9cd3d3330e8a21dcc6efb15b5694c42dcfb5a2ef",
+ "label": "writer:case_101",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1202,
+  "output_tokens": 161
+ },
+ "usd": 0.0002135
+}

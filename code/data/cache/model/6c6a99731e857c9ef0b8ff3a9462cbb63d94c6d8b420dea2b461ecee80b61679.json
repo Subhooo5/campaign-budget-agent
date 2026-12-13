@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 895,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.0002088
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1151,
+   "output_tokens": 158,
+   "status": "ok",
+   "usd": 0.00020690000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 is funded for ad_01 in New York City, the only allocation, because its cost per confirmed eligible kit request is the lowest measured at 3.71 USD, and its kit eligibility rejection rate of 9.24 percent meets the limit of 12 or less. Nothing is left unallocated and no ads are excluded. ad_05 was not funded."
+ },
+ "key": "6c6a99731e857c9ef0b8ff3a9462cbb63d94c6d8b420dea2b461ecee80b61679",
+ "label": "writer:case_295",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1151,
+  "output_tokens": 158
+ },
+ "usd": 0.00020690000000000004
+}

@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "BOOK A 72HR TEST DRIVE"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "orange Ford Ranger pickup truck",
+     "award badge",
+     "Ready Set Ford logo"
+    ],
+    "on_screen_text": [
+     "DO MORE. BOOK A 72HR TEST DRIVE.",
+     "FORD RANGER®",
+     "PLUG-IN HYBRID",
+     "Colour coded door handles not UK specification",
+     "READY SET Ford"
+    ],
+    "people": [],
+    "setting": "misty mountain landscape with wet road"
+   }
+  ]
+ },
+ "key": "ec0effa518fa5717e4ffbcb747ffe60f89174c8899be31ed88d90331af030e3b",
+ "label": "media:media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 735
+ },
+ "usd": 0.00040842999999999994
+}

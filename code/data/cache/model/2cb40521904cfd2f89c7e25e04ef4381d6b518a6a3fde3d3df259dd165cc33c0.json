@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black leather sneaker",
+     "Nike swoosh logo on side",
+     "air cushion sole unit"
+    ],
+    "on_screen_text": [
+     "AIR"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "2cb40521904cfd2f89c7e25e04ef4381d6b518a6a3fde3d3df259dd165cc33c0",
+ "label": "media:media/nike/air-monarch-work-3422506447952881.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 246
+ },
+ "usd": 0.00018372999999999998
+}

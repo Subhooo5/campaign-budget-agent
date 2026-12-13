@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1611,
+   "output_tokens": 364,
+   "status": "ok",
+   "usd": 0.00035590000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_536",
+    "finding": "arm_01 produced 34 outcomes on $362.20 ($10.65 each) with a 0.00% live mode misrouting rate (0/275), meeting the <=2% limit. arm_02 produced 46 outcomes on $362.20 ($7.87 each) with a 0.00% misrouting rate (0/220), also meeting the limit. Both arms changed the CTA label and media asset together, so the result cannot be credited to a single element."
+   }
+  ],
+  "rationale": "The full $140 is allocated to ad_205 in US Eastern (scope_1333), with nothing left unallocated, because cost per outcome is the primary metric and the live mode misrouting rate must stay at or below 2%. ad_204 is not funded because the placement note requirement is not shown. ad_205 shows $7.87 per outcome on 46 outcomes with 0 misroutes, so it meets the limit, while ad_204 is $10.65 per outcome on 34 outcomes."
+ },
+ "key": "dfc2c86929b18e3355216a392b95dc6ff1dc23e9e343090caa34e80157647d94",
+ "label": "writer:case_536",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1611,
+  "output_tokens": 364
+ },
+ "usd": 0.00035590000000000003
+}

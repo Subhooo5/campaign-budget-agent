@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1372,
+   "output_tokens": 228,
+   "status": "ok",
+   "usd": 0.0103342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $125 of next week's budget is allocated: $72 to ad_135 in Northeast at $4.56 per qualifying outcome and $53 to ad_136 in West Coast at $7.3, and both keep first exercise test failure rate within the 12% limit (9.09% and 10.47%). Nothing is excluded and no budget stays unallocated. The proposed test of whether ad_135 should show a passing test result before the demo preview is awaiting approval. It would switch only if the edited version lowers cost per qualifying outcome and failure rate stays at or below 12% once both arms settle."
+ },
+ "key": "2c124629b137d22ef2ac0babd8e00af8c966c35460cd2fc874bcb8f1f69cf6c2",
+ "label": "writer:case_165",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 228
+ },
+ "usd": 0.0103342
+}

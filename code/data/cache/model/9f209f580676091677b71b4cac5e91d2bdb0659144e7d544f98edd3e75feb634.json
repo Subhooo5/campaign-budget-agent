@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1586,
+   "output_tokens": 828,
+   "status": "ok",
+   "usd": 0.0231902
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_58",
+   "element": "second line of the copy",
+   "proposed_change": "Replace \"Open on the calendar\" with \"Open on the scheduled post preview\"",
+   "reason": "In US Eastern, ad_61 using this line reached $3.3 per outcome versus $4.19 for ad_58, so the test checks whether the line lowers cost while ad_58 keeps the failure rate within 12%.",
+   "reference": "Open on the scheduled post preview",
+   "reference_source": "ad_61"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_58 gets $45 in US Eastern (cost per outcome $4.19, failure rate 9.43% within the 12% limit). ad_61 gets $64 in US Pacific ($5.45, 10%). ad_61 is not funded in US Eastern: its $3.3 cost is lower, but its 14.75% failure rate misses the limit. The $65 left over is held for a proposed US Eastern test of ad_58 against a one-element edit, estimated at $48, which fits. Switch only if the edit lowers cost per outcome and the failure rate stays at or below 12%. No review date is stated."
+ },
+ "key": "9f209f580676091677b71b4cac5e91d2bdb0659144e7d544f98edd3e75feb634",
+ "label": "writer:case_113",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1586,
+  "output_tokens": 828
+ },
+ "usd": 0.0231902
+}

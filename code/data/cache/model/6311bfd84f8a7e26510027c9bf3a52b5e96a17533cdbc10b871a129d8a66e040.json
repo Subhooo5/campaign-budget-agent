@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1014,
+   "output_tokens": 258,
+   "status": "parse_error",
+   "usd": 0.00024320000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1315,
+   "output_tokens": 206,
+   "status": "ok",
+   "usd": 0.0002473
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 is funded in one region, Twin Cities, for ad_09 under scope_1125, which is the only allocation in the plan. Ad_09 has the primary metric value of 200 confirmed outcomes and passes the secondary late gift fulfillment limit at 2.7 against a limit of 6. Nothing is left unallocated (0), and no options were excluded. The plan does not cover Best Buy, delivery_2024, or a peer creative, so those parts of the question cannot be answered from these facts."
+ },
+ "key": "6311bfd84f8a7e26510027c9bf3a52b5e96a17533cdbc10b871a129d8a66e040",
+ "label": "writer:case_131",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1315,
+  "output_tokens": 206
+ },
+ "usd": 0.0002473
+}

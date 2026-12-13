@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1003,
+   "output_tokens": 336,
+   "status": "parse_error",
+   "usd": 0.0002811
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1382,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.00023550000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_01 in New York City because it has the lower cost per confirmed eligible kit request, 4.86 USD across 23 qualifying outcomes, versus 6.58 USD for ad_05. Its kit eligibility rejection rate of 9.3 percent is within the 12 percent limit, so it qualifies. No budget is left unallocated, and ad_05 is not funded."
+ },
+ "key": "54bb7c4b203c4aae23ce46fb8131ffc6ddb2008ed5c72d640d5b64bb13e203ec",
+ "label": "writer:case_164",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1382,
+  "output_tokens": 169
+ },
+ "usd": 0.00023550000000000003
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1187,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.0091742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $155 goes to ad_75 in Greater London, which has a confirmed cost per outcome of $3.23 per attended eligible Kangoo E-Tech test drive, against $4.44 for ad_76 in West Midlands. ad_75 also passes the secondary check: its dealer no-show rate of 15.62% is within the 18% limit. ad_76 meets the limit too (15.07%) but costs more per outcome, so it receives no allocation in this plan. No ads are excluded and no budget is left unallocated."
+ },
+ "key": "223872f6f5c789823e6e1eec2fd96bd7c9f4f3adadb173741d6f5b7370d4af99",
+ "label": "writer:case_488",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1187,
+  "output_tokens": 207
+ },
+ "usd": 0.0091742
+}

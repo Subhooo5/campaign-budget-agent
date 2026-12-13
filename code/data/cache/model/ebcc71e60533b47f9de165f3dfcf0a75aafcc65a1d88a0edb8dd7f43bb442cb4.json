@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 914,
+   "output_tokens": 144,
+   "status": "ok",
+   "usd": 0.00017620000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD is funded for ad_67 in Greater London, chosen on cost_per_outcome with a 4.48 result. Its stock-related cancellation rate of 5 percent meets the limit of 8 percent or less. No other ad is funded because the facts list no other allocation, and no budget is left unallocated."
+ },
+ "key": "ebcc71e60533b47f9de165f3dfcf0a75aafcc65a1d88a0edb8dd7f43bb442cb4",
+ "label": "writer:case_581",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 914,
+  "output_tokens": 144
+ },
+ "usd": 0.00017620000000000003
+}

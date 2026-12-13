@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_135",
+   "element": "copy sentence on running starter tests (replace or add after the first sentence)",
+   "proposed_change": "Run the starter tests before you submit your review, and submit only once the assigned change passes.",
+   "reason": "ad_135 funds West Coast at 3.62 cost per outcome with a 5.88% failure rate, so telling developers when to run the tests targets the failure-rate limit of 16%.",
+   "reference": "Run one prompt across multiple models."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Funded: ad_137 in Northeast at $81 (cost per outcome 3.93, failure rate 6.67% vs the 16% limit) and ad_135 in West Coast at $71 (3.62, failure rate 5.88%). Not funded: ad_135 in Northeast and ad_136 in West Coast miss the limit; ad_136 in Northeast and ad_138 in West Coast have the secondary pending. $36 stays unallocated."
+ },
+ "key": "14f8bb73ac177933591480e50a1aa22f7cd3503dfdb3befb59e8db471223ac68",
+ "label": "writer:case_30",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2638,
+  "output_tokens": 345
+ },
+ "usd": 0.008982
+}

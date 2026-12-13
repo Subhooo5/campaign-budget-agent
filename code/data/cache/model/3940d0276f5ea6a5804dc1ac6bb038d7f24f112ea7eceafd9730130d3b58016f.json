@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1135,
+   "output_tokens": 1019,
+   "status": "ok",
+   "usd": 0.0006358
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_166",
+    "finding": "arm_01 produced 99 outcomes at $10.61 each, with a post publish verification failure rate of 8.80% (99/1125), which meets the limit of 10 or less. arm_02 produced 225 outcomes at $4.67 each, with a failure rate of 8.54% (63/738), which also meets the limit. The arms differed only in ad copy, so the difference in results can be credited to the copy. Repeat claims should be limited to the Northeast scope_223, since the facts contain no results from other markets."
+   }
+  ],
+  "rationale": "All $145 is allocated to ad_179 in the Northeast (scope_223), with nothing left unallocated and no ads excluded. Cost per outcome is the primary metric, and both ads meet the post publish verification failure rate limit of 10 or less. The only completed comparison isolates ad copy, so its result can be credited to that copy only within the Northeast scope."
+ },
+ "key": "3940d0276f5ea6a5804dc1ac6bb038d7f24f112ea7eceafd9730130d3b58016f",
+ "label": "writer:case_166",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1135,
+  "output_tokens": 1019
+ },
+ "usd": 0.0006358
+}

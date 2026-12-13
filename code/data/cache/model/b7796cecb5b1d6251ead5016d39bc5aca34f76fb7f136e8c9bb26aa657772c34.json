@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1269,
+   "output_tokens": 695,
+   "status": "ok",
+   "usd": 0.0192622
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_117",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Take a closer look at how JBL Soundgear Clips fit your style, from workday to weekend.\"",
+   "reason": "ad_117 has the lower cost per outcome at $4.72 and a return rate of 8.33% within the 10% limit, so testing a style angle borrowed from the peer idea keeps the funded ad as the base while the peer ad serves only as inspiration, not as a benchmark.",
+   "reference": "Open-ear and on-trend.",
+   "reference_source": "ad_119"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_117 in California because it has the lower confirmed cost per retained Soundgear Clips order, $4.72 versus $6.44 for ad_118. Both ads stay within the 10% return-rate limit, at 8.33% and 7.14%. No ad or market is left unfunded, and $0 stays unallocated. Anker soundcore ads can supply creative ideas, but the facts include no comparable Anker results, so they cannot set an engagement or performance target for the next test."
+ },
+ "key": "b7796cecb5b1d6251ead5016d39bc5aca34f76fb7f136e8c9bb26aa657772c34",
+ "label": "writer:case_359",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1269,
+  "output_tokens": 695
+ },
+ "usd": 0.0192622
+}

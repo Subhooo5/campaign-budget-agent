@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 860,
+   "output_tokens": 229,
+   "status": "parse_error",
+   "usd": 0.0002133
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1132,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0002125
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $145 is funded in the Northeast for ad_113 (scope_609), which has the lower cost per verified first published project at 3.55 USD, and it meets the post-publish verification failure limit at 7.29 percent against a 10 percent maximum. Ad_114 is not funded because its cost per outcome is 5.32 USD. None of the budget is left unallocated, so the full 145 USD goes to ad_113."
+ },
+ "key": "e195788412282a7c4e7cc67001556a4ffcd850e774f0ab1535f9ae307fe0b96e",
+ "label": "writer:case_548",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1132,
+  "output_tokens": 173
+ },
+ "usd": 0.0002125
+}

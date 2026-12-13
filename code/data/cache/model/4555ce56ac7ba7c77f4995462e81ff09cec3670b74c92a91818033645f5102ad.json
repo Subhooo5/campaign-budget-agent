@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_47 in Northeast (allocation 78 USD, cost per outcome 3.73 USD, delivery success 93.75 percent, meets the 92 percent limit) and ad_48 in West Coast (allocation 66 USD, cost per outcome 4.62 USD, delivery success 94.12 percent, meets the limit). Not funded: ad_46 and ad_47 West Coast fail or are pending on the delivery-success limit, and ad_48 Northeast and ad_49 in both regions miss it. Unallocated budget is 56 USD because no other placement qualifies. The gap for the volume leader cannot be computed from the facts."
+ },
+ "key": "4555ce56ac7ba7c77f4995462e81ff09cec3670b74c92a91818033645f5102ad",
+ "label": "writer:case_11",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3023,
+  "output_tokens": 253
+ },
+ "usd": 0.0004416
+}

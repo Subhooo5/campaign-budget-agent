@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1377,
+   "output_tokens": 209,
+   "status": "parse_error",
+   "usd": 0.000255
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1629,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0002567
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The entire 155 USD budget goes to ad_124 in New York under scope_1011, the only allocation in the plan, because it has the highest net_value (8062.72 USD) among the New York scopes that meet the secondary limit. Ad_123 and ad_124 under scope_1010 are not funded because that scope had no room under the scope cap. No budget is left unallocated (0 USD)."
+ },
+ "key": "6b4ed5b4a85d57178977a8c26aeb86bc76970130188852c8b5a1f0d63d2142b1",
+ "label": "writer:case_547",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1629,
+  "output_tokens": 162
+ },
+ "usd": 0.0002567
+}

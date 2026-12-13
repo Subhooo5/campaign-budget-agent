@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 123,
+   "status": "ok",
+   "usd": 0.0039066
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white Renault Kangoo E-Tech Electric van",
+     "Renault diamond logo",
+     "blue brick building",
+     "green wall"
+    ],
+    "on_screen_text": [
+     "RENAULT KANGOO",
+     "E-TECH ELECTRIC"
+    ],
+    "people": [],
+    "setting": "sunny street beside buildings"
+   }
+  ]
+ },
+ "key": "280fe485192152eca931e58f7de593ff688e065e5d13fca96863d9082b291221",
+ "label": "media:media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 123
+ },
+ "usd": 0.0039066
+}

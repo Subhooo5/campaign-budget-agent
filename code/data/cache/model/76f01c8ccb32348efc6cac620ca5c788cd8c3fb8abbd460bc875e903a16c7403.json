@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1029,
+   "output_tokens": 209,
+   "status": "ok",
+   "usd": 0.0085822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 USD goes to ad_50 in the Northeast, which has the higher confirmed net_value (5450.88 USD vs 3786.88 USD for ad_51) and meets the late_gift_delivery_rate limit of 8 percent at 4.44 percent. ad_51 also meets the limit at 6.52 percent but returns less net value, so it receives no allocation; no budget is left unallocated. The facts contain no past campaign report or peer benchmark, so that report cannot serve as a usable benchmark for this client."
+ },
+ "key": "76f01c8ccb32348efc6cac620ca5c788cd8c3fb8abbd460bc875e903a16c7403",
+ "label": "writer:case_273",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1029,
+  "output_tokens": 209
+ },
+ "usd": 0.0085822
+}

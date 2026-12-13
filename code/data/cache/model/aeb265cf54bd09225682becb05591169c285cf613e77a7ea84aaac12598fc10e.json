@@ -1,0 +1,50 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white over-ear headphones with light blue ear cushions",
+     "stacked white earbud case with orange accents",
+     "navy earbud case",
+     "white earbuds with orange tips",
+     "BOSE logo"
+    ],
+    "on_screen_text": [
+     "BOSE",
+     "COASTAL",
+     "LIMITED-EDITION COLLECTION"
+    ],
+    "people": [],
+    "setting": "blue gradient studio background with reflective surface"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "white over-ear headphones",
+     "denim jacket",
+     "silver rings"
+    ],
+    "on_screen_text": [
+     "BOSE"
+    ],
+    "people": [
+     "young woman with long wavy auburn hair wearing white headphones and denim jacket, holding jacket collar"
+    ],
+    "setting": "blue studio background"
+   }
+  ]
+ },
+ "key": "aeb265cf54bd09225682becb05591169c285cf613e77a7ea84aaac12598fc10e",
+ "label": "media:media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 258
+ },
+ "usd": 0.00027573
+}

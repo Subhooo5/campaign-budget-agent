@@ -1,0 +1,74 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_457",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Artwork showing another store address is excluded.",
+   "source": "ad-limit_705",
+   "template": "l_req_excluded_plain"
+  },
+  {
+   "sentence": "Artwork showing another store address is excluded.",
+   "source": "ad-limit_706",
+   "template": "l_req_excluded_plain"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_167",
+   "excluded_reason": null,
+   "log": [],
+   "matched_required": 0,
+   "scope": "scope_189"
+  },
+  {
+   "ad": "ad_71",
+   "excluded_reason": null,
+   "log": [],
+   "matched_required": 0,
+   "scope": "scope_189"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_167",
+   "rank": 4.348518518518519,
+   "scope": "scope_189"
+  },
+  {
+   "ad": "ad_71",
+   "rank": 7.338125000000001,
+   "scope": "scope_189"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_705",
+   "ad-limit_706"
+  ],
+  "as_of": "2026-05-22",
+  "brief": "campaign_16",
+  "comparisons": [
+   "ab-test_457"
+  ],
+  "deliveries": [
+   "delivery_617",
+   "delivery_618",
+   "delivery_619",
+   "delivery_620"
+  ],
+  "scopes": [
+   "scope_189",
+   "scope_190"
+  ]
+ },
+ "shared_cap_used": null
+}

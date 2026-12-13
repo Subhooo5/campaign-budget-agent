@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 884,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.00017820000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_124 in New York (scope_349), chosen because it has the higher primary net_value of 3745.92 USD and its coastal_collection_return_rate of 6.32 percent meets the limit of 8 percent or less. ad_123 was not funded since its net_value of 2401.92 USD is lower, and no budget is left unallocated."
+ },
+ "key": "df294d75e7034787d7ddc21fa830b7223a873af2b7ab83931a7d88a36d79a800",
+ "label": "writer:case_67",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 884,
+  "output_tokens": 154
+ },
+ "usd": 0.00017820000000000002
+}

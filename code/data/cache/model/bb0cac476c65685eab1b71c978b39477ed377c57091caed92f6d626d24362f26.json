@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1275,
+   "output_tokens": 396,
+   "status": "ok",
+   "usd": 0.0133062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_250",
+    "finding": "arm_01 (ad_54) got 33 outcomes on $291.06 ($8.82 each) with an 18.75% qualified demo no show rate (39/208). arm_02 (ad_161) got 75 outcomes on $291.06 ($3.88 each) with a 19.09% no show rate (21/110). Both meet the <=20% limit. The ad copy and CTA label both differed, with media asset, audience, language setting, market, placement and spend held fixed. No single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $130 goes to ad_161 in the Northeast, which delivered attended qualified demos at $3.88 each versus $8.82 for ad_54, and both met the <=20% qualified demo no show limit (19.09% and 18.75%). Nothing is excluded and no budget is left unallocated. The improvement cannot be credited to a single creative edit: the test changed both the ad copy and the CTA label, so the claim is that the full ad_161 outperformed ad_54 in the Northeast, the only market tested."
+ },
+ "key": "bb0cac476c65685eab1b71c978b39477ed377c57091caed92f6d626d24362f26",
+ "label": "writer:case_250",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1275,
+  "output_tokens": 396
+ },
+ "usd": 0.0133062
+}

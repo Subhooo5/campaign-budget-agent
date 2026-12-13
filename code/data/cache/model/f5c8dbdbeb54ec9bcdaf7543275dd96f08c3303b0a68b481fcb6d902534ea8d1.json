@@ -1,0 +1,49 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 2772,
+   "output_tokens": 419,
+   "status": "parse_error",
+   "usd": 0.0197542
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3247,
+   "output_tokens": 536,
+   "status": "ok",
+   "usd": 0.0239942
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_135",
+   "element": "third sentence of the copy",
+   "proposed_change": "\"Run the starter tests on your assigned change before you submit your first review.\"",
+   "reason": "Switch only if the edited ad_135 lowers cost per qualifying outcome and the starter review test failure rate stays at or below 16% after both arms settle, holding audience, placement, offer, CTA and spend per arm fixed.",
+   "reference": "Check that the assigned change passes the exercise tests before submitting your first review.",
+   "reference_source": "ad_136"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_137 gets $81 in Northeast (cost per outcome $3.88 for ad_135 missed the 16% failure limit at 19.05%, so ad_137 at $3.93 with 6.67% leads among clearing ads) and ad_135 gets $71 in West Coast ($3.62, failure rate 5.88%, within the 16% limit). Not funded: ad_135 in Northeast and ad_136 in West Coast miss the secondary limit; ad_136 in Northeast and ad_138 in West Coast had pending failure rates at the cutoff. $36 of the $188 budget stays unallocated because no further clearing ad was funded."
+ },
+ "key": "f5c8dbdbeb54ec9bcdaf7543275dd96f08c3303b0a68b481fcb6d902534ea8d1",
+ "label": "writer:case_30",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3247,
+  "output_tokens": 536
+ },
+ "usd": 0.0239942
+}

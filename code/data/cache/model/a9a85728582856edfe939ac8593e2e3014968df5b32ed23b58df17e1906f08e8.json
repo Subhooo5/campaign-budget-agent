@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 869,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.0002057
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1124,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.00020370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_61 in US Eastern (scope_384) because it has the lower cost_per_outcome of 5.72 USD against 7.48 USD for ad_58, and it meets the two_channel_publication_failure_rate limit of 12 percent at 9.3 percent. No ad is left unfunded and no budget stays unallocated (0 USD)."
+ },
+ "key": "a9a85728582856edfe939ac8593e2e3014968df5b32ed23b58df17e1906f08e8",
+ "label": "writer:case_135",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1124,
+  "output_tokens": 157
+ },
+ "usd": 0.00020370000000000002
+}

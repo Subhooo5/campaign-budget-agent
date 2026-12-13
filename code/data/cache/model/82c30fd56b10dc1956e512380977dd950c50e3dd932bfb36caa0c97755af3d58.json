@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1270,
+   "output_tokens": 342,
+   "status": "parse_error",
+   "usd": 0.0003108
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1655,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.00026880000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_135 in Northeast with $72 and ad_136 in West Coast with $38, leaving $15 unallocated. Both ads are judged on cost per first submitted review of a passing agent change, and both meet the 12% first exercise test failure limit (ad_135 at 9.09, ad_136 at 10.47). No other ads are funded, and the unallocated $15 is not assigned because no further funded ad is in the facts."
+ },
+ "key": "82c30fd56b10dc1956e512380977dd950c50e3dd932bfb36caa0c97755af3d58",
+ "label": "writer:case_82",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1655,
+  "output_tokens": 181
+ },
+ "usd": 0.00026880000000000003
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1589,
+   "output_tokens": 671,
+   "status": "ok",
+   "usd": 0.020062200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_32",
+    "finding": "arm_01 got 18 outcomes on $36.00 ($2.00 each) with a 2.00% paid pickup cancellation rate (2/100). arm_02 got 12 outcomes on $36.00 ($3.00 each) with a 3.00% rate (3/100). Both arms meet the <=8% limit. Only the media asset differed; copy, CTA, audience, market, placement and arm spend were held fixed. The difference can therefore be credited to the media asset, though not to any one feature inside it, such as the framing."
+   }
+  ],
+  "rationale": "All $40 goes to ad_102 in Los Angeles because it has the lower confirmed cost per outcome ($2.00 vs $3.00 for ad_101), and its paid pickup cancellation rate of 2.00% meets the <=8% limit. In the finished test, both arms spent $36.00: the ad_102 arm got 18 fulfilled outcomes and the ad_101 arm got 12. That test changed only the media asset, so the result supports the still as a whole, not single-cup framing specifically. Nothing is left unfunded, and no budget stays unallocated. The proposed follow-up tests current ad_102 against ad_102 with one edited element, holding audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "2caa3746aabd9c27cf9b4cc6db10befe5b10ac321a2d48c7c9db3acda1efd208",
+ "label": "writer:case_32",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1589,
+  "output_tokens": 671
+ },
+ "usd": 0.020062200000000002
+}

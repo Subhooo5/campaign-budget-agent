@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_117 $50 and ad_120 $25 in Florida, and ad_120 $87 in California, for the full $162 budget with nothing unallocated. Cost per outcome is the primary metric, with the Soundgear Clips return rate at or under 12 percent as the secondary limit check. ad_118 and ad_117 in California are not funded because their return results were pending at the cutoff, and ad_121 is not funded in either region because it misses the limit."
+ },
+ "key": "1013fef6557000fbc23fb6bab5d338fe923ead357ed3fb9b10a56efbdbf1fbf5",
+ "label": "writer:case_26",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3103,
+  "output_tokens": 187
+ },
+ "usd": 0.00041660000000000004
+}

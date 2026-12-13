@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 943,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00019860000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_64 in designated area A with 70 of the 140 budget, since it has a confirmed cost_per_outcome of 9.24 USD on 12 qualifying outcomes and meets the install_eligibility_rejection_rate limit of 5 at 2 percent. ad_63 is not funded because its outcome is still pending at the cutoff, and the remaining 70 USD stays unallocated because no other option has a confirmed result."
+ },
+ "key": "719fc1d959963bca12767c70edbc0f8023743c2af9d08bd79900cfb43ea3f046",
+ "label": "writer:case_555",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 943,
+  "output_tokens": 183
+ },
+ "usd": 0.00019860000000000003
+}

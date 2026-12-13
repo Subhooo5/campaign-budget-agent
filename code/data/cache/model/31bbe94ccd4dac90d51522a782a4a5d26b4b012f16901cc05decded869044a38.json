@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 980,
+   "output_tokens": 186,
+   "status": "ok",
+   "usd": 0.0079262
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_37 in California because it has the lower confirmed cost per first completed eligible trade-in estimate at $5.47, against $7.42 for ad_38. Its invalid estimate rate of 8% sits exactly at the 8% cap, so it passes the secondary limit check. ad_38 also meets the limit at 6% but costs more per outcome, so it receives nothing this round. No budget is left unallocated and nothing is excluded."
+ },
+ "key": "31bbe94ccd4dac90d51522a782a4a5d26b4b012f16901cc05decded869044a38",
+ "label": "writer:case_507",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 980,
+  "output_tokens": 186
+ },
+ "usd": 0.0079262
+}

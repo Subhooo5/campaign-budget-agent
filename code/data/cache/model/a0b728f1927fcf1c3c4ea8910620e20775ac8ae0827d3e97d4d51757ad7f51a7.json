@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 987,
+   "output_tokens": 232,
+   "status": "ok",
+   "usd": 0.0088742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_81 in Atlanta, which delivered fulfilled eligible first grocery orders at a confirmed cost per outcome of $4.57 across 152 qualifying outcomes, with a substitution rate of 7.27% that meets the 10% limit. ad_82 in Atlanta also met the limit at 7.94% but cost more per outcome at $7.89 with 88 qualifying outcomes, so it receives no allocation. The breakdown that matters is cost per outcome by ad within Atlanta, checked against the substitution rate limit. No budget is left unallocated."
+ },
+ "key": "a0b728f1927fcf1c3c4ea8910620e20775ac8ae0827d3e97d4d51757ad7f51a7",
+ "label": "writer:case_387",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 987,
+  "output_tokens": 232
+ },
+ "usd": 0.0088742
+}

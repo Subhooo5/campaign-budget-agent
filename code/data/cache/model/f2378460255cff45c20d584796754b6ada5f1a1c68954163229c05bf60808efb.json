@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1595,
+   "output_tokens": 410,
+   "status": "ok",
+   "usd": 0.014866200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_33",
+   "element": "opening of the copy",
+   "proposed_change": "\"Check your phone model first, then pick the Stack Leatherette colour that suits you.\"",
+   "reason": "Switch only if the edited version lowers cost per qualifying outcome from the current $5 while the eligible case return rate stays at or below 10% after both arms settle.",
+   "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+   "reference_source": "ad_33"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_33 receives $60 in Mumbai, where it costs $5 per retained eligible order and its 6.38% eligible case return rate meets the 10% limit. ad_34 receives $82 in Delhi NCR at $7.14 per outcome with a 6.82% return rate within the limit. ad_34 is not funded in Mumbai: its $3.7 cost per outcome is lower, but its 12.73% return rate misses the limit. The $65 left unallocated is available for a proposed Mumbai test of ad_33 against a version with one edited element. The test is estimated at $56 and fits the budget. No review date is given in the facts."
+ },
+ "key": "f2378460255cff45c20d584796754b6ada5f1a1c68954163229c05bf60808efb",
+ "label": "writer:case_598",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1595,
+  "output_tokens": 410
+ },
+ "usd": 0.014866200000000001
+}

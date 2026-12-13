@@ -1,0 +1,90 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "View all"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "GitHub Copilot app interface window",
+     "GitHub octocat logo",
+     "pull request list items",
+     "sidebar navigation menu"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Ask anything, paste a URL, type / for commands, # for issues or & for sessions...",
+     "Interactive",
+     "GPT-5.6 Sol",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Unsandboxed",
+     "Up next",
+     "Recently updated pull requests and issues across your connected repos.",
+     "View all",
+     "Replace static GitHub logo with waving octocat in session empty state #4705",
+     "github/github-app · RodBotas · 1 hour ago +41 -8",
+     "Harden invertocat home UI coupling contract #5776",
+     "skip-changelog",
+     "github/github-app · RodBotas · 1 day ago +811 -124",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "release-dashboard",
+     "release-api",
+     "Rod Botas"
+    ],
+    "people": [],
+    "setting": "app window on gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "GitHub Copilot app interface window",
+     "GitHub octocat logo",
+     "pull request list items",
+     "mouse cursor"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "A single change, scaled across the stack.",
+     "Ask anything, paste a URL, type / for commands, # for issues or & for issues",
+     "Interactive",
+     "GPT-5.6 Sol",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Unsandbox",
+     "Up next",
+     "Recently updated pull requests and issues across your connected repos.",
+     "Replace static GitHub logo with waving octocat in session",
+     "github/github-app · RodBotas · 1 hour ago +41 -8",
+     "Harden invertocat home UI coupling contract #5776",
+     "skip",
+     "github/github-app · RodBotas · 1 day ago +811 -124"
+    ],
+    "people": [],
+    "setting": "app window on gradient background"
+   }
+  ]
+ },
+ "key": "90cd15ed5a41c74aed0b9c20dde8a048bb6544b89ee5a754082be5485139e7b3",
+ "label": "media:media/github/one-patch-every-repo-1029248403561261.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 659
+ },
+ "usd": 0.0005314299999999999
+}

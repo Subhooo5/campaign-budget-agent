@@ -1,0 +1,105 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [
+    "sentence 1: metric must be one of ['first_attempt_assigned_test_link_share', 'live_mode_misrouting_rate']",
+    "sentence 1: secondary_gate needs an operator"
+   ],
+   "input_tokens": 327,
+   "output_tokens": 403,
+   "status": "parse_error",
+   "usd": 0.0097234
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 821,
+   "output_tokens": 587,
+   "status": "ok",
+   "usd": 0.0153794
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 1,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 2,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "secondary_gate",
+    "limit_pct": 95,
+    "metric": "first_attempt_assigned_test_link_share",
+    "operator": ">=",
+    "required_elements": []
+   },
+   {
+    "index": 4,
+    "kind": "other",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 5,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 6,
+    "kind": "secondary_gate",
+    "limit_pct": 0,
+    "metric": "live_mode_misrouting_rate",
+    "operator": "<=",
+    "required_elements": []
+   },
+   {
+    "index": 7,
+    "kind": "restates_rule",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "8ea620e29d1bc08838ede961a2a9cd5abf00f8455da7ba50ef0f0eed33320a3a",
+ "label": "question:case_382",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 821,
+  "output_tokens": 587
+ },
+ "usd": 0.0153794
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1051,
+   "output_tokens": 1160,
+   "status": "ok",
+   "usd": 0.0006979
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_12",
+   "element": "second sentence of the copy",
+   "proposed_change": "On a tight break? Order in the Starbucks app and pick up at a participating store.",
+   "reason": "ad_12 and ad_13 share this copy and both show a cost per outcome of 7.04 USD, so this wording can be tested against that same baseline.",
+   "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Seattle's full $130 budget goes to ad_12 (scope_1335), with no budget unallocated. Its cost per outcome is 7.04 USD, and its seven-day uninstall rate of 6.52% is within the 10% secondary limit. ad_13 has the same 7.04 USD cost per outcome but is not funded, and its 7.84% uninstall rate also meets the limit. The success event is first_fulfilled_attributed_app_order. The facts do not include the signed placement note or any creative evidence, so I cannot confirm those points."
+ },
+ "key": "46a9cd30eb2e32cceaca660d18def9a9e974b4008dfc74602fa03b03bbf10a4a",
+ "label": "writer:case_570",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1051,
+  "output_tokens": 1160
+ },
+ "usd": 0.0006979
+}

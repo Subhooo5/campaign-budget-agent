@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 358,
+   "status": "parse_error",
+   "usd": 0.0002836
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1319,
+   "output_tokens": 158,
+   "status": "ok",
+   "usd": 0.00022370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 goes to ad_107 in US Eastern, the only allocation. ad_107 has the lower cost_per_outcome at 3.73 versus 5.06 for ad_108, and it meets the live_mode_misrouting_rate limit of 2 (value 2.0). No budget is left unallocated and no creative is excluded, since no items are listed as not funded."
+ },
+ "key": "9ddfb6659bdbebabc4f90fe334e5e40b5e2344debdc5c1e421d4cc857439be2f",
+ "label": "writer:case_481",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1319,
+  "output_tokens": 158
+ },
+ "usd": 0.00022370000000000002
+}

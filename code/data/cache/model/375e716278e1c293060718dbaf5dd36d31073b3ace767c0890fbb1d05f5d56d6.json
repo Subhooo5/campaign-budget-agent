@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1384,
+   "output_tokens": 517,
+   "status": "parse_error",
+   "usd": 0.0004097
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1944,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.0002957
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The next spend goes to ad_23 in Greater London, which has the lowest cost per outcome of the funded options at 3.18 USD in scope_999 and meets the rejected eligible area claim rate limit of 8 percent at 3.51 percent. The allocation is 135 USD, the full budget, so nothing is left unallocated. ad_21 and the ad_23 entry in scope_998 were not funded because of the scope cap."
+ },
+ "key": "375e716278e1c293060718dbaf5dd36d31073b3ace767c0890fbb1d05f5d56d6",
+ "label": "writer:case_538",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1944,
+  "output_tokens": 177
+ },
+ "usd": 0.0002957
+}

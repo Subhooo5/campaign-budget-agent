@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1087,
+   "output_tokens": 222,
+   "status": "ok",
+   "usd": 0.009074200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 150 USD budget goes to ad_72 in Parbhani, which delivered a confirmed cost per outcome of 5.09 USD and an invalid campaign code rate of 8 percent, within the 10 percent limit. ad_71 in Nashik is not funded because a higher-scoring candidate won the creative gate, even though it posted the same 5.09 USD cost per outcome and a 7.69 percent invalid code rate. No budget is unallocated. The facts contain no test of showing the parlour name first, so they cannot say whether it would reduce location errors."
+ },
+ "key": "81d14d3146b8b0a4ee954287e9e5424cf30481f2cef72ed2990c5929d3dc9d7d",
+ "label": "writer:case_452",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1087,
+  "output_tokens": 222
+ },
+ "usd": 0.009074200000000001
+}

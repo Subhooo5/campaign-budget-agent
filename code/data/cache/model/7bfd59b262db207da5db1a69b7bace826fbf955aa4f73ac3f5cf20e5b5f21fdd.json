@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 896,
+   "output_tokens": 140,
+   "status": "ok",
+   "usd": 0.00017240000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_67 in Greater London (scope_329), the variant with the lower primary cost per fulfilled featured multipack order at 2.62 USD. Its stock-related cancellation rate of 8 percent meets the 8 percent limit. No budget is left unallocated and nothing is unfunded."
+ },
+ "key": "7bfd59b262db207da5db1a69b7bace826fbf955aa4f73ac3f5cf20e5b5f21fdd",
+ "label": "writer:case_38",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 896,
+  "output_tokens": 140
+ },
+ "usd": 0.00017240000000000004
+}

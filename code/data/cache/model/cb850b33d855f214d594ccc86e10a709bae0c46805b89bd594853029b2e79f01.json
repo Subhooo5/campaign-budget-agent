@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1347,
+   "output_tokens": 411,
+   "status": "ok",
+   "usd": 0.0138942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_58",
+    "finding": "arm_01 recorded 55 outcomes on $615.90, which is $11.20 each, with an 8.89% first sandbox publish failure rate (28/315) that meets the <=10% limit. arm_02's outcomes are still pending, and its failure rate is 8.77% (50/570), which also meets the limit. Only the ad copy differed between the arms. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were all held fixed, so any difference can be credited to the ad copy once arm_02's outcomes are in."
+   }
+  ],
+  "rationale": "Texas funds ad_131 with all $120, because it has a confirmed cost per outcome of $11.20 across 55 outcomes and an 8.89% first sandbox publish failure rate, within the <=10% limit. The newer ad, ad_184, is not funded: its 8.77% failure rate meets the limit, but its outcomes were still pending at the cutoff, so its cost per outcome cannot be compared yet. Wait for ad_184's verified first sandbox publications to post before reconsidering it. No budget is left unallocated."
+ },
+ "key": "cb850b33d855f214d594ccc86e10a709bae0c46805b89bd594853029b2e79f01",
+ "label": "writer:case_58",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1347,
+  "output_tokens": 411
+ },
+ "usd": 0.0138942
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1067,
+   "output_tokens": 197,
+   "status": "ok",
+   "usd": 0.0084942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of it: ad_132 receives $60 in Texas because its cost per outcome is confirmed at $10.47 from 10 qualifying outcomes, and its first sandbox publish failure rate of 8.14% meets the 10% limit. ad_131 is not funded because its outcome was still pending at the cutoff, even though its failure rate of 7.28% meets the limit. The remaining $60 of the $120 budget stays unallocated because no other option has a confirmed result to justify funding."
+ },
+ "key": "64b494cc613d7e7bf77bf28b06285d0280484c6a9a367d87cfdf40cd25ecbe77",
+ "label": "writer:case_311",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1067,
+  "output_tokens": 197
+ },
+ "usd": 0.0084942
+}

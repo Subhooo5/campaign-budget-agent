@@ -1,0 +1,52 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "DraftKings logo",
+     "NFL shield logo",
+     "fantasy lineup contest screenshot",
+     "Winning Lineup badge",
+     "player list with fantasy points"
+    ],
+    "on_screen_text": [
+     "Official Daily Fantasy Partner of the NFL",
+     "THIS PLAYER WON",
+     "$50,000",
+     "WITH ONE $3 LINEUP",
+     "Could your lineup be next?",
+     "Play for BIG weekly prizes.",
+     "Winning lineup for NFL Play-Action contest",
+     "WINNING LINEUP!",
+     "NFL $700K Play-Action Contest",
+     "PLAYER",
+     "FPTS",
+     "J.Winston",
+     "A. Jones Sr.",
+     "D. Swift",
+     "C. Watson",
+     "M. Nabers",
+     "M. Golden",
+     "FANTASY POINTS 243.64",
+     "GAMBLING PROBLEM? CALL 1-800-GAMBLER or",
+     "877-8-HOPENY/text HOPENY (467369) (NY). Help is available for",
+     "problem gambling. Call (888) 789-7777 or visit ccpg.org (CT)."
+    ],
+    "people": [],
+    "setting": "dark football field graphic background"
+   }
+  ]
+ },
+ "key": "0a4d2a4e32514266f757dd975f326e5eebe532c791093782b1bd31f5aad33ab2",
+ "label": "media:media/draftkings/football-season-app-1321092556798997.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 383
+ },
+ "usd": 0.0046486
+}

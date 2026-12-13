@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1444,
+   "output_tokens": 240,
+   "status": "ok",
+   "usd": 0.0108622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_11 with $62 in Twin Cities and $35 in Chicago: it leads on max_confirmed_outcomes in Twin Cities (238 versus 154 for ad_09) and delivered 112 in Chicago, while its late_gift_fulfillment_rate stays within the 6% limit in both markets (3.7% and 3.45%). ad_09 also meets the limit at 2.41% but trails on confirmed outcomes, so it receives no allocation. No comparison was completed, so these results do not credit a single creative element. $28 of the $125 budget stays unallocated because the plan places no further spend."
+ },
+ "key": "3b83b8d1acbf43545f551cc0e4349c5d15452e1af90e9c327593dbe5aa093a7b",
+ "label": "writer:case_512",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1444,
+  "output_tokens": 240
+ },
+ "usd": 0.0108622
+}

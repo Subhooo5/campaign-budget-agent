@@ -1,0 +1,48 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 424,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.0048666000000000004
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy phone case with blue stand",
+     "red phone case",
+     "beige phone case with crossbody strap",
+     "green rope phone strap",
+     "black phone case with orange grip",
+     "phone case with wallet attachment",
+     "card in wallet",
+     "logo mark"
+    ],
+    "on_screen_text": [
+     "Do More With Stack",
+     "Mix. Match. Make It Yours!"
+    ],
+    "people": [],
+    "setting": "studio gray background"
+   }
+  ]
+ },
+ "key": "58312c9717d59f878de12fcca55806ac3d8ff6829682cb30dab5702c5033dbab",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 149
+ },
+ "usd": 0.0048666000000000004
+}

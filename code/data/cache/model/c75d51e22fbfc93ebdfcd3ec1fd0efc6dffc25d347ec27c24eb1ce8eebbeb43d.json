@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 54,
+   "output_tokens": 35,
+   "status": "ok",
+   "usd": 3.0419999999999997e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "solo kitchen-counter sequence"
+  ]
+ },
+ "key": "c75d51e22fbfc93ebdfcd3ec1fd0efc6dffc25d347ec27c24eb1ce8eebbeb43d",
+ "label": "requirement:dcdcd6ea63d8",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 54,
+  "output_tokens": 35
+ },
+ "usd": 3.0419999999999997e-05
+}

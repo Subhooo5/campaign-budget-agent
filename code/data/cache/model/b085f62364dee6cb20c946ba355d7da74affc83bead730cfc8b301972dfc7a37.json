@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1543,
+   "output_tokens": 317,
+   "status": "parse_error",
+   "usd": 0.0003256
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1903,
+   "output_tokens": 201,
+   "status": "ok",
+   "usd": 0.0003036
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded $68 for ad_102 in Los Angeles and $71 for ad_101 in Orange County, the two approved rollout placements, using cost per fulfilled featured tiramisu drink order as the primary metric with paid pickup cancellation at or below 8% as the secondary limit. ad_101 is not funded in Los Angeles because its cancellation rate misses the limit. The proposed Los Angeles test costs 54 against 37 available, so it does not fit and the 37 stays unallocated."
+ },
+ "key": "b085f62364dee6cb20c946ba355d7da74affc83bead730cfc8b301972dfc7a37",
+ "label": "writer:case_122",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1903,
+  "output_tokens": 201
+ },
+ "usd": 0.0003036
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 403,
+   "status": "parse_error",
+   "usd": 0.0003061
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1364,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00024070000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_38 in California (scope_484) because it meets the 8% invalid estimate rate limit at 6 percent, while ad_37 reaches 9 percent and is not funded. ad_37 has the lower cost per outcome at 5.45 USD against 7.4 USD for ad_38, but that advantage does not qualify it under the client's secondary limit. Unallocated budget is 0 USD, so nothing is held back."
+ },
+ "key": "32f2a8a277eec2dccf90db77eadd5f6baa9be5902b77ce7ab74c8701a9c1ff4d",
+ "label": "writer:case_309",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1364,
+  "output_tokens": 183
+ },
+ "usd": 0.00024070000000000002
+}

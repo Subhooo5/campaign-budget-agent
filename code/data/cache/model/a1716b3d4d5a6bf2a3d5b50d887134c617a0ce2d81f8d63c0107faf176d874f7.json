@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_28 in Houston at $78 and ad_31 in Dallas–Fort Worth at $65. Both lead on cost per outcome ($5.62 and $5.08) among ads with confirmed results and meet the 14% port completion failure limit (7.14% each). Not funded: ad_29 and ad_30 in Houston and ad_28 in Dallas–Fort Worth miss the limit; ad_31 in Houston and ad_29 in Dallas–Fort Worth are pending. $57 stays unallocated."
+ },
+ "key": "a1716b3d4d5a6bf2a3d5b50d887134c617a0ce2d81f8d63c0107faf176d874f7",
+ "label": "writer:case_07",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2587,
+  "output_tokens": 213
+ },
+ "usd": 0.00756
+}

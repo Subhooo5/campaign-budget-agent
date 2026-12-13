@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funding goes to ad_60 in US Eastern ($88) and ad_59 in US Pacific ($69), because each has the lowest cost per outcome among ads that meet the 89% two-channel publish success limit. ad_58 and ad_61 miss the limit in both regions. ad_59 in US Eastern and ad_62 in US Pacific are pending at the cutoff. $3 stays unallocated. In Pacific, ad_58 has the most confirmed publishes (20) but misses the limit at 80.0%, so it does not qualify."
+ },
+ "key": "bfce32ea3ac9f5d91757c3ee72eab71f4c95b1d63bd5b31bc2f9b20d791cbcc9",
+ "label": "writer:case_14",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3008,
+  "output_tokens": 215
+ },
+ "usd": 0.008422
+}

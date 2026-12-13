@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1088,
+   "output_tokens": 186,
+   "status": "ok",
+   "usd": 0.008358200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_124 (QuietComfort Headphones (2nd Gen)) in New York, so that product should lead. On the primary metric, net value, ad_124 confirmed $3709.92 against $3229.92 for ad_123. Both ads meet the coastal collection return rate limit of at most 8%: ad_124 at 4.17% and ad_123 at 5.13%. Nothing is excluded, and no budget is left unallocated."
+ },
+ "key": "47ffb5f9c9bfe7b078bd50a7108b2d8d0b892be79fe6cc3dea607aa7d930bbc5",
+ "label": "writer:case_296",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1088,
+  "output_tokens": 186
+ },
+ "usd": 0.008358200000000001
+}

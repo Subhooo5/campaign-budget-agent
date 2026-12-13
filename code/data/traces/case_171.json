@@ -1,0 +1,76 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_171",
+ "creative_gate": [
+  {
+   "ad": "ad_67",
+   "matched": [
+    "retailer (copy)",
+    "multipack (copy)",
+    "video (media type)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "weekend",
+    "availability"
+   ]
+  },
+  {
+   "ad": "ad_68",
+   "matched": [
+    "weekend (copy)",
+    "retailer (copy)",
+    "multipack (copy)",
+    "video (media type)"
+   ],
+   "score": 4,
+   "unmatched": [
+    "availability"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use weekend retailer availability multipack video.",
+   "source": "case_171",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_67",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1151"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_68",
+   "rank": 4.596470588235294,
+   "scope": "scope_1151"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-18",
+  "brief": "campaign_15",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2058",
+   "delivery_2059",
+   "delivery_2060"
+  ],
+  "scopes": [
+   "scope_1151",
+   "scope_1152"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,29 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_102",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Which tiramisu tea will you pick up today?\"",
+   "reason": "Changing only one element of ad_102, which has the $2 cost per outcome and a 2% cancellation rate, lets a follow-up test isolate the framing claim.",
+   "reference": "Which tiramisu tea are you picking up?"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_32",
+    "finding": "arm_01 had 18 outcomes on $36 ($2 each) with a 2% paid pickup cancellation rate (2/100). arm_02 had 12 outcomes on $36 ($3 each) with a 3% rate (3/100). Both arms meet the 8% limit. At equal spend arm_01 had 18 outcomes against 12 for arm_02. Only the media asset differed, so the difference can be credited to the media asset and not to the single-cup framing."
+   }
+  ],
+  "rationale": "The full $40 goes to ad_102 in Los Angeles. It has the lower cost per outcome at $2 versus $3 for ad_101, and its paid pickup cancellation rate of 2% meets the 8% limit. Nothing is left unfunded or unallocated. The finished test varied only the media asset, so it cannot credit the single-cup framing."
+ },
+ "key": "bd1a9f5023a1d9dab68160bb03f988cb108bf5af3fcd87444c5e890692d21dbb",
+ "label": "writer:case_32",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1373,
+  "output_tokens": 459
+ },
+ "usd": 0.007592
+}

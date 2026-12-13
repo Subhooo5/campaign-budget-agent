@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1001,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.0084302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_33 in Mumbai, which has the lower cost per retained eligible case order at 3.66 USD versus 4.57 USD for ad_34, and its eligible case return rate of 6.06 percent meets the 10 percent limit. ad_34 also meets the limit at 6.82 percent but costs more per outcome, so it receives no allocation. No budget is left unallocated. The facts include no past campaign report or comparable benchmark, so that report cannot serve as a benchmark for this client."
+ },
+ "key": "740820a84e520fe4d7e69e6b845707475e91e1af31ce4efef1fed188f042e40d",
+ "label": "writer:case_517",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1001,
+  "output_tokens": 207
+ },
+ "usd": 0.0084302
+}

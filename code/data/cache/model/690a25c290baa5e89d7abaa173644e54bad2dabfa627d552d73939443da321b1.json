@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 921,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00019690000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 is funded in the Northeast (scope_1235) on ad_139, which has the lower cost_per_outcome of 4.53 USD against 6.04 for ad_140 and meets the workflow_verification_failure_rate limit of 12 percent at 10.53. Nothing is left unallocated, and no budget goes to a market or ad without a qualifying result. The past campaign report is not used here because the facts contain no comparison or benchmark from it."
+ },
+ "key": "690a25c290baa5e89d7abaa173644e54bad2dabfa627d552d73939443da321b1",
+ "label": "writer:case_314",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 921,
+  "output_tokens": 184
+ },
+ "usd": 0.00019690000000000004
+}

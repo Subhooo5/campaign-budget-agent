@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1162,
+   "output_tokens": 350,
+   "status": "parse_error",
+   "usd": 0.000304
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1555,
+   "output_tokens": 215,
+   "status": "ok",
+   "usd": 0.00027580000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_135 with 63 USD and ad_136 with 62 USD in Northeast (scope_469), using the full 125 USD budget with nothing left unallocated and no exclusions. Cost per outcome is the primary metric and first exercise test failure rate at or below 12 percent is the secondary limit. ad_136 has a confirmed cost per outcome of 11.88 USD with 44 qualifying outcomes and meets the limit, while ad_135's primary metric is unavailable and it has 0 qualifying outcomes."
+ },
+ "key": "9c5452f699c5ed0f72e9496ee4074d586210699c838b966b3ad6ae545bdf4344",
+ "label": "writer:case_281",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1555,
+  "output_tokens": 215
+ },
+ "usd": 0.00027580000000000004
+}

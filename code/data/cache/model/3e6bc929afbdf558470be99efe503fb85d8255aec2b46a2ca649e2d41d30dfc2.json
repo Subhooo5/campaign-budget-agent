@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 951,
+   "output_tokens": 224,
+   "status": "parse_error",
+   "usd": 0.00021990000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1218,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.00022110000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is funded in California for ad_92, the arm with the lower primary cost per outcome (4.72 USD over 225 qualifying outcomes) and an eligible Air Monarch IV return rate of 6.25 percent, within the 10 percent limit. ad_93 is not funded and nothing is left unallocated; the facts do not support a New Balance engagement target or a separate spend recommendation."
+ },
+ "key": "3e6bc929afbdf558470be99efe503fb85d8255aec2b46a2ca649e2d41d30dfc2",
+ "label": "writer:case_384",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1218,
+  "output_tokens": 173
+ },
+ "usd": 0.00022110000000000003
+}

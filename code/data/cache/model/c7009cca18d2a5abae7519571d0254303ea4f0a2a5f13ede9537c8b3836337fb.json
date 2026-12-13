@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 984,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.00020020000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is funded for ad_131 in Texas (scope_1337), the only ad that passed the creative gate. Its cost_per_outcome is 8.48 USD across 54 qualifying outcomes, and its first_sandbox_publish_failure_rate is 7.84 percent, within the 10 percent limit. ad_132 is not funded because no required element matched the creative gate. No budget is left unallocated."
+ },
+ "key": "c7009cca18d2a5abae7519571d0254303ea4f0a2a5f13ede9537c8b3836337fb",
+ "label": "writer:case_572",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 984,
+  "output_tokens": 178
+ },
+ "usd": 0.00020020000000000001
+}

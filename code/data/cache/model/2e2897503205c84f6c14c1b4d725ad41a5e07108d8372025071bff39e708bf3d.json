@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1529,
+   "output_tokens": 489,
+   "status": "parse_error",
+   "usd": 0.0004102
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2061,
+   "output_tokens": 330,
+   "status": "ok",
+   "usd": 0.0003839
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_54",
+   "element": "first sentence of the copy",
+   "proposed_change": "Test a concrete example: see how one team's costs trace to a named project.",
+   "reason": "The test varies one creative element to check whether a concrete cost-ownership example makes the offer clearer, and ad_54 is the funded Northeast ad with a cost per outcome of 4.08.",
+   "reference": "Need to know which teams own your AI spend?"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Rollout funds ad_54 in Northeast at 60 and ad_55 in West Coast at 73 on cost per outcome, with the qualified demo no-show rate (limit 20%) as the secondary check. ad_55 in Northeast is not funded because its no-show rate of 23.33 misses the limit. The comparison is proposed at an estimated cost of 60 against 63 available for test, so it fits the budget; the remaining 63 stays unallocated."
+ },
+ "key": "2e2897503205c84f6c14c1b4d725ad41a5e07108d8372025071bff39e708bf3d",
+ "label": "writer:case_182",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2061,
+  "output_tokens": 330
+ },
+ "usd": 0.0003839
+}

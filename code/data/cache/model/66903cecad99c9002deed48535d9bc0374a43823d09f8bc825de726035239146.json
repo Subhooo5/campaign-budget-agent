@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Texas receives a 96 USD allocation to ad_132, the only funded line, because it has the best verified-publish rate among eligible Texas arms that meet the 90 percent limit with a cost per outcome of 4 USD. New York is not funded because its scope has no room under the cap, and 49 USD stays unallocated since no other eligible arm can be funded within the limits."
+ },
+ "key": "66903cecad99c9002deed48535d9bc0374a43823d09f8bc825de726035239146",
+ "label": "writer:case_29",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2777,
+  "output_tokens": 156
+ },
+ "usd": 0.0003685
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 901,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.00020890000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1156,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.00020290000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_139 in the Northeast (scope_615), which has the lower cost per outcome at 4.6 USD against 6.03 USD for ad_140 and also meets the workflow verification failure limit at 12 percent. No budget is left unallocated, and ad_140 is not funded because it has a higher cost per outcome."
+ },
+ "key": "d728f05fca79962cda1be7576520bf16383da825bad9d56d3ff27baa85b100e4",
+ "label": "writer:case_553",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1156,
+  "output_tokens": 149
+ },
+ "usd": 0.00020290000000000003
+}

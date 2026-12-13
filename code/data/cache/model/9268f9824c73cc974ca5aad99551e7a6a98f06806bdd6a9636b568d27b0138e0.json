@@ -1,0 +1,29 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy blue phone case on phone",
+     "black phone case on phone",
+     "burgundy phone case on phone",
+     "round red side table"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "red table against light neutral background"
+   }
+  ]
+ },
+ "key": "9268f9824c73cc974ca5aad99551e7a6a98f06806bdd6a9636b568d27b0138e0",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 95
+ },
+ "usd": 0.0019886
+}

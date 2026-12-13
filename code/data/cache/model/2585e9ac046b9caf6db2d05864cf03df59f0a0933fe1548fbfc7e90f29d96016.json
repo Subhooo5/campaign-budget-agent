@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan puts $50 of the $70 budget on ad_76 in West Midlands, since ad_75 has a $0 limit and is not funded. Ad_76 had a cost per outcome of $5 and a dealer no-show rate of 10%, which meets the 18% limit. The other $20 stays unallocated because no other funded route is open."
+ },
+ "key": "2585e9ac046b9caf6db2d05864cf03df59f0a0933fe1548fbfc7e90f29d96016",
+ "label": "writer:case_35",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 987,
+  "output_tokens": 146
+ },
+ "usd": 0.00369
+}

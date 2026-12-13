@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1003,
+   "output_tokens": 293,
+   "status": "parse_error",
+   "usd": 0.0002596
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1339,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00023420000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 goes to ad_05 in New York City because it has the lower primary cost per outcome (6.58 USD versus 8.6 USD for ad_01) and both arms meet the kit eligibility rejection limit of 12 percent (ad_05 at 9.62, ad_01 at 9.3). ad_01 receives no funding and no budget is left unallocated, since the full 120 USD is assigned to ad_05."
+ },
+ "key": "6d120289f8ce4d377c772adc8e5e1395db7818974303240654cd7b73149bbfa9",
+ "label": "writer:case_323",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1339,
+  "output_tokens": 175
+ },
+ "usd": 0.00023420000000000003
+}

@@ -1,0 +1,39 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black square logo",
+     "card reader on counter",
+     "red checkered food liners",
+     "pastries on tray",
+     "paper bag or box",
+     "shelving with goods"
+    ],
+    "on_screen_text": [
+     "Easy to set up.",
+     "Ready to sell."
+    ],
+    "people": [
+     "smiling woman in apron handing bag at counter",
+     "smiling man in dark shirt behind counter",
+     "blurred customer in green jacket in foreground",
+     "person in blue sleeve holding card at right"
+    ],
+    "setting": "cafe counter interior"
+   }
+  ]
+ },
+ "key": "dd8f24657d04db1b0e0298d3cdcc4bf16fd4cde14917b9a8fa946e0e8a1b186b",
+ "label": "media:media/square/merchant-payment-setup-1430259711995845.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 175
+ },
+ "usd": 0.00013943
+}

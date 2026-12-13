@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 901,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00018990000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 130 is funded in the Northeast for ad_139, which has the lower cost per outcome at 3.76 USD and meets the workflow verification failure limit of 12 percent at 10.22 percent. Nothing is left unfunded and no budget is held back, since unallocated budget is 0. ad_140 is not funded because its cost per outcome of 5.91 USD is higher, though it also meets the limit."
+ },
+ "key": "851569553f6d9cc7a26bdfbe43f9566b6521a88b36079cdb34e62b004cd693d3",
+ "label": "writer:case_593",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 901,
+  "output_tokens": 174
+ },
+ "usd": 0.00018990000000000004
+}

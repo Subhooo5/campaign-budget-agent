@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.0001956
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_09 in the Twin Cities (scope_421), the only funded allocation, because it has the higher primary count of 105 confirmed outcomes against 75 for ad_11. Both ads meet the late gift fulfillment limit of 6 percent or less, with ad_09 at 3.85 and ad_11 at 4.17. No budget is left unallocated and nothing is excluded from the plan."
+ },
+ "key": "105dbcea7ef6d73405510e3d87a82bd4ebecd221f51da5ac669d95f3811ec6c8",
+ "label": "writer:case_202",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 953,
+  "output_tokens": 175
+ },
+ "usd": 0.0001956
+}

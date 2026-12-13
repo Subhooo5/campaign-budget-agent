@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1220,
+   "output_tokens": 243,
+   "status": "ok",
+   "usd": 0.0002435
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose claims ad_999 is funded with $182 in the same market, but the plan's allocations only include ad_113 with $145; ad_999 is not funded and the $182 amount does not appear in the plan.",
+   "Prose says ad_113 earns the full $145 in the Northeast; the plan data has no market field and only shows scope_581, so the Northeast market claim is not supported by the plan data.",
+   "Prose states ad_114 receives no allocation, which matches the plan, but it also claims ad_114 'meets the limit at 8%' which matches the plan value of 8.0; no contradiction there. However the prose's claim that ad_113 is the funded ad with the lower cost is consistent with data."
+  ]
+ },
+ "key": "463fb078f0c0389057268b01cdc29eb8c0f133b3b39cd391cff9ec8cf35b2a3c",
+ "label": "evaluator:case_497:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1220,
+  "output_tokens": 243
+ },
+ "usd": 0.0002435
+}

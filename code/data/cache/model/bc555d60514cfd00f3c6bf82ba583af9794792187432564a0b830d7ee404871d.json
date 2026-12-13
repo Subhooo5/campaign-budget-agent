@@ -1,0 +1,44 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "AT&T logo",
+     "yellow smartphone",
+     "white smartphone",
+     "teal smartphone",
+     "orange smartphone",
+     "hands holding phones"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at",
+     "$25 mo",
+     "per line",
+     "for 4 lines",
+     "AT&T may temporarily slow data speeds if the network is busy.",
+     "Taxes & fees extra. Terms & rest's apply."
+    ],
+    "people": [
+     "hands holding phones from multiple sides",
+     "person in yellow sweater reaching in from right"
+    ],
+    "setting": "blue studio background"
+   }
+  ]
+ },
+ "key": "bc555d60514cfd00f3c6bf82ba583af9794792187432564a0b830d7ee404871d",
+ "label": "media:media/att/bring-your-phone-still-1448495016928983.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 211
+ },
+ "usd": 0.00014643000000000002
+}

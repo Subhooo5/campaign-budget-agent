@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_123 in Massachusetts ($86) and ad_124 in New York ($84) for net_value, the primary metric, since both stayed within the 7 percent coastal_collection_return_rate limit. Unallocated budget is $27 of the $197 total, and the other variants were not funded because they missed the limit or their secondary result was still pending at the cutoff."
+ },
+ "key": "4f03b57b9e6416e88e8c5e5c93c7e3420eaca837702deae23a479fb9577020bd",
+ "label": "writer:case_27",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2776,
+  "output_tokens": 156
+ },
+ "usd": 0.0003684
+}

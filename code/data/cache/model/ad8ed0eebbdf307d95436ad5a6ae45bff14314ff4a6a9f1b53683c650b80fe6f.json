@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1218,
+   "output_tokens": 1250,
+   "status": "ok",
+   "usd": 0.0007595999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_123",
+    "finding": "arm_01 (ad_102): 78 outcomes on $606.06, $7.77 each; paid pickup cancellation rate 6.60% (28/424), meets the <=8 limit. arm_02 (ad_176): 162 outcomes on $606.06, $3.74 each; paid pickup cancellation rate 7.50% (36/480), meets the <=8 limit. Both arms meet the limit. Ad copy and CTA label both differed, so the result applies to the full ads and cannot be credited to a single creative edit."
+   }
+  ],
+  "rationale": "All $135 is funded for ad_176 in Los Angeles on cost_per_outcome, with the paid pickup cancellation rate limit of <=8 percent checked for that ad, and no budget is left unallocated. The account team's single-edit credit cannot be claimed, because the comparison changed ad copy and the CTA label together. The facts show ad_176 at $3.74 per outcome against ad_102 at $7.77, and both arms meet the cancellation limit. Repeating the edit elsewhere is not supported by these facts, since only Los Angeles is funded."
+ },
+ "key": "ad8ed0eebbdf307d95436ad5a6ae45bff14314ff4a6a9f1b53683c650b80fe6f",
+ "label": "writer:case_123",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1218,
+  "output_tokens": 1250
+ },
+ "usd": 0.0007595999999999999
+}

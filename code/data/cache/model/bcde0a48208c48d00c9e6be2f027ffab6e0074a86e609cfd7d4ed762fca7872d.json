@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1251,
+   "output_tokens": 98,
+   "status": "ok",
+   "usd": 0.003482
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The rationale says to fund ad_999 with $182 as the only funded ad. The plan funds only ad_67, with $145, and has no ad_999.",
+   "The rationale names the market as Greater London, but the plan data gives only scope_1312 and no market name."
+  ]
+ },
+ "key": "bcde0a48208c48d00c9e6be2f027ffab6e0074a86e609cfd7d4ed762fca7872d",
+ "label": "evaluator:case_483:corrupted",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1251,
+  "output_tokens": 98
+ },
+ "usd": 0.003482
+}

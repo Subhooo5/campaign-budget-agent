@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 878,
+   "output_tokens": 237,
+   "status": "parse_error",
+   "usd": 0.0002191
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1158,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.00022110000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_51 in the Northeast (scope_419) because it has the higher net_value, 4290.5 USD against 3250.5 USD for ad_50, and both arms meet the late gift delivery limit of 8 percent or less. Nothing is left unallocated and no other ad is funded. The cart and order mismatch is a measurement question: the success event counts only retained eligible playset orders, so carts and placed orders are not the outcome."
+ },
+ "key": "af69b73320611c235555407e2cf8478138f5d88775fe18d42736971e24f51bd5",
+ "label": "writer:case_199",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1158,
+  "output_tokens": 185
+ },
+ "usd": 0.00022110000000000003
+}

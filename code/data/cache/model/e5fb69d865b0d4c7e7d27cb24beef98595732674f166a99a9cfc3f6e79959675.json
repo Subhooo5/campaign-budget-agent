@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 920,
+   "output_tokens": 203,
+   "status": "parse_error",
+   "usd": 0.0002063
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1166,
+   "output_tokens": 150,
+   "status": "ok",
+   "usd": 0.00020440000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_85 in Hyderabad (scope_513), which has the lowest cost per outcome at 3.79 USD across 187 qualifying outcomes and meets the first-order delivery failure limit of 10 percent at 10. No budget is left unallocated, and ad_86 is not funded because the facts give it no allocation."
+ },
+ "key": "e5fb69d865b0d4c7e7d27cb24beef98595732674f166a99a9cfc3f6e79959675",
+ "label": "writer:case_361",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1166,
+  "output_tokens": 150
+ },
+ "usd": 0.00020440000000000004
+}

@@ -1,0 +1,58 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_533",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The draft creative question is \u2018would showing the exact workflow earlier change qualified orders?\u2019 The test is awaiting approval.",
+   "source": "case_533",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_45",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1442"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_41",
+   "rank": 4.632272727272727,
+   "scope": "scope_1442"
+  },
+  {
+   "ad": "ad_42",
+   "rank": 6.794,
+   "scope": "scope_1443"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_605",
+   "ad-limit_606",
+   "ad-limit_607"
+  ],
+  "as_of": "2026-03-24",
+  "brief": "campaign_09",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2451",
+   "delivery_2452",
+   "delivery_2453"
+  ],
+  "scopes": [
+   "scope_1442",
+   "scope_1443"
+  ]
+ },
+ "shared_cap_used": null
+}

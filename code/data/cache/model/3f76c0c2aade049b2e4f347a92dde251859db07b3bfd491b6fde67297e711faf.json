@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1502,
+   "output_tokens": 215,
+   "status": "ok",
+   "usd": 0.010594200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_117 in California with 75 USD and ad_118 in Florida with 35 USD. In California, ad_117 had a confirmed cost per outcome of 3.62 USD against 5.44 USD for ad_118, and both stayed within the 10% return-rate limit. In Florida, ad_118 had a cost per outcome of 7.7 USD and a return rate of 7.28%. No ad is excluded, and 40 USD stays unallocated. The facts contain no completed comparison, so no single creative element can be credited for retained orders."
+ },
+ "key": "3f76c0c2aade049b2e4f347a92dde251859db07b3bfd491b6fde67297e711faf",
+ "label": "writer:case_505",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1502,
+  "output_tokens": 215
+ },
+ "usd": 0.010594200000000002
+}

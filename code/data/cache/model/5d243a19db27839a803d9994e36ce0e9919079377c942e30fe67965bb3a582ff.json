@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference_source must be one of ['ad_202', 'ad_203']"
+   ],
+   "input_tokens": 1709,
+   "output_tokens": 1021,
+   "status": "parse_error",
+   "usd": 0.0275422
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2340,
+   "output_tokens": 769,
+   "status": "ok",
+   "usd": 0.025026200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_203",
+   "element": "video opening",
+   "proposed_change": "\"Test a cut that opens with the 00:10–00:11 segment, keeping this copy line, the Download CTA, audience, placement and offer fixed.\"",
+   "reason": "The 00:10–00:11 segment drew 40 CTA clicks from 4630 playbacks (0.86 per 100) versus 0.40 for the current opening, so switch only if cost per qualifying outcome falls and the failure rate stays at or below 12%.",
+   "reference": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+   "reference_source": "ad_203"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_627",
+    "finding": "arm_01 had 47 outcomes on $419.46, or $8.92 each, with an 8.20% workflow verification failure rate (25/305). arm_02 had 64 outcomes on $419.46, or $6.55 each, with an 8.16% failure rate (24/294). Both arms meet the <=12% limit. The facts list no varied element: copy, CTA, media, audience, market, placement and spend were all held fixed, and both ads show identical copy. So the result applies to the full ads, and no single element can be credited."
+   }
+  ],
+  "rationale": "The full $130 goes to ad_203 in the Northeast because it had the lower confirmed cost per outcome ($6.55 vs $8.92 for ad_202), and its workflow verification failure rate of 8.16% meets the <=12% limit. ad_202 is not funded because a higher-scoring candidate wins the same scope, although it also meets the limit at 8.2%. No budget is left unallocated. ad_203 is the creative that can run today, and the next test is one edit to its video opening."
+ },
+ "key": "5d243a19db27839a803d9994e36ce0e9919079377c942e30fe67965bb3a582ff",
+ "label": "writer:case_627",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2340,
+  "output_tokens": 769
+ },
+ "usd": 0.025026200000000002
+}

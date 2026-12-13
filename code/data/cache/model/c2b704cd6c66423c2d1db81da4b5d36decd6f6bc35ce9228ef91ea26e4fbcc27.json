@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1360,
+   "output_tokens": 464,
+   "status": "parse_error",
+   "usd": 0.0003808
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1867,
+   "output_tokens": 177,
+   "status": "ok",
+   "usd": 0.00028800000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 is funded for ad_113 in the Northeast under scope_854, the scope with the lowest cost_per_outcome for that ad (5.94 versus 11.29 in scope_855), so the next spend goes there. ad_114 is not funded in either scope, and scope_855 received no allocation because of the scope cap; unallocated budget is 0. Both arms meet the secondary verification limit of 10 percent."
+ },
+ "key": "c2b704cd6c66423c2d1db81da4b5d36decd6f6bc35ce9228ef91ea26e4fbcc27",
+ "label": "writer:case_340",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1867,
+  "output_tokens": 177
+ },
+ "usd": 0.00028800000000000006
+}

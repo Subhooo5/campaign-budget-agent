@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1146,
+   "output_tokens": 290,
+   "status": "ok",
+   "usd": 0.0002724
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_415",
+    "finding": "arm_01 produced 84 outcomes at 6.96 each with a 7.29 percent stock related cancellation rate (42/576), which meets the <=8 limit. arm_02 produced 138 outcomes at 4.24 each with a 6.6 percent cancellation rate (42/636), which also meets the limit. The only difference between the arms was the ad copy, so the result can be credited to the copy."
+   }
+  ],
+  "rationale": "The full budget of 145 USD is funded for ad_166 in Greater London, chosen on cost per fulfilled featured multipack order (4.24) with the stock related cancellation rate at 6.6 percent, which meets the 8 limit. No other ads or markets are funded, and no budget is left unallocated."
+ },
+ "key": "dc597b673cf4ce469540ac056b9c58febf063e5e863b94fd34839dd46f6e1ac2",
+ "label": "writer:case_415",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1146,
+  "output_tokens": 290
+ },
+ "usd": 0.0002724
+}

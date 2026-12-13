@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 188,
+   "status": "ok",
+   "usd": 0.000198
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget is funded in Colorado for ad_97, the only allocation, because its cost_per_outcome of 5.66 USD is the primary metric and its seven_day_uninstall_rate of 8.51 percent meets the limit of 10 or less. Nothing is left unallocated, and ad_98 is not funded here because the facts give no allocation for it. The past campaign report is not a benchmark for this review, since the facts contain no comparison or extract from it."
+ },
+ "key": "8593df56f1ecfbc345a40cf06143a69a5319fa7894cbb034cc74b8d2b85efd56",
+ "label": "writer:case_425",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 912,
+  "output_tokens": 188
+ },
+ "usd": 0.000198
+}

@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "mint cookie crumb latte in tall glass",
+     "blended mint drink topped with cookie crumbs",
+     "iced mint drink with boba pearls",
+     "Oreo cookies stacked",
+     "red paper tree decoration",
+     "teal glitter bauble",
+     "red glossy bauble",
+     "blue star ornament",
+     "red ribbon",
+     "mint leaves"
+    ],
+    "on_screen_text": [
+     "Mint"
+    ],
+    "people": [],
+    "setting": "studio light blue background"
+   }
+  ]
+ },
+ "key": "d1423ce00f9d9b2a77d4d05c9f22b67d86b2871a448747c0d23e31999881e9e3",
+ "label": "media:media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1224,
+  "output_tokens": 164
+ },
+ "usd": 0.00021393
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1179,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.008642200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $125 is committed today to ad_09 in Twin Cities, leaving 0 unallocated. ad_09 led on the primary metric with 21 confirmed outcomes versus 12 for ad_11, and its late gift fulfillment rate of 2.96% meets the 6% limit. ad_11 also meets the limit at 3.54% but delivered fewer confirmed outcomes, so it receives no allocation in this plan."
+ },
+ "key": "6e37c18aaf4997efc83f90d7b3cbd697075ca2b52b2c7241c806f49771907c04",
+ "label": "writer:case_568",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 182
+ },
+ "usd": 0.008642200000000001
+}

@@ -1,0 +1,59 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Cadbury Secret Santa Postal Service sign",
+     "purple shutter with Cadbury Secret Santa logo",
+     "serving window with white counter",
+     "string lights",
+     "Santa illustration with finger to lips"
+    ],
+    "on_screen_text": [
+     "Cadbury",
+     "Secret Santa",
+     "Postal Service",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [],
+    "setting": "purple postal service window booth"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Cadbury Secret Santa Postal Service sign",
+     "purple shutter rolling up",
+     "serving window with white counter",
+     "string lights",
+     "Christmas tree garland",
+     "shelves and filing cabinets"
+    ],
+    "on_screen_text": [
+     "Cadbury",
+     "Secret Santa",
+     "Postal Service",
+     "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile",
+     "number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "people": [
+     "postal worker in dark uniform behind window"
+    ],
+    "setting": "purple postal service window booth with office interior"
+   }
+  ]
+ },
+ "key": "879989a57350ecdb1c3f134b9321fea3fe32bee4db341c23e43cca8e71c49b9e",
+ "label": "media:media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 467
+ },
+ "usd": 0.0087086
+}

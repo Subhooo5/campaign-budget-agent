@@ -1,0 +1,61 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1372,
+   "output_tokens": 218,
+   "status": "ok",
+   "usd": 0.0100386
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "light blue over-ear headphones",
+     "open earbuds charging case",
+     "dark blue earbuds case",
+     "white earbuds case",
+     "orange-accented earbuds"
+    ],
+    "on_screen_text": [
+     "BOSE",
+     "COASTAL",
+     "LIMITED-EDITION COLLECTION"
+    ],
+    "people": [],
+    "setting": "blue gradient studio background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "light blue over-ear headphones",
+     "silver rings"
+    ],
+    "on_screen_text": [
+     "BOSE"
+    ],
+    "people": [
+     "woman in denim jacket wearing headphones"
+    ],
+    "setting": "blue studio background"
+   }
+  ]
+ },
+ "key": "faaac037a1e8822f2b091a1cd572d913892523fa00c06abb29668534c14c7169",
+ "label": "media:media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 218
+ },
+ "usd": 0.0100386
+}

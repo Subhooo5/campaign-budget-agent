@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 925,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.0001853
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget is allocated to ad_97 in Colorado, the only funded ad, because it has a confirmed cost per outcome of 4.27 USD and a seven-day uninstall rate of 7.41 percent, which meets the 10 percent limit. No ad is left unfunded and no budget stays unallocated, and no comparison was completed to test the first-order cue placement."
+ },
+ "key": "ef83b3e509893ea4266dc84d877c5f8e16aac319bbce3018b59f6c89425febc7",
+ "label": "writer:case_242",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 925,
+  "output_tokens": 160
+ },
+ "usd": 0.0001853
+}

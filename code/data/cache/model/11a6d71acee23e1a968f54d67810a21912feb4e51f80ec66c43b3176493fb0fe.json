@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1272,
+   "output_tokens": 213,
+   "status": "ok",
+   "usd": 0.0096342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of the $150 can be committed today: $75 goes to ad_118 in California, where it has a confirmed cost per outcome of 7.46 USD across 11 qualifying outcomes and an eligible Soundgear Clips return rate of 8% (3 of 50 is not stated; 4 of 50), within the 10% limit. ad_117 is not funded because its outcome was still pending at the cutoff, even though its return rate of 7.14% meets the limit. The remaining $75 stays unallocated because no other option has a confirmed result."
+ },
+ "key": "11a6d71acee23e1a968f54d67810a21912feb4e51f80ec66c43b3176493fb0fe",
+ "label": "writer:case_390",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1272,
+  "output_tokens": 213
+ },
+ "usd": 0.0096342
+}

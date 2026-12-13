@@ -1,0 +1,75 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_452",
+ "creative_gate": [
+  {
+   "ad": "ad_71",
+   "matched": [
+    "parlour (copy)",
+    "storefront (tag objects)"
+   ],
+   "score": 2,
+   "unmatched": [
+    "parbhani",
+    "participating"
+   ]
+  },
+  {
+   "ad": "ad_72",
+   "matched": [
+    "parbhani (copy)",
+    "participating (copy)",
+    "parlour (copy)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "storefront"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative.",
+   "source": "case_452",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_71",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1296"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_72",
+   "rank": 5.08875,
+   "scope": "scope_1297"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-05-21",
+  "brief": "campaign_16",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2259",
+   "delivery_2260",
+   "delivery_2261"
+  ],
+  "scopes": [
+   "scope_1296",
+   "scope_1297",
+   "scope_1298"
+  ]
+ },
+ "shared_cap_used": null
+}

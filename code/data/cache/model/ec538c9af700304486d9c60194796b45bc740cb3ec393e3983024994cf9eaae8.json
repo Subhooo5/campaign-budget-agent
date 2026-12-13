@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1131,
+   "output_tokens": 478,
+   "status": "ok",
+   "usd": 0.00036490000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_153",
+   "element": "first line of the copy",
+   "proposed_change": "Check your iPhone model before choosing a Stack Leatherette color.",
+   "reason": "The Mumbai copy with this line produced 138 outcomes at $4.97 each, but its secondary return-rate result is still pending, so it cannot be funded until that is confirmed.",
+   "reference": "Check your iPhone model before choosing a Stack Leatherette color."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_89",
+    "finding": "arm_01 (ad_33) produced 84 outcomes at $8.17 each, with an eligible case return rate of 8.74% (54/618), which meets the <=10% limit. arm_02 (ad_153) produced 138 outcomes at $4.97 each, but its secondary return-rate result is pending, so it cannot be confirmed against the limit. Only the ad copy varied between the arms, with CTA, media, audience, language, market, placement and spend held fixed, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $150 budget is funded in Mumbai for ad_33, the copy that met the eligible case return limit of <=10% with a cost per outcome of $8.17 on $686.16 spend. ad_153 is not funded because its secondary result was still pending at the cutoff, and no budget is left unallocated."
+ },
+ "key": "ec538c9af700304486d9c60194796b45bc740cb3ec393e3983024994cf9eaae8",
+ "label": "writer:case_89",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1131,
+  "output_tokens": 478
+ },
+ "usd": 0.00036490000000000003
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 884,
+   "output_tokens": 278,
+   "status": "parse_error",
+   "usd": 0.0002402
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1205,
+   "output_tokens": 132,
+   "status": "ok",
+   "usd": 0.00019930000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_123 in New York, the only funded allocation, because it has the higher net_value (5863.12 USD) and meets the coastal_collection_return_rate limit of 8 percent (value 5.74). Nothing is left unallocated, and no ads are excluded from funding."
+ },
+ "key": "e34bbd67586df5c3a0093e9672806aae87d6daaaf8c054ed48d606d25c83b193",
+ "label": "writer:case_155",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1205,
+  "output_tokens": 132
+ },
+ "usd": 0.00019930000000000002
+}

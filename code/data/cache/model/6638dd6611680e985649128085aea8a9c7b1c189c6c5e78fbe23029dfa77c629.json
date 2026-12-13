@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Chicago receives one allocation of 73 to ad_06, the only arm meeting the late gift fulfillment limit of 6 with a value of 4.17 and 15 confirmed outcomes. Twin Cities receives no allocation because ad_06 there misses the limit at 6.67, and the rest of the budget stays unallocated because no other arm meets the limit or has a confirmed result within it, with ad_11 results pending at the cutoff."
+ },
+ "key": "6638dd6611680e985649128085aea8a9c7b1c189c6c5e78fbe23029dfa77c629",
+ "label": "writer:case_03",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 3165,
+  "output_tokens": 182
+ },
+ "usd": 0.0005675
+}

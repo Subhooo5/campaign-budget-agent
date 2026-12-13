@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1580,
+   "output_tokens": 359,
+   "status": "ok",
+   "usd": 0.0003503
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_391",
+    "finding": "arm_01 (ad_221 media asset) produced 82 outcomes on $664.08 ($8.10 each) with a 6.38% substitution rate (24/376), meeting the <=10% limit. arm_02 produced 110 outcomes on $664.08 ($6.04 each) with a 7.41% substitution rate (32/432), also meeting the <=10% limit. Only the media asset varied, with copy, CTA, audience, market, placement and spend held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "No allocations are funded because the facts list none, and the placement note requirement in scope_1275 is not shown for either ad, so nothing can go live today; the full $160 budget stays unallocated. The Atlanta trial measured ad_220 at $6.04 per outcome with 7.41% substitution, and ad_221 at $8.10 per outcome with 6.38% substitution, and both meet the 10% limit."
+ },
+ "key": "8048f2d7a79c8d84b9067f8c1f6fffbf2b32815562e11cbc190b71fec92288b1",
+ "label": "writer:case_391",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1580,
+  "output_tokens": 359
+ },
+ "usd": 0.0003503
+}

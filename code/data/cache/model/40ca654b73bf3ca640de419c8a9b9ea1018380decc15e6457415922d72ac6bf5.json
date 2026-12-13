@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1482,
+   "output_tokens": 391,
+   "status": "ok",
+   "usd": 0.00035650000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_588",
+    "finding": "arm_01 produced 69 outcomes on $518.14 ($7.51 each) with an eligible Air Monarch IV return rate of 7.14% (23/322), meeting the <=10% limit. arm_02 produced 93 outcomes on $518.14 ($5.57 each) with a return rate of 7.02% (28/399), also meeting the <=10% limit. Only the media asset varied, so the cost-per-outcome difference can be credited to the media asset. The proposed edited-element test (current ad_218 versus ad_218 with one edited element) is not yet analyzed and has no comparison_id."
+   }
+  ],
+  "rationale": "Nothing is funded: allocations are empty and the full $125 budget stays unallocated because the only California placement under the retailer reservation excludes the white SKU, and no candidate shows the required elements. The completed ab-test_588 compared two media assets on identical spend; arm_02 had 93 outcomes at $5.57 each versus arm_01's 69 at $7.51, and both met the 10% return-rate limit."
+ },
+ "key": "40ca654b73bf3ca640de419c8a9b9ea1018380decc15e6457415922d72ac6bf5",
+ "label": "writer:case_588",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1482,
+  "output_tokens": 391
+ },
+ "usd": 0.00035650000000000005
+}

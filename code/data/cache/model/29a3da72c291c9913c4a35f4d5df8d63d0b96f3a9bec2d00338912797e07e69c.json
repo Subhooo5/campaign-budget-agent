@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1343,
+   "output_tokens": 1258,
+   "status": "ok",
+   "usd": 0.0007760999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_449",
+    "finding": "arm_01 had 65 outcomes on $638.85 ($9.83 each) and a 9.35% eligible Air Monarch IV return rate (50/535), which meets the <=10% limit. arm_02 had 120 outcomes on $638.85 ($5.32 each) and a 9.17% return rate (50/545), which also meets the limit. Only the ad copy varied, so the difference in results can be credited to the copy."
+   }
+  ],
+  "rationale": "All $125 of budget goes to ad_173 in California, since its cost per outcome of $5.32 is lower than ad_92's $9.83 and its eligible Air Monarch IV return rate of 9.17% meets the 10% limit. ad_92 is not funded because its cost per outcome is higher, even though its 9.35% return rate also meets the limit. No budget is left unallocated. The one-element edit to ad_173 is still only proposed, so it has no results yet."
+ },
+ "key": "29a3da72c291c9913c4a35f4d5df8d63d0b96f3a9bec2d00338912797e07e69c",
+ "label": "writer:case_449",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1343,
+  "output_tokens": 1258
+ },
+ "usd": 0.0007760999999999999
+}

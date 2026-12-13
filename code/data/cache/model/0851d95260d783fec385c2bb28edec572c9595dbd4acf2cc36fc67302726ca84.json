@@ -1,0 +1,46 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "framed wave line-art painting",
+     "bookshelf with books",
+     "hanging green plant",
+     "black t-shirt"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "young man with red hair facing camera, hand near chin"
+    ],
+    "setting": "home room with white walls"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "yellow-tinted blurred device screen",
+     "bottle-like object"
+    ],
+    "on_screen_text": [
+     "somewhere else."
+    ],
+    "people": [
+     "blurred person seated in yellow tint"
+    ],
+    "setting": "indoor room, yellow color overlay"
+   }
+  ]
+ },
+ "key": "0851d95260d783fec385c2bb28edec572c9595dbd4acf2cc36fc67302726ca84",
+ "label": "media:media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 201
+ },
+ "usd": 0.00030242999999999996
+}

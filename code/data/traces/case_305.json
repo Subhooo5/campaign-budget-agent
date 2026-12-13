@@ -1,0 +1,101 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_305",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The headline-only comparison asset is outside this slot.",
+   "source": "ad-limit_887",
+   "template": "l_req_outside"
+  },
+  {
+   "sentence": "The headline-only comparison asset is outside this slot.",
+   "source": "ad-limit_889",
+   "template": "l_req_outside"
+  },
+  {
+   "sentence": "The model-check education slot needs the written anchoring safety headline and model-check caption.",
+   "source": "ad-limit_891",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "Do not ship the demonstration-only tilt visual in this slot.",
+   "source": "ad-limit_891",
+   "template": "l_req_do_not_ship"
+  },
+  {
+   "sentence": "The model-check education slot needs the written anchoring safety headline and model-check caption.",
+   "source": "ad-limit_892",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "Do not ship the demonstration-only tilt visual in this slot.",
+   "source": "ad-limit_892",
+   "template": "l_req_do_not_ship"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_212",
+   "excluded_reason": null,
+   "log": [
+    "anchoring safety headline (copy)",
+    "model-check caption (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1229"
+  },
+  {
+   "ad": "ad_213",
+   "excluded_reason": null,
+   "log": [
+    "anchoring safety headline (copy)",
+    "model-check caption (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1229"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_213",
+   "rank": 14.069999999999999,
+   "scope": "scope_1229"
+  },
+  {
+   "ad": "ad_212",
+   "rank": 19.15083333333333,
+   "scope": "scope_1229"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_887",
+   "ad-limit_889",
+   "ad-limit_891",
+   "ad-limit_892"
+  ],
+  "as_of": "2026-01-29",
+  "brief": "campaign_01",
+  "comparisons": [
+   "ab-test_305"
+  ],
+  "deliveries": [
+   "delivery_2166",
+   "delivery_2167",
+   "delivery_2168"
+  ],
+  "scopes": [
+   "scope_1229",
+   "scope_1230"
+  ]
+ },
+ "shared_cap_used": null
+}

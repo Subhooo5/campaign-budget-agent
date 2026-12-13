@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1135,
+   "output_tokens": 340,
+   "status": "ok",
+   "usd": 0.0002963
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_474",
+    "finding": "arm_01 (ad_123) produced 104 qualifying outcomes on $642.32 spend with a net_value of $3725.68 and a Coastal Collection return rate of 6.61% (40/605), which meets the 8% limit. arm_02 (ad_182) produced 176 qualifying outcomes on $642.32 spend with a net_value of $6749.68 and a return rate of 7.53% (56/744), which also meets the limit. Only the ad copy varied between arms, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $155 budget is funded in New York for ad_182 (scope_231), with nothing left unallocated and no alternatives excluded. Net value is the primary metric and the Coastal Collection return rate of 8% or less is the secondary limit check. The client's question is answered directly: this report does not test a new copy edit, so it cannot confirm one."
+ },
+ "key": "6f8c63461c43215042d82b7de5b82d58573fa63515161b9e42debb99b5a1ffac",
+ "label": "writer:case_474",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1135,
+  "output_tokens": 340
+ },
+ "usd": 0.0002963
+}

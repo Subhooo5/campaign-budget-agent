@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 937,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.0001985
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds $80 for ad_82 in Atlanta (scope_647), the only allocation, because it has a confirmed cost per outcome of 8.91 USD and a substitution rate of 7.53 percent, within the limit of 10 percent. ad_81 is not funded because its outcome was still pending at the cutoff. The remaining $80 stays unallocated because the plan does not yet have the required confirmed outcomes to fund an unproven option."
+ },
+ "key": "c66ff53c658122b7dffab12131f0b92b5e74f7505da4a69c960b86b2692c868d",
+ "label": "writer:case_619",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 937,
+  "output_tokens": 184
+ },
+ "usd": 0.0001985
+}

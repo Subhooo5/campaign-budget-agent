@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1134,
+   "output_tokens": 979,
+   "status": "ok",
+   "usd": 0.0006157
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The 135 USD budget is split 68 to ad_21 and 67 to ad_23 in Greater London, with 0 unallocated. ad_23 has a cost per outcome of 8.8 USD from 60 qualifying outcomes and meets the rejected eligible area claim rate limit of 8 at 6.06. ad_21 has 0 qualifying outcomes, so its cost per outcome is unavailable, but it meets the limit at 5.97. The proposed one-element edit to ad_21 has not been run, so no creative change is decided yet."
+ },
+ "key": "9746dec3c80649f82c53ec2535c3efed65f3fce9da678970a625b427de43aa04",
+ "label": "writer:case_571",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1134,
+  "output_tokens": 979
+ },
+ "usd": 0.0006157
+}

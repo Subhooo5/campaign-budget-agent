@@ -1,0 +1,39 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Square logo",
+     "point of sale terminal",
+     "paper-wrapped sandwiches",
+     "food tray",
+     "payment card",
+     "paper bag"
+    ],
+    "on_screen_text": [
+     "Easy to set up.",
+     "Ready to sell."
+    ],
+    "people": [
+     "smiling woman in apron holding paper bag",
+     "man in dark shirt smiling in background",
+     "customer in green jacket at left edge",
+     "customer in blue clothing holding card"
+    ],
+    "setting": "busy food counter inside a cafe"
+   }
+  ]
+ },
+ "key": "23d39cff006fd1cee41ae0965cb7057a819454f9cc6055482e395a7bfa0cd669",
+ "label": "media:media/square/merchant-payment-setup-1430259711995845.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 169
+ },
+ "usd": 0.0027286
+}

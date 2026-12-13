@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1189,
+   "output_tokens": 352,
+   "status": "parse_error",
+   "usd": 0.0003077
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1584,
+   "output_tokens": 432,
+   "status": "ok",
+   "usd": 0.0003872
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_54 in Northeast with 65 USD, which has the lowest cost_per_outcome at 7.02 and meets the qualified_demo_no_show_rate limit of 20 at 17.97. Fund ad_55 in West Coast with 35 USD, which has cost_per_outcome 24.25 and meets the limit at 17.71. The facts give no reason for the 30 USD left unallocated, and the performance deck's single-creative credit has no completed comparison to support it."
+ },
+ "key": "4fa7ccb95a008c444fbf1f7ddd6c0cd611e73ca24b3cc83ae52f29e5136e0417",
+ "label": "writer:case_266",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1584,
+  "output_tokens": 432
+ },
+ "usd": 0.0003872
+}

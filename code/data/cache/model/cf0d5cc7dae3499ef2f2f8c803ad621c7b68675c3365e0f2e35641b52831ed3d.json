@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1050,
+   "output_tokens": 226,
+   "status": "ok",
+   "usd": 0.0090062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We commit 72 USD to ad_114 in the Northeast, where its confirmed cost per outcome is 8.37 USD across 50 qualifying outcomes and its post-publish verification failure rate of 7.48 percent meets the 10 percent limit. ad_113 is not funded because its outcome was still pending at the cutoff, even though its failure rate of 7.41 percent is within the limit. The remaining 73 USD stays unallocated until ad_113 has a confirmed result. No comparison has been completed yet, so the facts do not support crediting or revising any single creative element now."
+ },
+ "key": "cf0d5cc7dae3499ef2f2f8c803ad621c7b68675c3365e0f2e35641b52831ed3d",
+ "label": "writer:case_406",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1050,
+  "output_tokens": 226
+ },
+ "usd": 0.0090062
+}

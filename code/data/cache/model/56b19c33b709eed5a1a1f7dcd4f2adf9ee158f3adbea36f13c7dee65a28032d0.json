@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['11']"
+   ],
+   "input_tokens": 1054,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.0087422
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1312,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.0095942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of it: the plan commits 62 USD to ad_51 in Northeast, which has confirmed net value of 222.94 USD from 13 qualifying outcomes and a late gift delivery rate of 5.68 percent, within the 8 percent limit. ad_50 is not funded because its net value outcome was still pending at the cutoff, even though its late delivery rate of 6.06 percent meets the limit. The remaining 63 USD stays unallocated because no other option has a confirmed result to justify funding."
+ },
+ "key": "56b19c33b709eed5a1a1f7dcd4f2adf9ee158f3adbea36f13c7dee65a28032d0",
+ "label": "writer:case_559",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1312,
+  "output_tokens": 203
+ },
+ "usd": 0.0095942
+}

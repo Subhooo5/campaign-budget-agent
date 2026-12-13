@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1588,
+   "output_tokens": 391,
+   "status": "ok",
+   "usd": 0.00036710000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_127",
+    "finding": "arm_01 (ad_196 CTA 'Learn More'): 19 qualifying outcomes on $599.76, cost per outcome $31.57; number transfer failure rate 7.35% (25/340), meets the <=10% limit. arm_02 (ad_197 CTA 'Shop Now'): 26 qualifying outcomes on $599.76, cost per outcome $23.07; number transfer failure rate 6.45% (24/372), meets the <=10% limit. Only the CTA label differed between arms, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "All $145 is funded in Dallas–Fort Worth (scope_1122) for ad_197, which carries the stronger primary result, $23.07 cost per outcome with 26 qualifying outcomes, and meets the number transfer failure limit of 10% at 6.45%. Nothing is left unfunded and the unallocated budget is $0. The ad_196 arm is not funded because its cost per outcome is $31.57 on 19 outcomes."
+ },
+ "key": "fae8dcd2c798d982643e21a72effca87e51b693ff0b2332cd7827a81ccc83aa4",
+ "label": "writer:case_127",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1588,
+  "output_tokens": 391
+ },
+ "usd": 0.00036710000000000003
+}

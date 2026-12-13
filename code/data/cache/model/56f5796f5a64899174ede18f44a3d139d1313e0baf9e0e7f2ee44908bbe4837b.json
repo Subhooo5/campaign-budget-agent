@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 840,
+   "errors": [],
+   "input_tokens": 45,
+   "output_tokens": 30,
+   "status": "ok",
+   "usd": 0.00498
+  }
+ ],
+ "data": {
+  "excluded_elements": [
+   "stand-alone tile"
+  ],
+  "required_elements": []
+ },
+ "key": "56f5796f5a64899174ede18f44a3d139d1313e0baf9e0e7f2ee44908bbe4837b",
+ "label": "requirement:fa3ae7c451e8",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 840,
+  "input_tokens": 45,
+  "output_tokens": 30
+ },
+ "usd": 0.00498
+}

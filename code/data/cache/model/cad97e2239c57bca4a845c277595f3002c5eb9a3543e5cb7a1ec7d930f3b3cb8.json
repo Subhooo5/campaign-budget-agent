@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3246,
+   "output_tokens": 266,
+   "status": "ok",
+   "usd": 0.0185902
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_16 receives 81 USD in Seattle: it has the lowest cost per first fulfilled order among Seattle ads that meet the 14% seven-day uninstall limit, at 3.94 USD with a 3.33% uninstall rate. ad_14 is cheaper at 3.37 USD but misses the limit at 18.42%, and ad_15's uninstall result is still pending at the cutoff. ad_15's cost of 5.85 USD is already higher than ad_16's 3.94 USD, so it would not beat ad_16 even if it cleared the limit. No Boston ad is funded because there is no room under the scope cap or the result misses the limit, and 84 USD stays unallocated."
+ },
+ "key": "cad97e2239c57bca4a845c277595f3002c5eb9a3543e5cb7a1ec7d930f3b3cb8",
+ "label": "writer:case_04",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3246,
+  "output_tokens": 266
+ },
+ "usd": 0.0185902
+}

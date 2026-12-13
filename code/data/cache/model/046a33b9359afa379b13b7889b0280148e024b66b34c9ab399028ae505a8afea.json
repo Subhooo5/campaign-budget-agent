@@ -1,0 +1,33 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1251,
+   "output_tokens": 261,
+   "status": "ok",
+   "usd": 0.00025560000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale claims funding ad_999 with $182, but the plan has no allocation for ad_999; only ad_67 is funded.",
+   "Rationale says ad_67 is funded with 145 USD in Greater London; the plan allocation has no market labeling of Greater London in the data, which is not supported by the plan data (scope_1312 only).",
+   "Rationale states 'the only funded ad' is ad_999, contradicting the allocations which fund only ad_67 (the sole funded ad is ad_67, not ad_999).",
+   "Rationale says the 8 percent limit is met by ad_67 at 4.44 percent; this matches data, but the claim that ad_68 'receives no allocation' is consistent, so only the ad_999 and market/funding claims conflict."
+  ]
+ },
+ "key": "046a33b9359afa379b13b7889b0280148e024b66b34c9ab399028ae505a8afea",
+ "label": "evaluator:case_483:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1251,
+  "output_tokens": 261
+ },
+ "usd": 0.00025560000000000003
+}

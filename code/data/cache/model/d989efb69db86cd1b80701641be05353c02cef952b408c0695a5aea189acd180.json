@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1276,
+   "output_tokens": 384,
+   "status": "ok",
+   "usd": 0.00033240000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_640",
+    "finding": "arm_01 (English copy, ad_85) had 98 outcomes on $706.79 spend, a cost per outcome of $7.21, and a first-order delivery failure rate of 9.09% (60/660), which meets the limit of 10. arm_02 (Telugu copy, ad_189) had 196 outcomes on $706.79 spend, a cost per outcome of $3.61, and a delivery failure rate of 9.09% (77/847), which also meets the limit. Only copy language was varied, with the CTA, media, audience, market, placement and spend held fixed, so the difference in cost per outcome can be credited to the translation."
+   }
+  ],
+  "rationale": "The full $120 is funded to ad_189, the Telugu copy, in the Hyderabad scope, with cost per outcome as the primary metric and first-order delivery failure at or below 10% as the secondary limit check. No other ad or market is funded, and the unallocated budget is $0. Both arms meet the secondary limit, so the Telugu version is the funded choice."
+ },
+ "key": "d989efb69db86cd1b80701641be05353c02cef952b408c0695a5aea189acd180",
+ "label": "writer:case_640",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1276,
+  "output_tokens": 384
+ },
+ "usd": 0.00033240000000000006
+}

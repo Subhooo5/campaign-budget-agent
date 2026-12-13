@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1504,
+   "output_tokens": 252,
+   "status": "ok",
+   "usd": 0.0113422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_86 with $60 in Hyderabad and $35 in Pune; it has the lowest confirmed cost per outcome in Hyderabad at $4.08 versus $5.71 for ad_85, and $7.58 in Pune, while its first-order delivery failure rate stays within the 10% limit in both markets (7.14% and 7.41%). ad_85 also meets the limit at 7.65% but costs more per outcome in Hyderabad, so it receives no allocation. The remaining $25 of the $120 budget stays unallocated because the program assigned no further room. No completed comparison is in the facts, so no single creative element can be credited for the results."
+ },
+ "key": "38c0bfaff918fbdd584b279d46378cdff629d2a47a8988a44fc30da10779b063",
+ "label": "writer:case_256",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1504,
+  "output_tokens": 252
+ },
+ "usd": 0.0113422
+}

@@ -1,0 +1,45 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "framed wave line artwork",
+     "wall shelf with books",
+     "trailing potted plant"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "young man in black t-shirt facing camera",
+     "man gesturing with hand near chin"
+    ],
+    "setting": "indoor room with shelf and wall art"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "caption box"
+    ],
+    "on_screen_text": [
+     "somewhere else."
+    ],
+    "people": [
+     "faint person silhouette under yellow overlay"
+    ],
+    "setting": "indoor room washed in yellow flash transition"
+   }
+  ]
+ },
+ "key": "6c995695865331de206fed9b403c859963315bcda9545ee94bc41f5e32ea8820",
+ "label": "media:media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 196
+ },
+ "usd": 0.005998600000000001
+}

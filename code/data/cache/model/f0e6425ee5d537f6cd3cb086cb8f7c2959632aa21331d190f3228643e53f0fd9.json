@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 962,
+   "output_tokens": 721,
+   "status": "ok",
+   "usd": 0.0004695
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We fund ad_64 with 140 USD in designated area A (scope_1087) because it has a primary cost_per_outcome of 8.14 USD and an install eligibility rejection rate of 2.27 percent, which meets the 5.0 percent limit. Keep visible the copy line that explains the first session: 'New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.' ad_63 is not funded because the creative gate found no required element match. No budget is left unallocated, and the facts contain no comparison showing that plainer explanation improves verified opens."
+ },
+ "key": "f0e6425ee5d537f6cd3cb086cb8f7c2959632aa21331d190f3228643e53f0fd9",
+ "label": "writer:case_61",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 962,
+  "output_tokens": 721
+ },
+ "usd": 0.0004695
+}

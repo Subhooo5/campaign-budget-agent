@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1245,
+   "output_tokens": 412,
+   "status": "ok",
+   "usd": 0.013506200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_85",
+    "finding": "arm_01 had 84 fulfilled first app orders on $476.84, or $5.68 each, with a 9.47% seven day uninstall rate (63/665) that meets the <=10% limit. arm_02 had 147 orders on $476.84, or $3.24 each, but its uninstall result is pending, so only arm_01 is confirmed to meet the limit. Only the ad copy differed between the arms. CTA label, media asset, audience, language setting, market, placement and spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $130 goes to ad_97 in Colorado, where it costs $5.68 per fulfilled first app order and its 9.47% seven day uninstall rate meets the <=10% limit. ad_174 is not funded because its uninstall result was still pending at the cutoff, even though its cost per outcome was lower at $3.24. No budget is left unallocated. The facts include no proposed creative edit, so this plan cannot confirm one for Colorado before the next flight. ad_174 could be reconsidered once its uninstall rate is confirmed."
+ },
+ "key": "2a85fbc1cdf5ffd6dd2c1993502953c055612e67a5cc46fc8f1ed1c38a50d6fe",
+ "label": "writer:case_85",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1245,
+  "output_tokens": 412
+ },
+ "usd": 0.013506200000000001
+}

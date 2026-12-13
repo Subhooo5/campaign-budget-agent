@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1043,
+   "output_tokens": 222,
+   "status": "parse_error",
+   "usd": 0.00022810000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1308,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.0002291
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 block goes to ad_11 in Twin Cities (scope_1441), which holds the allocation in the facts. Net value is the primary metric; ad_11 shows 3538.44 against 3058.44 for ad_09, and both arms meet the late gift fulfillment limit of 6 percent or less (3.85 and 3.61). Nothing is left unfunded and the unallocated budget is 0."
+ },
+ "key": "4531def95643932213ac9b356c72400eea600e11660d034522e0ad098afc8e8a",
+ "label": "writer:case_532",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1308,
+  "output_tokens": 171
+ },
+ "usd": 0.0002291
+}

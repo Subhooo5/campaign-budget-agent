@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1366,
+   "output_tokens": 229,
+   "status": "ok",
+   "usd": 0.010330200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_41 in California with $80 and ad_42 in Texas with $35. In California, ad_41 has a confirmed cost per outcome of $5.55 against $9.71 for ad_42, and both stay within the 10% return-rate limit (7.06% and 6.25%). In Texas, ad_42 costs $16.5 per outcome with a 7.25% return rate, also within the limit. The facts include no completed comparison, so no single creative element can be credited for retained Fold8 switcher orders. $45 of the $160 budget stays unallocated because the plan approves no further funding."
+ },
+ "key": "03655803e1a479bdef9955da8aefdca09ea7b5ef20ca1be1cedb899a63c1205f",
+ "label": "writer:case_201",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1366,
+  "output_tokens": 229
+ },
+ "usd": 0.010330200000000001
+}

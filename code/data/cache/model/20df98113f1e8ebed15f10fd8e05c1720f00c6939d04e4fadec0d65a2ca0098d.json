@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2824,
+   "output_tokens": 257,
+   "status": "ok",
+   "usd": 0.0167222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "US Eastern traffic goes to ad_107 ($84): $3 per completed test-mode checkout with 0 misroutes out of 30, a confirmed 0% that meets the 4% limit. That zero is a real result. US Pacific goes to ad_108 ($93): $4.82 per outcome with 3.57% misrouting. ad_112 in US Eastern and ad_107 in US Pacific show a blank because the secondary result was pending at the cutoff, so neither is approved today; a blank is not a zero. ad_108 and ad_111 (US Eastern) and ad_111 and ad_112 (US Pacific) miss the limit. No budget is unallocated."
+ },
+ "key": "20df98113f1e8ebed15f10fd8e05c1720f00c6939d04e4fadec0d65a2ca0098d",
+ "label": "writer:case_24",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2824,
+  "output_tokens": 257
+ },
+ "usd": 0.0167222
+}

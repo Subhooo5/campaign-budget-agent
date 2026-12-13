@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 896,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00019440000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: the full $145 goes to ad_113 in the Northeast (scope_1340), with no budget left unallocated. ad_113 has a cost_per_outcome of 4.26 USD, and its post_publish_verification_failure_rate of 7.32 percent meets the limit of 10 percent or less. ad_114 was not funded and no other allocations were made. No comparisons were completed in the facts, so the past report cannot be checked against this review's results."
+ },
+ "key": "67b4dad084d0a47ea0f4d0ea11d8aa711f52464e6290cc207daaf16d361ec01f",
+ "label": "writer:case_573",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 896,
+  "output_tokens": 184
+ },
+ "usd": 0.00019440000000000004
+}

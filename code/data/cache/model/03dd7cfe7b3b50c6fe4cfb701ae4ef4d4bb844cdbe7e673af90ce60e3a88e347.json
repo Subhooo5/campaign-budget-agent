@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 931,
+   "output_tokens": 951,
+   "status": "ok",
+   "usd": 0.0005813999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 130 USD budget goes to ad_54 in the Northeast, leaving 0 USD unallocated. Ad_54 has a cost_per_outcome of 4.93 USD, below ad_55's 6.16 USD, and its qualified_demo_no_show_rate of 18.42 percent meets the limit of 20. Ad_55 has no allocation in this plan, and no other spend is listed as not funded. The facts do not include the past campaign report or its reference extract, so they cannot show whether that report is a usable benchmark for this client."
+ },
+ "key": "03dd7cfe7b3b50c6fe4cfb701ae4ef4d4bb844cdbe7e673af90ce60e3a88e347",
+ "label": "writer:case_354",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 931,
+  "output_tokens": 951
+ },
+ "usd": 0.0005813999999999999
+}

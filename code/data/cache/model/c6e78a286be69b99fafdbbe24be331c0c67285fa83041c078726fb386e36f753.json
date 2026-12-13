@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1571,
+   "output_tokens": 355,
+   "status": "ok",
+   "usd": 0.00034740000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_86",
+    "finding": "arm_01 had 75 qualifying outcomes on $791.44 spend, a cost per outcome of $10.55 and a featured bar substitution rate of 7.41% (32/432), which meets the at or below 10% limit. arm_02 had 101 qualifying outcomes on $791.44 spend, a cost per outcome of $7.84 and a substitution rate of 6.52% (24/368), which also meets the limit. The only varied element was the media asset, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "All $160 is funded in the Northeast on ad_209 (scope_1106), with no budget left unallocated and nothing excluded. The primary metric is cost per outcome and the secondary limit is featured bar substitution rate at or below 10%. The finished A/B test supports the arm_02 media asset, at $7.84 per outcome and 6.52% substitution, versus $10.55 and 7.41% for arm_01."
+ },
+ "key": "c6e78a286be69b99fafdbbe24be331c0c67285fa83041c078726fb386e36f753",
+ "label": "writer:case_86",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1571,
+  "output_tokens": 355
+ },
+ "usd": 0.00034740000000000004
+}

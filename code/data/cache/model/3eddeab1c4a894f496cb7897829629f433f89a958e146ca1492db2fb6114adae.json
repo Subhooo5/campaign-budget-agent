@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2700,
+   "output_tokens": 239,
+   "status": "ok",
+   "usd": 0.0158662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_63 receives 70 USD in designated area B (scope_99), where it has a confirmed cost per outcome of 3.44 USD and a first-session eligibility rejection rate of 4 percent, within the 5 percent limit. In area B, ad_64 and ad_66 miss the limit and ad_65's secondary result was pending at the cutoff. In designated area A (scope_73), nothing is funded: ad_63 and ad_64 miss the limit, ad_66 is pending, and ad_65 had no room under the scope cap. The remaining 101 USD stays unallocated because no other ad and market qualifies."
+ },
+ "key": "3eddeab1c4a894f496cb7897829629f433f89a958e146ca1492db2fb6114adae",
+ "label": "writer:case_15",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2700,
+  "output_tokens": 239
+ },
+ "usd": 0.0158662
+}

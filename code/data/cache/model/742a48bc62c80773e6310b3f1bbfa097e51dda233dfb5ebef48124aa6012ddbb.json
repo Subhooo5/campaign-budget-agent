@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1520,
+   "output_tokens": 347,
+   "status": "parse_error",
+   "usd": 0.00033830000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1910,
+   "output_tokens": 211,
+   "status": "ok",
+   "usd": 0.00030930000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $150 budget funds ad_117 in California with $55 and ad_118 in Florida with $85, with $10 left unallocated. Cost per outcome is the primary metric and the eligible Soundgear Clips return rate must stay at or below 10 percent. ad_117 meets the limit at 6.45 percent and ad_118 meets it at 6.67 percent. ad_121 is not funded in California because its return rate of 14.94 percent misses the limit. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "742a48bc62c80773e6310b3f1bbfa097e51dda233dfb5ebef48124aa6012ddbb",
+ "label": "writer:case_320",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1910,
+  "output_tokens": 211
+ },
+ "usd": 0.00030930000000000004
+}

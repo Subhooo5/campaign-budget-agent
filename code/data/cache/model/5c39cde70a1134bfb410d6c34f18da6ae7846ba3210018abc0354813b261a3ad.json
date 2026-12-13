@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1499,
+   "output_tokens": 918,
+   "status": "ok",
+   "usd": 0.0006216999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_92 in California at 73 USD and ad_93 in New York at 70 USD, the approved rollout placements, because cost per outcome is the primary metric and both pass the 10 percent return limit at 7.55 and 8.16 percent. ad_93 in California is not funded because its return rate of 13.11 percent misses the limit. The proposed single-element test needs 60 USD against 41 USD available after rollout, so it does not fit, and the 41 USD stays unallocated."
+ },
+ "key": "5c39cde70a1134bfb410d6c34f18da6ae7846ba3210018abc0354813b261a3ad",
+ "label": "writer:case_414",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1499,
+  "output_tokens": 918
+ },
+ "usd": 0.0006216999999999999
+}

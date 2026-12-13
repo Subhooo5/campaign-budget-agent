@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1041,
+   "output_tokens": 271,
+   "status": "parse_error",
+   "usd": 0.0002524
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1355,
+   "output_tokens": 140,
+   "status": "ok",
+   "usd": 0.00021830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $160 Atlanta budget is fully allocated to ad_81 under scope_649, with net_value of 404 as the primary metric and substitution_rate of 8 percent, which meets the 10 percent limit. ad_82 is not funded in the plan. The full budget is allocated, so no budget is left unallocated."
+ },
+ "key": "c5b98d0d23226c831899d3a816148fc621bf90a1969ef2ecf8f3a41cfa9e9dae",
+ "label": "writer:case_626",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1355,
+  "output_tokens": 140
+ },
+ "usd": 0.00021830000000000002
+}

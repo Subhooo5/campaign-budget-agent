@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_87 receives the funded allocations: 74 USD in Pune (scope_09) and 94 USD in Hyderabad (scope_34), using cost per outcome as the primary metric with the first delivery failure rate at or below 11 percent as the secondary limit. Ad_85, ad_89 and ad_90 are not funded in the current plan, with ad_85 pending its secondary result and ad_90 missing the limit in both scopes; 23 USD remains unallocated."
+ },
+ "key": "d71974e7de78345a5713682c0110149641da2b8f320f9525fbc9e4a20ae0a64d",
+ "label": "writer:case_20",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3442,
+  "output_tokens": 193
+ },
+ "usd": 0.00045350000000000007
+}

@@ -1,0 +1,34 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white dresser with open drawers",
+     "teddy bear on dresser",
+     "white table lamp",
+     "green glass vase",
+     "small framed photo",
+     "drawers filled with clothing",
+     "pink knit item in drawer"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red cardigan and floral blue top pointing at dresser"
+    ],
+    "setting": "studio grey background"
+   }
+  ]
+ },
+ "key": "2c447b2787cbfa226c1adea46472e677289f2c29cea55dba9a6e18becfd08b3d",
+ "label": "media:media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 137
+ },
+ "usd": 0.00010943
+}

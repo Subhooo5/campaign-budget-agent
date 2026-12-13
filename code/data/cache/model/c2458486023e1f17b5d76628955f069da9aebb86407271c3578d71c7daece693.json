@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1759,
+   "output_tokens": 240,
+   "status": "ok",
+   "usd": 0.012122200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_102 gets $51 in Los Angeles and ad_101 gets $71 in Orange County. Both meet the 8% paid pickup cancellation limit, at 4.17% and 6.67%, with cost per fulfilled order of $5.05 and $7.07. ad_101 in Los Angeles is not funded: its $3.79 cost per outcome is lower, but its 10.71% cancellation rate misses the limit. The remaining $54 stays unallocated for the proposed Los Angeles test of ad_102 against a version with one edited element, such as a larger product crop. That test costs $54 and fits the budget."
+ },
+ "key": "c2458486023e1f17b5d76628955f069da9aebb86407271c3578d71c7daece693",
+ "label": "writer:case_446",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1759,
+  "output_tokens": 240
+ },
+ "usd": 0.012122200000000001
+}

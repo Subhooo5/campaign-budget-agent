@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1236,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.008970200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_11 in Twin Cities, so the AirPods Max 2 ad should lead. It has the higher confirmed net value, $3538.44 against $3058.44 for ad_09, on equal spend of $1261.56. Both ads meet the late gift fulfillment limit of 6% or less, at 3.85% for ad_11 and 3.61% for ad_09. No ad or market is left unfunded, and no budget is unallocated."
+ },
+ "key": "7b3c41863ae53556d319de74f94dbfce60710f539211ead20bf5b691999d7d29",
+ "label": "writer:case_532",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1236,
+  "output_tokens": 187
+ },
+ "usd": 0.008970200000000001
+}

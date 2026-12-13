@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1246,
+   "output_tokens": 387,
+   "status": "ok",
+   "usd": 0.013010200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_561",
+    "finding": "arm_01 had 98 outcomes on $641.41 ($6.54 each) and a 7.29% stock related cancellation rate (49/672), which meets the <=8% limit. arm_02 had 161 outcomes on $641.41 ($3.98 each), and its secondary result is pending. Only the ad copy differed. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $145 goes to ad_67 in Greater London, which delivered a confirmed cost per outcome of $6.54 and a 7.29% stock related cancellation rate, meeting the <=8% limit. ad_166 had the lower cost per outcome at $3.98 but is not funded because its secondary result was still pending at the cutoff. No budget is unallocated. The A/B test credits the difference to the ad copy, but ad_166's copy cannot be applied in Greater London until its cancellation rate is confirmed to meet the limit."
+ },
+ "key": "c2abacf17b9f8f3f85f025d16cc0497d1aa5b925ecd790208f5018732c316b19",
+ "label": "writer:case_561",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1246,
+  "output_tokens": 387
+ },
+ "usd": 0.013010200000000001
+}

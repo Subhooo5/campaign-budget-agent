@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 930,
+   "output_tokens": 179,
+   "status": "ok",
+   "usd": 0.0001953
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_98 in Colorado (scope_558) because it has the lower cost per fulfilled first app order, $5.1 against ad_97's $3.89 is not the case; ad_97 has the lower value at $3.89 but misses the seven-day uninstall limit of 10 at 11, so it is not funded. ad_98 meets the limit at 8 and is the only eligible creative. No budget is left unallocated."
+ },
+ "key": "f7e3d9f2ed232232906465d794f08316df3854cdba0a27932149966b492aa06d",
+ "label": "writer:case_453",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 930,
+  "output_tokens": 179
+ },
+ "usd": 0.0001953
+}

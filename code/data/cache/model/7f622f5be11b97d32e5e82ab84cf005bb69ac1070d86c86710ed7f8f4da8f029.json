@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1735,
+   "output_tokens": 676,
+   "status": "ok",
+   "usd": 0.0207462
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_127",
+    "finding": "arm_01 had 19 outcomes on $599.76 ($31.57 each) with a 7.35% number transfer failure rate (25/340). arm_02 had 26 outcomes on $599.76 ($23.07 each) with a 6.45% rate (24/372). Both arms meet the <=10% limit. Only the CTA label differed, with copy, media, audience, market, placement and spend held fixed, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "All $145 goes to ad_196 in Dallas–Fort Worth, judged on cost per outcome ($31.57 from 19 outcomes) with a 7.35% number transfer failure rate that meets the <=10% limit. ad_197 is not funded per the placement note that a higher-scoring candidate wins, though its 6.45% failure rate meets the limit. No budget is unallocated. Next test: ad_196 with a cut opening on the 00:04–00:05 segment, keeping audience, placement, offer, CTA and spend per arm fixed, and switching only if cost per outcome drops with failures at or below 10%."
+ },
+ "key": "7f622f5be11b97d32e5e82ab84cf005bb69ac1070d86c86710ed7f8f4da8f029",
+ "label": "writer:case_127",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1735,
+  "output_tokens": 676
+ },
+ "usd": 0.0207462
+}

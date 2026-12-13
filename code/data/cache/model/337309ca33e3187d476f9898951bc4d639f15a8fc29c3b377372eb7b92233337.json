@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 781,
+   "output_tokens": 125,
+   "status": "ok",
+   "usd": 0.00014578000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose claims ad_999 is funded with $182 in the Northeast, but the plan only allocates $145 to ad_113 in scope_581 and funds no ad_999.",
+   "Prose says ad_113 earns the full $145 and is the only funded ad context implies ad_999 funding, which contradicts the single allocation in the plan data."
+  ]
+ },
+ "key": "337309ca33e3187d476f9898951bc4d639f15a8fc29c3b377372eb7b92233337",
+ "label": "evaluator:case_497:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 781,
+  "output_tokens": 125
+ },
+ "usd": 0.00014578000000000003
+}

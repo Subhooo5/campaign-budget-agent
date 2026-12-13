@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1249,
+   "output_tokens": 816,
+   "status": "ok",
+   "usd": 0.021602200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_75",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see it on your route.\"",
+   "reason": "ad_75 already leads at $5.01 per attended test drive, and a direct booking ask like ad_77's CTA may move more readers from browsing to an attended drive.",
+   "reference": "Book Now",
+   "reference_source": "ad_77"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $155 goes to ad_75 in Greater London: it has the lower confirmed cost per attended eligible Kangoo E-Tech test drive, $5.01 against $6.83 for ad_76, and passes the dealer no-show check at 14.29% against the 18% limit. ad_76 also passes the limit at 14.06% but costs more per outcome, so it gets no budget this round, and no budget is left unallocated. The Ford Pro UK ads are ideas only and are not a comparable benchmark, so they cannot set an engagement target."
+ },
+ "key": "aa832becea2f25570585817444513687699dc528c719c81a35ce132bd6fc819b",
+ "label": "writer:case_371",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1249,
+  "output_tokens": 816
+ },
+ "usd": 0.021602200000000002
+}

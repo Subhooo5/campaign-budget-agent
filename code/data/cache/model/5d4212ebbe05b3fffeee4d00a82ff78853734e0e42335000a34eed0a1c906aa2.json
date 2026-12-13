@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 869,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.0001742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 goes to ad_58 in US Eastern (scope_347), since it has the lowest cost_per_outcome at 4.36 with a two_channel_publication_failure_rate of 9.38 percent, which meets the 12 percent limit. Nothing is left unfunded or unallocated, and no other market or ad was funded in this case."
+ },
+ "key": "5d4212ebbe05b3fffeee4d00a82ff78853734e0e42335000a34eed0a1c906aa2",
+ "label": "writer:case_65",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 869,
+  "output_tokens": 149
+ },
+ "usd": 0.0001742
+}

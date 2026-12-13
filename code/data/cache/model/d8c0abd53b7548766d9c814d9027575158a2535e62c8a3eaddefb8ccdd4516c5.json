@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1157,
+   "output_tokens": 987,
+   "status": "ok",
+   "usd": 0.000622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_75 with 78 USD and ad_76 with 77 USD in Greater London, using all 155 USD with 0 USD unallocated, and nothing is left unfunded. Ad_76 has a confirmed cost per outcome of 12.11 USD from 44 qualifying outcomes, and its dealer no-show rate of 15.93 meets the limit of 18. Ad_75 has 0 qualifying outcomes and no available cost per outcome, though its dealer no-show rate of 15.57 also meets the limit. The proposed ad_75 edit comparison has not been run, so no creative change or single-element credit can be committed yet."
+ },
+ "key": "d8c0abd53b7548766d9c814d9027575158a2535e62c8a3eaddefb8ccdd4516c5",
+ "label": "writer:case_172",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1157,
+  "output_tokens": 987
+ },
+ "usd": 0.000622
+}

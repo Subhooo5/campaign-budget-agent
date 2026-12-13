@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $50 is funded for ad_85 in Hyderabad (scope_124), since it is the only allocation and unallocated budget is $0. Its cost per outcome is $4 across 10 qualifying outcomes on $40 spend, and its first order delivery failure rate of 4 percent meets the limit of 10 percent. No other ads or markets are funded, and no budget is held back."
+ },
+ "key": "32e7edbfcfe159a2415161babd0ec71a5e0bed13c0b77112158a2993d76837b0",
+ "label": "writer:case_33",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 161
+ },
+ "usd": 0.00021240000000000004
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 941,
+   "output_tokens": 240,
+   "status": "parse_error",
+   "usd": 0.00022690000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1224,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.0002267
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD is funded in Greater London for ad_21, the arm with the lower cost per outcome at 8.03 USD against 126 qualifying outcomes, and it meets the rejected eligible area claim rate limit of 8 percent at 4 percent. Nothing is left unallocated (0 USD) and no budget is held back as an exclusion. Whether Lindt can set an engagement target is outside what these facts show, so no target is proposed."
+ },
+ "key": "760f186f1f6340e68950f66b2305c5e388c97b9b028962c6befa817c8698e2bc",
+ "label": "writer:case_229",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1224,
+  "output_tokens": 183
+ },
+ "usd": 0.0002267
+}

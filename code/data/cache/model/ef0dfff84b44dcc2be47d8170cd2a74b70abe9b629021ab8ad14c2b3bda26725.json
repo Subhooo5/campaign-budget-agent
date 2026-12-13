@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 978,
+   "output_tokens": 209,
+   "status": "parse_error",
+   "usd": 0.00021510000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1230,
+   "output_tokens": 155,
+   "status": "ok",
+   "usd": 0.0002133
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 goes to ad_101 in Los Angeles because it has the lower cost per fulfilled paid featured-drink order (5.62) and meets the paid pickup cancellation limit at 6 percent against the 8 percent cap. ad_102 is not funded because its cancellation rate of 9 percent misses the limit, so no budget is left unallocated."
+ },
+ "key": "ef0dfff84b44dcc2be47d8170cd2a74b70abe9b629021ab8ad14c2b3bda26725",
+ "label": "writer:case_141",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1230,
+  "output_tokens": 155
+ },
+ "usd": 0.0002133
+}

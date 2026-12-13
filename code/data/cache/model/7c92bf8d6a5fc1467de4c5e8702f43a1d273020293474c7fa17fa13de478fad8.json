@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "CHAGEE logo",
+     "takeaway cup with black lid",
+     "cup with honeycomb and floral pattern",
+     "polaroid-style photo frames",
+     "handwritten annotation arrows"
+    ],
+    "on_screen_text": [
+     "CHAGEE",
+     "velvety, full-bodied, smooth",
+     "CHAGEE",
+     "tiramisu Base",
+     "Da Hong Pao tea",
+     "tea'ramisu Da Hong Pao",
+     "Milk tea"
+    ],
+    "people": [],
+    "setting": "studio brown backdrop on white lace background"
+   }
+  ]
+ },
+ "key": "7c92bf8d6a5fc1467de4c5e8702f43a1d273020293474c7fa17fa13de478fad8",
+ "label": "media:media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 191
+ },
+ "usd": 0.00014743000000000002
+}

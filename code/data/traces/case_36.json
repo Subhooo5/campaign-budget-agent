@@ -1,0 +1,46 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_36",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11.",
+   "source": "case_36",
+   "template": "contribution_terms"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_09",
+   "rank": -3.594820384294068,
+   "scope": "scope_1379"
+  },
+  {
+   "ad": "ad_11",
+   "rank": -3.1771094402673343,
+   "scope": "scope_1379"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-16",
+  "brief": "campaign_02",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2372",
+   "delivery_2373"
+  ],
+  "scopes": [
+   "scope_1379"
+  ]
+ },
+ "shared_cap_used": null
+}

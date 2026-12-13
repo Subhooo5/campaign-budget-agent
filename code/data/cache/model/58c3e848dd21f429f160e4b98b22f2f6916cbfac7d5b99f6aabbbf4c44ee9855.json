@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 765,
+   "output_tokens": 128,
+   "status": "ok",
+   "usd": 0.00014568
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says ad_12 receives $116 of a $130 budget, but the plan data does not state a $130 budget; the allocation is $116 and unallocated is $14, which would imply $130 total, so this is consistent arithmetically, but the prose claim that ad_13 is not booked is consistent with plan data. No contradiction found on that point."
+  ]
+ },
+ "key": "58c3e848dd21f429f160e4b98b22f2f6916cbfac7d5b99f6aabbbf4c44ee9855",
+ "label": "evaluator:case_477",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 765,
+  "output_tokens": 128
+ },
+ "usd": 0.00014568
+}

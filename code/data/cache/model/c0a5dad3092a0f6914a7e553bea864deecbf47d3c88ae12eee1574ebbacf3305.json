@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 754,
+   "output_tokens": 285,
+   "status": "ok",
+   "usd": 0.00022308
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says the plan funds ad_75 with 139 of the 155 budget; allocation is 139 and unallocated is 16, so total 155 is consistent, but the prose claim that ad_76 is 'not funded because only one block can be booked' is not contradicted by data; however the prose claims ad_75 metric value 15.66 meets ceiling 18, which matches data.",
+   "Prose states the 'dealer_no_show_rate ceiling of 18 at 15.66' for ad_75 and '15.31' for ad_76, both matching plan data; no contradiction found there.",
+   "Prose claims 'No ads are listed as excluded' while the plan data lists ad_76 with meets_limit true and no allocation; this is an omission-level statement about exclusions rather than a verifiable contradiction, so no issue is raised."
+  ]
+ },
+ "key": "c0a5dad3092a0f6914a7e553bea864deecbf47d3c88ae12eee1574ebbacf3305",
+ "label": "evaluator:case_586",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 754,
+  "output_tokens": 285
+ },
+ "usd": 0.00022308
+}

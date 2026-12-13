@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1142,
+   "output_tokens": 511,
+   "status": "ok",
+   "usd": 0.0003825
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_166",
+   "element": "first sentence of the copy",
+   "proposed_change": "Check participating retailers for the featured multipack before the holidays.",
+   "reason": "The copy is not in the facts as a tested change with numbers, so the proposed wording is left as the existing line pending its secondary result of 3.98 cost per outcome.",
+   "reference": "Check participating retailers for the featured multipack before the holidays."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_561",
+    "finding": "arm_01 had 98 outcomes on $641.41 spend ($6.54 each) and a 7.29% stock related cancellation rate (49/672), which meets the <=8% limit. arm_02 had 161 outcomes on $641.41 ($3.98 each), but its secondary result is pending, so it cannot yet be confirmed against the limit. The only varied element was the ad copy, with the CTA, media asset, audience, language setting, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "The full $145 budget goes to ad_67 in Greater London because it is the only arm that meets the secondary limit: its cost per fulfilled featured multipack order is $6.54 with a stock related cancellation rate of 7.29%, against a limit of <=8%. ad_166 is not funded because its secondary result was still pending at the cutoff, so it cannot be confirmed against the limit. No budget is left unallocated."
+ },
+ "key": "b624a4139a850fa2c3cca03d3953ffd380acb778a6f9f59c86e00c938ac01dc7",
+ "label": "writer:case_561",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1142,
+  "output_tokens": 511
+ },
+ "usd": 0.0003825
+}

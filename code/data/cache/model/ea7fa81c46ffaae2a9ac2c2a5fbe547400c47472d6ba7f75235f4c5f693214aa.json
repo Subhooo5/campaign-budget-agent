@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 877,
+   "output_tokens": 206,
+   "status": "parse_error",
+   "usd": 0.0002035
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1126,
+   "output_tokens": 153,
+   "status": "ok",
+   "usd": 0.00020190000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_113 in the Northeast (scope_581), which has the lower cost per outcome at 4.48 USD against 6.08 USD for ad_114 and meets the post-publish verification failure limit of 10 percent at 10 percent. No budget is left unallocated and no ad is excluded, since the facts list nothing as not funded."
+ },
+ "key": "ea7fa81c46ffaae2a9ac2c2a5fbe547400c47472d6ba7f75235f4c5f693214aa",
+ "label": "writer:case_497",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1126,
+  "output_tokens": 153
+ },
+ "usd": 0.00020190000000000003
+}

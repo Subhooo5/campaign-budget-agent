@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_139",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run the assigned steps and confirm the result is verified in your practice organization.",
+   "reason": "ad_139 meets the 6.0 percent verification limit at 5.0 percent, so the test checks whether clearer verification wording lowers the 4.21 USD cost per outcome without raising the failure rate.",
+   "reference": "Run the assigned steps and check the result in your practice organization."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Northeast funds ad_139 with 90 USD because it has the lower cost per outcome at 4.21 USD and meets the workflow verification limit at 5.0 percent against a 6.0 percent limit. ad_142 is not funded because its verification failure rate of 8.33 percent misses the limit. The 60 USD unallocated budget is available for the proposed one-element test on ad_139, which has an estimated cost of 50 USD and so fits within the 60 USD available for testing."
+ },
+ "key": "fd9e04e97b33f8a741b313af7710922c70eca4d67cb6416d3bf942ed32fbe3a3",
+ "label": "writer:case_636",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 1360
+ },
+ "usd": 0.0008106999999999999
+}

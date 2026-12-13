@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1045,
+   "output_tokens": 214,
+   "status": "ok",
+   "usd": 0.0087462
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Not all of it: ad_68 receives 72 USD in Greater London because it has a confirmed cost_per_outcome of 8.6 USD from 13 qualifying outcomes, and its stock_related_cancellation_rate of 5.41 percent meets the 8 percent limit. ad_67 is not funded because its outcome was pending at the cutoff, even though its cancellation rate of 6.25 percent meets the limit. The remaining 73 USD of the 145 USD budget stays unallocated because no other confirmed option qualifies today."
+ },
+ "key": "cd508021c64fdab4d87bfc59af3be4ddb9d27e03eec7e7d936510a089e7f6cee",
+ "label": "writer:case_498",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1045,
+  "output_tokens": 214
+ },
+ "usd": 0.0087462
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 926,
+   "output_tokens": 260,
+   "status": "parse_error",
+   "usd": 0.00023540000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1229,
+   "output_tokens": 201,
+   "status": "ok",
+   "usd": 0.00023620000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget goes to ad_98 in Colorado under scope_1141, the only allocation in the plan. ad_98 is funded because its cost per outcome is 4.5 USD (114 qualifying outcomes) and its seven-day uninstall rate of 7.02 percent meets the 10 percent limit. ad_97 is not funded because no allocation was made for it, and no comparison was run to show that moving the first-order cue earlier reduces low-intent installs. No budget is left unallocated."
+ },
+ "key": "6a708218af6b7d0033fa92d67120cce89620f477a7c34824a2b47f495fdd7880",
+ "label": "writer:case_157",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1229,
+  "output_tokens": 201
+ },
+ "usd": 0.00023620000000000002
+}

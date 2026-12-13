@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1090,
+   "output_tokens": 217,
+   "status": "parse_error",
+   "usd": 0.00023030000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1350,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00023380000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $135 budget is funded to ad_101 in Los Angeles, which has the higher primary net_value of 359.8 USD among the two reservation options and meets the paid_pickup_cancellation_rate limit of 8 percent with a value of 6.19. The ad_102 option was not funded because its primary net_value of 240.8 is lower, although it also meets the limit at 5.88. No budget is left unallocated."
+ },
+ "key": "f240af5604d47f823d529a159822ad307abf100812663371b1a655a63d4f46ab",
+ "label": "writer:case_59",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1350,
+  "output_tokens": 172
+ },
+ "usd": 0.00023380000000000002
+}

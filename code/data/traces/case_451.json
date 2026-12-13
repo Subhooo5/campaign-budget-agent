@@ -1,0 +1,69 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_451",
+ "creative_gate": [
+  {
+   "ad": "ad_50",
+   "matched": [
+    "cozy-cottage (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "unboxing gift-focused"
+   ]
+  },
+  {
+   "ad": "ad_51",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "cozy-cottage",
+    "unboxing gift-focused"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy.",
+   "source": "case_451",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_51",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1294"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_50",
+   "rank": -2.1816664812548674,
+   "scope": "scope_1294"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-12-18",
+  "brief": "campaign_11",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2256",
+   "delivery_2257",
+   "delivery_2258"
+  ],
+  "scopes": [
+   "scope_1294",
+   "scope_1295"
+  ]
+ },
+ "shared_cap_used": null
+}

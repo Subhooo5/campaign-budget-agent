@@ -1,0 +1,342 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "group chat message card",
+     "text bubble \"Anyone take my Thu close?\"",
+     "text bubble \"Running 10 late\"",
+     "text bubble \"Off Fri-Mon?\""
+    ],
+    "on_screen_text": [
+     "Still",
+     "Damson & Rye crew · 10",
+     "Maya",
+     "Anyone take my Thu close?",
+     "Sam",
+     "Running 10 late",
+     "Priya",
+     "Off Fri–Mon?"
+    ],
+    "people": [
+     "Maya avatar",
+     "Sam avatar",
+     "Priya avatar"
+    ],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "group chat message card",
+     "text bubble \"Anyone take my Thu close?\"",
+     "text bubble \"Running 10 late\"",
+     "text bubble \"Off Fri-Mon?\""
+    ],
+    "on_screen_text": [
+     "Still",
+     "Damson & Rye crew · 10",
+     "Maya",
+     "Anyone take my Thu close?",
+     "Sam",
+     "Running 10 late",
+     "Priya",
+     "Off Fri–Mon?"
+    ],
+    "people": [
+     "Maya avatar",
+     "Sam avatar",
+     "Priya avatar"
+    ],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "AI prompt input box",
+     "plus button",
+     "voice button",
+     "send button"
+    ],
+    "on_screen_text": [
+     "Still sorting shifts in the group chat?",
+     "Ask Lovable..."
+    ],
+    "people": [],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "AI prompt input box",
+     "plus button",
+     "voice button",
+     "send button"
+    ],
+    "on_screen_text": [
+     "Still sorting shifts in the group chat?",
+     "Create"
+    ],
+    "people": [],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "AI prompt input box",
+     "plus button",
+     "voice button",
+     "send button"
+    ],
+    "on_screen_text": [
+     "Still sorting shifts in the group chat?",
+     "Create a shared shift schedule with attendance"
+    ],
+    "people": [],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [
+     "Check in",
+     "Decline",
+     "Approve"
+    ],
+    "frame_index": 5,
+    "objects": [
+     "weekly shift schedule card",
+     "Today panel",
+     "Time off panel",
+     "Check in button",
+     "Decline button",
+     "Approve button"
+    ],
+    "on_screen_text": [
+     "Damson & Rye",
+     "Shifts",
+     "Shared with 10",
+     "This week",
+     "Thu, Nov 12 to Sun, Nov 15",
+     "Crew",
+     "Thu 12",
+     "Today",
+     "Fri 13",
+     "Sat 14",
+     "Sun 15",
+     "Maya Chen",
+     "Shift lead",
+     "6a–1p",
+     "Open",
+     "10a–4p",
+     "Mid",
+     "3–10p",
+     "Close",
+     "Leo Ramos",
+     "Barista",
+     "9a–3p",
+     "Mid",
+     "Sam Whitfield",
+     "10a–4p",
+     "7a–2p",
+     "Open",
+     "Priya Nair",
+     "Front of house",
+     "6a–1p",
+     "10a–4p",
+     "3–10p",
+     "Today",
+     "1 of 2 in",
+     "Priya Nair",
+     "6a–1p",
+     "In 5:58a",
+     "Sam Whitfield",
+     "9a–3p",
+     "Check in",
+     "Time off",
+     "1 request",
+     "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+     "Decline",
+     "Approve"
+    ],
+    "people": [
+     "Maya Chen shift lead",
+     "Leo Ramos barista",
+     "Sam Whitfield barista",
+     "Priya Nair front of house"
+    ],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [
+     "Check in",
+     "Decline",
+     "Approve"
+    ],
+    "frame_index": 6,
+    "objects": [
+     "weekly shift schedule card",
+     "Today panel",
+     "Time off panel",
+     "Check in button",
+     "mouse cursor"
+    ],
+    "on_screen_text": [
+     "Damson & Rye",
+     "Shifts",
+     "Shared with 10",
+     "This week",
+     "Thu, Nov 12 to Sun, Nov 15",
+     "Crew",
+     "Thu 12",
+     "Today",
+     "Fri 13",
+     "Sat 14",
+     "Sun 15",
+     "Maya Chen",
+     "Shift lead",
+     "6a–1p",
+     "Open",
+     "10a–4p",
+     "Mid",
+     "10a–4p",
+     "Leo Ramos",
+     "Barista",
+     "3–10p",
+     "Close",
+     "6a–1p",
+     "Open",
+     "3–10p",
+     "Sam Whitfield",
+     "9a–3p",
+     "Mid",
+     "10a–4p",
+     "7a–2p",
+     "Open",
+     "Priya Nair",
+     "Front of house",
+     "6a–1p",
+     "Open",
+     "10a–4p",
+     "3–10p",
+     "Close",
+     "10a–4p",
+     "Today",
+     "1 of 2 in",
+     "Priya Nair",
+     "6a–1p",
+     "In 5:58a",
+     "Sam Whitfield",
+     "9a–3p",
+     "Check in",
+     "Time off",
+     "1 request",
+     "Priya Nair",
+     "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+     "Decline",
+     "Approve"
+    ],
+    "people": [
+     "Maya Chen shift lead",
+     "Leo Ramos barista",
+     "Sam Whitfield barista",
+     "Priya Nair front of house"
+    ],
+    "setting": "dark gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 7,
+    "objects": [
+     "weekly shift schedule card",
+     "Today panel",
+     "Time off panel",
+     "Off Leave tags",
+     "Approved badge"
+    ],
+    "on_screen_text": [
+     "One schedule the whole team can see",
+     "Damson & Rye",
+     "Shifts",
+     "Shared with 10",
+     "This week",
+     "Thu, Nov 12 to Sun, Nov 15",
+     "Crew",
+     "Thu 12",
+     "Today",
+     "Fri 13",
+     "Sat 14",
+     "Sun 15",
+     "Maya Chen",
+     "Shift lead",
+     "6a–1p",
+     "Open",
+     "10a–4p",
+     "Mid",
+     "Leo Ramos",
+     "Barista",
+     "3–10p",
+     "Close",
+     "3–10p",
+     "Close",
+     "6a–1p",
+     "Open",
+     "3–10p",
+     "Close",
+     "Sam Whitfield",
+     "Barista",
+     "9a–3p",
+     "Mid",
+     "10a–4p",
+     "Mid",
+     "7a–2p",
+     "Open",
+     "Priya Nair",
+     "Front of house",
+     "6a–1p",
+     "Open",
+     "Off",
+     "Leave",
+     "Off",
+     "Leave",
+     "Off",
+     "Leave",
+     "Today",
+     "2 of 2 in",
+     "Priya Nair",
+     "6a–1p",
+     "In 5:58a",
+     "Sam Whitfield",
+     "9a–3p",
+     "In 9:10a",
+     "Time off",
+     "All caught up",
+     "Priya Nair",
+     "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+     "Approved"
+    ],
+    "people": [
+     "Maya Chen shift lead",
+     "Leo Ramos barista",
+     "Sam Whitfield barista",
+     "Priya Nair front of house"
+    ],
+    "setting": "dark gradient background"
+   }
+  ]
+ },
+ "key": "6cb4f89753053611b119b7388fc77d7f4680d6017a8d8b4e398983ab1b044e01",
+ "label": "media:media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 5434,
+  "output_tokens": 2005
+ },
+ "usd": 0.00155543
+}

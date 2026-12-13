@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 904,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00021620000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1173,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00021710000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget is allocated to ad_81 in Atlanta (scope_372), chosen on its cost_per_outcome of 5.43 USD across 21 qualifying outcomes, and its substitution_rate of 7.89 percent meets the limit of 10 percent or less. ad_82 is not funded and no other option is named in the facts, so the unallocated budget is 0 and the full $160 can be committed today."
+ },
+ "key": "febe5379358b0a72c7becd8965e6d30e3a21936f61a09786a0c77d032c252838",
+ "label": "writer:case_114",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1173,
+  "output_tokens": 174
+ },
+ "usd": 0.00021710000000000002
+}

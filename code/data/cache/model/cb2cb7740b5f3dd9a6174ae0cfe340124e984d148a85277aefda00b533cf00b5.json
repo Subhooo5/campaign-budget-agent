@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 927,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.0001835
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_93 in New York with $62 of the $125 budget, chosen on cost per outcome (6.15) with the return rate at 7.64 percent, under the 10 percent limit. ad_92 in California is not funded because its ad limit is $0. The remaining $63 is unallocated because the facts give no comparison or eligible scope to justify placing it."
+ },
+ "key": "cb2cb7740b5f3dd9a6174ae0cfe340124e984d148a85277aefda00b533cf00b5",
+ "label": "writer:case_514",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 927,
+  "output_tokens": 156
+ },
+ "usd": 0.0001835
+}

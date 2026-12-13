@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1430,
+   "output_tokens": 366,
+   "status": "ok",
+   "usd": 0.0003388
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_241",
+    "finding": "arm_01 had 68 qualifying outcomes on 558.46 spend (8.21 each) with a 5.56 percent failed guide delivery rate (20 of 360), meeting the limit of 8 or below. arm_02 had 92 qualifying outcomes on 558.46 spend (6.07 each) with a 5.88 percent failed guide delivery rate (17 of 289), also meeting the limit. The only varied element was the media asset, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "The budget of 140 is unallocated because the allocations list is empty and the placement note for scope_1186 shows no candidate with the required elements. Ad_210 is excluded for the Financial Services label, and ad_211 lacks the placement note requirement, so neither is funded. The completed media asset comparison shows ad_210 at 6.07 cost per outcome versus 8.21 for ad_211, with both meeting the 8 percent failed guide delivery limit."
+ },
+ "key": "e97ebc9864d34215089469524b119f3b26b9dfed7d880cf59df8b1f2dc525ea0",
+ "label": "writer:case_241",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1430,
+  "output_tokens": 366
+ },
+ "usd": 0.0003388
+}

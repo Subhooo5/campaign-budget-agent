@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1192,
+   "output_tokens": 544,
+   "status": "ok",
+   "usd": 0.000404
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_187",
+   "element": "first sentence of the copy",
+   "proposed_change": "Verify the assigned workflow result before finishing the exercise.",
+   "reason": "The opening verification line is the only element that differed between the arms, and arm_02 reached 120 outcomes at 3.55 USD each versus 65 outcomes at 6.55 USD for arm_01.",
+   "reference": "Verify the assigned workflow result before finishing the exercise."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_355",
+    "finding": "arm_01 (ad_139 copy) produced 65 outcomes on 425.85 USD spend (6.55 USD each) with a 10.87 percent workflow verification failure rate (30 of 276), which meets the 12 percent limit. arm_02 (ad_187 copy with the verification opening line) produced 120 outcomes on 425.85 USD (3.55 USD each) with a 10.48 percent failure rate (55 of 525), which also meets the limit. Only the ad copy varied, so the cost difference can be credited to the opening line; the CTA, media, audience, market, placement and spend were held fixed."
+   }
+  ],
+  "rationale": "The full $130 is funded for ad_187 in the Northeast (scope_248) because it has the lower cost per outcome, 3.55 USD against 6.55 USD for ad_139, and both arms meet the workflow verification failure limit of 12 percent or less. No budget is left unallocated and no ads are excluded. The opening-line difference is credited to the ad copy because it was the only element varied."
+ },
+ "key": "007d243d9d8899a5aa79cf964ac3330b4a791ded16c6149f105258bc2e4b5314",
+ "label": "writer:case_355",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1192,
+  "output_tokens": 544
+ },
+ "usd": 0.000404
+}

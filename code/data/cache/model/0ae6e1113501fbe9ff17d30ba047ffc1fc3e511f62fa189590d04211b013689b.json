@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1243,
+   "output_tokens": 436,
+   "status": "parse_error",
+   "usd": 0.0003551
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1722,
+   "output_tokens": 318,
+   "status": "ok",
+   "usd": 0.00034400000000000007
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_139",
+   "element": "second sentence of the copy",
+   "proposed_change": "Run the assigned steps and verify that the output matches the expected result in your practice organization.",
+   "reason": "The proposed test asks whether a verification cue improves completed runs, and the 12 percent limit applies to the verification failure rate in the same ad.",
+   "reference": "Run the assigned steps and check the result in your practice organization."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The $130 is fully allocated: $75 goes to ad_139 in the Northeast and $55 to ad_140 on the West Coast, with cost per outcome as the primary metric. Both ads meet the workflow verification failure limit of 12 (ad_139 at 9.15, ad_140 at 8.93). Nothing is left unallocated and nothing is unfunded. The proposed cue test is awaiting approval, so it is not yet running."
+ },
+ "key": "0ae6e1113501fbe9ff17d30ba047ffc1fc3e511f62fa189590d04211b013689b",
+ "label": "writer:case_500",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1722,
+  "output_tokens": 318
+ },
+ "usd": 0.00034400000000000007
+}

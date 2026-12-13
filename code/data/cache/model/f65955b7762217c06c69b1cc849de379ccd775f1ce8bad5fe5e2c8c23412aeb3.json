@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1058,
+   "output_tokens": 210,
+   "status": "ok",
+   "usd": 0.0087182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $120 budget, $60 goes to ad_47 in West Coast, which has a confirmed cost per outcome of $8.28 per unique confirmed AI factory guide download and a failed guide delivery rate of 5.73%, within the 8% limit. ad_46 in Northeast is not funded because its ad limit is $0, even though its cost per outcome of $5.52 and failed delivery rate of 5.56% would otherwise qualify. The remaining $60 stays unallocated because no other eligible ad or market can use it."
+ },
+ "key": "f65955b7762217c06c69b1cc849de379ccd775f1ce8bad5fe5e2c8c23412aeb3",
+ "label": "writer:case_148",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1058,
+  "output_tokens": 210
+ },
+ "usd": 0.0087182
+}

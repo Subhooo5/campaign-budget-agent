@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 951,
+   "output_tokens": 230,
+   "status": "parse_error",
+   "usd": 0.00022290000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1224,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.0002222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 160 USD is funded in California for ad_41, the only allocation, because it has the lower cost per outcome at 6.92 USD against the objective. Its eligible Fold8 return rate of 7.69 percent meets the secondary limit of 10 percent or less. Nothing is unfunded and no budget is left unallocated. The request about Google Pixel targets is outside these facts and cannot be answered from them."
+ },
+ "key": "526eefdd32c6bbfbb4b664d701cfe2419aec5e96cb9d427272230f3caf81305f",
+ "label": "writer:case_283",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1224,
+  "output_tokens": 174
+ },
+ "usd": 0.0002222
+}

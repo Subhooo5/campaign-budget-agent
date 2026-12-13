@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1323,
+   "output_tokens": 359,
+   "status": "ok",
+   "usd": 0.00032460000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_412",
+    "finding": "arm_01 produced 104 outcomes at $8.46 each with an 8.73% seven day uninstall rate (88 of 1008), which meets the 10% limit. arm_02 produced 192 outcomes at $4.58 each with an 8.89% seven day uninstall rate (64 of 720), which also meets the limit. The arms differed only in ad copy, with CTA, media, audience, placement, market and spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $130 goes to ad_146 in Seattle, the only funded allocation, because it has the lower cost per outcome of $4.58 against $8.46 for ad_13 and both meet the seven day uninstall limit of 10%. Nothing is left unfunded and no budget is held back. The completed comparison isolates the ad copy, but the facts do not show a caption lift test, so the opening cannot be credited to that copy beyond the arm results."
+ },
+ "key": "ac24db3fa3f1fd849f124c535b7aeaf10c0c3b81cccdb3f63b4dc3a68d3a1628",
+ "label": "writer:case_412",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1323,
+  "output_tokens": 359
+ },
+ "usd": 0.00032460000000000003
+}

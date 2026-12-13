@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1237,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.016183
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_09 in Twin Cities, so the Apple Watch ad should lead. ad_09 has the higher confirmed net value of $4819.36 versus $4259.36 for ad_11, and its late gift fulfillment rate of 3.61% is within the 6% limit (ad_11 is also within it at 3.85%). The plan uses the confirmed net values in the facts rather than recalculating from the per-unit terms in the request. No ad is excluded, and $0 remains unallocated."
+ },
+ "key": "f868e4cea8cb6319f9b05b57d00b0b47139b83729e278ac6a0197f903d93f941",
+ "label": "writer:case_36",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1237,
+  "output_tokens": 204
+ },
+ "usd": 0.016183
+}

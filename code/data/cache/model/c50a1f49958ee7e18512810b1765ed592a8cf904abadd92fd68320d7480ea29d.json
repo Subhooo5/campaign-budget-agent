@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartphone held in hand",
+     "white cube platform",
+     "Puma logo graphic"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in black and white track jacket holding phone, leaning on white cube"
+    ],
+    "setting": "studio with purple lighting"
+   }
+  ]
+ },
+ "key": "c50a1f49958ee7e18512810b1765ed592a8cf904abadd92fd68320d7480ea29d",
+ "label": "media:media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 107
+ },
+ "usd": 9.443e-05
+}

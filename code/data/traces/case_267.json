@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_267",
+ "creative_gate": [
+  {
+   "ad": "ad_46",
+   "matched": [
+    "guide (copy)"
+   ],
+   "score": 1,
+   "unmatched": [
+    "cost",
+    "capacity",
+    "sizing"
+   ]
+  },
+  {
+   "ad": "ad_47",
+   "matched": [
+    "cost (copy)",
+    "capacity (copy)",
+    "sizing (copy)",
+    "guide (copy)"
+   ],
+   "score": 4,
+   "unmatched": []
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use cost and capacity sizing guide message.",
+   "source": "case_267",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_46",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1194"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_47",
+   "rank": 3.875333333333333,
+   "scope": "scope_1194"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-08-21",
+  "brief": "campaign_10",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2119",
+   "delivery_2120",
+   "delivery_2121"
+  ],
+  "scopes": [
+   "scope_1194",
+   "scope_1195"
+  ]
+ },
+ "shared_cap_used": null
+}

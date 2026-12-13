@@ -1,0 +1,88 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_93",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The trade-in slot is cleared for the light silver device hero.",
+   "source": "ad-limit_899",
+   "template": "l_req_slot_cleared"
+  },
+  {
+   "sentence": "The trade-in slot is cleared for the light silver device hero.",
+   "source": "ad-limit_901",
+   "template": "l_req_slot_cleared"
+  },
+  {
+   "sentence": "A silver-device front-and-back render is not approved for this reservation.",
+   "source": "ad-limit_903",
+   "template": "l_req_not_approved"
+  },
+  {
+   "sentence": "A silver-device front-and-back render is not approved for this reservation.",
+   "source": "ad-limit_904",
+   "template": "l_req_not_approved"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_215",
+   "reason": "placement note excludes silver-device front-and-back render (tag objects)",
+   "scope": "scope_1108"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_214",
+   "excluded_reason": null,
+   "log": [],
+   "matched_required": 0,
+   "scope": "scope_1108"
+  },
+  {
+   "ad": "ad_215",
+   "excluded_reason": "placement note excludes silver-device front-and-back render (tag objects)",
+   "log": [
+    "excluded present: silver-device front-and-back render (tag objects)"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1108"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_214",
+   "rank": 9.507027027027027,
+   "scope": "scope_1108"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_899",
+   "ad-limit_901",
+   "ad-limit_903",
+   "ad-limit_904"
+  ],
+  "as_of": "2026-11-06",
+  "brief": "campaign_08",
+  "comparisons": [
+   "ab-test_93"
+  ],
+  "deliveries": [
+   "delivery_1998",
+   "delivery_1999",
+   "delivery_2000"
+  ],
+  "scopes": [
+   "scope_1108",
+   "scope_1109"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "purple chrome balloons",
+     "gold chrome balloons",
+     "balloon bunch",
+     "balloon strings"
+    ],
+    "on_screen_text": [
+     "s-100891401"
+    ],
+    "people": [],
+    "setting": "plain white background"
+   }
+  ]
+ },
+ "key": "e87385097d2d105700ba594e137ff6def858c22c38323ba4312083176e839f67",
+ "label": "media:media/meesho/returning-shopper-offer-1452758810354364.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 351,
+  "output_tokens": 93
+ },
+ "usd": 0.0018226
+}

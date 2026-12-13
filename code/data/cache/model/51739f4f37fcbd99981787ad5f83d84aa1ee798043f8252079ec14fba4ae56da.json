@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1517,
+   "output_tokens": 405,
+   "status": "ok",
+   "usd": 0.0144542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_454",
+    "finding": "arm_01 produced 100 outcomes on $703.52 ($7.04 each) with a 5.97% invalid estimate rate (32/536). arm_02 produced 74 outcomes on $703.52 ($9.51 each) with a 4.76% invalid estimate rate (24/504). Both arms meet the <=8% limit. Only the media asset differed, while copy, CTA, audience, market, placement and spend were held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "Nothing is funded today: both California ads, ad_214 and ad_215, are not funded in scope_1299 because the placement note requirement is not shown, and no candidate shows the required elements. On the primary metric ad_215 led at $7.04 per outcome versus $9.51 for ad_214, and both met the <=8% invalid estimate limit (5.97% and 4.76%). The full $155 stays unallocated until a creative shows the required placement note. The proposed follow-up tests one edited element of ad_214 with audience, placement, offer, CTA and spend per arm held fixed."
+ },
+ "key": "51739f4f37fcbd99981787ad5f83d84aa1ee798043f8252079ec14fba4ae56da",
+ "label": "writer:case_454",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1517,
+  "output_tokens": 405
+ },
+ "usd": 0.0144542
+}

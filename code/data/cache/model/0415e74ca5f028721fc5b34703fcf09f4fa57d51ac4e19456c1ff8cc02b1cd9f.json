@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1417,
+   "output_tokens": 519,
+   "status": "parse_error",
+   "usd": 0.00041400000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1979,
+   "output_tokens": 185,
+   "status": "ok",
+   "usd": 0.0003032
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 125 USD budget goes to ad_135 in the Northeast under scope_1058, the only funded allocation, because it has the lowest cost_per_outcome among the qualified arms there at 3.71 USD and meets the first_exercise_test_failure_rate limit of 12 percent at 10.34. Scope_1059 received no allocation because it has no room under the scope cap, so both ads there are unfunded. Unallocated budget is 0 USD."
+ },
+ "key": "0415e74ca5f028721fc5b34703fcf09f4fa57d51ac4e19456c1ff8cc02b1cd9f",
+ "label": "writer:case_611",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1979,
+  "output_tokens": 185
+ },
+ "usd": 0.0003032
+}

@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 goes to ad_27: $74 in United States and $86 in Canada. It has the lowest cost per outcome among ads meeting the guide_delivery_failure_rate limit of 7 percent or less: 2.83 USD in United States and 2.84 USD in Canada. The facts give no single combined cost-per-download figure, so I do not offer one, nor any form-submission comparison. ad_24, ad_25 and ad_26 are unfunded because their secondary results miss the limit or were pending. No budget is left unallocated."
+ },
+ "key": "fe64c5c79411fab0ed12548fb17f1a40a7ee0261ed0c16caf8a506314a1a97be",
+ "label": "writer:case_06",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1280,
+  "input_tokens": 2578,
+  "output_tokens": 212
+ },
+ "usd": 0.010476
+}

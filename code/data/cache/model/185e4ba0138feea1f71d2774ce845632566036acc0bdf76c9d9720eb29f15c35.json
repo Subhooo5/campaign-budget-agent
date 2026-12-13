@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 812,
+   "output_tokens": 304,
+   "status": "ok",
+   "usd": 0.00023838
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says all 125.0 USD goes to ad_11 and the budget is 125.0 USD, which matches allocation_usd 125, but the prose says 0.0 USD unallocated while the plan shows unallocated_budget_usd as \"0\"; this is consistent. However, the prose says ad_11 and ad_09 are both in Twin Cities, which matches scope_943, so no conflict there.",
+   "The prose describes the primary metric as confirmed net fulfilled featured Apple units, but the plan's primary metric is named max_confirmed_outcomes with unit count; the prose metric description does not match the plan's metric name.",
+   "The prose states ad_11 delivered 92 against 40 for ad_09, which matches qualifying_outcomes/primary values, but the prose describes these as the late gift breakdown rather than the plan's count metric, a mischaracterization of the metric."
+  ]
+ },
+ "key": "185e4ba0138feea1f71d2774ce845632566036acc0bdf76c9d9720eb29f15c35",
+ "label": "evaluator:case_464",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 812,
+  "output_tokens": 304
+ },
+ "usd": 0.00023838
+}

@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_135",
+   "element": "third sentence of the copy",
+   "proposed_change": "Run the starter tests before submitting your first review, and switch to this copy only if it lowers cost per outcome while the starter review test failure rate stays at or below 16%.",
+   "reason": "On the West Coast, ad_135 holds a 5.88 percent starter review test failure rate, which is within the 16 percent limit, so the edited test should keep that check.",
+   "reference": "Review your agent’s work, faster."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The plan funds ad_137 in the Northeast with 81 USD and ad_135 on the West Coast with 71 USD, the two clearing ads with the lowest cost per outcome (3.93 and 3.62 USD) whose starter review test failure rates meet the 16 percent limit. Ad_135 in the Northeast (19.05 percent) and ad_136 on the West Coast (19.05 percent) miss the limit and are not funded, and ad_136 in the Northeast and ad_138 on the West Coast are still pending, so they are not funded. 36 USD of the 188 USD budget remains unallocated."
+ },
+ "key": "ea5079a87190ffbd37bdc4af61c57ea527037dbe0d842853d054ded0e757c328",
+ "label": "writer:case_30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2638,
+  "output_tokens": 1590
+ },
+ "usd": 0.0010715999999999998
+}

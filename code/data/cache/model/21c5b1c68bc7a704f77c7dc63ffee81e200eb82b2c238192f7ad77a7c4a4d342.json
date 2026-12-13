@@ -1,0 +1,73 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 171,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.00014137
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1777,
+   "cache_write": 0,
+   "input_tokens": 437,
+   "output_tokens": 212,
+   "status": "ok",
+   "usd": 0.00016747
+  }
+ ],
+ "data": {
+  "sentences": [
+   {
+    "index": 0,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "works without sound"
+    ]
+   },
+   {
+    "index": 1,
+    "kind": "creative_requirement",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": [
+     "signed production note",
+     "what is actually visible"
+    ]
+   },
+   {
+    "index": 2,
+    "kind": "framing",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   },
+   {
+    "index": 3,
+    "kind": "outcome_definition",
+    "limit_pct": null,
+    "metric": null,
+    "operator": "none",
+    "required_elements": []
+   }
+  ]
+ },
+ "key": "21c5b1c68bc7a704f77c7dc63ffee81e200eb82b2c238192f7ad77a7c4a4d342",
+ "label": "question:case_237",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1777,
+  "cache_write": 0,
+  "input_tokens": 437,
+  "output_tokens": 212
+ },
+ "usd": 0.00016747
+}

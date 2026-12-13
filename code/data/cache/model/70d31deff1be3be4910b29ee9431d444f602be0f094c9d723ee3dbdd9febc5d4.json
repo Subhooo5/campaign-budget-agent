@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 67,
+   "output_tokens": 38,
+   "status": "ok",
+   "usd": 0.001196
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Book Now",
+   "E-Tech Electric trim"
+  ]
+ },
+ "key": "70d31deff1be3be4910b29ee9431d444f602be0f094c9d723ee3dbdd9febc5d4",
+ "label": "requirement:ae9d8c2b8ccf",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 67,
+  "output_tokens": 38
+ },
+ "usd": 0.001196
+}

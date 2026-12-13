@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1415,
+   "output_tokens": 308,
+   "status": "ok",
+   "usd": 0.0003083
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_409",
+    "finding": "arm_01 produced 49 outcomes on $689.43 ($14.07 each) with a 8.82% kit eligibility rejection rate (42/476), which meets the <=12% limit. arm_02 produced 36 outcomes on $689.43 ($19.15 each) with a 9.80% rejection rate (35/357), which also meets the limit. Only the media asset differed between arms, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "All $120 is funded for ad_213 in New York City (scope_1281), with cost per outcome as the primary metric and kit eligibility rejection rate at or below 12% as the secondary limit. Nothing is left unallocated, and ad_212 is not funded because no allocation was made to it. The completed comparison supports the media asset difference only."
+ },
+ "key": "bce1acc1fde9cf56183cefb590d5df454c1d1d3ca09c650142510c59578a8bcc",
+ "label": "writer:case_409",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1415,
+  "output_tokens": 308
+ },
+ "usd": 0.0003083
+}

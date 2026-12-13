@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1182,
+   "output_tokens": 218,
+   "status": "parse_error",
+   "usd": 0.00024
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1443,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00024310000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_123 in New York with 77 USD and ad_124 in Massachusetts with 35 USD, using net_value as the primary metric with coastal_collection_return_rate at or below 8 percent as the secondary limit check. Both funded allocations meet the limit (6.25 and 4.55 percent). The remaining 43 USD stays unallocated because the facts list no further approved placement that delivery results support."
+ },
+ "key": "f92614a25cd38a7a4e1d74081ae863c97513595a9ecfc3167b4f8451fbaf2aff",
+ "label": "writer:case_212",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1443,
+  "output_tokens": 172
+ },
+ "usd": 0.00024310000000000003
+}

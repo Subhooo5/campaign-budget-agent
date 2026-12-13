@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 922,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.000185
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is allocated to ad_92 in California, the only funded option, because it has the lower cost per outcome of the two ads in the facts and meets the return-rate limit of 10 percent at 7.89. ad_93 is not funded and no separate comparison was completed, so the facts do not support a rule-based reason beyond this measured result. No budget remains unallocated (0)."
+ },
+ "key": "868ce25f1e5ba13aa3067fd1922616d608d95fcdc444f42ac7e58613e898a003",
+ "label": "writer:case_70",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 922,
+  "output_tokens": 160
+ },
+ "usd": 0.000185
+}

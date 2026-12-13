@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1323,
+   "output_tokens": 1390,
+   "status": "ok",
+   "usd": 0.0008400999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_219",
+    "finding": "arm_01 produced 104 outcomes on $880.16 ($8.46 each) with an 8.73% seven day uninstall rate (88/1008), meeting the <=10% limit. arm_02 produced 192 outcomes on $880.16 ($4.58 each) with an 8.89% seven day uninstall rate (64/720), also meeting the limit. Only ad copy varied, with CTA, media, audience, language, market, placement and arm spend held fixed, so the difference in results can be credited to the ad copy."
+   }
+  ],
+  "rationale": "Seattle receives the full $130 on ad_13, which shows $8.46 cost per outcome on 104 qualifying outcomes and an 8.73% seven day uninstall rate, within the 10% limit. ad_146 is not funded because the plan gives it no allocation, and no budget is held back since unallocated budget is $0. The completed copy test isolated the ad copy, so the difference can be credited to the copy and the stronger arm can be promoted."
+ },
+ "key": "371d0d3892d6bd517abf80870f658a86280c1e7e60574a9489556470965de95b",
+ "label": "writer:case_219",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1323,
+  "output_tokens": 1390
+ },
+ "usd": 0.0008400999999999999
+}

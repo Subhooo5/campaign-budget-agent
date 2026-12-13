@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black polo shirt",
+     "white Nike logo",
+     "dark checkered trousers"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "young man in black polo looking left"
+    ],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "0391b9dcdaac01f2646724eecd7124bb5e1e9621a7ab6b7dc667e35e7f0cf23e",
+ "label": "media:media/flipkart/apparel-first-order-2747340085716616.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 89
+ },
+ "usd": 0.0021046
+}

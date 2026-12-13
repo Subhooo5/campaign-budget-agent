@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1253,
+   "output_tokens": 293,
+   "status": "parse_error",
+   "usd": 0.00028460000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1589,
+   "output_tokens": 145,
+   "status": "ok",
+   "usd": 0.0002442
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $140 is fully allocated: $80 to ad_24 in the United States (scope_1400) and $60 to ad_25 in Canada (scope_1401), with $0 unallocated and nothing held back. Funding is judged on cost per qualifying outcome, and each ad meets the failed guide delivery limit of 8% or below."
+ },
+ "key": "de8c7779ddbaec012bc6da2c96faa3be485ca608d75e717665a98346bb4519e1",
+ "label": "writer:case_264",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1589,
+  "output_tokens": 145
+ },
+ "usd": 0.0002442
+}

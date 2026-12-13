@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1191,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00020660000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says the full $125 goes to ad_50 in the Northeast, but the plan data does not name a market; scope_id is scope_1380, so the Northeast label is unsupported by the data (not clearly a contradiction, but unverifiable)",
+   "Prose claims ad_51 is a competing allocation leading to ad_50 being chosen, but the plan allocates only to ad_50 and has no allocation line for ad_51; this is consistent with the allocation, so no contradiction there"
+  ]
+ },
+ "key": "0075878015c293522788707cc19eaaf7b52702dc6a53a6e045ff6c1b417a534a",
+ "label": "evaluator:case_44",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 175
+ },
+ "usd": 0.00020660000000000003
+}

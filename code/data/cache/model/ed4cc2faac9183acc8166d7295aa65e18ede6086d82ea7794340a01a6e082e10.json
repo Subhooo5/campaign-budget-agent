@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1028,
+   "output_tokens": 231,
+   "status": "ok",
+   "usd": 0.0090182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 goes to ad_63 in designated area A, which shows Battle Royale and matches the placement requirement for a Battle Royale first-session explainer. ad_63 has a confirmed cost per outcome of $7.75 per eligible first app open, and its install eligibility rejection rate of 1.67% meets the 5% limit. ad_64 posts the same $7.75 and meets the limit at 2.27%, but it receives no allocation. No budget is left unallocated. There is no completed comparison in the facts, so they cannot show whether a plainer first-session explanation would improve verified opens."
+ },
+ "key": "ed4cc2faac9183acc8166d7295aa65e18ede6086d82ea7794340a01a6e082e10",
+ "label": "writer:case_257",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1028,
+  "output_tokens": 231
+ },
+ "usd": 0.0090182
+}

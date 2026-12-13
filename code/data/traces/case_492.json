@@ -1,0 +1,46 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_492",
+ "creative_gate": [],
+ "directives": [],
+ "exclusions": [
+  {
+   "ad": "ad_123",
+   "reason": "ad limit is $0",
+   "scope": "scope_966"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_124",
+   "rank": -8.082813891362422,
+   "scope": "scope_967"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_386",
+   "ad-limit_387",
+   "ad-limit_389"
+  ],
+  "as_of": "2026-06-18",
+  "brief": "campaign_26",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1787",
+   "delivery_1788"
+  ],
+  "scopes": [
+   "scope_966",
+   "scope_967"
+  ]
+ },
+ "shared_cap_used": null
+}

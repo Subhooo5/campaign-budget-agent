@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1178,
+   "output_tokens": 281,
+   "status": "parse_error",
+   "usd": 0.00027110000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1502,
+   "output_tokens": 229,
+   "status": "ok",
+   "usd": 0.0002775000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_21 in Greater London with 67 USD and ad_23 in West Midlands with 35 USD, ranked by cost per confirmed eligible gift claim, with the rejected eligible area claim rate kept under the 8 percent limit. Ad_21 has the lower primary cost at 6.47 USD and meets the limit at 4.08 percent. Ad_23 in West Midlands meets the limit at 6.12 percent but has a higher cost of 19.24 USD. The remaining 33 USD stays unallocated because the facts give no further approved delivery result to support it."
+ },
+ "key": "9a5be969891ac0fa70af16840f6cfa400c41b4ebec7c41296cb61fe271d288a3",
+ "label": "writer:case_330",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1502,
+  "output_tokens": 229
+ },
+ "usd": 0.0002775000000000001
+}

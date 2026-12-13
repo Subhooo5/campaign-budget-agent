@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1191,
+   "output_tokens": 240,
+   "status": "ok",
+   "usd": 0.0098502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books ad_42 in California at 151 USD, the one fixed block chosen, measured on max_confirmed_outcomes with eligible_fold8_return_rate as the limit check. ad_42 delivered 130 confirmed qualifying outcomes on 1041.5 USD of spend, and its return rate of 7.41 percent meets the 10 percent limit. ad_41 also meets the limit at 7.63 percent but is not booked, since only one complete block is allowed. The facts give no projected kept-order count for the block, so none is stated here, and 9 USD stays unallocated because partial blocks are not allowed."
+ },
+ "key": "6345e86b2772f02565475bb9830fd0b09d9e95f63e8fb756ab5f1120e6c2ba49",
+ "label": "writer:case_307",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1191,
+  "output_tokens": 240
+ },
+ "usd": 0.0098502
+}

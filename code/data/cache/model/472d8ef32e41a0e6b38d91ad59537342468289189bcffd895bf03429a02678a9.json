@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 998,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00021960000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1255,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.0002168
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "We fund ad_136 in Northeast with 62 USD, scope_427, judged on cost_per_outcome of 12.69 USD with its first exercise test failure rate of 10.47 percent, which meets the 12 percent limit. ad_135 is not funded because its outcome is pending at the cutoff, and 63 USD stays unallocated until outcomes settle."
+ },
+ "key": "472d8ef32e41a0e6b38d91ad59537342468289189bcffd895bf03429a02678a9",
+ "label": "writer:case_210",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1255,
+  "output_tokens": 157
+ },
+ "usd": 0.0002168
+}

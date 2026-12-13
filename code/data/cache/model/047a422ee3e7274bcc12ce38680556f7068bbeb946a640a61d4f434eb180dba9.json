@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1678,
+   "output_tokens": 719,
+   "status": "ok",
+   "usd": 0.0213782
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_435",
+    "finding": "arm_01 got 82 outcomes on $664.08 ($8.10 each) with a 6.38% substitution rate (24/376). arm_02 got 110 outcomes on $664.08 ($6.04 each) with a 7.41% substitution rate (32/432). Both arms meet the <=10% limit. Only the media asset differed; copy, CTA, audience, market, placement and spend were held fixed. The difference can therefore be credited to the media asset."
+   }
+  ],
+  "rationale": "All $160 goes to ad_220 in Atlanta, which delivered 110 fulfilled first grocery orders at $6.04 each with a 7.41% substitution rate (32/432), within the <=10% limit. ad_221 is not funded because its placement note requirement was not shown, even though its 6.38% rate also meets the limit. No budget is left unallocated. The next test keeps audience, placement, offer and CTA fixed and changes only ad_220's video opening to start at the 00:08–00:10 segment, which drew 66 CTA clicks from 6759 playbacks."
+ },
+ "key": "047a422ee3e7274bcc12ce38680556f7068bbeb946a640a61d4f434eb180dba9",
+ "label": "writer:case_435",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1678,
+  "output_tokens": 719
+ },
+ "usd": 0.0213782
+}

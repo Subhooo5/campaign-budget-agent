@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 995,
+   "output_tokens": 319,
+   "status": "parse_error",
+   "usd": 0.0002718
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1357,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00023450000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Greater London receives 77 USD for ad_76, the only funded ad, because it has a confirmed cost per outcome of 11.59 USD across 66 qualifying outcomes and meets the dealer no-show limit of 18 percent at 15.93 percent. ad_75 is not funded because its outcome was still pending at the cutoff, and 78 USD of the 155 USD budget stays unallocated until results settle."
+ },
+ "key": "db5591b4e74ee6129b7772e5eda337e62f29acf21f87e6af062bcac9e77c603c",
+ "label": "writer:case_83",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1357,
+  "output_tokens": 172
+ },
+ "usd": 0.00023450000000000004
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1069,
+   "output_tokens": 235,
+   "status": "ok",
+   "usd": 0.0092622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 155 USD goes to ad_124 in New York, which delivered confirmed net_value of 3132.78 USD and a coastal_collection_return_rate of 4.84 percent, within the 8 percent limit. ad_123 matched that net_value and also met the limit at 5 percent, but it is not funded because it failed the creative gate: no required element matched. Keep ad_124's QuietComfort Headphones (2nd Gen) Limited-edition Coastal Collection copy visible as shipped. The facts include no test of putting SKU availability first, so that effect is unknown. No budget is left unallocated."
+ },
+ "key": "093f6e62185147c80bd066940b24dc6863db3cea562e8bbc9f940d02109c8fd8",
+ "label": "writer:case_304",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1069,
+  "output_tokens": 235
+ },
+ "usd": 0.0092622
+}

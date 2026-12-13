@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1108,
+   "output_tokens": 268,
+   "status": "ok",
+   "usd": 0.00025068000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says ad_139 gets $75 in the Northeast and ad_140 gets $40 in the West Coast; plan data agrees on amounts and markets, so no issue there.",
+   "Prose claims $15 stays unallocated because a shared cap limits spending; plan data gives scope caps per scope (scope_1396: 90, scope_1397: 75) and ad limits per ad (75 and 55), with no shared cap, so the stated reason is not supported by the plan data.",
+   "Prose says ad_140 is judged by workflow verification failure rate of 8.93% within the 12% limit; plan data gives ad_140 a limit result of meets_limit true, consistent, but ad_140's allocation of $40 is within its $55 ad limit, which is not contradicted."
+  ]
+ },
+ "key": "cc338083ceb579e54ce05ee89e3467fa5a0f35a40e1d2967d584a83af7c830c3",
+ "label": "evaluator:case_221",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1108,
+  "output_tokens": 268
+ },
+ "usd": 0.00025068000000000003
+}

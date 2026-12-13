@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1134,
+   "output_tokens": 221,
+   "status": "ok",
+   "usd": 0.0092422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books $112 on ad_131 in Texas, the one block it funds for the most verified first sandbox campaign publications. Both ad_131 and ad_132 meet the first sandbox publish failure rate limit of 10% or lower: ad_131 at 7.92% and ad_132 at 7.04%. ad_131 had 70 confirmed outcomes and ad_132 had 98, each on $617.33 of spend; the facts give no projected count per block. The remaining $8 stays unallocated because only one complete block can be booked and no partial blocks are allowed."
+ },
+ "key": "9ecb2436de50aee61ee443c3f57cd845a5ba36aae763bb58673fb485f911aef5",
+ "label": "writer:case_308",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1134,
+  "output_tokens": 221
+ },
+ "usd": 0.0092422
+}

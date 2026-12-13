@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1263,
+   "output_tokens": 503,
+   "status": "parse_error",
+   "usd": 0.0003906
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1809,
+   "output_tokens": 370,
+   "status": "ok",
+   "usd": 0.0003787
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_131",
+   "element": "second sentence of the copy",
+   "proposed_change": "Move the draft-to-publish step before the benefit: \"Take your first campaign from draft to published in the sandbox exercise, and see how it helps you learn LinkedIn Campaign Manager.\"",
+   "reason": "ad_131 has a cost per outcome of 6.5 USD and a first sandbox publish failure rate of 8.33 percent, so this edit tests the step-order question against those baseline numbers.",
+   "reference": "Use the sandbox exercise to take your first campaign from draft to published."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The $120 budget is fully allocated: $70 to ad_131 in Texas and $50 to ad_132 in New York, with nothing left unallocated and no unfunded ads. ad_131 has a cost per outcome of 6.5 USD and a first sandbox publish failure rate of 8.33 percent, while ad_132 has 9.1 USD and 6.94 percent, and both meet the 10 percent limit."
+ },
+ "key": "fbc306c2adeb1e22702fcd9eab1f91fd4a0f38d742a3d6db7231d0ba5818fb1b",
+ "label": "writer:case_495",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1809,
+  "output_tokens": 370
+ },
+ "usd": 0.0003787
+}

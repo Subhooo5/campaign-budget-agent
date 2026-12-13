@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1184,
+   "output_tokens": 225,
+   "status": "parse_error",
+   "usd": 0.00024370000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1452,
+   "output_tokens": 179,
+   "status": "ok",
+   "usd": 0.00024750000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_92 in California with 62 USD and ad_93 in New York with 35 USD, ranking on cost per outcome, with the eligible Air Monarch IV return rate as a secondary limit check; both ads meet the 10 percent limit. Ad_93 is not funded in California because its primary result there was weaker than ad_92's in the same market. The remaining 28 USD is unallocated because the facts give no approved room to place it."
+ },
+ "key": "d455d98dddf6b06f6facd94a12d5128f1e0605204cfa9b6112bce91c93c30a1d",
+ "label": "writer:case_463",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1452,
+  "output_tokens": 179
+ },
+ "usd": 0.00024750000000000005
+}

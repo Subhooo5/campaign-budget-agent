@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 971,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.00018990000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 USD is funded for ad_50 in the Northeast under scope_1294, because it is the only ad that cleared the creative gate and its net_value of 1568.88 is confirmed with late_gift_delivery_rate at 5.77 percent, within the 8 percent limit. ad_51 is not funded because no required element matched the creative gate. No budget is left unallocated."
+ },
+ "key": "e0493b5bd6f13571cc87e7ba45a95b9d661cc70a3e5ff11731032021a6b0849b",
+ "label": "writer:case_451",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 971,
+  "output_tokens": 160
+ },
+ "usd": 0.00018990000000000004
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 50,
+   "output_tokens": 29,
+   "status": "ok",
+   "usd": 2.7899999999999997e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Samsung presents"
+  ]
+ },
+ "key": "b340e7071b5e88b0fddfdabb1e50ce0352e390372b6e9562f1ffd9a76f193f0c",
+ "label": "requirement:230c1b69083f",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 50,
+  "output_tokens": 29
+ },
+ "usd": 2.7899999999999997e-05
+}

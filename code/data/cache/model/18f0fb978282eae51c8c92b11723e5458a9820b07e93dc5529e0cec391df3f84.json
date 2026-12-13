@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 927,
+   "output_tokens": 209,
+   "status": "parse_error",
+   "usd": 0.00021
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1179,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.0002077
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 160 is split: 80 is allocated to ad_42 in Texas (scope_884), and 80 stays unallocated because no further eligible ad is funded. ad_41 in California is not funded because its ad limit is $0. The primary metric is cost per outcome, and the secondary limit is eligible Fold8 return rate at or below 10 percent."
+ },
+ "key": "18f0fb978282eae51c8c92b11723e5458a9820b07e93dc5529e0cec391df3f84",
+ "label": "writer:case_370",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1179,
+  "output_tokens": 154
+ },
+ "usd": 0.0002077
+}

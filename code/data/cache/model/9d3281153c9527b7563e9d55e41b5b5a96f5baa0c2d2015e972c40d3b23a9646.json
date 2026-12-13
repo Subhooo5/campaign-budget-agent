@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1059,
+   "output_tokens": 208,
+   "status": "ok",
+   "usd": 0.008682200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_127 in the Northeast, which has the lower confirmed cost per outcome at $4.74 against $5.79 for ad_128, and its featured bar substitution rate of 8.11% meets the 10% limit. ad_128 also meets the limit at 7.81% but costs more per retained order, so it receives no allocation, and no budget is left unallocated. The facts contain no past campaign report or comparable benchmark, so that report is not used to judge this client; the plan rests only on this client's confirmed results."
+ },
+ "key": "9d3281153c9527b7563e9d55e41b5b5a96f5baa0c2d2015e972c40d3b23a9646",
+ "label": "writer:case_142",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1059,
+  "output_tokens": 208
+ },
+ "usd": 0.008682200000000001
+}

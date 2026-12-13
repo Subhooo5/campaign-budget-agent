@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1371,
+   "output_tokens": 358,
+   "status": "ok",
+   "usd": 0.0003289
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_93",
+    "finding": "arm_01 produced 74 outcomes on $703.52 spend, a cost of $9.51 per outcome, with an invalid estimate rate of 4.76% (24 of 504), which meets the 8% limit. arm_02 produced 100 outcomes on $703.52, a cost of $7.04 per outcome, with an invalid estimate rate of 5.97% (32 of 536), which also meets the limit. The only varied factor was the media asset, so the cost difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "All $155 goes to ad_215 in California (scope_1108), chosen because it has the lower cost per outcome at $7.04 across 100 qualifying outcomes, with an invalid estimate rate of 5.97% that meets the 8% limit. ad_214 is not funded because its result was the higher cost, $9.51 per outcome, and its invalid rate of 4.76% met the limit; no budget is left unallocated."
+ },
+ "key": "feb5543b022ac0958df99a0a7027559e5d68fa5374ea412820fc1ab5e3157ead",
+ "label": "writer:case_93",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1371,
+  "output_tokens": 358
+ },
+ "usd": 0.0003289
+}

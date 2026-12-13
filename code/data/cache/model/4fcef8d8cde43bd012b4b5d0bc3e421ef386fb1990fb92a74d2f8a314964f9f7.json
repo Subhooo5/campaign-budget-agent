@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1159,
+   "output_tokens": 176,
+   "status": "ok",
+   "usd": 0.0084422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_102 in Los Angeles because it has the lower confirmed cost per fulfilled paid featured tiramisu drink order at $4.34, versus $5.69 for ad_101. ad_102's paid pickup cancellation rate is 8%, which meets the 8% cap (at or below), and ad_101 also meets it at 6%. No ad is excluded from funding, and no budget is left unallocated."
+ },
+ "key": "4fcef8d8cde43bd012b4b5d0bc3e421ef386fb1990fb92a74d2f8a314964f9f7",
+ "label": "writer:case_322",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1159,
+  "output_tokens": 176
+ },
+ "usd": 0.0084422
+}

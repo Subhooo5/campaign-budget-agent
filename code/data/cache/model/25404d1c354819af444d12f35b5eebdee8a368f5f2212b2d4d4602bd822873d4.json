@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1057,
+   "output_tokens": 278,
+   "status": "parse_error",
+   "usd": 0.0002575
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1378,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.00022760000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Dallas–Fort Worth receives the single allocation of 138 USD to ad_29, which has 64 confirmed qualifying outcomes and a transfer failure rate of 7.46 percent, within the 10 percent limit. ad_28 is not funded in the plan, and the remaining 7 USD stays unallocated because no complete block fits within the budget."
+ },
+ "key": "25404d1c354819af444d12f35b5eebdee8a368f5f2212b2d4d4602bd822873d4",
+ "label": "writer:case_440",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1378,
+  "output_tokens": 154
+ },
+ "usd": 0.00022760000000000003
+}

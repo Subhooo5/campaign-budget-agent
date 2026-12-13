@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2572,
+   "output_tokens": 244,
+   "status": "ok",
+   "usd": 0.015454200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "New York funds ad_40 with 66 USD at a cost per outcome of 4.29 USD, and California funds ad_38 with 98 USD at 3.28 USD; both meet the 12% trade-in estimate disqualification limit (5.56% and 5.26%). ad_40 says \"Save on a new iPhone 18 Pro by trading in your current iPhone,\" stressing savings, while ad_38 stresses checking an estimate based on model and condition, so one shared message is not selected. ad_37 misses the limit in both markets and ad_39's secondary result was pending at the cutoff. 36 USD stays unallocated."
+ },
+ "key": "46875319fb3da7bbd97cc6331916eaa985d124b83be1b1917e17ec5524b6030e",
+ "label": "writer:case_09",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2572,
+  "output_tokens": 244
+ },
+ "usd": 0.015454200000000001
+}

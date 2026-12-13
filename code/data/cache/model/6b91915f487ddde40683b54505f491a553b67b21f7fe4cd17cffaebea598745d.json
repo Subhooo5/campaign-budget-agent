@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 995,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.0081862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_97 in Colorado because it has the lower confirmed cost per fulfilled first app order from a new install, at $3.69 versus $4.85 for ad_98. ad_97 also passes the seven-day uninstall check: its rate is 10% (67 of 670), which sits exactly at the 10% cap, so it qualifies. ad_98 also meets the limit at 8% but costs more per outcome, so it receives no allocation. No budget is left unallocated."
+ },
+ "key": "6b91915f487ddde40683b54505f491a553b67b21f7fe4cd17cffaebea598745d",
+ "label": "writer:case_461",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 995,
+  "output_tokens": 196
+ },
+ "usd": 0.0081862
+}

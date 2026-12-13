@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1298,
+   "output_tokens": 424,
+   "status": "ok",
+   "usd": 0.0139582
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_503",
+    "finding": "arm_01 (ad_135) produced 48 outcomes on $324.68, or $6.76 each, with a 10.68% first exercise test failure rate (33/309). arm_02 (ad_186) produced 104 outcomes on $324.68, or $3.12 each, with an 11.46% failure rate (44/384). Both arms meet the <=12% limit. The ad copy and the CTA label both differed, while the media asset, audience, language setting, market, placement and spend were held fixed. No single element can be credited, so the result applies to the full ads."
+   }
+  ],
+  "rationale": "All $125 goes to ad_186 in the Northeast, where it reached a cost per outcome of $3.12 against $6.76 for ad_135, and its first exercise test failure rate of 11.46% stays within the <=12% limit. ad_135 also meets that limit at 10.68% but costs more per outcome, so it gets no allocation. Nothing stays unallocated. The improvement cannot be credited to a single creative edit, because the ads differed in both ad copy and CTA label. The result supports repeating the full ad_186 ad, and the facts only cover the Northeast."
+ },
+ "key": "4ad927f84e70b3db7087005169f41227b68a29bcf5c7074f0d181f72a9ee0b35",
+ "label": "writer:case_503",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1298,
+  "output_tokens": 424
+ },
+ "usd": 0.0139582
+}

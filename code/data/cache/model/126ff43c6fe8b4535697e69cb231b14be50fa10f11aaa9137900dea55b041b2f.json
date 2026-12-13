@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1048,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.0085182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $125 goes to ad_135 in the Northeast, which has the lower confirmed cost per outcome at $5.6 (76 qualifying outcomes) and a first exercise test failure rate of 10% that meets the 12% limit. ad_136 also meets the limit at 9.8% but costs more at $7.09 per outcome, so it receives no funds. No budget stays unallocated. The facts include no past campaign report or comparable peer benchmark, so the plan relies only on this client's own confirmed results."
+ },
+ "key": "126ff43c6fe8b4535697e69cb231b14be50fa10f11aaa9137900dea55b041b2f",
+ "label": "writer:case_240",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1048,
+  "output_tokens": 202
+ },
+ "usd": 0.0085182
+}

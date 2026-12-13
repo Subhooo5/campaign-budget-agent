@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1142,
+   "output_tokens": 208,
+   "status": "parse_error",
+   "usd": 0.000231
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1393,
+   "output_tokens": 153,
+   "status": "ok",
+   "usd": 0.00022860000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The next $140 goes to ad_25 in Canada, which has the lowest cost per outcome at 2.57 USD among the decision breakdowns and meets the failed guide delivery limit of 8 percent at 5 percent. ad_24 in scope_840 is not funded because there is no room under the scope cap, and the full budget of 0 unallocated is used."
+ },
+ "key": "f35ca8e11a27a49116c070669966a990d964fee81b4f4aded10c7e81329a80a6",
+ "label": "writer:case_316",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1393,
+  "output_tokens": 153
+ },
+ "usd": 0.00022860000000000003
+}

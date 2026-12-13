@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1882,
+   "output_tokens": 752,
+   "status": "ok",
+   "usd": 0.0228542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_192",
+    "finding": "arm_01 had 69 outcomes on $685.71 ($9.94 each) with a 6.35% return rate (20/315). arm_02 had 51 outcomes on $685.71 ($13.45 each) with a 6.67% return rate (20/300). Both arms meet the <=10% limit. No differing element was recorded: copy, CTA, media, audience, market, placement and spend were all listed as held fixed. Because no single element can be credited, the result applies to the full ads only."
+   }
+  ],
+  "rationale": "All $150 goes to ad_201 in California, which had the lower confirmed cost per outcome ($9.94 versus $13.45 for ad_200) with a 6.35% eligible Soundgear Clips return rate, within the <=10% limit. ad_200 also met the limit but cost more per outcome, so it gets no budget; no budget is left unallocated. Next, test a cut of ad_201 that opens with the 00:34–00:35 segment (0.68 CTA clicks per 100 playbacks versus 0.32 for the current opening). Audience, placement, offer, CTA and spend per arm stay fixed, and the switch happens only if cost per outcome drops and returns stay at or below 10%."
+ },
+ "key": "ae4f09b3305868fdd788e6901fe978392a005609c1378f7731effa13829b0dfa",
+ "label": "writer:case_192",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1882,
+  "output_tokens": 752
+ },
+ "usd": 0.0228542
+}

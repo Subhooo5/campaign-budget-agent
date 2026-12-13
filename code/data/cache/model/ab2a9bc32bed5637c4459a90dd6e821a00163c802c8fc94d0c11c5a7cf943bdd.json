@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1306,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.0095502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 budget goes to ad_101 in Los Angeles, the better economic booking with a confirmed net value of $359.8 versus $240.8 for ad_102. Both ads stay inside the 8% paid pickup cancellation ceiling (ad_101 at 6.19%, ad_102 at 5.88%), so ad_101 wins on net value alone. ad_102 is not booked because only one full-budget reservation can be used, and no budget is left unallocated because ad_101 offers positive net value."
+ },
+ "key": "ab2a9bc32bed5637c4459a90dd6e821a00163c802c8fc94d0c11c5a7cf943bdd",
+ "label": "writer:case_59",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1306,
+  "output_tokens": 202
+ },
+ "usd": 0.0095502
+}

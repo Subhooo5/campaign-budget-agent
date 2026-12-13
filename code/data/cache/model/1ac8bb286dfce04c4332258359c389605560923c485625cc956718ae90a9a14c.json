@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1256,
+   "output_tokens": 238,
+   "status": "ok",
+   "usd": 0.010070200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_23 in Greater London, so no budget is left unallocated and nothing is excluded. ad_21 and ad_23 tie on the primary metric at $5.35 per confirmed eligible gift claim, from 144 qualifying outcomes each, and both meet the 8% limit on rejected eligible-area claims (ad_21 at 5%, ad_23 at 4.55%). ad_23 is the cut funded to run. For a shorter version, the facts point to keeping the 00:04–00:10 segment of ad_23. The facts include no production sign-off, so this plan does not rely on one."
+ },
+ "key": "1ac8bb286dfce04c4332258359c389605560923c485625cc956718ae90a9a14c",
+ "label": "writer:case_614",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1256,
+  "output_tokens": 238
+ },
+ "usd": 0.010070200000000001
+}

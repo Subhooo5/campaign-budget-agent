@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1159,
+   "output_tokens": 1166,
+   "status": "ok",
+   "usd": 0.0007116999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_41",
+    "finding": "arm_01 produced 77 outcomes on 665.35 USD (8.64 USD each) with a rejected eligible area claim rate of 7.27 percent (56 of 770), which meets the limit of 8 percent. arm_02 produced 175 outcomes on 665.35 USD (3.8 USD each) with a rejected eligible area claim rate of 6.86 percent (49 of 714), which also meets the limit. Only the ad copy varied, with the CTA, media, audience, language, market, placement and spend held fixed, so the cost-per-outcome difference can be credited to the copy. The facts measure cost per outcome rather than a separate count of confirmed free-gift claims, so the improvement should be described in those terms. The facts name only Greater London, so no other market is supported for repeating the edit."
+   }
+  ],
+  "rationale": "The full budget of 135 USD is allocated to ad_147 in Greater London, since its cost per outcome of 3.8 USD is the primary metric and its rejected eligible area claim rate of 6.86 percent meets the 8 percent limit. Ad_21 was not funded: it cost 8.64 USD per outcome, although it also met the limit at 7.27 percent. No budget remains unallocated."
+ },
+ "key": "f8c954d1c1b1cdedf61c59b84057468e7ed34b390335a8d1512bd15494d52996",
+ "label": "writer:case_41",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1159,
+  "output_tokens": 1166
+ },
+ "usd": 0.0007116999999999999
+}

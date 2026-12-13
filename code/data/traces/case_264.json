@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_264",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_24 and ad_25 together.",
+   "source": "case_264",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-02-11 was $148.",
+   "source": "case_264",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-02-17 is $140.",
+   "source": "case_264",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018could finance-specific examples make the right guide easier to recognize?\u2019 The test is awaiting approval.",
+   "source": "case_264",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_24",
+   "rank": 5.602,
+   "scope": "scope_1400"
+  },
+  {
+   "ad": "ad_25",
+   "rank": 8.002857142857144,
+   "scope": "scope_1401"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_525",
+   "ad-limit_526",
+   "ad-limit_527"
+  ],
+  "as_of": "2026-02-18",
+  "brief": "campaign_05",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2400",
+   "delivery_2401"
+  ],
+  "scopes": [
+   "scope_1400",
+   "scope_1401"
+  ]
+ },
+ "shared_cap_used": 140.0
+}

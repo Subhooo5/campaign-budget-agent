@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00021590000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1218,
+   "output_tokens": 158,
+   "status": "ok",
+   "usd": 0.00021360000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_132 in Texas with 60 of the 120 budget, the only allocation; its cost per outcome is 10.47 USD and its first sandbox publish failure rate is 8.14 percent, within the 10 percent limit. ad_131 is not funded because its outcome was still pending at the cutoff, and the remaining 60 USD stays unallocated."
+ },
+ "key": "dc4dd44724bb71c00277af7d40a0f9b60b2684d7cfefbe644d29f9c540fed371",
+ "label": "writer:case_311",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1218,
+  "output_tokens": 158
+ },
+ "usd": 0.00021360000000000001
+}

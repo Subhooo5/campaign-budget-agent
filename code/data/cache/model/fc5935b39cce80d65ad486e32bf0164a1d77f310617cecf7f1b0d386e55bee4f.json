@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1171,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.00023640000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1427,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00023950000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The program funds ad_98 in Colorado with 65 USD and in Texas with 35 USD, using cost per fulfilled first app order as the primary metric with the seven-day uninstall rate at or below 10 percent as the limit check. Ad_97 is not funded because the facts include no allocation for it. Of the 130 USD budget, 30 USD stays unallocated because the facts show no further supported room."
+ },
+ "key": "fc5935b39cce80d65ad486e32bf0164a1d77f310617cecf7f1b0d386e55bee4f",
+ "label": "writer:case_37",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1427,
+  "output_tokens": 168
+ },
+ "usd": 0.00023950000000000002
+}

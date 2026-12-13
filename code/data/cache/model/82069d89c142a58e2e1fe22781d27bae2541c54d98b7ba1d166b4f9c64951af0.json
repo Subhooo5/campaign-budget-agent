@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1022,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.015303
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $155 goes to ad_123 in New York, which has the higher confirmed net_value at $7162.2 versus $5482.2 for ad_124, and its coastal_collection_return_rate of 4.55% meets the 8% limit. ad_124 also meets the limit at 6.35% but delivers less net value, so it receives no allocation. No budget stays unallocated. The past campaign report is not in the facts, so it cannot serve as a benchmark; this plan relies only on the confirmed results for these two ads."
+ },
+ "key": "82069d89c142a58e2e1fe22781d27bae2541c54d98b7ba1d166b4f9c64951af0",
+ "label": "writer:case_285",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1022,
+  "output_tokens": 203
+ },
+ "usd": 0.015303
+}

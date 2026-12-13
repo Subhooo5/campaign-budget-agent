@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 950,
+   "output_tokens": 905,
+   "status": "ok",
+   "usd": 0.0005602999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Mumbai funds ad_33 with 32 USD and ad_34 with 118 USD from the 150 USD budget, leaving 0 USD unallocated. Both ads report cost_per_outcome of 4.21 USD from 128 qualifying outcomes, and both meet the eligible_case_return_rate limit of 10 percent (ad_33 at 8.0, ad_34 at 7.55). No ads were excluded and no comparison is complete, so no single element can be credited, and the shared copy should stay unchanged in any new still."
+ },
+ "key": "01671114187004f9b3240fc92d38fc894a41435c65bbc65544f9d1b9c6ff79d4",
+ "label": "writer:case_188",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 950,
+  "output_tokens": 905
+ },
+ "usd": 0.0005602999999999999
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 949,
+   "output_tokens": 312,
+   "status": "ok",
+   "usd": 0.0002637
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_92",
+   "element": "first sentence of the copy",
+   "proposed_change": "Test a sentence that names the retained-order outcome, such as: Built for days on and off the field, with easy returns.",
+   "reason": "Ad_92 has a cost per outcome of 4.54 USD and a return rate of 6.25 percent, so a sentence that sets return expectations could be tested against this baseline.",
+   "reference": "A trainer for days on and off the field."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is allocated to ad_92 in California, the only funded placement, because its cost per outcome of 4.54 USD is the primary metric and its eligible Air Monarch IV return rate of 6.25 percent meets the limit of 10 percent or less. Ad_93 is not funded and no comparisons are complete. No budget is left unallocated."
+ },
+ "key": "4d8d490e8532ea5adbb38a9c2ad05e6a7a89ba8a400a37747a1dd91bf49a718c",
+ "label": "writer:case_68",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 949,
+  "output_tokens": 312
+ },
+ "usd": 0.0002637
+}

@@ -1,0 +1,118 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_12",
+   "disqualified": "",
+   "limit_id": "ad-limit_719",
+   "price": 116.0,
+   "projected": 18,
+   "rank": -18,
+   "scope_id": "scope_568"
+  },
+  {
+   "ad_id": "ad_13",
+   "disqualified": "",
+   "limit_id": "ad-limit_721",
+   "price": 57.0,
+   "projected": 12,
+   "rank": -12,
+   "scope_id": "scope_568"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_477",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Book at most one complete block at its signed amount.",
+   "source": "case_477",
+   "template": "block_one"
+  },
+  {
+   "sentence": "No partial blocks.",
+   "source": "case_477",
+   "template": "block_no_partial"
+  },
+  {
+   "sentence": "For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery.",
+   "source": "case_477",
+   "template": "block_projection"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $116 total, one market and ad.",
+   "source": "ad-limit_719",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_719",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_719",
+   "template": "l_no_partial"
+  },
+  {
+   "sentence": "Signed indivisible booking for the next flight: $57 total, one market and ad.",
+   "source": "ad-limit_721",
+   "template": "l_block_signed"
+  },
+  {
+   "sentence": "This is the full block price, not a per-arm test fee.",
+   "source": "ad-limit_721",
+   "template": "l_block_price"
+  },
+  {
+   "sentence": "No partial placement.",
+   "source": "ad-limit_721",
+   "template": "l_no_partial"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Seattle has two fixed Starbucks pickup bookings and can reserve only one.",
+   "source": "case_477"
+  },
+  {
+   "sentence": "Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling.",
+   "source": "case_477"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Seattle has two fixed Starbucks pickup bookings and can reserve only one.",
+   "framing"
+  ],
+  [
+   "Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling.",
+   "restates_rule"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_719",
+   "ad-limit_720",
+   "ad-limit_721"
+  ],
+  "as_of": "2026-06-04",
+  "brief": "campaign_03",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1178",
+   "delivery_1179",
+   "delivery_1180"
+  ],
+  "scopes": [
+   "scope_568",
+   "scope_569"
+  ]
+ },
+ "shared_cap_used": null
+}

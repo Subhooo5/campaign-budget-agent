@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1014,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.0077222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The next $130 goes entirely to ad_54 in the Northeast, which has the lower confirmed cost per attended qualified demo at $4.27 versus $5.8 for ad_55. ad_54's qualified demo no-show rate is 20%, exactly at the 20% cap, so it meets the limit; ad_55 also meets it at 18%. No ad is excluded, and no budget stays unallocated."
+ },
+ "key": "f6f6d9c40168bd96d49add65ffde9ce2b5435522f8aa75122dc19d4056e1a3a2",
+ "label": "writer:case_562",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1014,
+  "output_tokens": 169
+ },
+ "usd": 0.0077222
+}

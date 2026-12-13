@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1294,
+   "output_tokens": 388,
+   "status": "ok",
+   "usd": 0.0132222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_541",
+    "finding": "arm_01 produced 65 outcomes on $425.85 ($6.55 each) with a 10.87% workflow verification failure rate (30/276). arm_02 produced 120 outcomes on $425.85 ($3.55 each) with a 10.48% failure rate (55/525). Both arms meet the <=12% limit. Only the ad copy differed; CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. Because exactly one element varied, the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $130 goes to ad_139 in the Northeast because it has the lower confirmed cost per outcome at $6.55, against $8.52 for ad_187, and its workflow verification failure rate of 10.87% meets the <=12% limit. ad_187, the version with the added opening verification line, also meets the limit at 11.11% but costs more per outcome, so on these facts the new line does not improve verified completion for this cohort. Nothing is excluded and no budget stays unallocated."
+ },
+ "key": "61b7f1938131722e7fb60cff979f17e8d8c0c5e81d125f361148d5b1b1d261f8",
+ "label": "writer:case_541",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1294,
+  "output_tokens": 388
+ },
+ "usd": 0.0132222
+}

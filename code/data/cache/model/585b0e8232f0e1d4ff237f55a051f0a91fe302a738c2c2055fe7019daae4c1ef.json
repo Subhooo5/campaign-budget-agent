@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 947,
+   "output_tokens": 373,
+   "status": "parse_error",
+   "usd": 0.000294
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1363,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00023310000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_71 in Nashik, which has the lower cost per outcome at 9.34 USD and meets the invalid campaign-code limit of 10 percent at 8 percent. ad_72 in Parbhani is not funded because its invalid campaign-code rate of 11 percent misses the limit, even though its cost per outcome is 6.22 USD. No budget is left unallocated."
+ },
+ "key": "585b0e8232f0e1d4ff237f55a051f0a91fe302a738c2c2055fe7019daae4c1ef",
+ "label": "writer:case_60",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1363,
+  "output_tokens": 168
+ },
+ "usd": 0.00023310000000000003
+}

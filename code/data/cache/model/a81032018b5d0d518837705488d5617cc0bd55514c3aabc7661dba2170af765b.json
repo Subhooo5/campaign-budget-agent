@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 961,
+   "output_tokens": 931,
+   "status": "ok",
+   "usd": 0.0005744
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD of the budget is allocated to ad_85 in Hyderabad (scope_1097), leaving 0 unallocated. Ad_85 has a cost_per_outcome of 5.23 USD across 147 qualifying outcomes, and its first-order delivery failure rate of 6.25 percent meets the 10 percent limit. Ad_86 has no allocation, so it is not funded. The facts contain no Meesho engagement data or delivery_1984 extract, so an engagement target cannot be set from them."
+ },
+ "key": "a81032018b5d0d518837705488d5617cc0bd55514c3aabc7661dba2170af765b",
+ "label": "writer:case_72",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 961,
+  "output_tokens": 931
+ },
+ "usd": 0.0005744
+}

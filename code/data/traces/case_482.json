@@ -1,0 +1,50 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_482",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero.",
+   "source": "case_482",
+   "template": "test_if_zero"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_101",
+   "rank": 11.25,
+   "scope": "scope_574"
+  },
+  {
+   "ad": "ad_102",
+   "rank": Infinity,
+   "scope": "scope_574"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_113"
+  ],
+  "as_of": "2026-07-22",
+  "brief": "campaign_22",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1187",
+   "delivery_1188",
+   "delivery_1189"
+  ],
+  "scopes": [
+   "scope_574",
+   "scope_575"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 927,
+   "output_tokens": 239,
+   "status": "parse_error",
+   "usd": 0.000225
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1209,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00022520000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_38 in California with 77 USD, the only allocation, because it has a confirmed cost per outcome of 10.39 USD with 10 qualifying outcomes and an invalid estimate rate of 5.49 percent, which meets the 8 percent limit. ad_37 is not funded because its outcome is still pending at the cutoff. The remaining 78 USD stays unallocated because no other option has a confirmed result that meets the limit."
+ },
+ "key": "15bc4fd25eb12ba46dd85bf78e567456300ca862deb27c4f31cf628a4b190f48",
+ "label": "writer:case_118",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1209,
+  "output_tokens": 183
+ },
+ "usd": 0.00022520000000000003
+}

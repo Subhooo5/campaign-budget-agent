@@ -1,0 +1,3218 @@
+{
+ "case_01": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_01",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_12",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_29"
+   },
+   {
+    "ad": "ad_13",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_110"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp.",
+    "source": "case_01"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_13",
+    "rank": 6.0,
+    "scope": "scope_29"
+   },
+   {
+    "ad": "ad_12",
+    "rank": 9.0,
+    "scope": "scope_110"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_01"
+   ],
+   "as_of": "2026-06-05",
+   "brief": "campaign_03",
+   "comparisons": [
+    "ab-test_01"
+   ],
+   "deliveries": [
+    "delivery_01",
+    "delivery_02",
+    "delivery_03",
+    "delivery_04"
+   ],
+   "scopes": [
+    "scope_110",
+    "scope_29"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_02": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_02",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_02",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_40"
+   },
+   {
+    "ad": "ad_03",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_40"
+   },
+   {
+    "ad": "ad_05",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_40"
+   },
+   {
+    "ad": "ad_01",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_54"
+   },
+   {
+    "ad": "ad_02",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_54"
+   },
+   {
+    "ad": "ad_04",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_54"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet.",
+    "source": "case_02"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_05",
+    "rank": 2.736842105263158,
+    "scope": "scope_54"
+   },
+   {
+    "ad": "ad_04",
+    "rank": 3.9473684210526314,
+    "scope": "scope_40"
+   },
+   {
+    "ad": "ad_01",
+    "rank": 4.769230769230769,
+    "scope": "scope_40"
+   },
+   {
+    "ad": "ad_03",
+    "rank": 5.0,
+    "scope": "scope_54"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-01-17",
+   "brief": "campaign_01",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_05",
+    "delivery_06",
+    "delivery_07",
+    "delivery_08",
+    "delivery_09",
+    "delivery_10",
+    "delivery_11",
+    "delivery_12",
+    "delivery_13",
+    "delivery_14",
+    "delivery_15",
+    "delivery_16",
+    "delivery_17",
+    "delivery_18",
+    "delivery_19",
+    "delivery_20",
+    "delivery_21",
+    "delivery_22",
+    "delivery_23",
+    "delivery_24"
+   ],
+   "scopes": [
+    "scope_35",
+    "scope_40",
+    "scope_54",
+    "scope_64"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_03": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_03",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_07",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_76"
+   },
+   {
+    "ad": "ad_08",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_76"
+   },
+   {
+    "ad": "ad_09",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_76"
+   },
+   {
+    "ad": "ad_11",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_76"
+   },
+   {
+    "ad": "ad_06",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_115"
+   },
+   {
+    "ad": "ad_07",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_115"
+   },
+   {
+    "ad": "ad_08",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_115"
+   },
+   {
+    "ad": "ad_09",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_115"
+   },
+   {
+    "ad": "ad_11",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_115"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Target has a Chicago holiday pickup slot open.",
+    "source": "case_03"
+   },
+   {
+    "sentence": "Then book the slot and account for the Twin Cities balance.",
+    "source": "case_03"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_06",
+    "rank": -15,
+    "scope": "scope_76"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-12-11",
+   "brief": "campaign_02",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_25",
+    "delivery_26",
+    "delivery_27",
+    "delivery_28",
+    "delivery_29",
+    "delivery_30",
+    "delivery_31",
+    "delivery_32",
+    "delivery_33",
+    "delivery_34",
+    "delivery_35",
+    "delivery_36",
+    "delivery_37",
+    "delivery_38",
+    "delivery_39",
+    "delivery_40",
+    "delivery_41",
+    "delivery_42",
+    "delivery_43",
+    "delivery_44"
+   ],
+   "scopes": [
+    "scope_111",
+    "scope_115",
+    "scope_50",
+    "scope_76"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_04": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_04",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_14",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_69"
+   },
+   {
+    "ad": "ad_15",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_69"
+   },
+   {
+    "ad": "ad_12",
+    "reason": "no room under the scope cap",
+    "scope": "scope_103"
+   },
+   {
+    "ad": "ad_13",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_103"
+   },
+   {
+    "ad": "ad_14",
+    "reason": "no room under the scope cap",
+    "scope": "scope_103"
+   },
+   {
+    "ad": "ad_15",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_103"
+   },
+   {
+    "ad": "ad_16",
+    "reason": "no room under the scope cap",
+    "scope": "scope_103"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Store ops needs a Seattle Starbucks booking today.",
+    "source": "case_04"
+   },
+   {
+    "sentence": "Boston is closed for this buy.",
+    "source": "case_04"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_16",
+    "rank": 3.9411764705882355,
+    "scope": "scope_69"
+   },
+   {
+    "ad": "ad_13",
+    "rank": 6.2,
+    "scope": "scope_69"
+   },
+   {
+    "ad": "ad_12",
+    "rank": 11.333333333333334,
+    "scope": "scope_69"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-05-26",
+   "brief": "campaign_03",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_45",
+    "delivery_46",
+    "delivery_47",
+    "delivery_48",
+    "delivery_49",
+    "delivery_50",
+    "delivery_51",
+    "delivery_52",
+    "delivery_53",
+    "delivery_54",
+    "delivery_55",
+    "delivery_56",
+    "delivery_57",
+    "delivery_58",
+    "delivery_59",
+    "delivery_60",
+    "delivery_61",
+    "delivery_62",
+    "delivery_63",
+    "delivery_64"
+   ],
+   "scopes": [
+    "scope_04",
+    "scope_103",
+    "scope_32",
+    "scope_69"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_05": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_05",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_19",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_88"
+   },
+   {
+    "ad": "ad_22",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_88"
+   },
+   {
+    "ad": "ad_19",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_117"
+   },
+   {
+    "ad": "ad_23",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_117"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Use the reviewed rejection counts and leave room where a booking cap binds.",
+    "source": "case_05"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_21",
+    "rank": 2.409090909090909,
+    "scope": "scope_117"
+   },
+   {
+    "ad": "ad_23",
+    "rank": 3.5,
+    "scope": "scope_88"
+   },
+   {
+    "ad": "ad_18",
+    "rank": 4.0,
+    "scope": "scope_117"
+   },
+   {
+    "ad": "ad_21",
+    "rank": 4.0,
+    "scope": "scope_88"
+   },
+   {
+    "ad": "ad_18",
+    "rank": 4.176470588235294,
+    "scope": "scope_88"
+   },
+   {
+    "ad": "ad_22",
+    "rank": 4.461538461538462,
+    "scope": "scope_117"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-12-07",
+   "brief": "campaign_04",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_65",
+    "delivery_66",
+    "delivery_67",
+    "delivery_68",
+    "delivery_69",
+    "delivery_70",
+    "delivery_71",
+    "delivery_72",
+    "delivery_73",
+    "delivery_74",
+    "delivery_75",
+    "delivery_76",
+    "delivery_77",
+    "delivery_78",
+    "delivery_79",
+    "delivery_80",
+    "delivery_81",
+    "delivery_82",
+    "delivery_83",
+    "delivery_84"
+   ],
+   "scopes": [
+    "scope_117",
+    "scope_33",
+    "scope_67",
+    "scope_88"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_06": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_06",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_24",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_02"
+   },
+   {
+    "ad": "ad_25",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_02"
+   },
+   {
+    "ad": "ad_26",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_02"
+   },
+   {
+    "ad": "ad_24",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_104"
+   },
+   {
+    "ad": "ad_25",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_104"
+   },
+   {
+    "ad": "ad_26",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_104"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Build it from the two approved deliveries and explain how that figure differs from the form-submission story.",
+    "source": "case_06"
+   },
+   {
+    "sentence": "Then split the $160 using each market's own failed-delivery check and cap.",
+    "source": "case_06"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_27",
+    "rank": 2.8333333333333335,
+    "scope": "scope_02"
+   },
+   {
+    "ad": "ad_27",
+    "rank": 2.8421052631578947,
+    "scope": "scope_104"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-02-04",
+   "brief": "campaign_05",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_100",
+    "delivery_85",
+    "delivery_86",
+    "delivery_87",
+    "delivery_88",
+    "delivery_89",
+    "delivery_90",
+    "delivery_91",
+    "delivery_92",
+    "delivery_93",
+    "delivery_94",
+    "delivery_95",
+    "delivery_96",
+    "delivery_97",
+    "delivery_98",
+    "delivery_99"
+   ],
+   "scopes": [
+    "scope_02",
+    "scope_10",
+    "scope_104",
+    "scope_91"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_07": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_07",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_29",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_48"
+   },
+   {
+    "ad": "ad_30",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_48"
+   },
+   {
+    "ad": "ad_31",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_48"
+   },
+   {
+    "ad": "ad_28",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_92"
+   },
+   {
+    "ad": "ad_29",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_92"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Billing will credit a household after all four lines are active and the required ports are complete.",
+    "source": "case_07"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_31",
+    "rank": 5.076923076923077,
+    "scope": "scope_92"
+   },
+   {
+    "ad": "ad_28",
+    "rank": 5.615384615384615,
+    "scope": "scope_48"
+   },
+   {
+    "ad": "ad_30",
+    "rank": 9.857142857142858,
+    "scope": "scope_92"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-03-10",
+   "brief": "campaign_06",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_101",
+    "delivery_102",
+    "delivery_103",
+    "delivery_104",
+    "delivery_105",
+    "delivery_106",
+    "delivery_107",
+    "delivery_108",
+    "delivery_109",
+    "delivery_110",
+    "delivery_111",
+    "delivery_112",
+    "delivery_113",
+    "delivery_114",
+    "delivery_115",
+    "delivery_116"
+   ],
+   "scopes": [
+    "scope_31",
+    "scope_48",
+    "scope_52",
+    "scope_92"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_08": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_08",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_32",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_24"
+   },
+   {
+    "ad": "ad_33",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_24"
+   },
+   {
+    "ad": "ad_34",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_24"
+   },
+   {
+    "ad": "ad_35",
+    "reason": "no room under the scope cap",
+    "scope": "scope_24"
+   },
+   {
+    "ad": "ad_36",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_24"
+   },
+   {
+    "ad": "ad_32",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_119"
+   },
+   {
+    "ad": "ad_33",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_119"
+   },
+   {
+    "ad": "ad_34",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_119"
+   },
+   {
+    "ad": "ad_35",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_119"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Explain what that would mean for release approval and show where the unused dollars sit today.",
+    "source": "case_08"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_36",
+    "rank": 3.4,
+    "scope": "scope_119"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-05-07",
+   "brief": "campaign_07",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_117",
+    "delivery_118",
+    "delivery_119",
+    "delivery_120",
+    "delivery_121",
+    "delivery_122",
+    "delivery_123",
+    "delivery_124",
+    "delivery_125",
+    "delivery_126",
+    "delivery_127",
+    "delivery_128",
+    "delivery_129",
+    "delivery_130",
+    "delivery_131",
+    "delivery_132",
+    "delivery_133",
+    "delivery_134",
+    "delivery_135",
+    "delivery_136"
+   ],
+   "scopes": [
+    "scope_05",
+    "scope_119",
+    "scope_24",
+    "scope_51"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_09": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_09",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_37",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_90"
+   },
+   {
+    "ad": "ad_39",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_90"
+   },
+   {
+    "ad": "ad_37",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_118"
+   },
+   {
+    "ad": "ad_39",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_118"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_38",
+    "rank": 3.2777777777777777,
+    "scope": "scope_118"
+   },
+   {
+    "ad": "ad_40",
+    "rank": 3.8461538461538463,
+    "scope": "scope_118"
+   },
+   {
+    "ad": "ad_40",
+    "rank": 4.294117647058823,
+    "scope": "scope_90"
+   },
+   {
+    "ad": "ad_38",
+    "rank": 4.461538461538462,
+    "scope": "scope_90"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-11-07",
+   "brief": "campaign_08",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_137",
+    "delivery_138",
+    "delivery_139",
+    "delivery_140",
+    "delivery_141",
+    "delivery_142",
+    "delivery_143",
+    "delivery_144",
+    "delivery_145",
+    "delivery_146",
+    "delivery_147",
+    "delivery_148",
+    "delivery_149",
+    "delivery_150",
+    "delivery_151",
+    "delivery_152"
+   ],
+   "scopes": [
+    "scope_11",
+    "scope_118",
+    "scope_65",
+    "scope_90"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_10": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_10",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_42",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_36"
+   },
+   {
+    "ad": "ad_43",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_36"
+   },
+   {
+    "ad": "ad_45",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_36"
+   },
+   {
+    "ad": "ad_42",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_42"
+   },
+   {
+    "ad": "ad_43",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_42"
+   },
+   {
+    "ad": "ad_45",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_42"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Use the approved return cohorts in both markets.",
+    "source": "case_10"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_41",
+    "rank": 4.571428571428571,
+    "scope": "scope_42"
+   },
+   {
+    "ad": "ad_41",
+    "rank": 4.923076923076923,
+    "scope": "scope_36"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-03-21",
+   "brief": "campaign_09",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_153",
+    "delivery_154",
+    "delivery_155",
+    "delivery_156",
+    "delivery_157",
+    "delivery_158",
+    "delivery_159",
+    "delivery_160",
+    "delivery_161",
+    "delivery_162",
+    "delivery_163",
+    "delivery_164",
+    "delivery_165",
+    "delivery_166",
+    "delivery_167",
+    "delivery_168"
+   ],
+   "scopes": [
+    "scope_01",
+    "scope_36",
+    "scope_42",
+    "scope_45"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_11": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_11",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_46",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_17"
+   },
+   {
+    "ad": "ad_48",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_17"
+   },
+   {
+    "ad": "ad_49",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_17"
+   },
+   {
+    "ad": "ad_46",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_96"
+   },
+   {
+    "ad": "ad_47",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_96"
+   },
+   {
+    "ad": "ad_49",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_96"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor.",
+    "source": "case_11"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_47",
+    "rank": 3.7333333333333334,
+    "scope": "scope_17"
+   },
+   {
+    "ad": "ad_48",
+    "rank": 4.625,
+    "scope": "scope_96"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-08-07",
+   "brief": "campaign_10",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_169",
+    "delivery_170",
+    "delivery_171",
+    "delivery_172",
+    "delivery_173",
+    "delivery_174",
+    "delivery_175",
+    "delivery_176",
+    "delivery_177",
+    "delivery_178",
+    "delivery_179",
+    "delivery_180",
+    "delivery_181",
+    "delivery_182",
+    "delivery_183",
+    "delivery_184"
+   ],
+   "scopes": [
+    "scope_17",
+    "scope_21",
+    "scope_44",
+    "scope_96"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_12": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_12",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_51",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_46"
+   },
+   {
+    "ad": "ad_52",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_46"
+   },
+   {
+    "ad": "ad_51",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_101"
+   },
+   {
+    "ad": "ad_52",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_101"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner.",
+    "source": "case_12"
+   },
+   {
+    "sentence": "Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory.",
+    "source": "case_12"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_53",
+    "rank": -5.39344262295082,
+    "scope": "scope_101"
+   },
+   {
+    "ad": "ad_53",
+    "rank": -4.698630136986301,
+    "scope": "scope_46"
+   },
+   {
+    "ad": "ad_50",
+    "rank": -2.586206896551724,
+    "scope": "scope_46"
+   },
+   {
+    "ad": "ad_50",
+    "rank": -1.736842105263158,
+    "scope": "scope_101"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-12-16",
+   "brief": "campaign_11",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_185",
+    "delivery_186",
+    "delivery_187",
+    "delivery_188",
+    "delivery_189",
+    "delivery_190",
+    "delivery_191",
+    "delivery_192",
+    "delivery_193",
+    "delivery_194",
+    "delivery_195",
+    "delivery_196",
+    "delivery_197",
+    "delivery_198",
+    "delivery_199",
+    "delivery_200"
+   ],
+   "scopes": [
+    "scope_101",
+    "scope_102",
+    "scope_41",
+    "scope_46"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_13": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_13",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_54",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_25"
+   },
+   {
+    "ad": "ad_55",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_25"
+   },
+   {
+    "ad": "ad_56",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_25"
+   },
+   {
+    "ad": "ad_57",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_25"
+   },
+   {
+    "ad": "ad_54",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_105"
+   },
+   {
+    "ad": "ad_55",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_105"
+   },
+   {
+    "ad": "ad_56",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_105"
+   },
+   {
+    "ad": "ad_57",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_105"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Ramp needs a signed media plan before the demo-buy deadline.",
+    "source": "case_13"
+   },
+   {
+    "sentence": "Explain separately what blocks the Northeast and West Coast.",
+    "source": "case_13"
+   },
+   {
+    "sentence": "Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear.",
+    "source": "case_13"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-01-19",
+   "brief": "campaign_12",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_201",
+    "delivery_202",
+    "delivery_203",
+    "delivery_204",
+    "delivery_205",
+    "delivery_206",
+    "delivery_207",
+    "delivery_208",
+    "delivery_209",
+    "delivery_210",
+    "delivery_211",
+    "delivery_212",
+    "delivery_213",
+    "delivery_214",
+    "delivery_215",
+    "delivery_216"
+   ],
+   "scopes": [
+    "scope_105",
+    "scope_112",
+    "scope_25",
+    "scope_60"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_14": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_14",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_58",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_14"
+   },
+   {
+    "ad": "ad_59",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_14"
+   },
+   {
+    "ad": "ad_61",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_14"
+   },
+   {
+    "ad": "ad_58",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_57"
+   },
+   {
+    "ad": "ad_61",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_57"
+   },
+   {
+    "ad": "ad_62",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_57"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Reserve the new inventory for the prompts that actually clear the publication floor in the Eastern and Pacific audiences.",
+    "source": "case_14"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_59",
+    "rank": 4.294117647058823,
+    "scope": "scope_57"
+   },
+   {
+    "ad": "ad_60",
+    "rank": 4.3125,
+    "scope": "scope_14"
+   },
+   {
+    "ad": "ad_62",
+    "rank": 6.111111111111111,
+    "scope": "scope_14"
+   },
+   {
+    "ad": "ad_60",
+    "rank": 7.0,
+    "scope": "scope_57"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-04-01",
+   "brief": "campaign_13",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_217",
+    "delivery_218",
+    "delivery_219",
+    "delivery_220",
+    "delivery_221",
+    "delivery_222",
+    "delivery_223",
+    "delivery_224",
+    "delivery_225",
+    "delivery_226",
+    "delivery_227",
+    "delivery_228",
+    "delivery_229",
+    "delivery_230",
+    "delivery_231",
+    "delivery_232",
+    "delivery_233",
+    "delivery_234",
+    "delivery_235",
+    "delivery_236"
+   ],
+   "scopes": [
+    "scope_108",
+    "scope_14",
+    "scope_37",
+    "scope_57"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_15": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_15",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_63",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_73"
+   },
+   {
+    "ad": "ad_64",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_73"
+   },
+   {
+    "ad": "ad_65",
+    "reason": "no room under the scope cap",
+    "scope": "scope_73"
+   },
+   {
+    "ad": "ad_66",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_73"
+   },
+   {
+    "ad": "ad_64",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_99"
+   },
+   {
+    "ad": "ad_65",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_99"
+   },
+   {
+    "ad": "ad_66",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_99"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B.",
+    "source": "case_15"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_63",
+    "rank": 3.4444444444444446,
+    "scope": "scope_99"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-09-20",
+   "brief": "campaign_14",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_237",
+    "delivery_238",
+    "delivery_239",
+    "delivery_240",
+    "delivery_241",
+    "delivery_242",
+    "delivery_243",
+    "delivery_244",
+    "delivery_245",
+    "delivery_246",
+    "delivery_247",
+    "delivery_248",
+    "delivery_249",
+    "delivery_250",
+    "delivery_251",
+    "delivery_252"
+   ],
+   "scopes": [
+    "scope_39",
+    "scope_58",
+    "scope_73",
+    "scope_99"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_16": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_16",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_67",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_93"
+   },
+   {
+    "ad": "ad_68",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_93"
+   },
+   {
+    "ad": "ad_67",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_121"
+   },
+   {
+    "ad": "ad_69",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_121"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_69",
+    "rank": 3.625,
+    "scope": "scope_93"
+   },
+   {
+    "ad": "ad_70",
+    "rank": 4.555555555555555,
+    "scope": "scope_121"
+   },
+   {
+    "ad": "ad_68",
+    "rank": 6.333333333333333,
+    "scope": "scope_121"
+   },
+   {
+    "ad": "ad_70",
+    "rank": 6.636363636363637,
+    "scope": "scope_93"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_05"
+   ],
+   "as_of": "2026-12-17",
+   "brief": "campaign_15",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_253",
+    "delivery_254",
+    "delivery_255",
+    "delivery_256",
+    "delivery_257",
+    "delivery_258",
+    "delivery_259",
+    "delivery_260",
+    "delivery_261",
+    "delivery_262",
+    "delivery_263",
+    "delivery_264",
+    "delivery_265",
+    "delivery_266",
+    "delivery_267",
+    "delivery_268"
+   ],
+   "scopes": [
+    "scope_121",
+    "scope_30",
+    "scope_77",
+    "scope_93"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_17": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_17",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_72",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_63"
+   },
+   {
+    "ad": "ad_74",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_63"
+   },
+   {
+    "ad": "ad_71",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_114"
+   },
+   {
+    "ad": "ad_72",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_114"
+   },
+   {
+    "ad": "ad_74",
+    "reason": "ad limit is $0",
+    "scope": "scope_114"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "One Amul market wants to lift the local creative straight into the other parlour's ad slot.",
+    "source": "case_17"
+   },
+   {
+    "sentence": "Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop.",
+    "source": "case_17"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_73",
+    "rank": 3.111111111111111,
+    "scope": "scope_114"
+   },
+   {
+    "ad": "ad_71",
+    "rank": 3.4,
+    "scope": "scope_63"
+   },
+   {
+    "ad": "ad_73",
+    "rank": 4.0,
+    "scope": "scope_63"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_02",
+    "ad-limit_03",
+    "ad-limit_04"
+   ],
+   "as_of": "2026-05-10",
+   "brief": "campaign_16",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_269",
+    "delivery_270",
+    "delivery_271",
+    "delivery_272",
+    "delivery_273",
+    "delivery_274",
+    "delivery_275",
+    "delivery_276",
+    "delivery_277",
+    "delivery_278",
+    "delivery_279",
+    "delivery_280",
+    "delivery_281",
+    "delivery_282",
+    "delivery_283",
+    "delivery_284"
+   ],
+   "scopes": [
+    "scope_114",
+    "scope_13",
+    "scope_63",
+    "scope_84"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_18": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_18",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_75",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_12"
+   },
+   {
+    "ad": "ad_76",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_122"
+   },
+   {
+    "ad": "ad_80",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_122"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Use the approved Greater London and West Midlands reports.",
+    "source": "case_18"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_76",
+    "rank": 3.8461538461538463,
+    "scope": "scope_12"
+   },
+   {
+    "ad": "ad_79",
+    "rank": 5.266666666666667,
+    "scope": "scope_12"
+   },
+   {
+    "ad": "ad_75",
+    "rank": 5.916666666666667,
+    "scope": "scope_122"
+   },
+   {
+    "ad": "ad_79",
+    "rank": 11.0,
+    "scope": "scope_122"
+   },
+   {
+    "ad": "ad_80",
+    "rank": 11.833333333333334,
+    "scope": "scope_12"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-04-13",
+   "brief": "campaign_17",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_285",
+    "delivery_286",
+    "delivery_287",
+    "delivery_288",
+    "delivery_289",
+    "delivery_290",
+    "delivery_291",
+    "delivery_292",
+    "delivery_293",
+    "delivery_294",
+    "delivery_295",
+    "delivery_296",
+    "delivery_297",
+    "delivery_298",
+    "delivery_299",
+    "delivery_300"
+   ],
+   "scopes": [
+    "scope_12",
+    "scope_122",
+    "scope_16",
+    "scope_20"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_19": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_19",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_81",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_28"
+   },
+   {
+    "ad": "ad_82",
+    "reason": "no room under the scope cap",
+    "scope": "scope_28"
+   },
+   {
+    "ad": "ad_83",
+    "reason": "no room under the scope cap",
+    "scope": "scope_28"
+   },
+   {
+    "ad": "ad_84",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_28"
+   },
+   {
+    "ad": "ad_81",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_74"
+   },
+   {
+    "ad": "ad_84",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_74"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_82",
+    "rank": 3.45,
+    "scope": "scope_74"
+   },
+   {
+    "ad": "ad_83",
+    "rank": 4.866666666666666,
+    "scope": "scope_74"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-07-07",
+   "brief": "campaign_18",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_301",
+    "delivery_302",
+    "delivery_303",
+    "delivery_304",
+    "delivery_305",
+    "delivery_306",
+    "delivery_307",
+    "delivery_308",
+    "delivery_309",
+    "delivery_310",
+    "delivery_311",
+    "delivery_312",
+    "delivery_313",
+    "delivery_314",
+    "delivery_315",
+    "delivery_316"
+   ],
+   "scopes": [
+    "scope_28",
+    "scope_43",
+    "scope_72",
+    "scope_74"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_20": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_20",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_85",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_09"
+   },
+   {
+    "ad": "ad_90",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_09"
+   },
+   {
+    "ad": "ad_85",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_34"
+   },
+   {
+    "ad": "ad_90",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_34"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Show the share of that ad's observed order starts that reached delivery in each approved scope, and build the two bookings from the paid, delivered result.",
+    "source": "case_20"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_87",
+    "rank": 2.8,
+    "scope": "scope_34"
+   },
+   {
+    "ad": "ad_87",
+    "rank": 3.5555555555555554,
+    "scope": "scope_09"
+   },
+   {
+    "ad": "ad_89",
+    "rank": 4.666666666666667,
+    "scope": "scope_09"
+   },
+   {
+    "ad": "ad_89",
+    "rank": 4.857142857142857,
+    "scope": "scope_34"
+   },
+   {
+    "ad": "ad_86",
+    "rank": 5.777777777777778,
+    "scope": "scope_34"
+   },
+   {
+    "ad": "ad_86",
+    "rank": 7.777777777777778,
+    "scope": "scope_09"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-11-27",
+   "brief": "campaign_19",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_317",
+    "delivery_318",
+    "delivery_319",
+    "delivery_320",
+    "delivery_321",
+    "delivery_322",
+    "delivery_323",
+    "delivery_324",
+    "delivery_325",
+    "delivery_326",
+    "delivery_327",
+    "delivery_328",
+    "delivery_329",
+    "delivery_330",
+    "delivery_331",
+    "delivery_332",
+    "delivery_333",
+    "delivery_334",
+    "delivery_335",
+    "delivery_336"
+   ],
+   "scopes": [
+    "scope_09",
+    "scope_18",
+    "scope_34",
+    "scope_78"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_21": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_21",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_93",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_08"
+   },
+   {
+    "ad": "ad_96",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_08"
+   },
+   {
+    "ad": "ad_93",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_68"
+   },
+   {
+    "ad": "ad_96",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_68"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy.",
+    "source": "case_21"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_92",
+    "rank": 3.9375,
+    "scope": "scope_68"
+   },
+   {
+    "ad": "ad_94",
+    "rank": 4.705882352941177,
+    "scope": "scope_08"
+   },
+   {
+    "ad": "ad_92",
+    "rank": 6.111111111111111,
+    "scope": "scope_08"
+   },
+   {
+    "ad": "ad_94",
+    "rank": 7.2727272727272725,
+    "scope": "scope_68"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-09-30",
+   "brief": "campaign_20",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_337",
+    "delivery_338",
+    "delivery_339",
+    "delivery_340",
+    "delivery_341",
+    "delivery_342",
+    "delivery_343",
+    "delivery_344",
+    "delivery_345",
+    "delivery_346",
+    "delivery_347",
+    "delivery_348",
+    "delivery_349",
+    "delivery_350",
+    "delivery_351",
+    "delivery_352"
+   ],
+   "scopes": [
+    "scope_08",
+    "scope_68",
+    "scope_89",
+    "scope_97"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_22": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_22",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_97",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_23"
+   },
+   {
+    "ad": "ad_100",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_23"
+   },
+   {
+    "ad": "ad_97",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_109"
+   },
+   {
+    "ad": "ad_98",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_109"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy.",
+    "source": "case_22"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_99",
+    "rank": 3.8823529411764706,
+    "scope": "scope_23"
+   },
+   {
+    "ad": "ad_100",
+    "rank": 4.333333333333333,
+    "scope": "scope_109"
+   },
+   {
+    "ad": "ad_99",
+    "rank": 4.352941176470588,
+    "scope": "scope_109"
+   },
+   {
+    "ad": "ad_98",
+    "rank": 5.4,
+    "scope": "scope_23"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-10-16",
+   "brief": "campaign_21",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_353",
+    "delivery_354",
+    "delivery_355",
+    "delivery_356",
+    "delivery_357",
+    "delivery_358",
+    "delivery_359",
+    "delivery_360",
+    "delivery_361",
+    "delivery_362",
+    "delivery_363",
+    "delivery_364",
+    "delivery_365",
+    "delivery_366",
+    "delivery_367",
+    "delivery_368"
+   ],
+   "scopes": [
+    "scope_106",
+    "scope_109",
+    "scope_23",
+    "scope_87"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_23": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_23",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_102",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_59"
+   },
+   {
+    "ad": "ad_104",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_59"
+   },
+   {
+    "ad": "ad_101",
+    "reason": "no room under the scope cap",
+    "scope": "scope_79"
+   },
+   {
+    "ad": "ad_102",
+    "reason": "no room under the scope cap",
+    "scope": "scope_79"
+   },
+   {
+    "ad": "ad_103",
+    "reason": "no room under the scope cap",
+    "scope": "scope_79"
+   },
+   {
+    "ad": "ad_104",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_79"
+   },
+   {
+    "ad": "ad_106",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_79"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_103",
+    "rank": 3.4761904761904763,
+    "scope": "scope_59"
+   },
+   {
+    "ad": "ad_106",
+    "rank": 5.4,
+    "scope": "scope_59"
+   },
+   {
+    "ad": "ad_101",
+    "rank": 5.769230769230769,
+    "scope": "scope_59"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-07-19",
+   "brief": "campaign_22",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_369",
+    "delivery_370",
+    "delivery_371",
+    "delivery_372",
+    "delivery_373",
+    "delivery_374",
+    "delivery_375",
+    "delivery_376",
+    "delivery_377",
+    "delivery_378",
+    "delivery_379",
+    "delivery_380",
+    "delivery_381",
+    "delivery_382",
+    "delivery_383",
+    "delivery_384",
+    "delivery_385",
+    "delivery_386",
+    "delivery_387",
+    "delivery_388"
+   ],
+   "scopes": [
+    "scope_06",
+    "scope_59",
+    "scope_79",
+    "scope_98"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_24": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_24",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_108",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_38"
+   },
+   {
+    "ad": "ad_111",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_38"
+   },
+   {
+    "ad": "ad_112",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_38"
+   },
+   {
+    "ad": "ad_107",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_66"
+   },
+   {
+    "ad": "ad_111",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_66"
+   },
+   {
+    "ad": "ad_112",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_66"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Identify a concrete example of each reporting state and explain how the two states affect today's approval.",
+    "source": "case_24"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_107",
+    "rank": 3.0,
+    "scope": "scope_38"
+   },
+   {
+    "ad": "ad_108",
+    "rank": 4.823529411764706,
+    "scope": "scope_66"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-10-08",
+   "brief": "campaign_23",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_389",
+    "delivery_390",
+    "delivery_391",
+    "delivery_392",
+    "delivery_393",
+    "delivery_394",
+    "delivery_395",
+    "delivery_396",
+    "delivery_397",
+    "delivery_398",
+    "delivery_399",
+    "delivery_400",
+    "delivery_401",
+    "delivery_402",
+    "delivery_403",
+    "delivery_404"
+   ],
+   "scopes": [
+    "scope_19",
+    "scope_38",
+    "scope_66",
+    "scope_83"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_25": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_25",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_113",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_53"
+   },
+   {
+    "ad": "ad_114",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_53"
+   },
+   {
+    "ad": "ad_115",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_53"
+   },
+   {
+    "ad": "ad_116",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_53"
+   },
+   {
+    "ad": "ad_114",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_94"
+   },
+   {
+    "ad": "ad_115",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_94"
+   },
+   {
+    "ad": "ad_116",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_94"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection.",
+    "source": "case_25"
+   },
+   {
+    "sentence": "Apply the operator in the request and reserve the supported spend.",
+    "source": "case_25"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_113",
+    "rank": 3.3333333333333335,
+    "scope": "scope_94"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-02-15",
+   "brief": "campaign_24",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_405",
+    "delivery_406",
+    "delivery_407",
+    "delivery_408",
+    "delivery_409",
+    "delivery_410",
+    "delivery_411",
+    "delivery_412",
+    "delivery_413",
+    "delivery_414",
+    "delivery_415",
+    "delivery_416",
+    "delivery_417",
+    "delivery_418",
+    "delivery_419",
+    "delivery_420"
+   ],
+   "scopes": [
+    "scope_15",
+    "scope_53",
+    "scope_85",
+    "scope_94"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_26": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_26",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_118",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_70"
+   },
+   {
+    "ad": "ad_121",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_70"
+   },
+   {
+    "ad": "ad_117",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_113"
+   },
+   {
+    "ad": "ad_121",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_113"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance.",
+    "source": "case_26"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_120",
+    "rank": 4.5,
+    "scope": "scope_70"
+   },
+   {
+    "ad": "ad_120",
+    "rank": 4.823529411764706,
+    "scope": "scope_113"
+   },
+   {
+    "ad": "ad_118",
+    "rank": 5.090909090909091,
+    "scope": "scope_113"
+   },
+   {
+    "ad": "ad_117",
+    "rank": 7.111111111111111,
+    "scope": "scope_70"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_06"
+   ],
+   "as_of": "2026-07-23",
+   "brief": "campaign_25",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_421",
+    "delivery_422",
+    "delivery_423",
+    "delivery_424",
+    "delivery_425",
+    "delivery_426",
+    "delivery_427",
+    "delivery_428",
+    "delivery_429",
+    "delivery_430",
+    "delivery_431",
+    "delivery_432",
+    "delivery_433",
+    "delivery_434",
+    "delivery_435",
+    "delivery_436"
+   ],
+   "scopes": [
+    "scope_107",
+    "scope_113",
+    "scope_56",
+    "scope_70"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_27": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_27",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_124",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_07"
+   },
+   {
+    "ad": "ad_125",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_07"
+   },
+   {
+    "ad": "ad_126",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_07"
+   },
+   {
+    "ad": "ad_123",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_26"
+   },
+   {
+    "ad": "ad_125",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_26"
+   },
+   {
+    "ad": "ad_126",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_26"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Pick the funded New York and Massachusetts variants and give the observed net contribution for each at the stated unit value.",
+    "source": "case_27"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_124",
+    "rank": -11.923076923076923,
+    "scope": "scope_26"
+   },
+   {
+    "ad": "ad_123",
+    "rank": -10.307692307692308,
+    "scope": "scope_07"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-06-27",
+   "brief": "campaign_26",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_437",
+    "delivery_438",
+    "delivery_439",
+    "delivery_440",
+    "delivery_441",
+    "delivery_442",
+    "delivery_443",
+    "delivery_444",
+    "delivery_445",
+    "delivery_446",
+    "delivery_447",
+    "delivery_448",
+    "delivery_449",
+    "delivery_450",
+    "delivery_451",
+    "delivery_452"
+   ],
+   "scopes": [
+    "scope_07",
+    "scope_120",
+    "scope_26",
+    "scope_49"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_28": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_28",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_127",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_22"
+   },
+   {
+    "ad": "ad_130",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_22"
+   },
+   {
+    "ad": "ad_128",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_81"
+   },
+   {
+    "ad": "ad_130",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_81"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_127",
+    "rank": 2.7,
+    "scope": "scope_81"
+   },
+   {
+    "ad": "ad_128",
+    "rank": 4.1,
+    "scope": "scope_22"
+   },
+   {
+    "ad": "ad_129",
+    "rank": 4.769230769230769,
+    "scope": "scope_22"
+   },
+   {
+    "ad": "ad_129",
+    "rank": 4.928571428571429,
+    "scope": "scope_81"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-05-18",
+   "brief": "campaign_27",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_453",
+    "delivery_454",
+    "delivery_455",
+    "delivery_456",
+    "delivery_457",
+    "delivery_458",
+    "delivery_459",
+    "delivery_460",
+    "delivery_461",
+    "delivery_462",
+    "delivery_463",
+    "delivery_464",
+    "delivery_465",
+    "delivery_466",
+    "delivery_467",
+    "delivery_468"
+   ],
+   "scopes": [
+    "scope_22",
+    "scope_62",
+    "scope_81",
+    "scope_86"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_29": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_29",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_131",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_47"
+   },
+   {
+    "ad": "ad_132",
+    "reason": "no room under the scope cap",
+    "scope": "scope_47"
+   },
+   {
+    "ad": "ad_133",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_47"
+   },
+   {
+    "ad": "ad_134",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_47"
+   },
+   {
+    "ad": "ad_131",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_55"
+   },
+   {
+    "ad": "ad_133",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_55"
+   },
+   {
+    "ad": "ad_134",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_55"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Identify the highest verified-publish count in the archive and explain why that scope cannot get this money.",
+    "source": "case_29"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_132",
+    "rank": 4.0,
+    "scope": "scope_55"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-09-08",
+   "brief": "campaign_28",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_469",
+    "delivery_470",
+    "delivery_471",
+    "delivery_472",
+    "delivery_473",
+    "delivery_474",
+    "delivery_475",
+    "delivery_476",
+    "delivery_477",
+    "delivery_478",
+    "delivery_479",
+    "delivery_480",
+    "delivery_481",
+    "delivery_482",
+    "delivery_483",
+    "delivery_484"
+   ],
+   "scopes": [
+    "scope_47",
+    "scope_55",
+    "scope_80",
+    "scope_95"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_30": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_30",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_135",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_27"
+   },
+   {
+    "ad": "ad_136",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_27"
+   },
+   {
+    "ad": "ad_136",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_71"
+   },
+   {
+    "ad": "ad_138",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_71"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_135",
+    "rank": 3.625,
+    "scope": "scope_71"
+   },
+   {
+    "ad": "ad_137",
+    "rank": 3.9285714285714284,
+    "scope": "scope_27"
+   },
+   {
+    "ad": "ad_137",
+    "rank": 5.6,
+    "scope": "scope_71"
+   },
+   {
+    "ad": "ad_138",
+    "rank": 6.625,
+    "scope": "scope_27"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-10-21",
+   "brief": "campaign_29",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_485",
+    "delivery_486",
+    "delivery_487",
+    "delivery_488",
+    "delivery_489",
+    "delivery_490",
+    "delivery_491",
+    "delivery_492",
+    "delivery_493",
+    "delivery_494",
+    "delivery_495",
+    "delivery_496",
+    "delivery_497",
+    "delivery_498",
+    "delivery_499",
+    "delivery_500"
+   ],
+   "scopes": [
+    "scope_03",
+    "scope_116",
+    "scope_27",
+    "scope_71"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_31": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_31",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_140",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_61"
+   },
+   {
+    "ad": "ad_141",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_61"
+   },
+   {
+    "ad": "ad_142",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_61"
+   },
+   {
+    "ad": "ad_140",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_82"
+   },
+   {
+    "ad": "ad_141",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_82"
+   },
+   {
+    "ad": "ad_142",
+    "reason": "secondary result pending at the cutoff",
+    "scope": "scope_82"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_139",
+    "rank": 3.0588235294117645,
+    "scope": "scope_82"
+   },
+   {
+    "ad": "ad_139",
+    "rank": 3.75,
+    "scope": "scope_61"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-11-26",
+   "brief": "campaign_30",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_501",
+    "delivery_502",
+    "delivery_503",
+    "delivery_504",
+    "delivery_505",
+    "delivery_506",
+    "delivery_507",
+    "delivery_508",
+    "delivery_509",
+    "delivery_510",
+    "delivery_511",
+    "delivery_512",
+    "delivery_513",
+    "delivery_514",
+    "delivery_515",
+    "delivery_516"
+   ],
+   "scopes": [
+    "scope_100",
+    "scope_61",
+    "scope_75",
+    "scope_82"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_32": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_32",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_102",
+    "rank": 2.0,
+    "scope": "scope_123"
+   },
+   {
+    "ad": "ad_101",
+    "rank": 3.0,
+    "scope": "scope_123"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-07-12",
+   "brief": "campaign_22",
+   "comparisons": [
+    "ab-test_32"
+   ],
+   "deliveries": [
+    "delivery_517",
+    "delivery_518"
+   ],
+   "scopes": [
+    "scope_123"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_33": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_33",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Meesho's first-order ad mentions free delivery alongside several incentives.",
+    "source": "case_33"
+   },
+   {
+    "sentence": "Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark.",
+    "source": "case_33"
+   },
+   {
+    "sentence": "Propose an approved delivery-message test alongside the client-funded booking.",
+    "source": "case_33"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_85",
+    "rank": 4.0,
+    "scope": "scope_124"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-11-18",
+   "brief": "campaign_19",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_519"
+   ],
+   "scopes": [
+    "scope_124"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_34": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_34",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_13",
+    "reason": "no room under the scope cap",
+    "scope": "scope_125"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [],
+  "retrieval": {
+   "ad_limits": [],
+   "as_of": "2026-06-15",
+   "brief": "campaign_03",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_520"
+   ],
+   "scopes": [
+    "scope_125"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_35": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_35",
+  "creative_gate": [],
+  "directives": [],
+  "exclusions": [
+   {
+    "ad": "ad_75",
+    "reason": "ad limit is $0",
+    "scope": "scope_126"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "The cheaper West Midlands Renault dealer has stopped taking appointments.",
+    "source": "case_35"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_76",
+    "rank": 5.0,
+    "scope": "scope_126"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_07",
+    "ad-limit_08"
+   ],
+   "as_of": "2026-04-15",
+   "brief": "campaign_17",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_521",
+    "delivery_522"
+   ],
+   "scopes": [
+    "scope_126"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_636": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_636",
+  "creative_gate": [],
+  "directives": [
+   {
+    "sentence": "The release-notes team can reserve an experiment at $25 of media for each arm.",
+    "source": "case_636",
+    "template": "test_price_sample"
+   }
+  ],
+  "exclusions": [
+   {
+    "ad": "ad_142",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_327"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "First book the current Copilot ad with mature results up to the Northeast rollout cap.",
+    "source": "case_636"
+   },
+   {
+    "sentence": "Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum.",
+    "source": "case_636"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_139",
+    "rank": 4.2105263157894735,
+    "scope": "scope_327"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_69"
+   ],
+   "as_of": "2026-11-22",
+   "brief": "campaign_30",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_810",
+    "delivery_811"
+   ],
+   "scopes": [
+    "scope_327"
+   ]
+  },
+  "shared_cap_used": null
+ },
+ "case_637": {
+  "blocks": [],
+  "booking_options": [],
+  "case_id": "case_637",
+  "creative_gate": [],
+  "directives": [
+   {
+    "sentence": "Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum.",
+    "source": "case_637",
+    "template": "test_price_shortfall"
+   }
+  ],
+  "exclusions": [
+   {
+    "ad": "ad_142",
+    "reason": "secondary result misses the limit",
+    "scope": "scope_328"
+   }
+  ],
+  "min_outcomes": [],
+  "model_queue": [
+   {
+    "sentence": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+    "source": "case_637"
+   }
+  ],
+  "open_dependencies": [],
+  "placement_notes": [],
+  "prose": "template",
+  "ranking": [
+   {
+    "ad": "ad_139",
+    "rank": 4.2105263157894735,
+    "scope": "scope_328"
+   }
+  ],
+  "retrieval": {
+   "ad_limits": [
+    "ad-limit_70"
+   ],
+   "as_of": "2026-11-22",
+   "brief": "campaign_30",
+   "comparisons": [],
+   "deliveries": [
+    "delivery_812",
+    "delivery_813"
+   ],
+   "scopes": [
+    "scope_328"
+   ]
+  },
+  "shared_cap_used": null
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 937,
+   "output_tokens": 151,
+   "status": "ok",
+   "usd": 0.000182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $75 allocation funds ad_118 in Florida, which has a cost per outcome of 5.89 and a return rate of 4.76 percent, within the 10 percent limit. ad_117 in California is not funded because its ad limit is $0. The remaining $75 stays unallocated because the facts provide no comparison or further eligible scope to fund it."
+ },
+ "key": "9daf926eefc81b4b32abb2fcd098b0844977c82297a8b35aff72594facef2892",
+ "label": "writer:case_191",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 937,
+  "output_tokens": 151
+ },
+ "usd": 0.000182
+}

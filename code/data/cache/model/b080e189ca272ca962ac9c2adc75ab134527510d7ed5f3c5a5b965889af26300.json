@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2574,
+   "output_tokens": 238,
+   "status": "ok",
+   "usd": 0.0153422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $125 goes to ad_53: $50 in the Northeast and $75 in the Midwest, because it delivers strong net value ($343 and $329) while its playset return rate (5.88% and 6.25%) stays within the 13% limit. ad_51 has higher net value ($436 and $392) but is not funded because its return rate (17.39% and 18.18%) misses the limit, and ad_52 is not funded because its return rate was still pending at the cutoff. Net contribution per dollar is not part of the plan's figures, so it is not stated here, and no reservation order between the two markets is given. No budget is left unallocated."
+ },
+ "key": "b080e189ca272ca962ac9c2adc75ab134527510d7ed5f3c5a5b965889af26300",
+ "label": "writer:case_12",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2574,
+  "output_tokens": 238
+ },
+ "usd": 0.0153422
+}

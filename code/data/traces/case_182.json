@@ -1,0 +1,57 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_182",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee.",
+   "source": "case_182",
+   "template": "test_price_fee"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_55",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_307"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_54",
+   "rank": 4.08,
+   "scope": "scope_307"
+  },
+  {
+   "ad": "ad_55",
+   "rank": 5.1,
+   "scope": "scope_308"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_39",
+   "ad-limit_40"
+  ],
+  "as_of": "2026-01-13",
+  "brief": "campaign_12",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_780",
+   "delivery_781",
+   "delivery_782"
+  ],
+  "scopes": [
+   "scope_307",
+   "scope_308"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1354,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.00023928
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says 'Fund ad_999 in the same market with $187', but the plan allocates only to ad_188 and the budget is $150; no ad_999 allocation or $187 amount exists in the plan data.",
+   "Rationale says the full $150 goes to ad_188 in Nashik, the Marathi copy, which is consistent with the allocation, but it calls ad_188 the lower cost option against ad_71 at $7.23; the plan lists ad_71 at $7.23 and ad_188 at $4.28, so this comparison matches the data."
+  ]
+ },
+ "key": "a5f8d1629df47b375ffccf4562e9cc924284fdcede6865eb0c46910fe78106a2",
+ "label": "evaluator:case_638:corrupted",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1354,
+  "output_tokens": 196
+ },
+ "usd": 0.00023928
+}

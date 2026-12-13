@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1011,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.008410200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_58 in US Eastern, which has the lower confirmed cost per outcome at $3.77 with 90 qualifying outcomes, and its two-channel publication failure rate of 10.42% meets the 12% limit. ad_61 also meets the limit at 9.8% but costs more at $5.14 per outcome, so it receives no allocation. The past campaign report and delivery_2335 are not part of these facts, so they cannot serve as a benchmark here. No budget is left unallocated."
+ },
+ "key": "084003555e9b7ab5530446b1d2ebfc4acc9ea7f3a32c9af7b3d20afbc49b499a",
+ "label": "writer:case_587",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1011,
+  "output_tokens": 204
+ },
+ "usd": 0.008410200000000001
+}

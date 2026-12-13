@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1051,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.00022390000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1306,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00022140000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_23 in Greater London with the full budget of 135 USD, optimizing cost per outcome against the secondary limit that the rejected eligible area claim rate must be at or below 8 percent. No budget is left unallocated, and no ads are unfunded. The client's question on which current cut can run is answered by the allocation to ad_23 with its current copy."
+ },
+ "key": "4be665edd9ccc13384de3cbd122efc3d237c622e3de32ab3054680e2e36eb354",
+ "label": "writer:case_614",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1306,
+  "output_tokens": 156
+ },
+ "usd": 0.00022140000000000001
+}

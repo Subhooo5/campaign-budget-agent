@@ -1,0 +1,39 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white tipping dresser",
+     "open drawers with clothes",
+     "teddy bear",
+     "table lamp",
+     "framed photo",
+     "green glass vase",
+     "dried branches",
+     "pink blanket"
+    ],
+    "on_screen_text": [
+     "Anchoring furniture",
+     "keeps homes safer"
+    ],
+    "people": [
+     "woman in red cardigan gesturing at dresser",
+     "woman with raised finger"
+    ],
+    "setting": "studio gray background"
+   }
+  ]
+ },
+ "key": "3da8cf2457e902ba0d373acf7db71b93ca07fa089859eb70448706e4bd6b9808",
+ "label": "media:media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 149
+ },
+ "usd": 0.0023086
+}

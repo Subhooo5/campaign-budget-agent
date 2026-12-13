@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1243,
+   "output_tokens": 644,
+   "status": "ok",
+   "usd": 0.0181382
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_196",
+    "finding": "arm_01 had 78 outcomes on $673.50 ($8.63 each) and an 8.85% substitution rate (60/678). arm_02 had 132 outcomes on $673.50 ($5.10 each) and a 9.09% substitution rate (48/528). Both arms meet the <=10% limit. Only the ad copy differed; the CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. Because exactly one element differed, the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $160 goes to ad_170 in Atlanta, which had the lower cost per fulfilled eligible first grocery order ($5.10 vs $8.63 for ad_81) and a 9.09% substitution rate, within the <=10% limit. ad_81 also meets the limit at 8.85% but costs more per outcome, so it receives no budget. No budget is left unallocated. The facts contain no proposed creative edit, so this plan cannot confirm applying one in Atlanta before the next flight."
+ },
+ "key": "dd00ff6a9adb8636d6e54d94067d0632512261f773d88bb7ceb8a5ba554d6dc1",
+ "label": "writer:case_196",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1243,
+  "output_tokens": 644
+ },
+ "usd": 0.0181382
+}

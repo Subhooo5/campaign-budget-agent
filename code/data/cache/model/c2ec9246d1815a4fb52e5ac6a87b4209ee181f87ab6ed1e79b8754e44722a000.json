@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1073,
+   "output_tokens": 255,
+   "status": "ok",
+   "usd": 0.009678200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD goes to ad_97 in Colorado (scope_1188), measured by cost per fulfilled first app order from a new install: 4.27 USD, with a seven-day uninstall rate of 7.41 percent, within the 10 percent limit. ad_98 also cost 4.27 USD per outcome and met the limit at 7.02 percent, but it is not funded because a higher-scoring candidate wins the creative gate. ad_97 is the ad that uses the early-access drop wording, so keep that line visible. No budget is left unallocated, and with no completed comparison the facts cannot say whether moving the first-order cue earlier reduces low-intent installs."
+ },
+ "key": "c2ec9246d1815a4fb52e5ac6a87b4209ee181f87ab6ed1e79b8754e44722a000",
+ "label": "writer:case_242",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1073,
+  "output_tokens": 255
+ },
+ "usd": 0.009678200000000001
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 948,
+   "output_tokens": 816,
+   "status": "ok",
+   "usd": 0.0005156000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_114 in Northeast (scope_534) with $72 of the $145 budget. Its cost_per_outcome is 8.37 USD (confirmed, 50 qualifying outcomes), and its post-publish verification failure rate is 7.48 percent, within the 10 percent limit. ad_113 is not funded because its outcome was pending at the cutoff, so there is no settled result showing it underperformed. The remaining $73 is unallocated in these facts. A creative revision cannot be committed yet because the ad_113 outcome is still pending."
+ },
+ "key": "5a575376947a15f08381cb9f4105cfe5b8b40b5a6278849bc8490666db716250",
+ "label": "writer:case_406",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 948,
+  "output_tokens": 816
+ },
+ "usd": 0.0005156000000000001
+}

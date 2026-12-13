@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1489,
+   "output_tokens": 345,
+   "status": "parse_error",
+   "usd": 0.0003342
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1877,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00029250000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Mature evidence funds ad_33 in Mumbai with $60 and ad_34 in Delhi NCR with $82, since both meet the cost-per-outcome objective and the eligible case return rate limit of 10 percent. ad_34 in Mumbai is not funded because its return rate misses the limit. The $65 left unallocated is the balance held for a separate Mumbai test, which is proposed with an estimated cost of $56 and fits the budget."
+ },
+ "key": "9cbefe2820129f6602a6a5898be3fbe561074703d0105bbe3f5bcac0ee2d6c4e",
+ "label": "writer:case_598",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1877,
+  "output_tokens": 184
+ },
+ "usd": 0.00029250000000000006
+}

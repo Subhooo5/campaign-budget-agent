@@ -1,0 +1,32 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1184,
+   "output_tokens": 289,
+   "status": "ok",
+   "usd": 0.00026807999999999997
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says in scope_787 ad_113 costs $6.36 versus ad_114 at $10.98, which matches data, but claims neither is funded there because of no room under the scope cap; the plan has no such cap data and allocations show nothing funded in scope_787, so the reason is unverifiable rather than contradicted. Not counted as contradiction.",
+   "Prose claims ad_114 in scope_788 has the lowest cost per outcome at $5.25 among options; plan data shows ad_114 scope_788 at $5.25 and ad_113 scope_788 at $12.08, consistent. However prose states ad_114 passes verification failure check at 6.67% against 10% limit, which matches data.",
+   "Prose says All $145 goes to ad_114 in scope_788, matching allocations; unallocated budget is '0', consistent."
+  ]
+ },
+ "key": "2b42c4324588f868ab28c206627089ee4360ade72d487b07fde402d3a178ba6a",
+ "label": "evaluator:case_234",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 1184,
+  "output_tokens": 289
+ },
+ "usd": 0.00026807999999999997
+}

@@ -1,0 +1,54 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "two dancing reindeer",
+     "antler headband",
+     "reindeer with santa hat and goggles",
+     "string lights",
+     "drink can",
+     "music notes",
+     "jingle bell collars"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red jacket with antlers dancing",
+     "man in yellow sweater dancing holding can"
+    ],
+    "setting": "white illustrated party scene with string lights"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Red Bull can",
+     "reindeer hand holding can",
+     "string lights",
+     "music notes",
+     "dancing reindeer",
+     "antler headband",
+     "raised drink cans"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red jacket with antlers dancing",
+     "man in yellow sweater dancing"
+    ],
+    "setting": "white illustrated party scene with string lights"
+   }
+  ]
+ },
+ "key": "af17531797f643502f3f7587f1b5f1b5c0b4926bb92cb0852dcdf9c8e89c573c",
+ "label": "media:media/red-bull/festive-plans-1-1141689365129194.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 268
+ },
+ "usd": 0.006718600000000001
+}

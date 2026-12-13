@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 943,
+   "output_tokens": 197,
+   "status": "ok",
+   "usd": 0.0002056
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The budget of 150 USD is funded entirely in Nashik through ad_71 (allocation 150 USD, scope_1355), with nothing unallocated and nothing left unfunded. Its primary cost_per_outcome is 5.2 USD across 48 qualifying outcomes, and its invalid_campaign_code_rate is 7.69 percent, which meets the 10 percent limit. No comparison has been completed, so the facts cannot show whether naming the parlour first reduces location errors."
+ },
+ "key": "178397fd062d11da285daf369dda0444c2282554471d5b03bac91cccb8a3ecab",
+ "label": "writer:case_595",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 943,
+  "output_tokens": 197
+ },
+ "usd": 0.0002056
+}

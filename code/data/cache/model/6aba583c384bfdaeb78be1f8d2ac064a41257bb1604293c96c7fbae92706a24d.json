@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1079,
+   "output_tokens": 236,
+   "status": "ok",
+   "usd": 0.009322200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD goes to ad_54 in the Northeast, which reached a confirmed cost per outcome of 12.58 USD per attended qualified Token Spend Management demo and passed the secondary check with a 17.74% qualified demo no-show rate against the 20% limit. ad_55 matched that 12.58 USD cost and also met the limit at 16.98%, but it is not funded because the placement note requirement is not shown in its creative. No budget remains unallocated. The facts do not name a specific visual cue, so the ad placed in the reserved placement should be one whose art and button show what the signed placement note requires."
+ },
+ "key": "6aba583c384bfdaeb78be1f8d2ac064a41257bb1604293c96c7fbae92706a24d",
+ "label": "writer:case_75",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1079,
+  "output_tokens": 236
+ },
+ "usd": 0.009322200000000001
+}

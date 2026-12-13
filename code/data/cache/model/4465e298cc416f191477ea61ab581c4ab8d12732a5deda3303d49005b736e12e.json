@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 120 for the Northeast goes to ad_139, which has a cost per outcome of 4.21 and a workflow verification failure rate of 5.0%, within the 6.0% limit. ad_142 is cheaper at 3.64 per outcome but is not funded because its failure rate of 8.33% misses the limit. 30 of the 150 budget stays unallocated, and the proposed copy test is estimated at 50, which does not fit."
+ },
+ "key": "4465e298cc416f191477ea61ab581c4ab8d12732a5deda3303d49005b736e12e",
+ "label": "writer:case_637",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1195,
+  "output_tokens": 180
+ },
+ "usd": 0.004446
+}

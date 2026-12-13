@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1328,
+   "output_tokens": 382,
+   "status": "ok",
+   "usd": 0.0132382
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_565",
+    "finding": "arm_01 produced 55 outcomes on $615.90 ($11.20 each) with an 8.89% first sandbox publish failure rate (28/315). arm_02 produced 110 outcomes on $615.90 ($5.60 each) with an 8.77% rate (50/570). Both arms meet the <=10% limit. Only the ad copy differed, with CTA label, media asset, audience, audience language setting, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "The full $120 goes to ad_184 in Texas because it delivers verified first sandbox campaign publications at $5.60 each versus $11.20 for ad_131, and its first sandbox publish failure rate of 8.77% stays within the <=10% limit. ad_131 also meets that limit at 8.89% but costs more per outcome, so it receives no allocation. Nothing is left unallocated, and with the analyzed comparison complete there is nothing to wait for before funding the newer ad."
+ },
+ "key": "03cd593091b70400a5d4ed52b2012f4da6f36381b428a36d0e51d85e3700b73d",
+ "label": "writer:case_565",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1328,
+  "output_tokens": 382
+ },
+ "usd": 0.0132382
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1702,
+   "output_tokens": 714,
+   "status": "ok",
+   "usd": 0.0213742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_268",
+    "finding": "arm_01 produced 64 outcomes on $419.46, or $6.55 each, with an 8.16% workflow verification failure rate (24/294). arm_02 produced 47 outcomes on $419.46, or $8.92 each, with an 8.20% failure rate (25/305). Both arms meet the <=12% limit. No varied element was recorded, and copy, CTA, media asset, audience, market, placement and spend were held fixed. The result therefore applies to the full ads, and no single element can be credited."
+   }
+  ],
+  "rationale": "All $130 goes to ad_202 in the Northeast (scope_1196). It costs $8.92 per first verified assigned workflow, and its 8.2% workflow verification failure rate meets the <=12% limit. ad_203 had a lower cost of $6.55 and an 8.16% failure rate within the limit, but it is not funded because the placement note requirement is not shown. No budget is left unallocated. The next edit to test on ad_202 is a cut that opens with the 00:05–00:06 segment, keeping audience, placement, offer, CTA and spend per arm fixed."
+ },
+ "key": "81f1ad047aa89c2f01e518518a17e8457705c32e236a688640d7bec829b0327d",
+ "label": "writer:case_268",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1702,
+  "output_tokens": 714
+ },
+ "usd": 0.0213742
+}

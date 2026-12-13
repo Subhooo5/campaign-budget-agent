@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2683,
+   "output_tokens": 258,
+   "status": "ok",
+   "usd": 0.0161782
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_139 is the only funded ad: $72 in West Coast and $79 in Northeast, using the full $151 budget with $0 unallocated. It had a cost per verified workflow of $3.75 in West Coast and $3.06 in Northeast, and its verification failure rate (5.88% and 5.56%) met the 6% limit. ad_141 and ad_142 in West Coast and ad_140 and ad_141 in Northeast missed that limit. ad_140 in West Coast and ad_142 in Northeast had pending checks at the cutoff. Because no allocation is set aside for new money, ad_139 in both regions is the only current booking that qualifies for any expansion."
+ },
+ "key": "4c328a9df0d9e312d27aa54033fef0e917c1dba1249305893e1aa26d4be5bb80",
+ "label": "writer:case_31",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2683,
+  "output_tokens": 258
+ },
+ "usd": 0.0161782
+}

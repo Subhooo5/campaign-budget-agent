@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1489,
+   "output_tokens": 341,
+   "status": "parse_error",
+   "usd": 0.0003322
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1873,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.00028910000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Mumbai (ad_33, $88) and Delhi NCR (ad_34, $82) are funded from the mature evidence, since both meet the $10 eligible case return limit on the cost-per-outcome objective. ad_34 in Mumbai is not funded because its 12.73% return rate misses the limit. The $37 left unallocated cannot fund the proposed comparison, which is estimated at $56 and does not fit the budget."
+ },
+ "key": "f851fac9e7ad20b081aca639e2708cec3ee2fb56130835a4fec5633e68eea4c1",
+ "label": "writer:case_374",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1873,
+  "output_tokens": 178
+ },
+ "usd": 0.00028910000000000003
+}

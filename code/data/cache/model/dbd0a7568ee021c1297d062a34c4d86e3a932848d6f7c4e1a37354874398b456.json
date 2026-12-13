@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 199,
+   "status": "parse_error",
+   "usd": 0.0002035
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1154,
+   "output_tokens": 147,
+   "status": "ok",
+   "usd": 0.00020170000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is funded in Texas for ad_131, which has the lower cost per outcome at 3.49 USD against the objective and passes the secondary limit at 4.88 percent, below the 10 percent cap. Nothing is left unallocated and no budget is excluded, so the next spend goes to Texas on ad_131."
+ },
+ "key": "dbd0a7568ee021c1297d062a34c4d86e3a932848d6f7c4e1a37354874398b456",
+ "label": "writer:case_602",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1154,
+  "output_tokens": 147
+ },
+ "usd": 0.00020170000000000002
+}

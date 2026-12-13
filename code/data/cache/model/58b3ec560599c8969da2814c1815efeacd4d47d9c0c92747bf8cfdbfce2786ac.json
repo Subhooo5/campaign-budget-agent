@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1275,
+   "output_tokens": 236,
+   "status": "ok",
+   "usd": 0.010106200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 is committed in the Northeast, with $60 to ad_46 and $60 to ad_47, so no budget is left unallocated and nothing is excluded. ad_47 has a confirmed cost per outcome of $5.28 from 60 qualifying outcomes, with a failed guide delivery rate of 5.31%, inside the 8% limit. ad_46 has 0 qualifying outcomes, so its cost per outcome is unavailable, though its failed delivery rate of 5.52% meets the limit. The proposed test of ad_46 against a version with one edited element is not yet a completed comparison."
+ },
+ "key": "58b3ec560599c8969da2814c1815efeacd4d47d9c0c92747bf8cfdbfce2786ac",
+ "label": "writer:case_55",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1275,
+  "output_tokens": 236
+ },
+ "usd": 0.010106200000000001
+}

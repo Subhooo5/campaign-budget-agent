@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 903,
+   "output_tokens": 203,
+   "status": "parse_error",
+   "usd": 0.0002046
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1149,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.0002022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 is funded for ad_24 in the United States (scope_540) because it has the lower cost per confirmed unique guide download at 4 USD versus 5.25 USD for ad_25, and its failed guide delivery rate of 8 percent meets the 8 percent limit. No budget is left unallocated, and no other creative or market is funded."
+ },
+ "key": "15506ed56d6ecb515f55cef289df91a0160fef4bee238892ac9b902b3fd13c45",
+ "label": "writer:case_417",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1149,
+  "output_tokens": 149
+ },
+ "usd": 0.0002022
+}

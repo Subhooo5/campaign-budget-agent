@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 449,
+   "status": "parse_error",
+   "usd": 0.0003326
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1445,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0002478
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 160 is split: 80 is allocated to ad_42 in California (scope_386), which has a confirmed cost_per_outcome of 6.62 from 11 qualifying outcomes and passes the eligible_fold8_return_rate limit of 10 at 7.41. ad_41 is not funded because its outcome is still pending at the cutoff, and the remaining 80 stays unallocated because the facts do not support funding it yet."
+ },
+ "key": "1c1669a308f1efdc0f9c623feaa76bb9a2c0cc95ddb272420a8c742c6e5a4b37",
+ "label": "writer:case_139",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1445,
+  "output_tokens": 181
+ },
+ "usd": 0.0002478
+}

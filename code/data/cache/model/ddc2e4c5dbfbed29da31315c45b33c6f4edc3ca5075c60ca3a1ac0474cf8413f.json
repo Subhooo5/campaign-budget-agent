@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 952,
+   "output_tokens": 220,
+   "status": "parse_error",
+   "usd": 0.000218
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1215,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00021830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_25 receives the $70 allocation in the United States because it has a confirmed cost per outcome of 9.84 USD and meets the failed guide delivery limit of 5.83 percent against the 8 percent maximum. Ad_24 is not funded because its outcome was still pending at the cutoff. The remaining $70 stays unallocated because the facts give no confirmed basis to fund a second option."
+ },
+ "key": "ddc2e4c5dbfbed29da31315c45b33c6f4edc3ca5075c60ca3a1ac0474cf8413f",
+ "label": "writer:case_129",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1215,
+  "output_tokens": 168
+ },
+ "usd": 0.00021830000000000002
+}

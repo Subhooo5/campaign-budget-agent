@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 936,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00019390000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_51 in the Northeast (scope_630) because it is the only creative that meets the late gift delivery limit of 8% at 6%, with net value of 3176.64 USD. ad_50 is not funded because its late gift delivery rate of 9% misses the limit, even though its net value is higher at 4736.64 USD. No budget is left unallocated, since unallocated_budget_usd is 0."
+ },
+ "key": "223979d49a905b36f7f7a4e4be4dc5c393600e7fe9fc178f9107d83a0b7093e4",
+ "label": "writer:case_577",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 936,
+  "output_tokens": 175
+ },
+ "usd": 0.00019390000000000002
+}

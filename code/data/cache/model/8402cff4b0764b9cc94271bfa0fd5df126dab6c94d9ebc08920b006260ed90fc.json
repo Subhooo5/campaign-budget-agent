@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 960,
+   "output_tokens": 1105,
+   "status": "ok",
+   "usd": 0.0006613
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 150 USD budget goes to ad_117 in California, which has a cost per outcome of 4.72 USD across 165 qualifying outcomes and an eligible Soundgear Clips return rate of 8.33 percent, within the 10 percent limit. ad_118 is not funded because it has no allocation, though its cost per outcome of 6.44 and return rate of 7.14 are recorded. Nothing is left unallocated, since unallocated_budget_usd is 0. The facts contain no Anker soundcore data or peer creative, so an engagement target and a peer-inspired idea cannot be set from them."
+ },
+ "key": "8402cff4b0764b9cc94271bfa0fd5df126dab6c94d9ebc08920b006260ed90fc",
+ "label": "writer:case_359",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 960,
+  "output_tokens": 1105
+ },
+ "usd": 0.0006613
+}

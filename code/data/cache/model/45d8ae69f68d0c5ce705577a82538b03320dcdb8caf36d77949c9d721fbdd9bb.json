@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1547,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.0106142
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 goes to ad_29 in Dallas–Fort Worth under scope_1056, where it has the lowest confirmed cost per outcome at $4.94 per household with four active lines and completed ports, and its number transfer failure rate of 7.25% stays within the 10% limit. The scope breakdown matters: in scope_1055, ad_28 was cheaper at $5.84 versus $9.18 for ad_29, but neither ad is funded there because there is no room under the scope cap. No budget is left unallocated."
+ },
+ "key": "45d8ae69f68d0c5ce705577a82538b03320dcdb8caf36d77949c9d721fbdd9bb",
+ "label": "writer:case_608",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1547,
+  "output_tokens": 207
+ },
+ "usd": 0.0106142
+}

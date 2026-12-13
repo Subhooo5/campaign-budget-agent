@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1636,
+   "output_tokens": 217,
+   "status": "ok",
+   "usd": 0.0111702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $140 budget, ad_63 receives $50 in designated area A at a confirmed cost per outcome of $3.03, and ad_64 receives $80 in designated area B at $4.2. Both keep install eligibility rejection rate within the 5% limit (2.8% and 2.65%). ad_164 is not funded because its 9.57% rejection rate misses the limit, despite its $2.29 cost per outcome. $10 stays unallocated. The proposed creative comparison is awaiting approval and has no results, so it does not affect today's spend."
+ },
+ "key": "a75574d6862d52741c5bfc33160dec0ba9a0349a4658442c0d3a8607aa516d53",
+ "label": "writer:case_600",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1636,
+  "output_tokens": 217
+ },
+ "usd": 0.0111702
+}

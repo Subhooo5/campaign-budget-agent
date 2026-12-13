@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1137,
+   "output_tokens": 197,
+   "status": "ok",
+   "usd": 0.008774200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 goes to ad_55 in the Northeast, the only ad there whose audited bookings reached the intended buyers: 82.5% (99 of 120) of booked demos came from target companies, meeting the 80% limit, at a cost per attended demo of $3.73. ad_54 is not funded because, although it bought attended demos more cheaply at $2.84, only 77.5% (93 of 120) of its bookings came from target companies, missing the 80% limit. No budget is left unallocated."
+ },
+ "key": "12231a8356d260b7eeee2fb1ebc20b895eb7dbcc2c813733b9245639b16ecd06",
+ "label": "writer:case_209",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1137,
+  "output_tokens": 197
+ },
+ "usd": 0.008774200000000001
+}

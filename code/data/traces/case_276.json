@@ -1,0 +1,75 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_276",
+ "creative_gate": [
+  {
+   "ad": "ad_46",
+   "matched": [
+    "ai (copy)",
+    "factory (copy)",
+    "build (file name)",
+    "infrastructure (copy)",
+    "guide (copy)"
+   ],
+   "score": 5,
+   "unmatched": []
+  },
+  {
+   "ad": "ad_47",
+   "matched": [
+    "ai (copy)",
+    "factory (file name)",
+    "infrastructure (copy)",
+    "guide (copy)"
+   ],
+   "score": 4,
+   "unmatched": [
+    "build"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use AI factory build and infrastructure guide message.",
+   "source": "case_276",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_47",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1204"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_46",
+   "rank": 4.450666666666667,
+   "scope": "scope_1204"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-08-21",
+  "brief": "campaign_10",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2133",
+   "delivery_2134",
+   "delivery_2135"
+  ],
+  "scopes": [
+   "scope_1204",
+   "scope_1205"
+  ]
+ },
+ "shared_cap_used": null
+}

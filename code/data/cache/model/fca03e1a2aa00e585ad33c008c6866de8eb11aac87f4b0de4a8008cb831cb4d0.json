@@ -1,0 +1,48 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 120,
+   "status": "ok",
+   "usd": 0.0038466
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "open laptop",
+     "curvy green sofa",
+     "round cushion",
+     "wristwatch",
+     "LinkedIn logo"
+    ],
+    "on_screen_text": [
+     "Cut the",
+     "bull$pend.",
+     "LinkedIn"
+    ],
+    "people": [
+     "man in red sweater reclining"
+    ],
+    "setting": "modern office lounge"
+   }
+  ]
+ },
+ "key": "fca03e1a2aa00e585ad33c008c6866de8eb11aac87f4b0de4a8008cb831cb4d0",
+ "label": "media:media/linkedin/designed-to-work-1117316390974202.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 120
+ },
+ "usd": 0.0038466
+}

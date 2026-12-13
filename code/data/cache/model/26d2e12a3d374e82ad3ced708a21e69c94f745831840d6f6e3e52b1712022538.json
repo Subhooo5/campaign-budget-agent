@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "server rack",
+     "beige server panels",
+     "black server cabinets",
+     "earring",
+     "headband"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman with long red braids in black top touching server panel"
+    ],
+    "setting": "data center server room"
+   }
+  ]
+ },
+ "key": "26d2e12a3d374e82ad3ced708a21e69c94f745831840d6f6e3e52b1712022538",
+ "label": "media:media/nvidia/ai-factory-build-1713723466935127.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 95
+ },
+ "usd": 0.0019886
+}

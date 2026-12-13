@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 988,
+   "output_tokens": 269,
+   "status": "parse_error",
+   "usd": 0.0002461
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1300,
+   "output_tokens": 135,
+   "status": "ok",
+   "usd": 0.00021030000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 block is funded in New York for ad_124, which has the higher net value of 3709.92 USD against ad_123's 3229.92 USD, and both ads meet the coastal_collection_return_rate limit of 8 percent. No budget is left unallocated, and no ads are excluded from the facts."
+ },
+ "key": "c783b5a42cc81662908bdd69f91a97e784fc6feec65974c3a6026704fcf6132e",
+ "label": "writer:case_296",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1300,
+  "output_tokens": 135
+ },
+ "usd": 0.00021030000000000002
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 959,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00022170000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1228,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.00022110000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 is funded for ad_46 in the Northeast (scope_1204), since it is the existing ad with the lower failed_guide_delivery_rate of 5 percent against the 8 percent limit, which it meets. Cost per outcome is 4.45 USD on 90 qualifying outcomes. No budget is left unallocated and nothing is excluded, so the sizing guide ad_47 is not funded."
+ },
+ "key": "9f853135c464fa799e084bbdda841431fdc2b51e664ba349d52ee7ddf7f089ce",
+ "label": "writer:case_276",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1228,
+  "output_tokens": 171
+ },
+ "usd": 0.00022110000000000003
+}

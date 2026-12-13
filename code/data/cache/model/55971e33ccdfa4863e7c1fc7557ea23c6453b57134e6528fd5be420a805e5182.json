@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_53, with $50 in Northeast and $75 in Midwest. It has the best net_value among ads that meet the playset_return_rate limit of 13 percent or less: 343 in Northeast with 5.88 percent returns, and 329 in Midwest with 6.25 percent. ad_51 has higher net_value but misses the limit. ad_52 is not funded because its return rate was pending at the cutoff. ad_50 meets the limit but has lower net_value. No budget is left unallocated."
+ },
+ "key": "55971e33ccdfa4863e7c1fc7557ea23c6453b57134e6528fd5be420a805e5182",
+ "label": "writer:case_12",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2424,
+  "output_tokens": 207
+ },
+ "usd": 0.007174
+}

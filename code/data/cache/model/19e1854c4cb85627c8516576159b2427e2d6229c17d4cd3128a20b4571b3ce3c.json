@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1708,
+   "output_tokens": 925,
+   "status": "ok",
+   "usd": 0.0256182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_246",
+    "finding": "arm_01 produced 42 outcomes on $473.16 ($11.27 each) with an 8.70% first exercise test failure rate (36/414). arm_02 produced 31 outcomes on $473.16 ($15.26 each) with an 8.96% failure rate (36/402). Both arms meet the <=12% limit. The arms differed in CTA label and media asset, while copy, audience, market, placement and spend were held fixed. Because two elements changed, the result applies to the full ads, and neither element can be credited alone."
+   }
+  ],
+  "rationale": "All $125 goes to ad_206 in the Northeast (scope_1190), which has a confirmed cost per outcome of $15.26 from 31 qualifying outcomes on $473.16, with a first exercise test failure rate of 8.96%, within the <=12% limit. ad_207 has a lower $11.27 cost per outcome and an 8.7% failure rate, but it is not funded because a placement note excludes laptop (tag objects). Unallocated budget is $0. The follow-up test for ad_206 is a video opening cut that starts at 00:02–00:02, which drew 0.61 CTA clicks per 100 playbacks versus 0.29."
+ },
+ "key": "19e1854c4cb85627c8516576159b2427e2d6229c17d4cd3128a20b4571b3ce3c",
+ "label": "writer:case_246",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1708,
+  "output_tokens": 925
+ },
+ "usd": 0.0256182
+}

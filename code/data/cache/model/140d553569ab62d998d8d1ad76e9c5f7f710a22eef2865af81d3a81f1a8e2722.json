@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 891,
+   "output_tokens": 293,
+   "status": "parse_error",
+   "usd": 0.0002484
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1227,
+   "output_tokens": 147,
+   "status": "ok",
+   "usd": 0.000209
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 is funded in Mumbai on ad_33, the variant with the lower cost per retained eligible case order (6.16 USD against 10.43 for ad_34), and its return rate of 7.41 percent meets the 10 percent limit. No budget is left unallocated, and no option is unfunded or set aside for missing outcomes."
+ },
+ "key": "140d553569ab62d998d8d1ad76e9c5f7f710a22eef2865af81d3a81f1a8e2722",
+ "label": "writer:case_348",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1227,
+  "output_tokens": 147
+ },
+ "usd": 0.000209
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1026,
+   "output_tokens": 192,
+   "status": "ok",
+   "usd": 0.0082302
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $150 is committed today to ad_72 in Parbhani, which has the lower confirmed cost per outcome at $3.78 from 19 qualifying outcomes, and its invalid campaign code rate of 7.56% meets the 10% limit. ad_71 in Nashik also meets the limit at 7.96% with 10 outcomes, but its cost per outcome is higher at $7.18, so it receives no allocation. No budget stays unallocated ($0)."
+ },
+ "key": "dc3da35f3381e88a536afd47d5d85c4fec2c592f8d80d9a8ea25ccc83f7be2e7",
+ "label": "writer:case_418",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1026,
+  "output_tokens": 192
+ },
+ "usd": 0.0082302
+}

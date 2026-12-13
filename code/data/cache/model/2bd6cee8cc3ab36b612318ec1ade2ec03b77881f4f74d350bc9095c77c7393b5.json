@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $171 funds ad_04 in Chicago at $77 and ad_05 in New York City at $77, as each has the lowest cost per confirmed eligible kit request among ads that meet the 8% kit request rejection limit in its market. Chicago ad_04 costs 3.95 with 5.0% rejection; New York City ad_05 costs 2.74 with 5.0%. Ads that miss the limit or have a pending secondary result are not funded, and $17 stays unallocated. The city name alone misleads because the same ad performs differently by market, so the copied Chicago requests cannot be tied to one delivery from the facts."
+ },
+ "key": "2bd6cee8cc3ab36b612318ec1ade2ec03b77881f4f74d350bc9095c77c7393b5",
+ "label": "writer:case_02",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3254,
+  "output_tokens": 240
+ },
+ "usd": 0.009164
+}

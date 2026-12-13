@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1244,
+   "output_tokens": 408,
+   "status": "ok",
+   "usd": 0.0134222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_613",
+    "finding": "arm_01 (ad_113): 77 outcomes on $783.37 ($10.17 each), 8.80% post publish verification failure rate (77/875), meets the <=10% limit. arm_02 (ad_180): 175 outcomes on $783.37 ($4.48 each), 9.38% failure rate (84/896), also meets the limit. The ad copy and CTA label both differed, while media asset, audience, audience language setting, market, placement and arm spend were held fixed. The result applies to the full ads, so no single element can be credited."
+   }
+  ],
+  "rationale": "All $145 goes to ad_180 in the Northeast, which delivered verified first published working projects at $4.48 each versus $10.17 for ad_113, with a 9.38% post publish verification failure rate that meets the <=10% limit. No ad or market is excluded, and no budget stays unallocated. The improvement cannot be credited to a single creative edit: the ads differed in both ad copy and CTA label, so the claim applies to ad_180 as a whole. The facts cover only the Northeast, so they do not show where else it would repeat."
+ },
+ "key": "1451e33ac86028a7417b9cbc9e2aa8b57c3293d4f9bd7a099daca948d46b7637",
+ "label": "writer:case_613",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1244,
+  "output_tokens": 408
+ },
+ "usd": 0.0134222
+}

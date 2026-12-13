@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1619,
+   "output_tokens": 366,
+   "status": "ok",
+   "usd": 0.00035769999999999997
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_71",
+    "finding": "arm_01 (ad_200): 51 qualifying outcomes on $685.71 spend, cost per outcome $13.45, eligible Soundgear Clips return rate 6.67% (20/300), meets the <=10% limit. arm_02 (ad_201): 69 qualifying outcomes on $685.71 spend, cost per outcome $9.94, eligible Soundgear Clips return rate 6.35% (20/315), meets the <=10% limit. Several elements differ and none were identified, so no single element can be credited; the result applies to the full ads."
+   }
+  ],
+  "rationale": "No allocations are funded: the single California placement in scope_1094 is not funded because its placement note requirement is not shown, and no candidate shows the required elements, so the full $150 budget stays unallocated. The completed ab-test_71 shows ad_201 at $9.94 per outcome versus $13.45 for ad_200, and both meet the return-rate limit, but neither can go live today."
+ },
+ "key": "0766c00cb59fe0a41a7c07ca1d9f0967580ab54524ccb2037e5d80d4ffaef2e4",
+ "label": "writer:case_71",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1619,
+  "output_tokens": 366
+ },
+ "usd": 0.00035769999999999997
+}

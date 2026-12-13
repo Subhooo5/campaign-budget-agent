@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1112,
+   "output_tokens": 553,
+   "status": "parse_error",
+   "usd": 0.0004005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1708,
+   "output_tokens": 389,
+   "status": "ok",
+   "usd": 0.00037810000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_113",
+   "element": "second sentence of the copy",
+   "proposed_change": "Check the starter workflow before you publish, then confirm the live project URL.",
+   "reason": "Ad_113 has 0 qualifying outcomes while ad_114 has 50, so the test should isolate the verification wording that ad_114 uses.",
+   "reference": "Verify that the required workflow works, then publish it and check the URL."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Budget of 145 is split between ad_113 (73) and ad_114 (72), both in Northeast scope_381, with nothing unallocated and nothing unfunded. The objective is cost per verified first published working project, with post publish verification failure rate at or below 10% as the secondary limit; both ads meet that limit (7.41 and 7.48). Ad_114 has a confirmed cost per outcome of 9.1 USD from 50 qualifying outcomes, while ad_113's cost per outcome is unavailable with 0 qualifying outcomes, so the ad_113 follow-up test is only supported if its settled count is zero, which it is."
+ },
+ "key": "194dcb82fe3f79d609a0a8c52049ec242d8a71a2ee3c42f2c414d6e81ca35e1b",
+ "label": "writer:case_124",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1708,
+  "output_tokens": 389
+ },
+ "usd": 0.00037810000000000003
+}

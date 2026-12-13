@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1853,
+   "output_tokens": 598,
+   "status": "ok",
+   "usd": 0.0196582
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_536",
+    "finding": "arm_01 had 34 outcomes on $362.20 ($10.65 each) with a 0.00% live mode misrouting rate (0/275). arm_02 had 46 outcomes on $362.20 ($7.87 each) with 0.00% misrouting (0/220). Both arms meet the <=2% limit. The arms differed in CTA label and media asset, with copy, audience, market, placement and spend held fixed. Because several elements differed, the result applies to the full ads and cannot be credited to any single element."
+   }
+  ],
+  "rationale": "All $140 goes to ad_205 in US Eastern, which had the lower confirmed cost per outcome ($7.87 vs $10.65) and a 0% live mode misrouting rate, within the <=2% limit. ad_204 is not funded because its placement note requirement was not shown. No budget is unallocated. For the controlled follow-up, test ad_205 with a cut opening on the 00:24–00:25 segment, keeping audience, placement, offer, CTA and spend per arm fixed. Switch only if cost per qualifying outcome falls and misrouting stays at or below 2%."
+ },
+ "key": "1ff79e9854a689c838ac5349375e6a51bcb1210e294d6de145a8e06dab3429a3",
+ "label": "writer:case_536",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1853,
+  "output_tokens": 598
+ },
+ "usd": 0.0196582
+}

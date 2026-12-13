@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1145,
+   "output_tokens": 930,
+   "status": "ok",
+   "usd": 0.0005922999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_337",
+    "finding": "arm_01 (ad_24) produced 72 qualifying outcomes on $525.42 spend, a cost per outcome of $7.30, and a failed guide delivery rate of 7.45% (35/470), which meets the limit of 8 or less. arm_02 (ad_149) produced 156 qualifying outcomes on $525.42 spend, a cost per outcome of $3.37, and a failed guide delivery rate of 7.26% (45/620), which also meets the limit. The only element that differed between the arms was the ad copy, with CTA, media, audience, language, market, placement and spend held fixed, so the cost-per-outcome difference can be credited to the copy change. The test covers only the United States (scope_144)."
+   }
+  ],
+  "rationale": "The full $140 is funded for ad_149 in the United States (scope_144) because it has the lowest cost per outcome, $3.37 against $7.30 for ad_24, and both ads meet the failed guide delivery rate limit of 8 or less. Nothing is left unallocated, and ad_24 is not funded. The only test was run in the United States, so the result should not be assumed for other markets."
+ },
+ "key": "721310f82786ea54999c3444bfb03d3a5472f903299b91b5824b957ce8899100",
+ "label": "writer:case_337",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1145,
+  "output_tokens": 930
+ },
+ "usd": 0.0005922999999999999
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 952,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.0001905
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is funded for ad_09 in Twin Cities, the only allocation, because it has the highest confirmed max_confirmed_outcomes count of 128 and meets the late_gift_fulfillment_rate limit of 6 with a value of 1.96. Nothing is left unfunded and no budget stays unallocated, so there is no additional spend to recommend beyond this plan."
+ },
+ "key": "ae4ed897b41ac98524b6f91a0aadb703e5fcaf6860526d6706bd8217ee107f7a",
+ "label": "writer:case_115",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 952,
+  "output_tokens": 165
+ },
+ "usd": 0.0001905
+}

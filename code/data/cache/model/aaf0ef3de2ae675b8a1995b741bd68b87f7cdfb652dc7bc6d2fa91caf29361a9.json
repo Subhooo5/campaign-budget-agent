@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 903,
+   "output_tokens": 194,
+   "status": "parse_error",
+   "usd": 0.0002001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1140,
+   "output_tokens": 148,
+   "status": "ok",
+   "usd": 0.0002008
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_123 in New York, since it has the higher net_value (7094.28 USD) and meets the Coastal Collection return-rate limit of 8 percent at 8 percent. ad_124 is not funded because its net_value of 4574.28 USD is lower, though it also meets the limit. No budget is left unallocated."
+ },
+ "key": "aaf0ef3de2ae675b8a1995b741bd68b87f7cdfb652dc7bc6d2fa91caf29361a9",
+ "label": "writer:case_243",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1140,
+  "output_tokens": 148
+ },
+ "usd": 0.0002008
+}

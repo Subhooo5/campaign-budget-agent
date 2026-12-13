@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 963,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.0002156
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1219,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00021520000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_118 in California with $75 of the $150 budget, because it has a confirmed cost per outcome of 7.46 USD and its eligible return rate of 8 percent meets the 10 percent limit. ad_117 is not funded because its outcome is still pending at the cutoff. The remaining $75 stays unallocated because the facts do not show a proven option to fund."
+ },
+ "key": "0c56638b04dccbcafb58d1fe51fc6eb68c835432c3261ce97d8e40efa8911845",
+ "label": "writer:case_390",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1219,
+  "output_tokens": 161
+ },
+ "usd": 0.00021520000000000003
+}

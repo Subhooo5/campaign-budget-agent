@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['125']"
+   ],
+   "input_tokens": 1502,
+   "output_tokens": 221,
+   "status": "parse_error",
+   "usd": 0.0107142
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1769,
+   "output_tokens": 231,
+   "status": "ok",
+   "usd": 0.0119822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Next week's plan funds ad_107 in US Eastern with $80 and ad_108 in US Pacific with $45, ranked on cost per outcome ($3.62 for ad_107, $4.76 for ad_108), and both keep live mode misrouting rate at 0% against the 2% limit. No ad is left unfunded. Of the $140 available, $15 stays unallocated because the newer shared cap covering both ads is lower than the remaining budget. The test of whether test mode should be shown before the first payment interaction is still proposed, comparing current ad_107 against ad_107 with one edited element."
+ },
+ "key": "0c20138e0a0de0afd6cfdbc829003d77f215fb7c07f0086afda39d3c82b6470b",
+ "label": "writer:case_416",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1769,
+  "output_tokens": 231
+ },
+ "usd": 0.0119822
+}

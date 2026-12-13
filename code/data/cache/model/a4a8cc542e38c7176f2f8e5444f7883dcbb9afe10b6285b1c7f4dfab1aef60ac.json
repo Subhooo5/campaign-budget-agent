@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "input_tokens": 55,
+   "output_tokens": 43,
+   "status": "ok",
+   "usd": 3.54e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "current pickup card",
+   "both matcha presentations",
+   "green-topped cup"
+  ]
+ },
+ "key": "a4a8cc542e38c7176f2f8e5444f7883dcbb9afe10b6285b1c7f4dfab1aef60ac",
+ "label": "requirement:e4a78f715450",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 55,
+  "output_tokens": 43
+ },
+ "usd": 3.54e-05
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1024,
+   "output_tokens": 195,
+   "status": "ok",
+   "usd": 0.0082822
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 160 USD goes to ad_127 in the Northeast, which has a confirmed cost per outcome of 4.79 USD across 336 qualifying retained orders with a featured Creme Bar. Its featured bar substitution rate of 6.38 percent meets the 10 percent limit. ad_128 in the Midwest also meets the limit at 7.59 percent but costs more per outcome at 6.39 USD, so it receives no funds in this plan. No budget is left unallocated."
+ },
+ "key": "08740587f8a23b60538c55e5431a620ddc0759bf46243084b83330afe762c309",
+ "label": "writer:case_365",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1024,
+  "output_tokens": 195
+ },
+ "usd": 0.0082822
+}

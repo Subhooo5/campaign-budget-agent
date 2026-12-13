@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 964,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00019620000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_28 in Dallas–Fort Worth because it has the lower cost per outcome of $5.1 against ad_29's $6.3, and both pass the transfer-failure limit of 10 percent. Nothing is left unallocated and no other market or ad is funded. The request asks for a past report benchmark, but the facts contain no comparison data from that report, so it cannot be used as a benchmark here."
+ },
+ "key": "dcfd625270478d0ebaf1eb20dc6f760be3f00cf6f9b28098f923cc3f93dcfe81",
+ "label": "writer:case_57",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 964,
+  "output_tokens": 174
+ },
+ "usd": 0.00019620000000000003
+}

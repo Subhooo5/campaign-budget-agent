@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black leather sneaker",
+     "black swoosh logo",
+     "visible air cushion unit",
+     "black laces",
+     "heel pull loop"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "5146c7129f2fdd8a8765cd3d11640c8c3ccb974003c705772c61f1d2e0d34033",
+ "label": "media:media/nike/air-monarch-work-3422506447952881.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 92
+ },
+ "usd": 0.0021346
+}

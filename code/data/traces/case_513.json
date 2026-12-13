@@ -1,0 +1,116 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_513",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The current pickup card must show both matcha presentations together, including the green-topped cup.",
+   "source": "ad-limit_656",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "Single-serve oolong artwork is excluded from this placement.",
+   "source": "ad-limit_656",
+   "template": "l_req_excluded"
+  },
+  {
+   "sentence": "The current pickup card must show both matcha presentations together, including the green-topped cup.",
+   "source": "ad-limit_659",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "Single-serve oolong artwork is excluded from this placement.",
+   "source": "ad-limit_659",
+   "template": "l_req_excluded"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_101",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1323"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card.",
+   "source": "case_513"
+  },
+  {
+   "sentence": "Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today.",
+   "source": "case_513"
+  },
+  {
+   "sentence": "If the placement is blocked, tell the designer what to preserve for a later approved run.",
+   "source": "case_513"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_101",
+   "excluded_reason": null,
+   "log": [
+    "both matcha presentations (copy)",
+    "green-topped cup (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1323"
+  },
+  {
+   "ad": "ad_102",
+   "excluded_reason": null,
+   "log": [
+    "both matcha presentations (copy)",
+    "green-topped cup (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1323"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card.",
+   "framing"
+  ],
+  [
+   "Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today.",
+   "framing"
+  ],
+  [
+   "If the placement is blocked, tell the designer what to preserve for a later approved run.",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_102",
+   "rank": 5.333913043478261,
+   "scope": "scope_1323"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_655",
+   "ad-limit_656",
+   "ad-limit_658",
+   "ad-limit_659"
+  ],
+  "as_of": "2026-07-24",
+  "brief": "campaign_22",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2295",
+   "delivery_2296",
+   "delivery_2297"
+  ],
+  "scopes": [
+   "scope_1323",
+   "scope_1324"
+  ]
+ },
+ "shared_cap_used": null
+}

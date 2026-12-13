@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['25']"
+   ],
+   "input_tokens": 1040,
+   "output_tokens": 223,
+   "status": "parse_error",
+   "usd": 0.008906200000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1309,
+   "output_tokens": 220,
+   "status": "ok",
+   "usd": 0.0099222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_24 receives 110 USD in the United States because it has the lower confirmed cost per outcome at 5.29 USD and its failed guide delivery rate of 4.65 percent meets the 8 percent limit. ad_25 also meets the limit at 6.38 percent but costs more per outcome at 7.4 USD, so it is not funded in this plan. The remaining 30 USD stays unallocated, and the facts include no opening-copy test, enrollment roster or slot quotes, so this plan cannot confirm that a meaningful test fits before the February readout."
+ },
+ "key": "90880bec5dfcb10cef35d1cbbeb4fe2473c2ee4e00ee3ae43f3be29ef488a49c",
+ "label": "writer:case_459",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1309,
+  "output_tokens": 220
+ },
+ "usd": 0.0099222
+}

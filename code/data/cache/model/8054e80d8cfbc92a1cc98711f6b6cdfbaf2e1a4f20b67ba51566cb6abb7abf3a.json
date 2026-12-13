@@ -1,0 +1,43 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Read the guide"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "Postman logo",
+     "guide cover booklet",
+     "illustrated bank building icon",
+     "gold dollar coin icon",
+     "bar chart card",
+     "orange hexagon icon with checkmark",
+     "Postman logo on cover",
+     "isometric hub illustration"
+    ],
+    "on_screen_text": [
+     "POSTMAN",
+     "A faster way to tame API sprawl.",
+     "Platform engineering tips for a growing API footprint.",
+     "Read the guide",
+     "POSTMAN",
+     "API Platform Engineering:",
+     "From API Sprawl to Governed by Default"
+    ],
+    "people": [],
+    "setting": "orange gradient background"
+   }
+  ]
+ },
+ "key": "8054e80d8cfbc92a1cc98711f6b6cdfbaf2e1a4f20b67ba51566cb6abb7abf3a",
+ "label": "media:media/postman/api-platform-guide-908447204974668.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 213
+ },
+ "usd": 0.00016722999999999998
+}

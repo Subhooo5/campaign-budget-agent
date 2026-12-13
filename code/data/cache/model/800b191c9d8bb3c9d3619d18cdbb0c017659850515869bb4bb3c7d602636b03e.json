@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "server racks",
+     "gold server panels",
+     "black cabinet doors",
+     "cables",
+     "perforated floor tiles",
+     "ceiling lights"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "data center aisle"
+   }
+  ]
+ },
+ "key": "800b191c9d8bb3c9d3619d18cdbb0c017659850515869bb4bb3c7d602636b03e",
+ "label": "media:media/nvidia/ai-factory-roi-1124811817134233.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 94
+ },
+ "usd": 0.0021546
+}

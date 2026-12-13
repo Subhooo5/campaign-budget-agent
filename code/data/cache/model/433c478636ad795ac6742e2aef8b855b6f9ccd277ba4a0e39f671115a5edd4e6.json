@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1514,
+   "output_tokens": 709,
+   "status": "ok",
+   "usd": 0.0205222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_449",
+    "finding": "arm_01 had 65 outcomes on $638.85 ($9.83 each) with a 9.35% eligible Air Monarch IV return rate (50/535). arm_02 had 120 outcomes on $638.85 ($5.32 each) with a 9.17% return rate (50/545). Both arms meet the <=10% limit. Only the ad copy differed. The CTA label, media asset, audience, language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_173 in California, which includes the size-check line and had the lower cost per kept eligible Air Monarch IV order at $5.32. Its eligible Air Monarch IV return rate of 9.17% meets the <=10% limit, so the better sales result can go live. ad_92 cost $9.83 per outcome at a 9.35% return rate and gets no budget because ad_173 is cheaper. Nothing is excluded and $0 stays unallocated, so no return-risk follow-up is needed now."
+ },
+ "key": "433c478636ad795ac6742e2aef8b855b6f9ccd277ba4a0e39f671115a5edd4e6",
+ "label": "writer:case_449",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1514,
+  "output_tokens": 709
+ },
+ "usd": 0.0205222
+}

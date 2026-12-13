@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1051,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0079502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_55 in the Northeast because it meets the qualified demo no-show limit of 20% or less, at 18 percent, with a cost per attended qualified demo of $5.49. ad_54 has the lower cost per outcome at $4.05 but is not funded because its no-show rate of 21 percent misses the 20% limit. No budget stays unallocated, so ad_55 earns the next $130."
+ },
+ "key": "566ebafa9714bcee160cb9bdf265afff31b3d95e2574210ba22d094cac68c453",
+ "label": "writer:case_147",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1051,
+  "output_tokens": 173
+ },
+ "usd": 0.0079502
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1273,
+   "output_tokens": 392,
+   "status": "ok",
+   "usd": 0.013218200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_539",
+    "finding": "arm_01 (ad_01) produced 84 outcomes on $668.01 ($7.95 each) with a 10.71% kit eligibility rejection rate (63/588). arm_02 (ad_143) produced 182 outcomes on $668.01 ($3.67 each) with an 11.02% rejection rate (78/708). Both arms meet the <=12% limit. Only the ad copy differed; CTA label, media asset, audience, language setting, market, placement and spend were held fixed. The difference can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $120 goes to ad_143 in New York City because it has the lower cost per confirmed eligible kit request ($3.67 versus $7.95 for ad_01) and its kit eligibility rejection rate of 11.02% meets the <=12% limit. No ad or market is excluded, and no budget stays unallocated. You can claim that the ad copy change drove the improvement, because the test varied only the ad copy. The facts cover only New York City, so they do not show where else it would repeat."
+ },
+ "key": "3491dc1820905a88f8e5ce5a9deddd2ff6d5a0a773bc283ca85ce2956c033c28",
+ "label": "writer:case_539",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1273,
+  "output_tokens": 392
+ },
+ "usd": 0.013218200000000001
+}

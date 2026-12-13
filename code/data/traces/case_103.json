@@ -1,0 +1,112 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_103",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend.",
+   "source": "ad-limit_644",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The reserved destination requires Request a demo.",
+   "source": "ad-limit_644",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "The artwork must explicitly use provider and model as the dimensions for tracing AI spend.",
+   "source": "ad-limit_647",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The reserved destination requires Request a demo.",
+   "source": "ad-limit_647",
+   "template": "l_req_requires"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_54",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1115"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Finance wants to reserve the Northeast Ramp follow-up before the review closes.",
+   "source": "case_103"
+  },
+  {
+   "sentence": "Which supplied ad is actually eligible for that slot and what should remain in the artwork?",
+   "source": "case_103"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_54",
+   "excluded_reason": null,
+   "log": [
+    "model (tag objects)",
+    "tracing AI spend (copy)",
+    "missing: provider",
+    "missing: Request a demo"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1115"
+  },
+  {
+   "ad": "ad_55",
+   "excluded_reason": null,
+   "log": [
+    "provider (copy)",
+    "model (tag on_screen_text)",
+    "tracing AI spend (copy)",
+    "Request a demo (cta)"
+   ],
+   "matched_required": 4,
+   "scope": "scope_1115"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Finance wants to reserve the Northeast Ramp follow-up before the review closes.",
+   "framing"
+  ],
+  [
+   "Which supplied ad is actually eligible for that slot and what should remain in the artwork?",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_55",
+   "rank": 13.15,
+   "scope": "scope_1115"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_643",
+   "ad-limit_644",
+   "ad-limit_646",
+   "ad-limit_647"
+  ],
+  "as_of": "2026-01-15",
+  "brief": "campaign_12",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2008",
+   "delivery_2009",
+   "delivery_2010"
+  ],
+  "scopes": [
+   "scope_1115",
+   "scope_1116"
+  ]
+ },
+ "shared_cap_used": null
+}

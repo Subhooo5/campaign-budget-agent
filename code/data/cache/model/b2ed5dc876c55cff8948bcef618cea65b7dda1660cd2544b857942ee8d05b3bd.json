@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1586,
+   "output_tokens": 821,
+   "status": "ok",
+   "usd": 0.0230502
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_58",
+   "element": "second line of the copy",
+   "proposed_change": "Replace \"Open on the calendar\" with \"Open on the scheduled post preview\"",
+   "reason": "ad_61 uses this line and stayed within the 12% failure limit in US Pacific at 10%, but the edit should only be tested once the $48 test fits the budget.",
+   "reference": "Open on the scheduled post preview",
+   "reference_source": "ad_61"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_58 gets $83 in US Eastern (cost per outcome $4.19, publication failure rate 9.43%, within the 12% limit) and ad_61 gets $64 in US Pacific ($5.45, 10%). ad_61 is not funded in US Eastern: its $3.3 cost is lower, but its 14.75% failure rate misses the limit. The proposed US Eastern test of ad_58 against a one-element edit costs an estimated $48, more than the $27 available, so it does not fit and $27 stays unallocated. No review date is given in the facts."
+ },
+ "key": "b2ed5dc876c55cff8948bcef618cea65b7dda1660cd2544b857942ee8d05b3bd",
+ "label": "writer:case_91",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1586,
+  "output_tokens": 821
+ },
+ "usd": 0.0230502
+}

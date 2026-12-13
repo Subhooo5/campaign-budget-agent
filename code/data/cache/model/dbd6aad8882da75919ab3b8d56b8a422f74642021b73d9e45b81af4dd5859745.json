@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1164,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0085622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_09 in Twin Cities because it delivered 198 confirmed net fulfilled featured Apple units, more than ad_11's 153, while its late gift fulfillment rate of 6% sits exactly at the 6% cap. ad_11 also meets the limit at 4% but produced fewer confirmed outcomes at the same 870.39 spend, so it receives no allocation this round. No budget is left unallocated."
+ },
+ "key": "dbd6aad8882da75919ab3b8d56b8a422f74642021b73d9e45b81af4dd5859745",
+ "label": "writer:case_179",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1164,
+  "output_tokens": 181
+ },
+ "usd": 0.0085622
+}

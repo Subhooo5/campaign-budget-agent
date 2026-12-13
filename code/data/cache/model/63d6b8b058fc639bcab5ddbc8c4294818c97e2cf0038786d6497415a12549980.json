@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 352,
+   "status": "ok",
+   "usd": 0.0003084
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_503",
+    "finding": "arm_01 (ad_135) produced 48 outcomes on $324.68 at $6.76 each, with a 10.68% first exercise test failure rate (33/309), which meets the <=12% limit. arm_02 (ad_186) produced 104 outcomes on $324.68 at $3.12 each, with an 11.46% failure rate (44/384), which also meets the limit. Ad copy and CTA label differed between the arms, so the result applies to the full ads and no single element can be credited for the improvement."
+   }
+  ],
+  "rationale": "All $125 is funded for ad_186 in the Northeast market (scope_246) because it has the lower cost per outcome at $3.12 against $6.76 for ad_135, and its first exercise test failure rate of 11.46% meets the limit of <=12%. Nothing is left unallocated and no ads are excluded, and the client should not credit the lower cost to one creative edit because several elements differed."
+ },
+ "key": "63d6b8b058fc639bcab5ddbc8c4294818c97e2cf0038786d6497415a12549980",
+ "label": "writer:case_503",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1196,
+  "output_tokens": 352
+ },
+ "usd": 0.0003084
+}

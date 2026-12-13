@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1421,
+   "output_tokens": 482,
+   "status": "parse_error",
+   "usd": 0.00039590000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1946,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.00030540000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $160 budget goes to ad_127 in the Northeast under scope_831, the only funded allocation, because it has the lowest cost_per_outcome among the qualifying arms there; the facts give no room under the scope cap for scope_832, so ad_127 and ad_128 are not funded there. Budget is fully allocated, so nothing is left unallocated. The substitution rate for ad_127 in scope_831 is 8.21 against a limit of 10, so it meets the secondary check."
+ },
+ "key": "dbcb6543acc5d158e051812b307bacd74b1eeabea2c78c8fad49cc9c1cf5db29",
+ "label": "writer:case_297",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1946,
+  "output_tokens": 196
+ },
+ "usd": 0.00030540000000000005
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 930,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00019280000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 is funded in Parbhani for ad_72, the only allocation, because its cost per outcome of 5.63 USD is the primary metric and its invalid campaign code rate of 7.5 percent meets the limit of 10 percent. Nothing is funded in Nashik or for ad_71, and no budget is left unallocated. The past report is not a usable benchmark here, since the facts contain no comparison for this client."
+ },
+ "key": "4dac9e91441a8368647fa6e1f3ba883545396d20a0823aa61e4f2e1767f7e431",
+ "label": "writer:case_582",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 930,
+  "output_tokens": 174
+ },
+ "usd": 0.00019280000000000002
+}

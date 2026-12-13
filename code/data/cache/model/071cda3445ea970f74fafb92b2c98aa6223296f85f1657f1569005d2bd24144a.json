@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1844,
+   "output_tokens": 210,
+   "status": "ok",
+   "usd": 0.011862200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $150, $90 goes to ad_117 in California ($3.8 per outcome, 6.45% return rate within the 10% limit) and $60 goes to ad_118 in Florida ($5.57 per outcome, 6.67% return rate). ad_121 is not funded: its $2.78 cost per outcome is lower, but its 14.94% return rate misses the 10% limit. No budget stays unallocated. The proposed ear-fit comparison on ad_117 is still awaiting approval, so it does not change today's spend."
+ },
+ "key": "071cda3445ea970f74fafb92b2c98aa6223296f85f1657f1569005d2bd24144a",
+ "label": "writer:case_328",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1844,
+  "output_tokens": 210
+ },
+ "usd": 0.011862200000000002
+}

@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black smartwatch with gray band",
+     "watch face showing 10:10",
+     "yellow price tag",
+     "two yellow ornaments"
+    ],
+    "on_screen_text": [
+     "Save $250",
+     "FĒNIX"
+    ],
+    "people": [],
+    "setting": "blue studio background with pattern"
+   }
+  ]
+ },
+ "key": "d54a721d2d4d1474db03d5dbe7bad0d9f509465b7bd4218424b17e758034a78e",
+ "label": "media:media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 283
+ },
+ "usd": 0.00020223
+}

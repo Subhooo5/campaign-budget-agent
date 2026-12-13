@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1415,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.0002673
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1684,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.0002657
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 budget is funded in the Northeast for ad_47 under scope_733, because its cost per outcome of 3.68 is the lowest qualifying result in the facts while its failed guide delivery rate of 6.29 stays within the 8 limit. Ad_46 and both ads in scope_732 are not funded because the scope cap left no room. Unallocated budget is 0, so nothing is held back."
+ },
+ "key": "3631d98be68a67d582807170cb36b741a2feae8dd3129cb86e1627d3390d09c8",
+ "label": "writer:case_169",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1684,
+  "output_tokens": 169
+ },
+ "usd": 0.0002657
+}

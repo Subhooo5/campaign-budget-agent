@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 906,
+   "output_tokens": 748,
+   "status": "ok",
+   "usd": 0.00047740000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_71 in Nashik, which has the lowest cost per outcome at 7.04 USD across 70 qualifying outcomes and meets the invalid campaign code limit at 7.84 percent against a maximum of 10 percent. ad_72 in Parbhani is not funded because its cost per outcome is 12.32 USD, and no budget is left unallocated. The breakdown that matters is cost per outcome by region, since it counts verified eligible in-store purchases per campaign code."
+ },
+ "key": "0faa059ec15576cb9a5a9c4a3a9f84bdb9d0da56655e8e6dfe651167dfb27f57",
+ "label": "writer:case_94",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 906,
+  "output_tokens": 748
+ },
+ "usd": 0.00047740000000000006
+}

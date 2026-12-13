@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['13']"
+   ],
+   "input_tokens": 1427,
+   "output_tokens": 244,
+   "status": "parse_error",
+   "usd": 0.0108742
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1717,
+   "output_tokens": 241,
+   "status": "ok",
+   "usd": 0.0119742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_21 receives $58 in Greater London (cost per outcome $4.67, rejected eligible-area claim rate 5.88%, within the 8% limit) and ad_23 receives $77 in West Midlands ($6.22, 6.25%, within the limit). ad_23 is not funded in Greater London: its $3.61 cost per outcome is lower, but its 10.17% rejection rate misses the 8% limit. $46 stays unallocated because no other ad and market passes the limit check. The facts contain no test, footage review or timeline for moving the poster instructions earlier, so they cannot confirm a result by the December review."
+ },
+ "key": "2c3ffa23568076c6bb19b3f9ab2842114f40e783674db4e6c17d11ae2eb3b38d",
+ "label": "writer:case_426",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1717,
+  "output_tokens": 241
+ },
+ "usd": 0.0119742
+}

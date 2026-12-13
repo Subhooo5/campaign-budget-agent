@@ -1,0 +1,40 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white cargo van with open rear doors",
+     "lit van cargo area",
+     "boxes on shelves",
+     "drawer unit in van",
+     "Ford logo"
+    ],
+    "on_screen_text": [
+     "CLOCK IN,",
+     "FULLY CHARGED",
+     "Discover more today",
+     "ALL-ELECTRIC FORD",
+     "E-TRANSIT® CUSTOM™",
+     "READY SET Ford"
+    ],
+    "people": [
+     "woman in dark vest and red sweater",
+     "woman in white t-shirt and apron carrying box"
+    ],
+    "setting": "city street at night outside a shop"
+   }
+  ]
+ },
+ "key": "8fdb7ce4d0264cc7fb42c1ea0134c1c53fc73420b80ce4dae39aa59b85bc5336",
+ "label": "media:media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 198
+ },
+ "usd": 0.0031945999999999997
+}

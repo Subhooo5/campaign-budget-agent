@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1421,
+   "output_tokens": 427,
+   "status": "ok",
+   "usd": 0.014510200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_378",
+    "finding": "arm_01 (ad_102) produced 78 outcomes on $637.14 ($8.17 each) with a 6.6% paid pickup cancellation rate (35/530). arm_02 (ad_175) produced 162 outcomes on $637.14 ($3.93 each) with a 7.41% rate (40/540). Both arms meet the <=8% limit. Only the ad copy differed, while the CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed. The difference can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $135 goes to ad_175 in Los Angeles, which had the lower cost per fulfilled paid featured tiramisu drink order ($3.93 vs $8.17 for ad_102) while keeping its paid pickup cancellation rate at 7.41%, within the <=8% limit. ad_102 also met the limit at 6.6% but cost more per outcome, so it gets no allocation. No budget is left unallocated. The test changed only the ad copy, so the gain can be credited to that copy edit; the facts cover Los Angeles only, so any other market would need its own test."
+ },
+ "key": "507954eebc9944420e84981168d6b918565a34a702f8da45a859aa6e6c3719cd",
+ "label": "writer:case_378",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1421,
+  "output_tokens": 427
+ },
+ "usd": 0.014510200000000001
+}

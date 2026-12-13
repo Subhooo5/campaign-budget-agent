@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 913,
+   "output_tokens": 175,
+   "status": "ok",
+   "usd": 0.00019160000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_64 in designated area B with an allocation of 70 USD, because cost per outcome is the primary metric and its install eligibility rejection rate of 1.92 percent is within the 5 percent limit. Not funded: ad_63 in designated area A, since its ad limit is $0 under scope_908. The remaining 70 USD of the 140 USD budget is unallocated because the facts give no approved place to spend it."
+ },
+ "key": "0c548486fd9b5e47a2766abf7c3daf3ac8ae4d7ffc19b038979a51bbb5c31fd4",
+ "label": "writer:case_423",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 913,
+  "output_tokens": 175
+ },
+ "usd": 0.00019160000000000002
+}

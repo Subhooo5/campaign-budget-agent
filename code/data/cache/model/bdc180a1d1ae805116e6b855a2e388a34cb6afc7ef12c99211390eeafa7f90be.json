@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 949,
+   "output_tokens": 201,
+   "status": "parse_error",
+   "usd": 0.00020820000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1193,
+   "output_tokens": 149,
+   "status": "ok",
+   "usd": 0.00020660000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_55 in the Northeast (scope_391), since it has the lower cost per attended qualified demo at 5.49 USD and meets the no-show limit at 18 percent against the 20 percent cap. ad_54 is not funded because its no-show rate of 21 percent misses the limit. No budget is left unallocated."
+ },
+ "key": "bdc180a1d1ae805116e6b855a2e388a34cb6afc7ef12c99211390eeafa7f90be",
+ "label": "writer:case_147",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1193,
+  "output_tokens": 149
+ },
+ "usd": 0.00020660000000000003
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 986,
+   "output_tokens": 195,
+   "status": "ok",
+   "usd": 0.00020890000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is funded in Twin Cities (scope_627) for ad_09, the only allocation, because it has the highest primary result of 21 confirmed outcomes against the objective of max confirmed outcomes. Its late gift fulfillment rate of 2.96 percent is within the 6 percent limit. Nothing is left unallocated (unallocated budget 0), and no option was held back because of the no-funding-without-proof rule, since there were no comparisons or unfunded options."
+ },
+ "key": "ac0ee3ac6396f0db8848d43b0fe48ca877840a5c3e87fa54f81d343d94c89903",
+ "label": "writer:case_568",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 986,
+  "output_tokens": 195
+ },
+ "usd": 0.00020890000000000004
+}

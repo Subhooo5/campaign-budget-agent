@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1526,
+   "output_tokens": 863,
+   "status": "ok",
+   "usd": 0.0236502
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_210",
+   "element": "the ad copy sentence",
+   "proposed_change": "\"Download the Postman guide engineering teams use to manage API sprawl.\"",
+   "reason": "This tests a single message change aimed at the US engineering audience, keeping audience, placement, offer, the Download CTA and spend per arm fixed. ad_210 should switch only if the edit lowers its $6.07 cost per outcome while the failed guide delivery rate stays at or below 8%.",
+   "reference": "Download the assigned Postman guide to managing API sprawl.",
+   "reference_source": "ad_210"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_579",
+    "finding": "arm_01 delivered 68 outcomes on $558.46, or $8.21 each, with a failed guide delivery rate of 5.56% (20/360). arm_02 delivered 92 outcomes on $558.46, or $6.07 each, with a rate of 5.88% (17/289). Both arms meet the <=8% limit. Only the media asset differed, while copy, CTA, audience, market, placement and spend were held fixed. The difference can therefore be credited to the media asset."
+   }
+  ],
+  "rationale": "All $140 goes to ad_210 in the United States, which has a confirmed cost per outcome of $6.07 and a failed guide delivery rate of 5.88%, within the <=8% limit. ad_211 is not funded because a higher-scoring candidate won, even though its 5.56% rate also meets the limit, at $8.21 per outcome. No budget is left unallocated. The facts do not include cover image details or handoff timestamps, so this plan cites the metrics and ad copy instead."
+ },
+ "key": "f28bb2c19d133c7efe2a5d47097d918ddeb2ab46f7e505073acad5f7d3a856e9",
+ "label": "writer:case_579",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1526,
+  "output_tokens": 863
+ },
+ "usd": 0.0236502
+}

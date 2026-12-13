@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 898,
+   "output_tokens": 197,
+   "status": "parse_error",
+   "usd": 0.0002011
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1138,
+   "output_tokens": 143,
+   "status": "ok",
+   "usd": 0.00019810000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 130 is funded in the Northeast for ad_140, which has the lower cost per outcome (3.32) and meets the verification failure limit of 12 percent at 10 percent. Nothing is left unfunded and no budget stays unallocated, so the Northeast spend goes to the most efficient qualified delivery."
+ },
+ "key": "9e4214ac285569eb99ba037f96aede0001bcb84518f8ba78e3b221c76163f447",
+ "label": "writer:case_175",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1138,
+  "output_tokens": 143
+ },
+ "usd": 0.00019810000000000002
+}

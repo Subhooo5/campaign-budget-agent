@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 982,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.008214200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 140 USD goes to ad_63 in designated area A, which has a confirmed cost per outcome of 4.27 USD and an install eligibility rejection rate of 2.54 percent, within the 5 percent limit. ad_64 in designated area B also meets the limit at 1.92 percent but costs more at 5.98 USD per outcome, so it receives no allocation. No budget is left unallocated. The facts give no operating cutoff timing, so the usable spend stated here is the full 140 USD."
+ },
+ "key": "ff3a5d1d7fe7e1b1605c39cc862ed78b392c9b5ceb1c538d101e18d01a9e0ad4",
+ "label": "writer:case_443",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 982,
+  "output_tokens": 200
+ },
+ "usd": 0.008214200000000001
+}

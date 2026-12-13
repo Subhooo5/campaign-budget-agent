@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 886,
+   "output_tokens": 198,
+   "status": "ok",
+   "usd": 0.00020040000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is funded in US Eastern for ad_61, the arm with the lower cost per outcome of 2.79 USD across 92 qualifying outcomes, while the secondary two-channel publication failure rate of 9.88 percent meets the limit of 12 percent or less. Nothing is left unallocated, and no ads are unfunded in this plan. ad_58 has a higher cost per outcome of 6.42 USD and is shown as a comparison reference only, not funded."
+ },
+ "key": "490a28c8d10183864b8c80727ebdaa9cee0a0d9a562a82923c7e10509a847210",
+ "label": "writer:case_255",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 886,
+  "output_tokens": 198
+ },
+ "usd": 0.00020040000000000005
+}

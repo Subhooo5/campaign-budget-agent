@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1111,
+   "output_tokens": 241,
+   "status": "ok",
+   "usd": 0.0095502
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_46 in the Northeast (scope_1204), so no budget stays unallocated. ad_46 and ad_47 both cost $4.45 per confirmed AI factory guide download, and both stay within the 8% limit on failed guide delivery (5% for ad_46, 6.12% for ad_47). ad_47 is not funded because the creative gate picked the higher-scoring candidate, ad_46. ad_46 is the existing ad to fund, and its AI factory planning message and guide offer should stay visible. The facts do not show whether the sizing guide would do better by naming its audience more explicitly."
+ },
+ "key": "b7fa828e54a092b355f7350afdf0c9fa28bbadfc4762f1057ec2c6da25e361aa",
+ "label": "writer:case_276",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1111,
+  "output_tokens": 241
+ },
+ "usd": 0.0095502
+}

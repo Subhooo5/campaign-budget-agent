@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 911,
+   "output_tokens": 223,
+   "status": "parse_error",
+   "usd": 0.00021540000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1177,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.000215
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Texas receives the only funded allocation, $65 to ad_98, and it is chosen on cost per fulfilled first app order (7.98 USD) with the seven-day uninstall rate at 6.45 percent, within the 10 percent limit. Colorado's ad_97 is not funded because its ad limit is $0. The remaining $65 stays unallocated because no other ad has an open funding limit in the facts."
+ },
+ "key": "2b807e69a326f439074f305f30b4165b12d440dd70456c457b776cd175f95dc2",
+ "label": "writer:case_385",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1177,
+  "output_tokens": 169
+ },
+ "usd": 0.000215
+}

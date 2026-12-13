@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1772,
+   "output_tokens": 733,
+   "status": "ok",
+   "usd": 0.0220342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_394",
+    "finding": "arm_01 had 38 outcomes on $593.44 ($15.62 each) with a 6.54% seven day uninstall rate (35/535). arm_02 had 28 outcomes on $593.44 ($21.19 each) with a 5.13% uninstall rate (16/312). Both arms meet the <=10% limit. Only the CTA label differed, while copy, media asset, audience, market, placement and spend were held fixed, so the difference can be credited to the CTA label."
+   }
+  ],
+  "rationale": "All $130 goes to ad_193 in Seattle, which has the lower cost per first fulfilled attributed app order at $15.62 and a seven day uninstall rate of 6.54%, within the <=10% limit. ad_192 is not funded because its placement note requirement was not shown, even though its 5.13% uninstall rate meets the limit at $21.19 per outcome. No budget stays unallocated. The suggested next test keeps ad_193's audience, placement, offer and CTA fixed and tests a cut that opens with the 00:07–00:10 segment."
+ },
+ "key": "962f4be918541c0c433af9c6adf41159b442d9d114cd73d055f36dbcb533a09c",
+ "label": "writer:case_394",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1772,
+  "output_tokens": 733
+ },
+ "usd": 0.0220342
+}

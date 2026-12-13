@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 971,
+   "output_tokens": 220,
+   "status": "ok",
+   "usd": 0.0085702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $135 goes to ad_61 in US Eastern, which has the lower confirmed cost per outcome at 5.72 USD versus 7.48 USD for ad_58, and a two-channel publication failure rate of 9.3 percent, within the 12 percent limit. ad_58 also meets the limit at 9.38 percent but costs more per confirmed cross-post, so it receives no new budget. Scheduled announcements can differ from the final result because a workspace only counts once its first announcement is confirmed live on both assigned channels. No budget is left unallocated."
+ },
+ "key": "f4d34442bb460664b3e7e1218b775ed4f9aafd4384b4667549cfc3ba091383d7",
+ "label": "writer:case_135",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 971,
+  "output_tokens": 220
+ },
+ "usd": 0.0085702
+}

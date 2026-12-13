@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1383,
+   "output_tokens": 235,
+   "status": "ok",
+   "usd": 0.0105182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Next week's plan funds ad_46 in the Northeast with $70 and ad_47 on the West Coast with $35, ranked by cost per outcome ($4.83 for ad_46, $6.45 for ad_47), and both meet the failed guide delivery rate limit of 8% (3.03% and 5.26%). No ad is excluded. Of the $120 budget, $15 stays unallocated because of the shared cap covering both ads. The proposed test compares current ad_46 against ad_46 with one edited element and holds audience, placement, offer, CTA and spend per arm fixed. It awaits approval."
+ },
+ "key": "7da8ec68e24f42b8286758f38bf8e285c02e767b1bf611c44322e197fa7db26f",
+ "label": "writer:case_332",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1383,
+  "output_tokens": 235
+ },
+ "usd": 0.0105182
+}

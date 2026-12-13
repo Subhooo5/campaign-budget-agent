@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1209,
+   "output_tokens": 402,
+   "status": "ok",
+   "usd": 0.0131622
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_09",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"Give an Apple Watch Series 12 this holiday. Buy now & save 5% with Target Circle Card.\"",
+   "reason": "The peer ad's gift framing suggests a holiday-gift angle, and ad_09 is the funded ad with 320 confirmed outcomes, so it is the natural place to test this idea.",
+   "reference": "When you give a Garmin, they get new ways to track their health and wellness.",
+   "reference_source": "ad_10"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All 125 USD goes to ad_09 in Twin Cities: it led on confirmed outcomes with 320 versus 256 for ad_11, and its late gift fulfillment rate of 2.7% meets the 6% limit. ad_11 also meets the limit at 4% but delivered fewer confirmed outcomes, so it receives no allocation in this plan. Nothing is left unallocated. Best Buy's ad_10 is a peer ad, so it can inspire an idea but cannot set a performance or engagement target, because the facts do not mark it as comparable."
+ },
+ "key": "dd973c45662bd21536b48e76217c2e9f800a8c691a6fdb569770fd3f3152c456",
+ "label": "writer:case_494",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1209,
+  "output_tokens": 402
+ },
+ "usd": 0.0131622
+}

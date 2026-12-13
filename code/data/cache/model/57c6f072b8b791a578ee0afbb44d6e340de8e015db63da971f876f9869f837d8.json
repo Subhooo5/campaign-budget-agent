@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 67,
+   "output_tokens": 40,
+   "status": "ok",
+   "usd": 3.422e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Book Now",
+   "exact E-Tech Electric trim"
+  ]
+ },
+ "key": "57c6f072b8b791a578ee0afbb44d6e340de8e015db63da971f876f9869f837d8",
+ "label": "requirement:ae9d8c2b8ccf",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 67,
+  "output_tokens": 40
+ },
+ "usd": 3.422e-05
+}

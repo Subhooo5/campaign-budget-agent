@@ -1,0 +1,50 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "cream armchair",
+     "bookshelf with books",
+     "beige cushion",
+     "Samsung logo overlay"
+    ],
+    "on_screen_text": [
+     "SAMSUNG",
+     "presents"
+    ],
+    "people": [
+     "woman gesturing while speaking",
+     "partial figures in foreground"
+    ],
+    "setting": "indoor room with bookshelves"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "cream armchair",
+     "bookshelf with books",
+     "blue fabric in foreground"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman speaking with hands raised",
+     "blurred figure in foreground"
+    ],
+    "setting": "indoor room with bookshelves"
+   }
+  ]
+ },
+ "key": "ab04761598376ba17e0d25a6dc3dcd8028e6d3900252c853875b08827649c3c8",
+ "label": "media:media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 220
+ },
+ "usd": 0.0051346000000000004
+}

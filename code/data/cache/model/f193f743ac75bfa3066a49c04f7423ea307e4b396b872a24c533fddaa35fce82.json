@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget is funded in Texas for ad_99 ($78) and in Colorado for ad_100 ($78), the variants with the lowest cost per outcome that meet the seven-day uninstall limit of 8 percent or less. ad_100 in Texas misses the limit, and ad_97 has a pending secondary result in both markets, so these are not funded. The remaining $44 stays unallocated because no other variant has a confirmed result that meets the limit."
+ },
+ "key": "f193f743ac75bfa3066a49c04f7423ea307e4b396b872a24c533fddaa35fce82",
+ "label": "writer:case_22",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3049,
+  "output_tokens": 182
+ },
+ "usd": 0.00040870000000000007
+}

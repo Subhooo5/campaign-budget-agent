@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1271,
+   "output_tokens": 423,
+   "status": "ok",
+   "usd": 0.0138302
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_117",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Open-ear and made to match your style: take a closer look at the fit of JBL Soundgear Clips.\"",
+   "reason": "ad_117 is the funded ad at 5.15 USD per retained order, so a style-focused fit line inspired by ad_119 is a low-risk variant to test against it, judged on cost per outcome and the 10 percent return-rate limit.",
+   "reference": "Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit.",
+   "reference_source": "ad_119"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_117 in California, which has the lower confirmed cost per outcome at 5.15 USD versus 7.02 USD for ad_118, and its return rate of 8.33 percent meets the 10 percent limit. ad_118 also meets the limit at 7.14 percent but costs more per retained order, so it receives no allocation; no budget stays unallocated. Anker soundcore peer ads cannot set an engagement target, because the facts do not mark them as comparable benchmarks; they serve only as a source of ideas."
+ },
+ "key": "d3ae0e11eb0c8a865bdb690a4c4ad4c59759545aef47ce6b313fe8174d2fa1fe",
+ "label": "writer:case_106",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1271,
+  "output_tokens": 423
+ },
+ "usd": 0.0138302
+}

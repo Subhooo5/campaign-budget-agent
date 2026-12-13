@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1185,
+   "output_tokens": 358,
+   "status": "ok",
+   "usd": 0.0003103
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_596",
+    "finding": "arm_01 produced 80 outcomes on 582.48 USD (7.28 USD each) with an eligible fold8 return rate of 8.70 percent (48/552), meeting the 10 percent limit. arm_02 produced 168 outcomes on 582.48 USD (3.47 USD each) with an eligible fold8 return rate of 8.55 percent (80/936), also meeting the limit. Only the ad copy differed between arms, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $160 budget is funded in California on ad_41, chosen for its primary cost per outcome of 7.28 USD, which is lower than ad_156's 8.74 USD. Both ads meet the eligible Fold8 return rate limit of 10 percent (ad_41 at 8.7, ad_156 at 8), so the lower cost ranks ad_41 first. No other ads or markets are funded, and no budget is left unallocated."
+ },
+ "key": "21e27c29937be60dcf38055176bd0ad02f919e77175791476b8ec73ed3566c14",
+ "label": "writer:case_596",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1185,
+  "output_tokens": 358
+ },
+ "usd": 0.0003103
+}

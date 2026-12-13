@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1484,
+   "output_tokens": 933,
+   "status": "ok",
+   "usd": 0.0006276999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_58 in US Eastern at $83 and ad_61 in US Pacific at $64, judged on cost_per_outcome with the two_channel_publication_failure_rate limit of 12 percent; ad_58 reads 9.43 and ad_61 reads 10 in those markets. ad_61 is not funded in US Eastern because its failure rate of 14.75 misses the limit. The proposed comparison is estimated at 48 but only 27 is available for test, so it does not fit the budget and the 27 stays unallocated. The facts give no review date, so the timing cannot be confirmed."
+ },
+ "key": "69908038a108548eee10982947705f593a7e7c10080ff25481b9fd5b72ddf835",
+ "label": "writer:case_91",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1484,
+  "output_tokens": 933
+ },
+ "usd": 0.0006276999999999999
+}

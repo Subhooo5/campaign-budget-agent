@@ -1,0 +1,86 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_303",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "A stand-alone tile cannot use this booking.",
+   "source": "ad-limit_668",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "A stand-alone tile cannot use this booking.",
+   "source": "ad-limit_671",
+   "template": "l_req_cannot"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_33",
+   "reason": "placement note excludes stand-alone tile (tag objects)",
+   "scope": "scope_1225"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "With the Mumbai slot in the current placement note, can we use the existing gallery or only the in-hand shot?",
+   "source": "case_303"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_33",
+   "excluded_reason": "placement note excludes stand-alone tile (tag objects)",
+   "log": [
+    "excluded present: stand-alone tile (tag objects)"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1225"
+  },
+  {
+   "ad": "ad_34",
+   "excluded_reason": null,
+   "log": [],
+   "matched_required": 0,
+   "scope": "scope_1225"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "With the Mumbai slot in the current placement note, can we use the existing gallery or only the in-hand shot?",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_34",
+   "rank": 4.42375,
+   "scope": "scope_1225"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_667",
+   "ad-limit_668",
+   "ad-limit_670",
+   "ad-limit_671"
+  ],
+  "as_of": "2026-05-15",
+  "brief": "campaign_07",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2160",
+   "delivery_2161",
+   "delivery_2162"
+  ],
+  "scopes": [
+   "scope_1225",
+   "scope_1226"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1235,
+   "output_tokens": 351,
+   "status": "ok",
+   "usd": 0.0122462
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_474",
+    "finding": "arm_01: 104 outcomes on $642.32 with a 6.61% coastal collection return rate (40/605). arm_02: 176 outcomes on $642.32 with a 7.53% return rate (56/744). Both arms meet the <=8% limit. Only the ad copy differed; CTA label, media asset, audience, language setting, market, placement and spend were held fixed. The difference can therefore be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $155 goes to ad_182 in New York, which delivered higher net value ($6749.68 vs $3725.68 for ad_123) while its coastal collection return rate of 7.53% stays within the <=8% limit. ad_123 also meets the limit at 6.61% but earned less net value, so it receives no allocation. No budget is left unallocated. The A/B test isolated the ad copy, so the team can apply ad_182's copy edit in New York for the next flight."
+ },
+ "key": "8d15f51dbd15825edea568c2faf221f31f0ddb25747ecba1f4c7e27d792592c4",
+ "label": "writer:case_474",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1235,
+  "output_tokens": 351
+ },
+ "usd": 0.0122462
+}

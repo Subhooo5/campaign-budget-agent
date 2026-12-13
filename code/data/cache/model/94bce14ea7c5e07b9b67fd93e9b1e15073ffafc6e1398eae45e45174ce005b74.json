@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 982,
+   "output_tokens": 1095,
+   "status": "ok",
+   "usd": 0.0006585
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_76",
+   "element": "second sentence of the copy, the dealer test drive cue",
+   "proposed_change": "Book a Kangoo E-Tech electric test drive with a participating Renault dealer.",
+   "reason": "ad_76 is the funded unit in Greater London, and its secondary dealer no-show rate of 14.29 meets the limit of 18.",
+   "reference": "Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "Greater London funds ad_76 with 128 USD of the 155 USD budget, because it is the only eligible unit with a placement note shown and it meets the dealer no-show limit of 18 percent at 14.29 percent. ad_75 is not funded because the placement note requirement is not shown. The facts give 27 USD unallocated but do not state a reason for leaving it unspent. Cost per outcome is 6.27 for both ads, so the choice rests on the placement note and the secondary limit."
+ },
+ "key": "94bce14ea7c5e07b9b67fd93e9b1e15073ffafc6e1398eae45e45174ce005b74",
+ "label": "writer:case_625",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 982,
+  "output_tokens": 1095
+ },
+ "usd": 0.0006585
+}

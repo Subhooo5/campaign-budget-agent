@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1479,
+   "output_tokens": 511,
+   "status": "parse_error",
+   "usd": 0.0004162
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2033,
+   "output_tokens": 361,
+   "status": "ok",
+   "usd": 0.00039660000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_37",
+   "element": "first sentence of the copy",
+   "proposed_change": "Check whether your Android model qualifies before starting an estimate.",
+   "reason": "ad_154 has a cost per outcome of 5.74 but an invalid estimate rate of 13.4 against a limit of 8, so an explicit model check line is a candidate to test against ad_37's 6.25 invalid estimate rate.",
+   "reference": "Save on a new iPhone 18 Pro by trading in your Android phone."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The $155 budget is split $92 to ad_37 in California and $63 to ad_38 in New York, with nothing unallocated. Each funded ad is ranked on cost per first completed eligible trade-in estimate, with invalid estimate rate at or below 8% as the secondary limit; ad_37 and ad_38 both meet it. ad_154 is not funded because its invalid estimate rate misses the limit. The proposed comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "055976fa94b62752d398a7bba64589aad8c37b8bb9117a160dfe2c0dc600d5c7",
+ "label": "writer:case_319",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2033,
+  "output_tokens": 361
+ },
+ "usd": 0.00039660000000000004
+}

@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1383,
+   "output_tokens": 515,
+   "status": "ok",
+   "usd": 0.0004086
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_188",
+   "element": "first sentence of the copy",
+   "proposed_change": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या",
+   "reason": "The historical test showed ad_188 at $4.28 per outcome against $7.23 for ad_71, so the Marathi/Hindi copy is the stronger candidate to test further, but no allocation is approved.",
+   "reference": "पंचवटी, नाशिकमध्ये आहात?"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_639",
+    "finding": "arm_01 (ad_71, English copy) produced 16 outcomes on $115.62 at $7.23 each, with a 9.17% invalid campaign code rate (10/109), which meets the 10% limit. arm_02 (ad_188, Marathi/Hindi copy) produced 27 outcomes on $115.62 at $4.28 each, with an 8.41% invalid campaign code rate (9/107), which also meets the limit. The only varied element was copy language, so the cost difference can be credited to copy language."
+   }
+  ],
+  "rationale": "No allocations are funded: both ads were blocked by the creative gate because no required element matched, so the $150 budget remains entirely unallocated. The primary metric is cost_per_outcome and the secondary limit is an invalid campaign code rate at or below 10, but neither ad was approved to run in Nashik under the current constraints."
+ },
+ "key": "c554a4c84698421eee7ba15c54ed74fab8a4db51e407a58b71a4592d17fc74cc",
+ "label": "writer:case_639",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1383,
+  "output_tokens": 515
+ },
+ "usd": 0.0004086
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1134,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.008642200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD goes to ad_34 in Mumbai, the stronger of the two full-budget options. It has a confirmed net value of 443.38 USD, against 144.48 USD for ad_33. Both ads meet the eligible case return rate limit of 10 percent or less: ad_34 is at 7.25 percent and ad_33 at 7.63 percent. Only one option is used, ad_33 is not funded because its net value is lower, and no budget is left unallocated."
+ },
+ "key": "d8abc2a409b1491798c9ce0b1117420f7f1b2a969f17636d066de36ff967afcd",
+ "label": "writer:case_282",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1134,
+  "output_tokens": 191
+ },
+ "usd": 0.008642200000000001
+}

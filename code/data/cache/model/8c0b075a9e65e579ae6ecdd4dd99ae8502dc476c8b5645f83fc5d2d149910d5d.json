@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1424,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00023158
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Rationale says $4.58 is cost per first fulfilled attributed app order, but plan data defines the $4.58 metric as cost_per_outcome (qualifying outcomes), not a first fulfilled app order metric.",
+   "Rationale claims ad_146 with its new opening can be promoted and that the difference is credited to the copy; the plan data does not describe a new opening, though the comparison does say only ad copy varied, so this wording is not checkable beyond that."
+  ]
+ },
+ "key": "8c0b075a9e65e579ae6ecdd4dd99ae8502dc476c8b5645f83fc5d2d149910d5d",
+ "label": "evaluator:case_412",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 1424,
+  "output_tokens": 168
+ },
+ "usd": 0.00023158
+}

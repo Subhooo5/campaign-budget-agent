@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1482,
+   "output_tokens": 274,
+   "status": "parse_error",
+   "usd": 0.00029800000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1799,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.0002927
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Colorado gets $45 for ad_97, which has the lowest cost per outcome at 5.5 USD and meets the 10% seven-day uninstall limit at 7.69%. Texas gets $75 for ad_98, which meets the limit at 6.76% with 8.47 USD per outcome. ad_99 is not funded because its uninstall rate of 15 percent misses the limit, and $10 stays unallocated. The proposed comparison should not change today's spend since it is still awaiting approval."
+ },
+ "key": "f651912a3cc7f46f61fad4ec2737352b1fa9b9cabda41666584a6ac0b2e4bb38",
+ "label": "writer:case_224",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1799,
+  "output_tokens": 200
+ },
+ "usd": 0.0002927
+}

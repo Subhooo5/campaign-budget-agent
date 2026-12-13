@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 752,
+   "cache_write": 0,
+   "input_tokens": 62,
+   "output_tokens": 34,
+   "status": "ok",
+   "usd": 3.072e-05
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "Learn More",
+   "exact electric trim"
+  ]
+ },
+ "key": "0ae731c7e31508a155ce05876e9d4ae54986da0dab186ddf42703bc824504460",
+ "label": "requirement:c4d5dd61bba7",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 752,
+  "cache_write": 0,
+  "input_tokens": 62,
+  "output_tokens": 34
+ },
+ "usd": 3.072e-05
+}

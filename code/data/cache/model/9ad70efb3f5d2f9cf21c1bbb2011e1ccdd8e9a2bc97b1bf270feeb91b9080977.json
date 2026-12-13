@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1136,
+   "output_tokens": 280,
+   "status": "ok",
+   "usd": 0.0002664
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_222",
+    "finding": "arm_01 (ad_50 copy) had 84 outcomes on $742.62 spend and a 7.14% late gift delivery rate (18/252), meeting the <=8 limit. arm_02 (ad_159 copy) had 138 outcomes on $742.62 with its secondary result still pending. Only the ad copy varied, so the difference can be credited to it."
+   }
+  ],
+  "rationale": "The full $125 budget is funded in Northeast for ad_50, which has the confirmed net_value of 1441.38 and a late gift delivery rate of 7.14, meeting the <=8 limit. ad_159 is not funded because its secondary result was pending at the cutoff, and no budget is left unallocated."
+ },
+ "key": "9ad70efb3f5d2f9cf21c1bbb2011e1ccdd8e9a2bc97b1bf270feeb91b9080977",
+ "label": "writer:case_222",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1136,
+  "output_tokens": 280
+ },
+ "usd": 0.0002664
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 919,
+   "output_tokens": 634,
+   "status": "parse_error",
+   "usd": 0.0004217
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1187,
+   "output_tokens": 210,
+   "status": "ok",
+   "usd": 0.0002365
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 is allocated to ad_24 in the United States (scope_546), so none of the budget is held back. ad_24 has a cost_per_outcome of 5.38 USD across 20 qualifying outcomes, and its failed_guide_delivery_rate of 5.83 percent meets the 8 percent limit. ad_25 is not funded in this plan, and the facts give no separate reason for that. Its cost_per_outcome is 9.79 USD with 11 qualifying outcomes, and it also meets the secondary limit."
+ },
+ "key": "abcfc54109b685d0b09c5cc9be8cedc2ef98f0b184277abb932c861eb96c916e",
+ "label": "writer:case_421",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1187,
+  "output_tokens": 210
+ },
+ "usd": 0.0002365
+}

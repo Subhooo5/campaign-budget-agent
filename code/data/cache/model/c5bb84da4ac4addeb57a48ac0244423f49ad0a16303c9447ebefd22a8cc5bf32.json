@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1185,
+   "output_tokens": 237,
+   "status": "parse_error",
+   "usd": 0.0002498
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1465,
+   "output_tokens": 146,
+   "status": "ok",
+   "usd": 0.0002323
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_41 in California with $80 and ad_42 in Texas with $35, since both meet the eligible Fold8 return-rate limit of 10 and ad_41 has the lower cost per outcome in its market. Total budget is 160, with 45 unallocated because the facts give no further approved market where delivery-level results support extra spend."
+ },
+ "key": "c5bb84da4ac4addeb57a48ac0244423f49ad0a16303c9447ebefd22a8cc5bf32",
+ "label": "writer:case_201",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1465,
+  "output_tokens": 146
+ },
+ "usd": 0.0002323
+}

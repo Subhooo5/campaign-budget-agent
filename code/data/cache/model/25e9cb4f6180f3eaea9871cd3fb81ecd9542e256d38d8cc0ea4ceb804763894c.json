@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1528,
+   "output_tokens": 569,
+   "status": "parse_error",
+   "usd": 0.00045010000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2140,
+   "output_tokens": 394,
+   "status": "ok",
+   "usd": 0.0004238
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_41",
+   "element": "second sentence of the copy",
+   "proposed_change": "Show the exact switching workflow earlier: See how your conversations carry over to the Galaxy Z Fold8 in three steps.",
+   "reason": "This tests the earlier-workflow question while keeping the same CTA and offer, and ad_41 currently shows a 5.56 percent eligible Fold8 return rate, within the 10 percent limit. The phrase 'in three steps' adds a claim that the facts do not support, so it should be verified before use.",
+   "reference": "See how conversations carry over to the Galaxy Z Fold8."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The $160 budget is split $95 to ad_41 in California and $65 to ad_42 in Texas, with nothing left unallocated. Cost per outcome is the primary metric and eligible Fold8 return rate must stay at or below 10 percent; ad_41 and ad_42 both meet that limit. ad_45 is not funded because its secondary result of 15 percent misses the limit. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "25e9cb4f6180f3eaea9871cd3fb81ecd9542e256d38d8cc0ea4ceb804763894c",
+ "label": "writer:case_618",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2140,
+  "output_tokens": 394
+ },
+ "usd": 0.0004238
+}

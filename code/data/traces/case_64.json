@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_64",
+ "creative_gate": [
+  {
+   "ad": "ad_131",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "views-without-conversions"
+   ]
+  },
+  {
+   "ad": "ad_132",
+   "matched": [
+    "views-without-conversions (file name)"
+   ],
+   "score": 1,
+   "unmatched": []
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use views-without-conversions creative and copy.",
+   "source": "case_64",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_131",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1089"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_132",
+   "rank": 8.17,
+   "scope": "scope_1089"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-08-27",
+  "brief": "campaign_28",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1971",
+   "delivery_1972",
+   "delivery_1973"
+  ],
+  "scopes": [
+   "scope_1089",
+   "scope_1090"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 975,
+   "output_tokens": 205,
+   "status": "ok",
+   "usd": 0.0082862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 155 USD goes to ad_37 in California, which has a confirmed cost per outcome of 5.7 USD against 12.22 USD for ad_38, while both meet the invalid estimate rate limit of 8% or less (5.67% for ad_37, 5.13% for ad_38). The breakdown that matters is cost per first completed eligible trade-in estimate by ad within California, checked against the invalid estimate rate. No ad is excluded for failing the limit, and no budget stays unallocated (0 USD)."
+ },
+ "key": "17f8e8e41f4b34103aa8ecea0a134d5271a460ca8821eac9d9891fe950e2aae0",
+ "label": "writer:case_362",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 975,
+  "output_tokens": 205
+ },
+ "usd": 0.0082862
+}

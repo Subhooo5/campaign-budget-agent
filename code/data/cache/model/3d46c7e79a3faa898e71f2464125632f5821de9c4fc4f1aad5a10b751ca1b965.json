@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1480,
+   "output_tokens": 395,
+   "status": "ok",
+   "usd": 0.00035830000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_78",
+    "finding": "arm_01 produced 69 outcomes on $518.14 spend, a cost per outcome of 7.51 USD, and an eligible Air Monarch IV return rate of 7.14% (23 of 322), which meets the limit of 10 or less. arm_02 produced 93 outcomes on $518.14 spend, a cost per outcome of 5.57 USD, and an eligible return rate of 7.02% (28 of 399), which also meets the limit. Only the media asset differed between arms, so the difference in results can be credited to the media asset. The proposed ad_218 single-element test is not yet live and has no results."
+   }
+  ],
+  "rationale": "Nothing is funded yet: allocations are empty and the full $125 budget remains unallocated because the one California placement under scope_1104 lacks the required placement note, which is an open dependency. Both ads were not funded for that reason. The completed A/B test isolated the media asset; arm_01 returned cost per outcome 7.51 and arm_02 returned 5.57, and both met the eligible return rate limit of 10 or less."
+ },
+ "key": "3d46c7e79a3faa898e71f2464125632f5821de9c4fc4f1aad5a10b751ca1b965",
+ "label": "writer:case_78",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1480,
+  "output_tokens": 395
+ },
+ "usd": 0.00035830000000000004
+}

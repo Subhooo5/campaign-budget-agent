@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1197,
+   "output_tokens": 80,
+   "status": "ok",
+   "usd": 0.003194
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The prose says the $145 goes to ad_113 \"in the Northeast\", but the plan's scope is only the identifier scope_581. It names no region, so the Northeast claim is unsupported."
+  ]
+ },
+ "key": "3e750096ff32fcd5fb4a11395893ae4fe410ab4ac519ee6f86444dd1f25ededc",
+ "label": "evaluator:case_497",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1197,
+  "output_tokens": 80
+ },
+ "usd": 0.003194
+}

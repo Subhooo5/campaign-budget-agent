@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 910,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.0001973
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 160 USD is funded in Atlanta for ad_81, which has the lower primary cost per outcome at 3.99 USD against 4.92 USD for ad_82, and its substitution rate of 6.25 percent meets the limit of 10 or less. No ad is left unfunded, and no budget is held back, since unallocated budget is 0 USD. The past campaign report is not used as a benchmark here because its figures are not part of this plan's facts."
+ },
+ "key": "47c2f276eec04574cd925d25667a66fde4debb0c80882699536e32cfd8587cb3",
+ "label": "writer:case_198",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 910,
+  "output_tokens": 187
+ },
+ "usd": 0.0001973
+}

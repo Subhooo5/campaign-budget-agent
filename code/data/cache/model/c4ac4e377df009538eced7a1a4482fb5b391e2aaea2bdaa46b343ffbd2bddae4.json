@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1268,
+   "output_tokens": 445,
+   "status": "ok",
+   "usd": 0.0142582
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_48",
+    "finding": "arm_01 (ad_54) produced 44 outcomes on $342.36 ($7.78 each) with an 18.75% qualified demo no show rate (33/176). arm_02 (ad_160) produced 100 outcomes on $342.36 ($3.42 each) with a 19.20% rate (24/125). Both arms meet the <=20% limit. Only the ad copy differed: ad_160 adds the opening line \"See which team owns a charge before your next AI-spend review.\" CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy, in Northeast."
+   }
+  ],
+  "rationale": "All $130 goes to ad_160 in Northeast, which had the lower cost per attended qualified demo ($3.42 versus $7.78 for ad_54) and a 19.2% qualified demo no show rate, within the <=20% limit. ad_54 also met the limit at 18.75% but cost more per outcome, so it receives no allocation. No budget is left unallocated. You can credit the ad copy change, since the test held everything else fixed, but the facts only support that claim in Northeast, so no other market is shown where it could be repeated."
+ },
+ "key": "c4ac4e377df009538eced7a1a4482fb5b391e2aaea2bdaa46b343ffbd2bddae4",
+ "label": "writer:case_48",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1268,
+  "output_tokens": 445
+ },
+ "usd": 0.0142582
+}

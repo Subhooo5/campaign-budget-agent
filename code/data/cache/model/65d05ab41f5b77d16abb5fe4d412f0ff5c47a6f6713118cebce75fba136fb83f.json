@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 918,
+   "output_tokens": 238,
+   "status": "parse_error",
+   "usd": 0.00022360000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1199,
+   "output_tokens": 187,
+   "status": "ok",
+   "usd": 0.00022620000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 160 is funded in the Northeast for ad_127, the only allocation, with cost per retained featured-bar order as the primary metric and featured bar substitution rate at or below 10 percent as the secondary limit check. Nothing is left unallocated (0 unused) and no budget is held back, since no items were excluded and no dependencies are open. Spend beyond the allocated 160 is not supported by these facts, so the client cannot use additional spend for this case."
+ },
+ "key": "65d05ab41f5b77d16abb5fe4d412f0ff5c47a6f6713118cebce75fba136fb83f",
+ "label": "writer:case_365",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1199,
+  "output_tokens": 187
+ },
+ "usd": 0.00022620000000000002
+}

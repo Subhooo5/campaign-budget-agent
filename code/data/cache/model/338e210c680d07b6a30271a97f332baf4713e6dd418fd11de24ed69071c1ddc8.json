@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 899,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.00018370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_50 in the Northeast, the arm with the higher net value (4385.92 versus 2955.92 for ad_51) and a late gift delivery rate of 8 that meets the limit of 8 or below. Ad_51 also meets the limit, at 6, but earns less net value, so it is not funded. Unallocated budget is 0, so no money is held back."
+ },
+ "key": "338e210c680d07b6a30271a97f332baf4713e6dd418fd11de24ed69071c1ddc8",
+ "label": "writer:case_180",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 899,
+  "output_tokens": 162
+ },
+ "usd": 0.00018370000000000002
+}

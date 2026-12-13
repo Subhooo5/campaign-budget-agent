@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 886,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.00018590000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 is funded in Nashik for ad_71 (scope_644), since its cost per outcome of 3.93 USD is the primary metric and its invalid campaign code rate of 6.67 percent meets the 10 percent limit. Nothing is left unallocated and no other ad or market is funded. The client's question about directions taps versus final results is not answered by the facts, which contain no comparison of those two measures."
+ },
+ "key": "670f4d3335bb75d331d7a5d06cdd39c83fb23b80273119bd02954e8002faa3db",
+ "label": "writer:case_604",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 886,
+  "output_tokens": 169
+ },
+ "usd": 0.00018590000000000005
+}

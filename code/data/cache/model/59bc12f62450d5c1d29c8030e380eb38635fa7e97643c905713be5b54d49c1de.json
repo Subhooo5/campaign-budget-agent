@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1031,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00022290000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1288,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00022110000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is funded for ad_09 in the Twin Cities (scope_1127), chosen for the primary metric of 170 max confirmed outcomes while meeting the late gift fulfillment rate limit of 6 percent at 4.17 percent. ad_11 is not funded because no required creative element matched the creative gate, and no budget is left unallocated."
+ },
+ "key": "59bc12f62450d5c1d29c8030e380eb38635fa7e97643c905713be5b54d49c1de",
+ "label": "writer:case_132",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1288,
+  "output_tokens": 159
+ },
+ "usd": 0.00022110000000000003
+}

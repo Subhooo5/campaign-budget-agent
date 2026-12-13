@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 971,
+   "output_tokens": 255,
+   "status": "ok",
+   "usd": 0.009270200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_58 in US Eastern because it has the lower confirmed cost per outcome at $4.36, against $5.9 for ad_61, and it meets the secondary limit with a two-channel publication failure rate of 9.38 percent, within the 12 percent limit. Ad_61 also meets the limit at 9.3 percent but costs more per confirmed outcome, so it gets nothing this round. Scheduled announcements are not the result that counts. Only a first post confirmed live on both channels counts, which is why the plan ranks ads on confirmed outcomes: 69 for ad_58 and 51 for ad_61. No budget is left unallocated."
+ },
+ "key": "ac6f2844b079167a17faa5260473639d5f1f0784cbe5bf6823fbd8f41e760db0",
+ "label": "writer:case_65",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 971,
+  "output_tokens": 255
+ },
+ "usd": 0.009270200000000001
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 894,
+   "output_tokens": 219,
+   "status": "parse_error",
+   "usd": 0.00021170000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1156,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00021040000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 is funded in California for ad_37 (scope_653), with no budget left unallocated and nothing excluded. The primary metric is cost_per_outcome, and ad_37 shows 4.97 USD against an invalid_estimate_rate of 6.19 percent, which meets the 8 percent limit. No open dependencies remain, so the commitment is supported by the confirmed results."
+ },
+ "key": "161b5332ffd5c77b3ee981a91313354f3e0bb157b444d6051d5d7b6eaa82f8da",
+ "label": "writer:case_634",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1156,
+  "output_tokens": 164
+ },
+ "usd": 0.00021040000000000005
+}

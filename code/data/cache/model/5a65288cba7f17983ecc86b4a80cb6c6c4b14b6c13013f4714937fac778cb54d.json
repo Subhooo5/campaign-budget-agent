@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white coffee mug",
+     "wooden tray with coffee beans",
+     "glass carafe with smoke",
+     "gold layered necklace",
+     "LinkedIn logo"
+    ],
+    "on_screen_text": [
+     "Cut the",
+     "bull$pend.",
+     "Linkedin"
+    ],
+    "people": [
+     "woman in rust red sweater looking sideways holding up a hand"
+    ],
+    "setting": "office kitchen counter"
+   }
+  ]
+ },
+ "key": "5a65288cba7f17983ecc86b4a80cb6c6c4b14b6c13013f4714937fac778cb54d",
+ "label": "media:media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 144
+ },
+ "usd": 0.00011293
+}

@@ -1,0 +1,147 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "solid blue background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [],
+    "on_screen_text": [
+     "Same phones.",
+     "New plan."
+    ],
+    "people": [],
+    "setting": "blue background with white wave"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [],
+    "on_screen_text": [
+     "Same phones.",
+     "New plan."
+    ],
+    "people": [],
+    "setting": "solid blue background"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [],
+    "on_screen_text": [
+     "Same phones.",
+     "New plan."
+    ],
+    "people": [],
+    "setting": "solid blue background"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "stack of colorful phone cases",
+     "white phone case with three camera cutouts",
+     "green phone case",
+     "purple phone case",
+     "yellow phone case"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "hand with pink nails holding phone cases"
+    ],
+    "setting": "solid blue background"
+   },
+   {
+    "cta": [],
+    "frame_index": 5,
+    "objects": [
+     "AT&T logo",
+     "blue wave graphic"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at"
+    ],
+    "people": [],
+    "setting": "solid blue background"
+   },
+   {
+    "cta": [],
+    "frame_index": 6,
+    "objects": [
+     "AT&T logo",
+     "phone in checkered case",
+     "phone in green striped case",
+     "phone with orange case",
+     "phone with yellow case",
+     "blue wave graphic"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at",
+     "$25 mo per line",
+     "for 4 lines",
+     "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+     "Terms & rest's apply."
+    ],
+    "people": [
+     "hand holding phone",
+     "hand holding phone in green case",
+     "arm in patterned sweater",
+     "arm in brown jacket"
+    ],
+    "setting": "blue background with hands holding phones"
+   },
+   {
+    "cta": [],
+    "frame_index": 7,
+    "objects": [
+     "AT&T logo",
+     "phone in checkered case",
+     "phone in green striped case",
+     "phone with orange case",
+     "phone with yellow case",
+     "blue wave graphic"
+    ],
+    "on_screen_text": [
+     "AT&T",
+     "Learn how to get",
+     "AT&T unlimited",
+     "starting at",
+     "$25 mo per line",
+     "for 4 lines",
+     "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+     "Terms & rest's apply."
+    ],
+    "people": [
+     "hand holding phone",
+     "hand holding phone in green case",
+     "arm in patterned sweater",
+     "arm in brown jacket"
+    ],
+    "setting": "blue background with hands holding phones"
+   }
+  ]
+ },
+ "key": "674a819d2712b221016d561e662fca0bd6b9e21595dec21a3a09063e64e81bc6",
+ "label": "media:media/att/bring-your-phone-video-1001434886017838.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 4330,
+  "output_tokens": 854
+ },
+ "usd": 0.00086953
+}

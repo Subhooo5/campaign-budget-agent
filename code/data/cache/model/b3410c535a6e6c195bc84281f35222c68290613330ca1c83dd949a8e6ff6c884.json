@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 885,
+   "output_tokens": 355,
+   "status": "parse_error",
+   "usd": 0.0002788
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1283,
+   "output_tokens": 169,
+   "status": "ok",
+   "usd": 0.00022560000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $160 budget is fully funded in Atlanta for ad_81 (scope_892), since its cost_per_outcome of 4.57 is the most efficient qualified result and its substitution_rate of 7.27 meets the limit of 10 (<=). Nothing is held back: unallocated budget is 0 and no ads are excluded. Only Atlanta has decision metrics, so no other market is compared here."
+ },
+ "key": "b3410c535a6e6c195bc84281f35222c68290613330ca1c83dd949a8e6ff6c884",
+ "label": "writer:case_387",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1283,
+  "output_tokens": 169
+ },
+ "usd": 0.00022560000000000004
+}

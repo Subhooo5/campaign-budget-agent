@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1364,
+   "output_tokens": 501,
+   "status": "parse_error",
+   "usd": 0.0003997
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1908,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00029560000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD goes to ad_114 in the Northeast under scope_788, the most efficient qualified delivery on cost_per_outcome at 5.25 USD with 230 qualifying outcomes. Its post-publish verification failure rate of 6.67 percent is within the 10 percent limit. Ad_113 and ad_114 under scope_787 are not funded because that scope has no room under its cap, and no budget is left unallocated."
+ },
+ "key": "883089ae5435c84c8241efb11d85f1455eddb3ea0aa336958ddee7fb59e85e2a",
+ "label": "writer:case_234",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1908,
+  "output_tokens": 184
+ },
+ "usd": 0.00029560000000000003
+}

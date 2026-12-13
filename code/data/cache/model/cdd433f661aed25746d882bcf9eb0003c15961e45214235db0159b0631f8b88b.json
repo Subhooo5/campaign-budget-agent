@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1268,
+   "output_tokens": 502,
+   "status": "ok",
+   "usd": 0.0153982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_76 with 128 USD in Greater London (scope_1375) for attended Kangoo E-Tech test drives. ad_76 and ad_75 tie on cost per outcome at 6.27 USD, and both stay under the 18% dealer no-show limit (14.29% for ad_76, 14% for ad_75). ad_75 is not funded because a higher-scoring candidate won the placement. 27 USD stays unallocated; the facts do not cover artwork, the signed conditions or a future artwork cue, so this plan cannot confirm those."
+ },
+ "key": "cdd433f661aed25746d882bcf9eb0003c15961e45214235db0159b0631f8b88b",
+ "label": "writer:case_625",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1268,
+  "output_tokens": 502
+ },
+ "usd": 0.0153982
+}

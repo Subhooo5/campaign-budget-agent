@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1264,
+   "output_tokens": 224,
+   "status": "ok",
+   "usd": 0.009822200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 is committed in the Northeast: $63 to ad_135 and $62 to ad_136, so no budget stays unallocated. ad_136 has a confirmed cost per outcome of $11.88 from 44 qualifying outcomes, and its first exercise test failure rate of 10.47% meets the 12% limit. ad_135 has 0 qualifying outcomes, so its cost per outcome is unavailable, though its failure rate of 10.16% meets the limit. The test editing one element of ad_135 is proposed but not run, so no edit can be credited yet."
+ },
+ "key": "19d7f38d4431c2400daaba169d72d7af55ac31723aec23651eb9e1886c9210ca",
+ "label": "writer:case_281",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1264,
+  "output_tokens": 224
+ },
+ "usd": 0.009822200000000001
+}

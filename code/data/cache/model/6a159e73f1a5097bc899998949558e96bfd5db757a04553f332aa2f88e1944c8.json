@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_63 in designated area B is funded, at 70 USD, because it has a confirmed cost per outcome of 3.44 USD and a first-session eligibility rejection rate of 4.0 percent, within the 5.0 percent limit. In area B, ad_64 and ad_66 miss the limit and ad_65's check is still pending, so they are not bookable. Area A ads are not funded: ad_63, ad_64 miss the limit, ad_66 is pending, and ad_65 has no room under the scope cap. 101 USD stays unallocated."
+ },
+ "key": "6a159e73f1a5097bc899998949558e96bfd5db757a04553f332aa2f88e1944c8",
+ "label": "writer:case_15",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2562,
+  "output_tokens": 219
+ },
+ "usd": 0.00757
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 916,
+   "output_tokens": 198,
+   "status": "parse_error",
+   "usd": 0.00020340000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1157,
+   "output_tokens": 146,
+   "status": "ok",
+   "usd": 0.0002015
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 is funded in New York for ad_123, the only allocation, because it is the sole option with a confirmed net_value of 785.86 USD and its coastal_collection_return_rate of 5.56 percent meets the limit of 8 percent. ad_124 is not funded, and no budget is left unallocated (0 USD remaining)."
+ },
+ "key": "1079a56b533fae364cd0a3bc5fdc5a830ed9df9b6672fd9d8fee1946d737e707",
+ "label": "writer:case_81",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1157,
+  "output_tokens": 146
+ },
+ "usd": 0.0002015
+}

@@ -1,0 +1,53 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "illustrated reindeer with sunglasses and bell collar",
+     "illustrated reindeer with red scarf and bells",
+     "energy drink can",
+     "string of holiday lights",
+     "music note doodles"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red jacket with reindeer antler headband",
+     "man in yellow sweater holding can"
+    ],
+    "setting": "white background with holiday lights"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "Red Bull energy drink can",
+     "illustrated reindeer with antlers",
+     "illustrated reindeer with red scarf and bells",
+     "music note doodles",
+     "string of holiday lights"
+    ],
+    "on_screen_text": [
+     "Red Bull"
+    ],
+    "people": [
+     "large cartoon figure in foreground holding can",
+     "woman in red jacket with antler headband raising hand",
+     "man in yellow sweater dancing"
+    ],
+    "setting": "white background with holiday lights"
+   }
+  ]
+ },
+ "key": "c5570728fe9841f7ebbd20a3d7adac24c0fcefdd244edc25d7f019cba3be9835",
+ "label": "media:media/red-bull/festive-plans-1-1141689365129194.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 301
+ },
+ "usd": 0.00035242999999999993
+}

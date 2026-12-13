@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 916,
+   "output_tokens": 223,
+   "status": "parse_error",
+   "usd": 0.00021590000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1182,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.0002165
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 140 USD goes to ad_63 in designated area A, the only funded ad, because its cost per eligible attributed first app open is 4.86 USD, the primary metric, and it meets the install eligibility rejection rate limit of 5 percent at 2.56 percent. No ad is excluded, and no budget is left unallocated. The past campaign report is not used as a benchmark because this review's facts cover only this case."
+ },
+ "key": "db4eff0622540df13f95c738232683399f48543847865cceb0430c79ad2e422a",
+ "label": "writer:case_306",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1182,
+  "output_tokens": 171
+ },
+ "usd": 0.0002165
+}

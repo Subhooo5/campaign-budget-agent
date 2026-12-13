@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1677,
+   "output_tokens": 688,
+   "status": "ok",
+   "usd": 0.0207542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_86",
+    "finding": "arm_01 produced 75 outcomes on $791.44 ($10.55 each) with a 7.41% featured bar substitution rate (32/432). arm_02 produced 101 outcomes on $791.44 ($7.84 each) with a 6.52% rate (24/368). Both arms meet the <=10% limit. Only the media asset differed; copy, CTA, audience, language setting, market, placement and spend were held fixed. The lower cost per outcome can therefore be credited to the media asset."
+   }
+  ],
+  "rationale": "All $160 goes to ad_208 in the Northeast, which delivers retained featured Creme Bar orders at $7.84 each (101 outcomes) with a 6.52% featured bar substitution rate, within the <=10% limit. ad_209 also meets the limit at 7.41% but costs $10.55 per outcome. Nothing is excluded, and no budget is left unallocated. As the next test, try a video opening that starts with the 00:02–00:03 segment. Keep audience, placement, offer, CTA and spend per arm fixed, and switch only if cost per outcome falls and substitution stays at or below 10%."
+ },
+ "key": "e07bbfe0922cb14a9e086d8f0738637b17a7b021f661f029396f49eb18f843ef",
+ "label": "writer:case_86",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1677,
+  "output_tokens": 688
+ },
+ "usd": 0.0207542
+}

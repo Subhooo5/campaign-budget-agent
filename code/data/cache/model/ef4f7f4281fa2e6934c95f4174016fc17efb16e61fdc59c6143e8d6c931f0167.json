@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 296,
+   "status": "parse_error",
+   "usd": 0.000252
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1251,
+   "output_tokens": 143,
+   "status": "ok",
+   "usd": 0.00020940000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 goes to ad_54 in the Northeast, because its cost per outcome of 4.27 USD is the lowest primary result and its qualified demo no-show rate of 20 percent meets the 20 percent limit. Nothing is left unfunded and no budget is held back, since unallocated_budget_usd is 0."
+ },
+ "key": "ef4f7f4281fa2e6934c95f4174016fc17efb16e61fdc59c6143e8d6c931f0167",
+ "label": "writer:case_562",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1251,
+  "output_tokens": 143
+ },
+ "usd": 0.00020940000000000002
+}

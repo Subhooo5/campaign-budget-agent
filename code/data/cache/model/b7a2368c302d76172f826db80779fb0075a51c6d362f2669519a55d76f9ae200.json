@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 177 USD is committed to ad_41 in both markets: 74 USD in Texas and 103 USD in California. ad_41 has the best cost per outcome among ads that meet the 8% fold8_switcher_return_rate limit (4.92 USD in Texas, 4.57 USD in California), so the same creative works in both bookings. The other ads are not funded because their secondary results miss the limit or were pending at the cutoff. Nothing is unallocated, so the facts do not name a placement with spare room for another dollar."
+ },
+ "key": "b7a2368c302d76172f826db80779fb0075a51c6d362f2669519a55d76f9ae200",
+ "label": "writer:case_10",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2580,
+  "output_tokens": 207
+ },
+ "usd": 0.007486
+}

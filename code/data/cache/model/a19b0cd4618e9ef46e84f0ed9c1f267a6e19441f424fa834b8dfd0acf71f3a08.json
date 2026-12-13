@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 970,
+   "output_tokens": 203,
+   "status": "ok",
+   "usd": 0.008226200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_33 in Mumbai, which has the lower confirmed cost per outcome at $4.55 and an eligible case return rate of 5.71%, within the 10% limit. ad_34 in Delhi NCR also meets the limit at 7.14% but costs more per outcome at $7.03, so it receives no allocation in this plan. No budget is left unallocated. The facts do not include a next operating cutoff, so the usable spend before it cannot be stated beyond this $150 allocation."
+ },
+ "key": "a19b0cd4618e9ef46e84f0ed9c1f267a6e19441f424fa834b8dfd0acf71f3a08",
+ "label": "writer:case_574",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 970,
+  "output_tokens": 203
+ },
+ "usd": 0.008226200000000001
+}

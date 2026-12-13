@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 930,
+   "output_tokens": 220,
+   "status": "parse_error",
+   "usd": 0.00021580000000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1193,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00021410000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 is funded in Parbhani for ad_72, the only allocation, because its cost per outcome of 5.52 USD is the primary metric and its invalid campaign code rate of 7.5 percent meets the 10 percent limit. Nothing is left unallocated, and no other market or ad was funded. The past report is not used as a benchmark because this review rests on the facts from this case alone."
+ },
+ "key": "8657a229bbce9e821b569dc069c4e634d60f683e25f29459ba105a1a85b9893d",
+ "label": "writer:case_287",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1193,
+  "output_tokens": 164
+ },
+ "usd": 0.00021410000000000003
+}

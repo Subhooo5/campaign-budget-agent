@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1192,
+   "output_tokens": 372,
+   "status": "ok",
+   "usd": 0.000318
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_427",
+    "finding": "arm_01 (ad_135 copy) returned 36 outcomes on $212.49 ($5.90 each) with a 10.68% first exercise test failure rate (33/309), meeting the <=12% limit. arm_02 (ad_185 copy) returned 78 outcomes on $212.49 ($2.72 each) with a 10.87% failure rate (30/276), also meeting the limit. Only the ad copy varied, with CTA, media, audience, language, market, placement and arm spend held fixed, so the cost difference can be credited to the added starter-test sentence at the start of ad_185. Repeat testing in other markets is not supported by these facts."
+   }
+  ],
+  "rationale": "All $125 is funded in the Northeast for ad_185, the variant that leads on cost per first submitted review of a passing agent change ($2.72 versus $5.90 for ad_135), while staying within the first exercise test failure limit of 12%. Nothing else is funded, and no budget is left unallocated."
+ },
+ "key": "177a20b97bca7bba366e990eba35e7e4323eb24cbc2dffd8121b008554b71369",
+ "label": "writer:case_427",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1192,
+  "output_tokens": 372
+ },
+ "usd": 0.000318
+}

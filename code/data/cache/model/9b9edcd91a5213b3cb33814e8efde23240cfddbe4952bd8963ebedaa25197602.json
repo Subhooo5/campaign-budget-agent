@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2733,
+   "output_tokens": 263,
+   "status": "ok",
+   "usd": 0.016478200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_76 gets 78 USD in West Midlands (cost per outcome 3.85 USD, dealer no-show rate 7.14% from 1 of 14, within the 18% limit) and ad_75 gets 68 USD in Greater London (5.92 USD, no-show rate 7.69% from 1 of 13). ad_75 in West Midlands and ad_76 in Greater London are not funded because their no-show results were pending at the cutoff, and ad_80 in Greater London is not funded because its 20% no-show rate misses the limit. Attendance rates are not in the facts, so the funded ads are shown by their reviewed no-show counts instead. 54 USD stays unallocated."
+ },
+ "key": "9b9edcd91a5213b3cb33814e8efde23240cfddbe4952bd8963ebedaa25197602",
+ "label": "writer:case_18",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2733,
+  "output_tokens": 263
+ },
+ "usd": 0.016478200000000002
+}

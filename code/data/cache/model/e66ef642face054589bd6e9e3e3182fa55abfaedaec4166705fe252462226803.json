@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 957,
+   "output_tokens": 383,
+   "status": "parse_error",
+   "usd": 0.0003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1383,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00024260000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No allocations are funded because the creative gate is unresolved: no candidate matches a required element, so both ad_21 and ad_23 are not funded in scope_1181 (Greater London). The full budget of 135 remains unallocated for that reason. Both ads show cost_per_outcome 5.14 on 108 qualifying outcomes and meet the rejected_eligible_area_claim_rate limit of 8 percent, but that does not make either bookable."
+ },
+ "key": "e66ef642face054589bd6e9e3e3182fa55abfaedaec4166705fe252462226803",
+ "label": "writer:case_237",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1383,
+  "output_tokens": 183
+ },
+ "usd": 0.00024260000000000002
+}

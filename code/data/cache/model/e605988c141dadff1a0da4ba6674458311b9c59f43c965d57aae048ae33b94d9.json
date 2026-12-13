@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 989,
+   "output_tokens": 932,
+   "status": "ok",
+   "usd": 0.0005776999999999999
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 block goes to ad_50 in the Northeast. Its net_value is 3624.9, compared with 3224.9 for ad_51, and its late_gift_delivery_rate of 4.29 is within the limit of 8. Ad_51 is not funded in this plan, though its late_gift_delivery_rate of 4.84 also meets the limit. The per-unit contribution amounts in your question are not in the plan data, so this recommendation does not rely on them. No budget is left unallocated."
+ },
+ "key": "e605988c141dadff1a0da4ba6674458311b9c59f43c965d57aae048ae33b94d9",
+ "label": "writer:case_44",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 989,
+  "output_tokens": 932
+ },
+ "usd": 0.0005776999999999999
+}

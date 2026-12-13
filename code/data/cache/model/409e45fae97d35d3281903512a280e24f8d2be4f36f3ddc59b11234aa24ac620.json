@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1169,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.0002367
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1426,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00023590000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_51 in Northeast with 62 USD and in Midwest with 35 USD, since it leads on net_value and meets the late_gift_delivery_rate limit of 8 percent in both markets. Ad_50 is not funded because the facts show no allocation for it. The remaining 28 USD stays unallocated because the facts give no approved market room beyond these two allocations."
+ },
+ "key": "409e45fae97d35d3281903512a280e24f8d2be4f36f3ddc59b11234aa24ac620",
+ "label": "writer:case_472",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1426,
+  "output_tokens": 161
+ },
+ "usd": 0.00023590000000000001
+}

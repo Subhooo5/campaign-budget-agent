@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 760,
+   "status": "ok",
+   "usd": 0.000484
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only $67 is funded: ad_61 in US Pacific (scope_1032), with cost_per_outcome of 7.17 and a two-channel publication failure rate of 9.21 percent, which meets the 12 limit. ad_58 in US Eastern is not funded because its ad limit is $0. The remaining $68 of the $135 budget has no allocation in the facts, so it stays unallocated."
+ },
+ "key": "6f0a9731ccf60dd8ce84bff14d7dd1a129f383146558ea954e4724390859357e",
+ "label": "writer:case_576",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 912,
+  "output_tokens": 760
+ },
+ "usd": 0.000484
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 418,
+   "status": "parse_error",
+   "usd": 0.0003171
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1414,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.00023270000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 is funded in the Northeast for ad_127 (scope_1136), the only funded ad, because it has the primary cost_per_outcome of 4.74 USD and meets the featured_bar_substitution_rate limit of 10 percent at 8.11 percent. No budget is left unallocated and nothing is excluded; ad_128 was not funded in this plan."
+ },
+ "key": "901c458490fb7443abde56b638f12a1a8e18773e766b18472ef304ef5dfb02ad",
+ "label": "writer:case_142",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1414,
+  "output_tokens": 157
+ },
+ "usd": 0.00023270000000000002
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 49,
+   "output_tokens": 29,
+   "status": "ok",
+   "usd": 0.000944
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "order-ahead message"
+  ]
+ },
+ "key": "cc6e00c697d4fe970d69ed89cc2334b6bd8599cb547f74206b8c16795ee711b2",
+ "label": "requirement:3641ade4785a",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 49,
+  "output_tokens": 29
+ },
+ "usd": 0.000944
+}

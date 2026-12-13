@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 895,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00018030000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 120 USD is funded for ad_05 in New York City (scope_930), because it has the lower cost per confirmed eligible kit request, 3.09 USD, against 8.12 USD for ad_01, and it meets the kit rejection limit of 12 percent at 10.47 percent. ad_01 is not funded, and no budget is left unallocated."
+ },
+ "key": "fb0cd4e23a10f4c659d8b6454c0005c3408a16e83b972ad39bebbac49249d188",
+ "label": "writer:case_447",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 895,
+  "output_tokens": 156
+ },
+ "usd": 0.00018030000000000002
+}

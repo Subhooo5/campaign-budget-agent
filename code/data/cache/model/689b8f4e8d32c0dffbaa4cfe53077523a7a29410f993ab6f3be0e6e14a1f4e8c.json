@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 946,
+   "output_tokens": 182,
+   "status": "ok",
+   "usd": 0.00019840000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is funded in the Northeast for ad_135, chosen on cost_per_outcome of 4.91 with first_exercise_test_failure_rate at 10 percent, which meets the 12 percent limit. Nothing else is funded because no other allocation appears in the plan, and no budget is left unallocated. The past campaign report is not used as a benchmark here since this plan rests only on the current scope's confirmed metrics."
+ },
+ "key": "689b8f4e8d32c0dffbaa4cfe53077523a7a29410f993ab6f3be0e6e14a1f4e8c",
+ "label": "writer:case_73",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 946,
+  "output_tokens": 182
+ },
+ "usd": 0.00019840000000000002
+}

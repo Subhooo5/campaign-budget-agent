@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 351,
+   "output_tokens": 87,
+   "status": "ok",
+   "usd": 0.0033346
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "metallic purple balloons",
+     "metallic gold balloons",
+     "balloon bunch"
+    ],
+    "on_screen_text": [
+     "s-100891401"
+    ],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "f8c50748e7e7a25496be3b9121c99fbe275bd7e164117d366fbb2e23175cc2dc",
+ "label": "media:media/meesho/returning-shopper-offer-1452758810354364.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 351,
+  "output_tokens": 87
+ },
+ "usd": 0.0033346
+}

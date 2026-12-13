@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1399,
+   "output_tokens": 407,
+   "status": "ok",
+   "usd": 0.0140222
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_128",
+    "finding": "arm_01 recorded 91 outcomes on $814.87 with a 5.49% late gift fulfillment rate (35/637), which meets the <=6% limit. arm_02 recorded 154 outcomes on $814.87, but its secondary result is pending, so only arm_01 is confirmed to meet the limit. Only the ad copy differed between the arms. The CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the primary difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $125 goes to ad_09 in Twin Cities (scope_133): it recorded 91 confirmed outcomes and a 5.49% late gift fulfillment rate, which meets the <=6% limit. ad_145 is not funded because its secondary result was pending at the cutoff, even though it recorded 154 outcomes. No budget is left unallocated. The facts contain no proposed creative edit for Twin Cities, so they do not support applying one before the next flight; ad_145's copy change can only be judged once its late fulfillment result is confirmed."
+ },
+ "key": "ae67e64c72703dbc98ce2a5676cecb6d58a1ef8b8f2166c77b34ea487ae15cd3",
+ "label": "writer:case_128",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1399,
+  "output_tokens": 407
+ },
+ "usd": 0.0140222
+}

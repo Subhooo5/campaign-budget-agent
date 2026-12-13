@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 967,
+   "output_tokens": 423,
+   "status": "parse_error",
+   "usd": 0.000321
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1433,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00023660000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_86 in Hyderabad with $60 of the $120 budget, chosen because its cost per outcome is confirmed at 6.33 USD and its first-order delivery failure rate of 8.22 percent is within the 10 percent limit. ad_85 is not funded because its outcome was still pending at the cutoff, and the remaining $60 stays unallocated."
+ },
+ "key": "b35eb6f01ac88d86a0a9f0e27a90f9cef96c3797a732b9a33819aa8b84e9f4bd",
+ "label": "writer:case_327",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1433,
+  "output_tokens": 161
+ },
+ "usd": 0.00023660000000000003
+}

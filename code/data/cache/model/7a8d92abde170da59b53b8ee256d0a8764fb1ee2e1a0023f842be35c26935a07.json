@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 964,
+   "output_tokens": 416,
+   "status": "parse_error",
+   "usd": 0.0003172
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1423,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.00024210000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $145 budget is funded in Dallas–Fort Worth for ad_28, the only allocation, because it has the lower cost per outcome (5.4 USD) and its number transfer failure rate of 6.67 percent is within the 10 percent limit. No other ads are funded and no budget is left unallocated. The facts do not support using the past campaign report as a benchmark, so this plan rests only on the current decision metrics."
+ },
+ "key": "7a8d92abde170da59b53b8ee256d0a8764fb1ee2e1a0023f842be35c26935a07",
+ "label": "writer:case_288",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1423,
+  "output_tokens": 174
+ },
+ "usd": 0.00024210000000000003
+}

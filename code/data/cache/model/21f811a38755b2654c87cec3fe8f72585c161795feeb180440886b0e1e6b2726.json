@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3400,
+   "output_tokens": 258,
+   "status": "ok",
+   "usd": 0.0190462
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_06 receives 73 USD in Chicago: it delivered 15 confirmed net fulfilled featured Apple units and its late gift fulfillment rate of 4.17% meets the 6% limit. ad_08 had the most Chicago units at 19, but its late rate of 17.39% misses the limit, so it is not funded; working out how many late orders its cohort could tolerate would require a new calculation the plan does not make. No Twin Cities ad is funded: ad_06, ad_07, ad_08 and ad_09 miss the limit and ad_11's result was pending at the cutoff. The remaining 112 USD stays unallocated because no other ad passed the limit check."
+ },
+ "key": "21f811a38755b2654c87cec3fe8f72585c161795feeb180440886b0e1e6b2726",
+ "label": "writer:case_03",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3400,
+  "output_tokens": 258
+ },
+ "usd": 0.0190462
+}

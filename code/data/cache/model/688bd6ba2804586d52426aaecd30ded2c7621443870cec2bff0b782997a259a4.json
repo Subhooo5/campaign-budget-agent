@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1179,
+   "output_tokens": 259,
+   "status": "parse_error",
+   "usd": 0.0002602
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1481,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.0002644
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_68 in Greater London with 72 USD and in West Midlands with 35 USD, since it has the lowest cost per fulfilled featured multipack order where it ran (4.73 USD in Greater London) and both markets meet the stock-related cancellation limit of 8 percent or lower. ad_67 is not funded because its cost per outcome was higher in Greater London, at 7.57 USD. The remaining 38 USD stays unallocated because the facts give no approved room or supporting delivery-level result for it."
+ },
+ "key": "688bd6ba2804586d52426aaecd30ded2c7621443870cec2bff0b782997a259a4",
+ "label": "writer:case_605",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1481,
+  "output_tokens": 207
+ },
+ "usd": 0.0002644
+}

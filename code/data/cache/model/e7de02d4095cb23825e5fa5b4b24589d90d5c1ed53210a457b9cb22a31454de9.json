@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1196,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.00021790000000000004
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_107 is funded in US Eastern with 70 USD and ad_108 in US Pacific with 35 USD, based on cost_per_outcome as the primary metric with live_mode_misrouting_rate as the secondary limit check, and both ads meet that limit at 0 percent against a limit of 2. No comparison was completed and no allocation was not funded, so the remaining 35 USD stays unallocated."
+ },
+ "key": "e7de02d4095cb23825e5fa5b4b24589d90d5c1ed53210a457b9cb22a31454de9",
+ "label": "writer:case_353",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1196,
+  "output_tokens": 171
+ },
+ "usd": 0.00021790000000000004
+}

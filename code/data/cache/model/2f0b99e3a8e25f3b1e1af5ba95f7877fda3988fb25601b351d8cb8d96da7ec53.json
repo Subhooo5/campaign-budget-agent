@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1010,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.0084062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_81 in Atlanta, which had the lower confirmed cost per outcome at $3.52 versus $4.35 for ad_82, while its substitution rate of 6.25% stays within the 10% limit. ad_82 also met the limit at 7.94% but costs more per fulfilled first grocery order, so it receives no funding in this plan. No budget is left unallocated. The facts contain no past campaign report or comparable benchmark, so that report cannot be used as a benchmark for this client."
+ },
+ "key": "2f0b99e3a8e25f3b1e1af5ba95f7877fda3988fb25601b351d8cb8d96da7ec53",
+ "label": "writer:case_350",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1010,
+  "output_tokens": 204
+ },
+ "usd": 0.0084062
+}

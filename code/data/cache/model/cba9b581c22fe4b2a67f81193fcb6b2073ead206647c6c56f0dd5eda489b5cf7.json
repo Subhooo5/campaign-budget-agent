@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1792,
+   "output_tokens": 851,
+   "status": "ok",
+   "usd": 0.0244742
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_75",
+   "element": "CTA",
+   "proposed_change": "Replace the CTA \"Learn More\" with \"Book Now\"",
+   "reason": "A direct booking cue could lower ad_75's $4.52 cost per outcome while its 16% no-show rate is checked against the 18% limit.",
+   "reference": "Book Now",
+   "reference_source": "ad_76"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_75 gets $69 in Greater London (cost per outcome $4.52, dealer no-show 16% within the 18% limit) and ad_76 gets $78 in West Midlands ($6.5, 15.22%). ad_76 is not funded in Greater London: its $3.47 cost is lower, but its 20.69% no-show rate misses the limit. The remaining $57 is unallocated and reserved for the proposed Greater London test of ad_75 against one edited element, estimated at $56, so it fits the budget. Switch only if the edit lowers cost per qualifying outcome and no-show stays at or below 18%. No review date is stated."
+ },
+ "key": "cba9b581c22fe4b2a67f81193fcb6b2073ead206647c6c56f0dd5eda489b5cf7",
+ "label": "writer:case_592",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1792,
+  "output_tokens": 851
+ },
+ "usd": 0.0244742
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 895,
+   "output_tokens": 173,
+   "status": "ok",
+   "usd": 0.0001888
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD is funded for ad_33 in Mumbai, which has the lower cost per outcome at 3.66 USD against 4.57 USD for ad_34 and meets the eligible case return rate limit of 10 percent at 6.06. Nothing is left unallocated and no other ads or markets are funded. The past campaign report is not used as a benchmark here because the facts contain no comparison of it with this client's results."
+ },
+ "key": "b9e87144e90eb2622f83fbc76b5890f4d0789572bd634e470c3332d4c33f76db",
+ "label": "writer:case_517",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 895,
+  "output_tokens": 173
+ },
+ "usd": 0.0001888
+}

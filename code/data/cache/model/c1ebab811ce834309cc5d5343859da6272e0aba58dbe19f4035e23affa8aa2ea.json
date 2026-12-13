@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 911,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.00018190000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_50 in the Northeast (scope_408), which has net_value of 452.32 USD from 22 qualifying outcomes and a late gift delivery rate of 6.06 percent, under the 8 percent limit. No other option was funded because the facts list no not-funded items and no comparisons, and no budget is left unallocated (0 USD)."
+ },
+ "key": "c1ebab811ce834309cc5d5343859da6272e0aba58dbe19f4035e23affa8aa2ea",
+ "label": "writer:case_177",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 911,
+  "output_tokens": 156
+ },
+ "usd": 0.00018190000000000003
+}

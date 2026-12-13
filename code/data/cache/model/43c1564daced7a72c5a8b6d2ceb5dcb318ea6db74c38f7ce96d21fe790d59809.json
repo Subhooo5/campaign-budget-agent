@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1515,
+   "output_tokens": 297,
+   "status": "parse_error",
+   "usd": 0.0003128
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1855,
+   "output_tokens": 154,
+   "status": "ok",
+   "usd": 0.0002753
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $140 is split $85 to ad_63 in designated area A and $55 to ad_64 in designated area B, with nothing left unallocated, based on cost per eligible attributed first app open. ad_164 is not funded because its install eligibility rejection rate misses the 5 percent limit. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "43c1564daced7a72c5a8b6d2ceb5dcb318ea6db74c38f7ce96d21fe790d59809",
+ "label": "writer:case_205",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1855,
+  "output_tokens": 154
+ },
+ "usd": 0.0002753
+}

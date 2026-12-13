@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1280,
+   "output_tokens": 423,
+   "status": "ok",
+   "usd": 0.0138662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_393",
+    "finding": "arm_01 (ad_01) had 60 outcomes on $464.45, or $7.74 each, with a 10.71% kit eligibility rejection rate (45/420). arm_02 (ad_144) had 130 outcomes on $464.45, or $3.57 each, with a 10.89% rejection rate (55/505). Both arms meet the <=12% limit. The ad copy and the CTA label both differed, while the media asset, audience, language setting, market, placement and spend were held fixed. No single element can be credited, so the result applies only to the full ads."
+   }
+  ],
+  "rationale": "All $120 goes to ad_144 in New York City because it had the lower cost per outcome at $3.57 versus $7.74 for ad_01, and its kit eligibility rejection rate of 10.89% meets the <=12% limit. ad_01 also met the limit at 10.71% but costs more per confirmed eligible kit request, so it receives no allocation. No budget is unallocated. The improvement cannot be credited to a single creative edit: the ad copy and CTA label both changed, so the claim applies to ad_144 as a whole ad, tested only in New York City."
+ },
+ "key": "f1e273304112de0ea035e94467b846df4a3c6d53d1af4cad704fb2b2cb7cf141",
+ "label": "writer:case_393",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1280,
+  "output_tokens": 423
+ },
+ "usd": 0.0138662
+}

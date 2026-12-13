@@ -1,0 +1,73 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_610",
+ "creative_gate": [
+  {
+   "ad": "ad_123",
+   "matched": [
+    "coastal-collection (copy)",
+    "open-ear (copy)",
+    "earbuds (copy)",
+    "still (media type)"
+   ],
+   "score": 4,
+   "unmatched": []
+  },
+  {
+   "ad": "ad_124",
+   "matched": [
+    "coastal-collection (copy)",
+    "open-ear (tag objects)",
+    "earbuds (tag objects)"
+   ],
+   "score": 3,
+   "unmatched": [
+    "still"
+   ]
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still.",
+   "source": "case_610",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_124",
+   "reason": "creative gate: a higher-scoring candidate wins",
+   "scope": "scope_1369"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_123",
+   "rank": -8.06847624922887,
+   "scope": "scope_1369"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-06-19",
+  "brief": "campaign_26",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2357",
+   "delivery_2358",
+   "delivery_2359"
+  ],
+  "scopes": [
+   "scope_1369",
+   "scope_1370"
+  ]
+ },
+ "shared_cap_used": null
+}

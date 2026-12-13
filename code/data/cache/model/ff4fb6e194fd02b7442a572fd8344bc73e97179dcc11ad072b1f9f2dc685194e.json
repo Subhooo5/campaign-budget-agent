@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1149,
+   "output_tokens": 830,
+   "status": "ok",
+   "usd": 0.0214822
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_85",
+   "element": "copy (delivery message emphasis)",
+   "proposed_change": "\"New to Flipkart? See which styles can be delivered to your PIN code, then check the first-order offer in the app.\"",
+   "reason": "ad_91 bundles free delivery with other incentives, so this test borrows only the delivery angle using a claim ad_85 already makes, and the switch requires a lower cost per outcome than $4 with delivery failure rate at or below 10%.",
+   "reference": "Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+   "reference_source": "ad_91"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "All $50 goes to ad_85 in Hyderabad, where confirmed cost per outcome is $4 across 10 qualifying outcomes, and first order delivery failure rate is 4%, within the 10% limit. Nothing is left unfunded and $0 stays unallocated. The Meesho ads bundle free delivery with cash-on-delivery, easy returns and discounts, and the facts do not mark them as comparable, so their performance cannot set a fair benchmark. Any delivery-message test is only proposed: one edited element of ad_85 against the current version, with other factors held fixed."
+ },
+ "key": "ff4fb6e194fd02b7442a572fd8344bc73e97179dcc11ad072b1f9f2dc685194e",
+ "label": "writer:case_33",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1149,
+  "output_tokens": 830
+ },
+ "usd": 0.0214822
+}

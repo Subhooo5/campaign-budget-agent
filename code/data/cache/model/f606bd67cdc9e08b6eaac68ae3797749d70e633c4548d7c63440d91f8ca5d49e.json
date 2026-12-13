@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 941,
+   "output_tokens": 168,
+   "status": "ok",
+   "usd": 0.00019090000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_68 in Greater London with $72 because it has a confirmed cost per outcome of 8.6 USD and its stock-related cancellation rate of 5.41 percent is within the 8.0 percent limit. ad_67 is not funded because its outcome was still pending at the cutoff. The remaining $73 stays unallocated because no comparison is complete and no other option has confirmed results."
+ },
+ "key": "f606bd67cdc9e08b6eaac68ae3797749d70e633c4548d7c63440d91f8ca5d49e",
+ "label": "writer:case_498",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 941,
+  "output_tokens": 168
+ },
+ "usd": 0.00019090000000000003
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1351,
+   "output_tokens": 378,
+   "status": "ok",
+   "usd": 0.00033690000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_638",
+    "finding": "arm_01 (English copy) had 16 outcomes on $115.62, a cost per outcome of $7.23, and an invalid campaign code rate of 9.17% (10/109), which meets the limit of 10% or less. arm_02 (Marathi/Hindi copy) had 27 outcomes on $115.62, a cost per outcome of $4.28, and an invalid campaign code rate of 8.41% (9/107), which also meets the limit. Only the copy language differed between the arms, so the cost difference can be credited to copy language."
+   }
+  ],
+  "rationale": "The full $150 is funded in Nashik for ad_188, the Marathi/Hindi-language copy, because it has the lower cost per outcome ($4.28) and meets the invalid campaign code limit of 10% or less (8.41%). Nothing is left unfunded and the unallocated budget is $0. The question asks what can go live, but the facts do not record the address check or the production rule, so this plan does not confirm the Panchvati creative for rollout."
+ },
+ "key": "2e8244a9edc49a5755c2fe1767f7a5e7e0fd19e5f35cb05e533c298bf3a0bb28",
+ "label": "writer:case_638",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1351,
+  "output_tokens": 378
+ },
+ "usd": 0.00033690000000000006
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1220,
+   "output_tokens": 216,
+   "status": "ok",
+   "usd": 0.0094862
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $150 goes to ad_118 in California, which delivers retained Soundgear Clips orders at a confirmed $4.69 cost per outcome versus $14.84 for ad_117, from 209 qualifying outcomes against 66 on equal spend of $979.77. The breakdown that matters is cost per retained order within California, checked against the return-rate limit of 10%: ad_118 returns 6% and ad_117 returns 8.11%, so both pass. ad_117 receives no new budget because it is less efficient, and no budget is left unallocated."
+ },
+ "key": "b656166063895e4e97c3a5d04f8f966fb10d85b948fc8f7725744001594400cc",
+ "label": "writer:case_372",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1220,
+  "output_tokens": 216
+ },
+ "usd": 0.0094862
+}

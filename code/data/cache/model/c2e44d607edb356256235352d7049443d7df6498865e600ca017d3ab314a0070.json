@@ -1,0 +1,46 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Read the guide"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "Postman logo",
+     "guide book cover",
+     "bank building illustration",
+     "dollar coin illustration",
+     "bar chart illustration",
+     "hexagon check badge illustration",
+     "Read the guide button"
+    ],
+    "on_screen_text": [
+     "POSTMAN",
+     "A faster way to tame",
+     "API sprawl.",
+     "Platform",
+     "engineering tips for",
+     "a growing API",
+     "footprint.",
+     "Read the guide",
+     "POSTMAN",
+     "Platform Engineering for Financial Services:",
+     "From API Sprawl to Governed by Default"
+    ],
+    "people": [],
+    "setting": "peach gradient background"
+   }
+  ]
+ },
+ "key": "c2e44d607edb356256235352d7049443d7df6498865e600ca017d3ab314a0070",
+ "label": "media:media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 204
+ },
+ "usd": 0.0032546
+}

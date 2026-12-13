@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1192,
+   "output_tokens": 189,
+   "status": "ok",
+   "usd": 0.0088342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan books one complete Seattle block of $123 on ad_13, chosen by the program for maximum confirmed first fulfilled app orders, and it passes the seven-day uninstall check at 7.89% against the 10% limit. ad_12 also met the limit at 7.14% with 119 confirmed outcomes versus 91 for ad_13, but the program selected ad_13's block. No partial blocks are booked, so $7 of the $130 budget stays unallocated."
+ },
+ "key": "617e18f57fb3bad2859af3de52e981c5dbb39d385339f8ff7cd973b5ce1dfb24",
+ "label": "writer:case_520",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1192,
+  "output_tokens": 189
+ },
+ "usd": 0.0088342
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1016,
+   "output_tokens": 226,
+   "status": "ok",
+   "usd": 0.0088702
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 120 USD goes to ad_132 in Texas, which has the lowest confirmed cost per outcome at 3.56 USD for verified first sandbox campaigns published, against 7.13 USD for ad_131. Both ads meet the secondary limit of first sandbox publish failure rate at or below 10 percent (ad_132 at 7.14, ad_131 at 7.85), so cost per outcome decides. The breakdown that matters is ad by region within scope_964 in Texas. ad_131 receives no allocation because it is less efficient, and no budget is left unallocated."
+ },
+ "key": "749645301c4316e2daf8fe5ba8b096cd0c37ba6e0b1825895f2d9490fedf090a",
+ "label": "writer:case_491",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1016,
+  "output_tokens": 226
+ },
+ "usd": 0.0088702
+}

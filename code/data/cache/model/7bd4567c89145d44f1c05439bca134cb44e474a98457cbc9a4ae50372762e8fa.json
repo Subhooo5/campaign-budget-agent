@@ -1,0 +1,30 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red twist disc",
+     "massage nubs",
+     "magnetic studs",
+     "white base disc",
+     "footprint patterns"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "white background"
+   }
+  ]
+ },
+ "key": "7bd4567c89145d44f1c05439bca134cb44e474a98457cbc9a4ae50372762e8fa",
+ "label": "media:media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 358,
+  "output_tokens": 85
+ },
+ "usd": 0.0017565999999999999
+}

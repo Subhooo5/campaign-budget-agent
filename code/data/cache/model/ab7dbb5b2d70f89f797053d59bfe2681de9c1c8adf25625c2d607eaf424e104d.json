@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Puma logo",
+     "boombox radio",
+     "wooden bench",
+     "red speaker",
+     "small desk fan",
+     "metal rolling cart",
+     "red sneakers",
+     "wall posters"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in red plaid skirt standing",
+     "man in cap and track suit sitting on speaker"
+    ],
+    "setting": "warm beige studio room with posters on wall"
+   }
+  ]
+ },
+ "key": "ab7dbb5b2d70f89f797053d59bfe2681de9c1c8adf25625c2d607eaf424e104d",
+ "label": "media:media/puma/app-early-access-1829335934289583.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 292,
+  "output_tokens": 142
+ },
+ "usd": 0.0021946
+}

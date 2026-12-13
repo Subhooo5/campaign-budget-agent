@@ -1,0 +1,31 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red short-sleeve blouse with gold floral embellishment",
+     "cream skirt with gold and red border",
+     "cream and gold dupatta",
+     "red tassel drawstrings"
+    ],
+    "on_screen_text": [
+     "s-10022669"
+    ],
+    "people": [],
+    "setting": "white background"
+   }
+  ]
+ },
+ "key": "ae2f46964074593165d82125ed1f47895df63d8349f30d4bfafa20b8a5759620",
+ "label": "media:media/meesho/first-order-offer-953573607005202.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 294,
+  "output_tokens": 112
+ },
+ "usd": 0.0018985999999999999
+}

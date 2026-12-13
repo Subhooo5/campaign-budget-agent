@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1005,
+   "output_tokens": 247,
+   "status": "parse_error",
+   "usd": 0.0002368
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1295,
+   "output_tokens": 193,
+   "status": "ok",
+   "usd": 0.0002388
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 120 is allocated: 60 to ad_47 in the Northeast (scope_457), where cost per outcome is 5.29 with 36 qualifying outcomes and the failed guide delivery rate is 5.31, within the 8 limit. ad_46 is not funded because its outcome is pending at the cutoff, so it cannot be ranked on cost per outcome. The remaining 60 stays unallocated because the facts record no further funded region or ad to spend it on."
+ },
+ "key": "af6a48566bd6abba7c780a9f514c836b9e43a3ef99a351b0079a9662bfc603f4",
+ "label": "writer:case_260",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1295,
+  "output_tokens": 193
+ },
+ "usd": 0.0002388
+}

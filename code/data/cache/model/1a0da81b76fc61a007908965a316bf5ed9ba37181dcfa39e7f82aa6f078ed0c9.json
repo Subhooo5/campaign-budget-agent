@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1030,
+   "output_tokens": 198,
+   "status": "ok",
+   "usd": 0.0083662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "No, not all $150 can be committed today: $75 goes to ad_34 in Mumbai, which has a confirmed cost per outcome of $8.9 USD from 13 qualifying outcomes and an eligible case return rate of 8% against the 10% limit. ad_33 in Mumbai is not funded because its outcome was still pending at the cutoff, even though its return rate of 7.41% meets the limit. The remaining $75 stays unallocated because no other option has a confirmed result to fund."
+ },
+ "key": "1a0da81b76fc61a007908965a316bf5ed9ba37181dcfa39e7f82aa6f078ed0c9",
+ "label": "writer:case_298",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1030,
+  "output_tokens": 198
+ },
+ "usd": 0.0083662
+}

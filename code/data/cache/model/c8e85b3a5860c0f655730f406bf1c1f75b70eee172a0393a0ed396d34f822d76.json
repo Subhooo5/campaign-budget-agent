@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1484,
+   "output_tokens": 377,
+   "status": "ok",
+   "usd": 0.0137622
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_479",
+    "finding": "arm_01 had 108 outcomes on $1109.88 ($10.28 each) with a 9.32% return rate (44/472). arm_02 had 189 outcomes on $1109.88 ($5.87 each) with an 8.74% return rate (54/618). Both arms meet the <=10% limit. Only the ad copy differed. CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $150 goes to ad_181 in California (scope_227), which had the lower cost per retained Soundgear Clips order at $5.87 versus $10.28 for ad_117, and its 8.74% return rate meets the <=10% limit. ad_117 also met the limit but cost more per outcome, so it receives no allocation. No budget is left unallocated. The facts list no creative recommendation, so this plan does not confirm a proposed edit for California. The tested ad_181 copy is what is funded."
+ },
+ "key": "c8e85b3a5860c0f655730f406bf1c1f75b70eee172a0393a0ed396d34f822d76",
+ "label": "writer:case_479",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1484,
+  "output_tokens": 377
+ },
+ "usd": 0.0137622
+}

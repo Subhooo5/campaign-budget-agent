@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1273,
+   "output_tokens": 216,
+   "status": "ok",
+   "usd": 0.016567
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_98 with $65 in Colorado and $35 in Texas, judged on cost per fulfilled first app order from a new install. In Colorado ad_98 cost $6.79 per outcome against $11.88 for ad_97, and both stay within the 10% seven-day uninstall limit (7.91% and 5.88%). In Texas ad_98 cost $20.19 with a 6.25% uninstall rate, within the limit. ad_97 gets no allocation and $30 of the $130 budget stays unallocated, as set by the plan."
+ },
+ "key": "15c6f651262b7eb71d0a4b5e55952d5118c452f3324185f9c54477f0c1453544",
+ "label": "writer:case_37",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1273,
+  "output_tokens": 216
+ },
+ "usd": 0.016567
+}

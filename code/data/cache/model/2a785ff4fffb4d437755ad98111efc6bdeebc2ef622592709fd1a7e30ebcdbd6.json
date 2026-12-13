@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1223,
+   "output_tokens": 200,
+   "status": "ok",
+   "usd": 0.00023510000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with 72 USD and ad_29 in Houston with 35 USD, both at a cost per outcome that is confirmed and under the transfer-failure limit of 10 percent. Ad_28 costs 4.2 USD per outcome in Dallas–Fort Worth, and ad_29 costs 7.55 USD in Houston. The remaining 38 USD stays unallocated because the facts list no other approved market with delivery-level results to support it."
+ },
+ "key": "2a785ff4fffb4d437755ad98111efc6bdeebc2ef622592709fd1a7e30ebcdbd6",
+ "label": "writer:case_556",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1223,
+  "output_tokens": 200
+ },
+ "usd": 0.00023510000000000002
+}

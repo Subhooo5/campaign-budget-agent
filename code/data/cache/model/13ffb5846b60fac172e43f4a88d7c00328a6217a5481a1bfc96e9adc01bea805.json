@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1562,
+   "output_tokens": 372,
+   "status": "ok",
+   "usd": 0.00035500000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_268",
+    "finding": "arm_01 produced 64 outcomes on $419.46 at $6.55 each, with an 8.16% workflow verification failure rate (24/294), which meets the <=12% limit. arm_02 produced 47 outcomes on $419.46 at $8.92 each, with an 8.20% failure rate (25/305), which also meets the <=12% limit. Both arms held the same copy, CTA, media asset, audience, market, placement and spend. The facts report several elements differing with none identified, so the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $130 is funded in Northeast for ad_203 under scope_1196, with nothing unallocated and nothing excluded. ad_203 is the primary pick because it has the lower cost per outcome, $6.55 across 64 qualifying outcomes, and its workflow verification failure rate of 8.16% meets the <=12% limit. A creative edit is proposed but not funded until it shows better qualifying outcomes."
+ },
+ "key": "13ffb5846b60fac172e43f4a88d7c00328a6217a5481a1bfc96e9adc01bea805",
+ "label": "writer:case_268",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1562,
+  "output_tokens": 372
+ },
+ "usd": 0.00035500000000000006
+}

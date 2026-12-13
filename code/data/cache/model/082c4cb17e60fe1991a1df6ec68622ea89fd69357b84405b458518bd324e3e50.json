@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 877,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.000181
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 USD is allocated to ad_67 in Greater London, where cost per fulfilled featured multipack order is 4.75 USD, and its stock-related cancellation rate of 5.56 percent meets the limit of 8 percent. No other budget is funded, and nothing is left unallocated (0 USD), so there is no additional spend to commit before the cutoff."
+ },
+ "key": "082c4cb17e60fe1991a1df6ec68622ea89fd69357b84405b458518bd324e3e50",
+ "label": "writer:case_312",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 877,
+  "output_tokens": 161
+ },
+ "usd": 0.000181
+}

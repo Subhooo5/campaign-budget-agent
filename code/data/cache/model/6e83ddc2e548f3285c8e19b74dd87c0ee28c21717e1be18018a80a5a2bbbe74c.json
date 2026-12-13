@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1516,
+   "output_tokens": 443,
+   "status": "ok",
+   "usd": 0.0152102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_412",
+    "finding": "arm_01 (ad_13) produced 104 outcomes on $880.16 at $8.46 each with an 8.73% seven day uninstall rate (88/1008). arm_02 (ad_146) produced 192 outcomes on $880.16 at $4.58 each with an 8.89% uninstall rate (64/720). Both arms meet the <=10% limit. Only the ad copy differed, with CTA label, media asset, audience, audience language setting, market, placement and arm spend held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $130 goes to ad_146 in Seattle, the lower cost per first fulfilled attributed app order at $4.58 versus $8.46 for ad_13, and its seven day uninstall rate of 8.89% stays within the <=10% limit. Nothing is left unfunded and no budget stays unallocated. Because ab-test_412 held CTA label, media asset, audience, language, market, placement and arm spend fixed and varied only the ad copy, the difference can be credited to the copy, so ad_146 with its new opening can be promoted. The proposed next test of one edited element of ad_146 uses the same fixed-assignment design."
+ },
+ "key": "6e83ddc2e548f3285c8e19b74dd87c0ee28c21717e1be18018a80a5a2bbbe74c",
+ "label": "writer:case_412",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1516,
+  "output_tokens": 443
+ },
+ "usd": 0.0152102
+}

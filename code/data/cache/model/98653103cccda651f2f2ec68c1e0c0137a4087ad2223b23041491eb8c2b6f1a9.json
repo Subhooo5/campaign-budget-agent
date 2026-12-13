@@ -1,0 +1,55 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 314,
+   "output_tokens": 244,
+   "status": "ok",
+   "usd": 0.0063266
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "BOOK A 72HR TEST DRIVE."
+    ],
+    "frame_index": 0,
+    "objects": [
+     "orange Ford Ranger pickup truck",
+     "2026 Ford Ranger PHEV badge",
+     "What Car? Van of the Year award badge",
+     "Ford logo"
+    ],
+    "on_screen_text": [
+     "DO MORE. BOOK",
+     "A 72HR TEST DRIVE.",
+     "FORD RANGER®",
+     "PLUG-IN HYBRID",
+     "Colour coded door handles not UK specification",
+     "READY SET Ford",
+     "2026",
+     "Ford Ranger PHEV",
+     "WHAT CAR?",
+     "VAN OF THE YEAR",
+     "2026"
+    ],
+    "people": [],
+    "setting": "misty mountain landscape with wet ground"
+   }
+  ]
+ },
+ "key": "98653103cccda651f2f2ec68c1e0c0137a4087ad2223b23041491eb8c2b6f1a9",
+ "label": "media:media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 244
+ },
+ "usd": 0.0063266
+}

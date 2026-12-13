@@ -1,0 +1,43 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1597,
+   "output_tokens": 407,
+   "status": "parse_error",
+   "usd": 0.00037600000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 2055,
+   "output_tokens": 342,
+   "status": "ok",
+   "usd": 0.00038930000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_228",
+    "finding": "arm_01 produced 39 outcomes on $801.90 (20.56 USD each) with a 7.35 percent post publish verification failure rate (45/612), meeting the <=10 limit. arm_02 produced 53 outcomes on $801.90 (15.13 USD each) with a 6.45 percent failure rate (36/558), also meeting the limit. Several elements differed and none were identified, so the result applies to the full ads and cannot be credited to a single element."
+   }
+  ],
+  "rationale": "No allocations are funded because the placement note requirement is not shown in scope_1174 and remains an open dependency, so the full $145 budget stays unallocated. ad_198 and ad_199 are both not funded for this reason, while the readout reports cost per outcome of 20.56 and 15.13 USD with post publish verification failure rates of 7.35 and 6.45 percent, both within the 10 percent limit."
+ },
+ "key": "6fcbea597d40fc0acb0b929f15d009933c4d44b16887a87dd77d3713a2289712",
+ "label": "writer:case_228",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2055,
+  "output_tokens": 342
+ },
+ "usd": 0.00038930000000000003
+}

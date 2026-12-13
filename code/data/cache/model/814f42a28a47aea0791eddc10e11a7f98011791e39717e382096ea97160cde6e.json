@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1435,
+   "output_tokens": 580,
+   "status": "ok",
+   "usd": 0.0176262
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Book ad_13 in Seattle with $105. It ties ad_12 at $6.41 per first fulfilled attributed app order, and its 7.84% seven day uninstall rate is within the 10% limit. ad_12 (6.52%, also within the limit) is not funded because, under the placement note, a higher-scoring candidate wins. $25 of the $130 stays unallocated. For a later test, open ad_13 with the 00:04–00:07 segment, which drew 3.60 CTA clicks per 100 playbacks versus 0.90 for the current opening, and adopt it only if qualifying orders improve."
+ },
+ "key": "814f42a28a47aea0791eddc10e11a7f98011791e39717e382096ea97160cde6e",
+ "label": "writer:case_236",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1435,
+  "output_tokens": 580
+ },
+ "usd": 0.0176262
+}

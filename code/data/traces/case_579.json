@@ -1,0 +1,92 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_579",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The visible cover must be the general edition, with no \u201cfor Financial Services\u201d label.",
+   "source": "ad-limit_881",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The visible cover must be the general edition, with no \u201cfor Financial Services\u201d label.",
+   "source": "ad-limit_883",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The sponsor has cleared only the financial-services PDF and its matching cover.",
+   "source": "ad-limit_885",
+   "template": "l_req_cleared_only"
+  },
+  {
+   "sentence": "The sponsor has cleared only the financial-services PDF and its matching cover.",
+   "source": "ad-limit_886",
+   "template": "l_req_cleared_only"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_211",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1342"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_210",
+   "excluded_reason": null,
+   "log": [
+    "financial-services PDF (tag on_screen_text)",
+    "matching cover (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1342"
+  },
+  {
+   "ad": "ad_211",
+   "excluded_reason": null,
+   "log": [
+    "matching cover (tag objects)",
+    "missing: financial-services PDF"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1342"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_210",
+   "rank": 6.0702173913043485,
+   "scope": "scope_1342"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_881",
+   "ad-limit_883",
+   "ad-limit_885",
+   "ad-limit_886"
+  ],
+  "as_of": "2026-02-20",
+  "brief": "campaign_05",
+  "comparisons": [
+   "ab-test_579"
+  ],
+  "deliveries": [
+   "delivery_2322",
+   "delivery_2323",
+   "delivery_2324"
+  ],
+  "scopes": [
+   "scope_1342",
+   "scope_1343"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1168,
+   "output_tokens": 238,
+   "status": "ok",
+   "usd": 0.009718200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_28 in Dallas–Fort Worth with 131 USD, the one activation block booked, judged on max_confirmed_outcomes with number_transfer_failure_rate checked against the 10% ceiling. ad_28 recorded 48 confirmed outcomes on 414.16 USD of spend, with a transfer failure rate of 7.69%, inside the limit. ad_29 is also a client ad and also met the limit at 7.46%, but it receives no allocation in this plan. The remaining 14 USD stays unallocated because only one complete block may be booked and partial blocks are not allowed."
+ },
+ "key": "b4b5cd9af8939190e2c00790280710d1ba78dbf9552faaf2b8e3456472571ab4",
+ "label": "writer:case_63",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1168,
+  "output_tokens": 238
+ },
+ "usd": 0.009718200000000001
+}

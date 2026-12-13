@@ -1,0 +1,337 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "laptop app window showing automations page",
+     "green New automation button",
+     "calendar icon",
+     "Start automating button",
+     "automation cards Issue triage, Changelog draft, Repo audit, Telemetry review"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Automations",
+     "New automation",
+     "Set up automations",
+     "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+     "Start automating",
+     "Issue triage",
+     "Daily",
+     "Review the latest GitHub issues and propose priorities and owners.",
+     "Changelog draft",
+     "Weekly",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "Repo audit",
+     "Manual",
+     "Audit open PRs and identify blockers or risky changes.",
+     "Telemetry review",
+     "Manual",
+     "Review a PR for user-facing changes and suggest required telemetry events and properties.",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "github-app",
+     "octocap",
+     "ascii-motion",
+     "Rod Batas"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 1,
+    "objects": [
+     "laptop app window showing automations page",
+     "green New automation button",
+     "calendar icon",
+     "Start automating button"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Set up automations",
+     "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+     "Start automating",
+     "Issue triage",
+     "Daily",
+     "Changelog draft",
+     "Weekly"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "New automation",
+     "Start automating"
+    ],
+    "frame_index": 2,
+    "objects": [
+     "green New automation button",
+     "mouse cursor",
+     "calendar icon",
+     "Start automating button"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Set up automations",
+     "Start automating"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Cancel",
+     "Create"
+    ],
+    "frame_index": 3,
+    "objects": [
+     "New automation dialog",
+     "Name field with Changelog Draft",
+     "Trigger dropdown set to Weekly",
+     "Time of day dropdown set to 10:00 AM",
+     "Day of week dropdown set to Friday",
+     "Run in the cloud toggle",
+     "Prompt field",
+     "Cancel button",
+     "Create button",
+     "mouse cursor"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "New automation",
+     "Name",
+     "Changelog Draft",
+     "Trigger",
+     "Weekly",
+     "Time of day",
+     "10:00 AM",
+     "Day of week",
+     "Friday",
+     "Run in the cloud",
+     "Run even when your computer is off, triggered by events or on a schedule.",
+     "Prompt",
+     "Autopilot",
+     "GPT-5.6 5x",
+     "Medium",
+     "github-copilot-app",
+     "New worktree",
+     "Cancel",
+     "Create"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Cancel",
+     "Create"
+    ],
+    "frame_index": 4,
+    "objects": [
+     "New automation dialog",
+     "Name field with Changelog Draft",
+     "Prompt field with text",
+     "Run in the cloud toggle",
+     "Cancel button",
+     "Create button",
+     "mouse cursor"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "New automation",
+     "Name",
+     "Changelog Draft",
+     "Trigger",
+     "Weekly",
+     "Time of day",
+     "10:00 AM",
+     "Day of week",
+     "Friday",
+     "Run in the cloud",
+     "Prompt",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "Autopilot",
+     "GPT-5.6 5x",
+     "Medium",
+     "github-copilot-app",
+     "New worktree",
+     "Cancel",
+     "Create"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation",
+     "Open as session",
+     "Edit"
+    ],
+    "frame_index": 5,
+    "objects": [
+     "automation session chat",
+     "user prompt bubble",
+     "tool call log lines",
+     "Open as session button",
+     "Edit button",
+     "Run automation button",
+     "sidebar navigation"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+     "Fetch this weeks merged pull requests",
+     "gh api list --repo github/...",
+     "102 lines",
+     "Fetch intro/date weekly PR list",
+     "gh api list --repo github/...",
+     "94 lines",
+     "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than listing internal refactors or minor polish.",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "github-app",
+     "octocap",
+     "ascii-motion",
+     "Rod Batas"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation",
+     "Open as session",
+     "Edit"
+    ],
+    "frame_index": 6,
+    "objects": [
+     "automation session chat",
+     "user prompt bubble",
+     "tool call log lines",
+     "Open as session button",
+     "Edit button",
+     "Run automation button",
+     "sidebar navigation"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Summarize key merged PRs this week into a release-note draft.",
+     "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+     "Fetch this weeks merged pull requests",
+     "102 lines",
+     "Fetch intro/date weekly PR list",
+     "94 lines",
+     "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than listing internal refactors or minor polish.",
+     "Inspect key pull request details",
+     "15 lines",
+     "Read concise key PR summaries",
+     "14 lines",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "github-app",
+     "octocap",
+     "ascii-motion",
+     "Rod Batas"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [
+     "Run automation",
+     "Open as session",
+     "Edit"
+    ],
+    "frame_index": 7,
+    "objects": [
+     "automation session output document",
+     "release notes draft text",
+     "Open as session button",
+     "Edit button",
+     "Run automation button",
+     "sidebar navigation"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Put repetitive work on auto-repeat.",
+     "Automations / Changelog draft",
+     "Weekly",
+     "Open as session",
+     "Edit",
+     "Run automation",
+     "Release notes draft — August 17–21, 2026",
+     "Highlights",
+     "More capable pull request workflows: All users now see the complete set of PR checks, merged PR sessions retain their original diffs, and expanded diff context is searchable with Find. In-progress inline review comments are also preserved while selecting or navigating code. (#1260, #1552, #1365, #1262)",
+     "Better session and project navigation: The redesigned sidebar configuration menu is now available to everyone, standalone sessions gain sidebar file filters and FinderFile Explorer actions, and commonly used actions such as Manage sessions are easier to find in the command palette. (#1267, #1088, #1226)",
+     "Improved canvas authoring: Canvas Dev Mode is now a standard feature. Mermaid diagrams remain editable alongside Markdown, and C4-style diagrams render correctly. (#1247, #1252, #1234)",
+     "Stronger Windows and WSL support: WSL workspaces can open in Windows apps and Explorer, Windows-style paths work in Go To File, external links open correctly from WSL, and Windows updates wait for the running app to exit before installing. (#1240, #1220, #1248, #1227)",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "github-app",
+     "octocap",
+     "ascii-motion",
+     "Rod Batas"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   }
+  ]
+ },
+ "key": "283f504f21a1f25cee762a76278d4ef2d4d469b7b5adb11c5a857bb9bcc2cadb",
+ "label": "media:media/github/automate-release-notes-1123269653856922.mp4",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 4330,
+  "output_tokens": 2690
+ },
+ "usd": 0.00178753
+}

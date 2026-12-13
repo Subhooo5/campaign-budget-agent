@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartwatch with curved black screen",
+     "brown metal watch case",
+     "glowing teal light on screen",
+     "chat bubble showing message"
+    ],
+    "on_screen_text": [
+     "You're glowing",
+     "10:01 AM"
+    ],
+    "people": [],
+    "setting": "studio pink and brown background"
+   }
+  ]
+ },
+ "key": "1409111c81dc498b7be9d631ab3deb6eff3dc1ab35d4fa680cbcc2d117cc85a3",
+ "label": "media:media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 971,
+  "output_tokens": 112
+ },
+ "usd": 0.00016263000000000003
+}

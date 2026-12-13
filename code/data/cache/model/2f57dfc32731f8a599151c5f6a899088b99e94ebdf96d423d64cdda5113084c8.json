@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 963,
+   "output_tokens": 405,
+   "status": "parse_error",
+   "usd": 0.00031160000000000004
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1411,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00023590000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_136 in the Northeast (scope_613) because it is the only ad that meets the secondary limit of 12% on first exercise test failure rate, at 10%. ad_135 has a lower cost_per_outcome of 4.66 USD against 6.03 USD, but its 13% failure rate misses the limit, so it is not funded. No budget is left unallocated."
+ },
+ "key": "2f57dfc32731f8a599151c5f6a899088b99e94ebdf96d423d64cdda5113084c8",
+ "label": "writer:case_551",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1411,
+  "output_tokens": 164
+ },
+ "usd": 0.00023590000000000001
+}

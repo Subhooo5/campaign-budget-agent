@@ -1,0 +1,161 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 7642,
+   "output_tokens": 748,
+   "status": "ok",
+   "usd": 0.0457186
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "black running vest",
+     "blue earbuds",
+     "bracelets"
+    ],
+    "on_screen_text": [
+     "Signed up for a 5K with my",
+     "runner sister... accidentally",
+     "joined training camp"
+    ],
+    "people": [
+     "woman in pink sports outfit"
+    ],
+    "setting": "residential street"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "white sunglasses",
+     "black running vest",
+     "phone",
+     "blue earbuds"
+    ],
+    "on_screen_text": [
+     "Signed up for a 5K with my",
+     "runner sister... accidentally",
+     "joined training camp"
+    ],
+    "people": [
+     "woman in pink sports outfit"
+    ],
+    "setting": "residential street"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "black running vest",
+     "sunglasses",
+     "phone",
+     "blue earbuds"
+    ],
+    "on_screen_text": [
+     "Signed up for a 5K with my",
+     "runner sister... accidentally",
+     "joined training camp"
+    ],
+    "people": [
+     "woman in pink sports outfit"
+    ],
+    "setting": "residential street"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "sunglasses",
+     "blue earbuds",
+     "bracelets"
+    ],
+    "on_screen_text": [
+     "Signed up for a 5K with my",
+     "runner sister... accidentally",
+     "joined training camp"
+    ],
+    "people": [
+     "woman in pink sports outfit"
+    ],
+    "setting": "residential street"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "phone",
+     "earbuds"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in pink sports outfit",
+     "woman in black zip top"
+    ],
+    "setting": "hotel room"
+   },
+   {
+    "cta": [],
+    "frame_index": 5,
+    "objects": [
+     "pizza sign",
+     "running vest",
+     "earbuds",
+     "crosswalk signal"
+    ],
+    "on_screen_text": [
+     "Fresh Baked Pizza"
+    ],
+    "people": [
+     "woman in black zip top",
+     "woman in pink sports outfit"
+    ],
+    "setting": "street corner sidewalk"
+   },
+   {
+    "cta": [],
+    "frame_index": 6,
+    "objects": [
+     "belt bag",
+     "gold bracelets"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in black outfit running"
+    ],
+    "setting": "sunny sidewalk"
+   },
+   {
+    "cta": [],
+    "frame_index": 7,
+    "objects": [
+     "blue earbud",
+     "black running vest",
+     "sunglasses"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "woman in pink top profile"
+    ],
+    "setting": "street intersection with mountains"
+   }
+  ]
+ },
+ "key": "d4b3b7b36fe3ded76a6d77ac7d88ef5349de65579e2b0e4311c4560887cfa427",
+ "label": "media:media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 7642,
+  "output_tokens": 748
+ },
+ "usd": 0.0457186
+}

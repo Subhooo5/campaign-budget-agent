@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "New York funds ad_40 at $66 and California funds ad_38 at $98, each chosen as the lowest cost per outcome among ads meeting the 12% disqualification limit. In New York ad_40 costs 4.29 against 4.46 for ad_38. In California ad_38 costs 3.28 against 3.85 for ad_40. ad_37 misses the limit and ad_39 is pending, so both are unfunded. $36 stays unallocated."
+ },
+ "key": "32c750c1d25efceb11984baef86e5ff8e04124561ffe48e242cc9b03e4bf2e4e",
+ "label": "writer:case_09",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2442,
+  "output_tokens": 185
+ },
+ "usd": 0.00699
+}

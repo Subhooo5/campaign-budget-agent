@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funds ad_28 in Houston ($78) and ad_31 in Dallas–Fort Worth ($65) because they have the lowest cost per outcome among arms that meet the port-completion failure limit of 14 percent, with $57 of the $200 left unallocated. Ad_29, ad_30 and ad_31 in Houston and ad_29 in Dallas–Fort Worth are not funded: some missed the limit and others were still pending at the cutoff."
+ },
+ "key": "27b039c494b752bb538a82ca4369291b0bd43b7ff1cda3005c1d407df3aa9ee2",
+ "label": "writer:case_07",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 3105,
+  "output_tokens": 187
+ },
+ "usd": 0.0004168
+}

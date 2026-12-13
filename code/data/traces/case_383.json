@@ -1,0 +1,66 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_383",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The shared cap covers ad_85 and ad_86 together.",
+   "source": "case_383",
+   "template": "shared_cap_covers"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-11-10 was $128.",
+   "source": "case_383",
+   "template": "shared_cap_was"
+  },
+  {
+   "sentence": "The shared cap published and effective on 2026-11-16 is $120.",
+   "source": "case_383",
+   "template": "shared_cap_is"
+  },
+  {
+   "sentence": "The draft creative question is \u2018would stating PIN-code eligibility reduce mismatched clicks?\u2019 The test is awaiting approval.",
+   "source": "case_383",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_85",
+   "rank": 2.1151851851851853,
+   "scope": "scope_1417"
+  },
+  {
+   "ad": "ad_86",
+   "rank": 2.7195238095238095,
+   "scope": "scope_1418"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_557",
+   "ad-limit_558",
+   "ad-limit_559"
+  ],
+  "as_of": "2026-11-17",
+  "brief": "campaign_19",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2422",
+   "delivery_2423"
+  ],
+  "scopes": [
+   "scope_1417",
+   "scope_1418"
+  ]
+ },
+ "shared_cap_used": 120.0
+}

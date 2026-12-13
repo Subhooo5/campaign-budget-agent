@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1440,
+   "output_tokens": 428,
+   "status": "ok",
+   "usd": 0.014606200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_639",
+    "finding": "arm_01 (English copy) recorded 16 outcomes on $115.62, or $7.23 each, with a 9.17% invalid campaign code rate (10/109). arm_02 (Marathi copy) recorded 27 outcomes on $115.62, or $4.28 each, with an 8.41% invalid campaign code rate (9/107). Both arms meet the <=10% limit. Only the copy language differed. CTA, media asset, audience, the mr-IN audience language setting, market, placement and spend were held fixed, so the difference can be credited to copy language."
+   }
+  ],
+  "rationale": "All $150 goes to ad_188 in Nashik (scope_1455): it delivered verified parlour purchases at $4.28 each versus $7.23 for ad_71, and its invalid campaign code rate of 8.41% meets the <=10% limit. ad_71 also met the limit at 9.17% but costs more per outcome, so it receives no allocation in this plan. No budget is left unallocated. The facts do not include a check of the address shown in the storefront image, so confirm that the image shows the correct Panchvati location, or no other store address, before ad_188 goes live."
+ },
+ "key": "606e8efe58c96001f8ea4ff4a78531f76799bb3d6a81a18c36332c59fc02bd98",
+ "label": "writer:case_639",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1440,
+  "output_tokens": 428
+ },
+ "usd": 0.014606200000000001
+}

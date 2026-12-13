@@ -1,0 +1,28 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1814,
+   "output_tokens": 17,
+   "status": "ok",
+   "usd": 0.003798
+  }
+ ],
+ "data": {
+  "consistent": true,
+  "issues": []
+ },
+ "key": "ce87cd2908f0e206b551673e3fbec20c01edaa146204dd0016e72860610bb688",
+ "label": "evaluator:case_91",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1814,
+  "output_tokens": 17
+ },
+ "usd": 0.003798
+}

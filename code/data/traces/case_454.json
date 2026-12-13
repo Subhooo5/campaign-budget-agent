@@ -1,0 +1,91 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_454",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "A silver-device front-and-back render is not approved for this reservation.",
+   "source": "ad-limit_905",
+   "template": "l_req_not_approved"
+  },
+  {
+   "sentence": "A silver-device front-and-back render is not approved for this reservation.",
+   "source": "ad-limit_907",
+   "template": "l_req_not_approved"
+  },
+  {
+   "sentence": "The trade-in slot is cleared for the light silver device hero.",
+   "source": "ad-limit_909",
+   "template": "l_req_slot_cleared"
+  },
+  {
+   "sentence": "The trade-in slot is cleared for the light silver device hero.",
+   "source": "ad-limit_910",
+   "template": "l_req_slot_cleared"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_214",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1299"
+  },
+  {
+   "ad": "ad_215",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1299"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [
+  "placement note in scope_1299: no candidate shows the required elements"
+ ],
+ "placement_notes": [
+  {
+   "ad": "ad_214",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: light silver device hero"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1299"
+  },
+  {
+   "ad": "ad_215",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: light silver device hero"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1299"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_905",
+   "ad-limit_907",
+   "ad-limit_909",
+   "ad-limit_910"
+  ],
+  "as_of": "2026-11-06",
+  "brief": "campaign_08",
+  "comparisons": [
+   "ab-test_454"
+  ],
+  "deliveries": [
+   "delivery_2262",
+   "delivery_2263",
+   "delivery_2264"
+  ],
+  "scopes": [
+   "scope_1299",
+   "scope_1300"
+  ]
+ },
+ "shared_cap_used": null
+}

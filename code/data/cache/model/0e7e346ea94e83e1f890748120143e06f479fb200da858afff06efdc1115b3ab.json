@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 908,
+   "output_tokens": 209,
+   "status": "parse_error",
+   "usd": 0.00020810000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1160,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.0002068
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_67 in Greater London, the only funded option, because its cost per outcome of 4.75 USD is the primary result and its stock-related cancellation rate of 6.25 percent meets the 8 percent limit. No budget is left unallocated and nothing is excluded from funding. The facts show no open dependencies, so the full amount can be committed today."
+ },
+ "key": "0e7e346ea94e83e1f890748120143e06f479fb200da858afff06efdc1115b3ab",
+ "label": "writer:case_253",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1160,
+  "output_tokens": 156
+ },
+ "usd": 0.0002068
+}

@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 962,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.000191
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $150 goes to ad_117 in California, the only funded ad, because it has the lower cost per outcome at 5.15 USD against 7.02 for ad_118 and meets the secondary return limit at 8.33 percent against a 10 percent maximum. No budget is left unallocated. Anker soundcore and the peer creative are outside the facts, so no engagement target or creative idea is given here."
+ },
+ "key": "4fa878b79a54c4ee7bd5d49781204cd8d5df0c8e62e849224b0311c446a62f4b",
+ "label": "writer:case_106",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 962,
+  "output_tokens": 164
+ },
+ "usd": 0.000191
+}

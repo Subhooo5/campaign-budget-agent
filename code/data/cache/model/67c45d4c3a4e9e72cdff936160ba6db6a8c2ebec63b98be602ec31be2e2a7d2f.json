@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_139 is funded with $120 in the Northeast (scope_328) and has the lower cost per outcome, 4.21 versus 3.64 for ad_142, but ad_142 is the better primary result and is not funded because its workflow verification failure rate of 8.33 misses the 6 limit. ad_139 meets the limit at 5.0. The $30 unallocated budget cannot fund the proposed two-arm test, which is estimated at $50 and does not fit the $30 available, so it stays unallocated."
+ },
+ "key": "67c45d4c3a4e9e72cdff936160ba6db6a8c2ebec63b98be602ec31be2e2a7d2f",
+ "label": "writer:case_637",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1590,
+  "output_tokens": 204
+ },
+ "usd": 0.0002738
+}

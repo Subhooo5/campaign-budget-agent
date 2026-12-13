@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1308,
+   "output_tokens": 406,
+   "status": "ok",
+   "usd": 0.013638200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_317",
+    "finding": "arm_01 recorded 52 outcomes on $475.56 ($9.15 each) with an 8.57% number transfer failure rate (24/280). arm_02 recorded 108 outcomes on $475.56 ($4.40 each) with an 8.73% rate (44/504). Both arms meet the <=10% limit. Only the ad copy varied, while the CTA label, media asset, audience, audience language setting, market, placement and arm spend were held fixed, so the difference can be credited to the ad copy."
+   }
+  ],
+  "rationale": "All $145 goes to ad_151 in Dallas–Fort Worth, where it delivered outcomes at $4.40 each versus $9.15 for ad_28, with an 8.73% number transfer failure rate that meets the <=10% limit. ad_28 also meets the limit but costs more per outcome, so it receives no allocation. In ab-test_317 only the ad copy differed, so the improvement can be credited to the copy edit; the facts cover only Dallas–Fort Worth, so no other market is supported for repeating it. No budget is left unallocated."
+ },
+ "key": "e85deaf845d8591bb50c775baeee4ff494869d00371f42549b184169bfd28e0a",
+ "label": "writer:case_317",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1308,
+  "output_tokens": 406
+ },
+ "usd": 0.013638200000000001
+}

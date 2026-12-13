@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 962,
+   "output_tokens": 202,
+   "status": "ok",
+   "usd": 0.0081742
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 goes to ad_114 in Northeast, which has the lower confirmed cost per verified first published working project at $4.79 versus $7.18 for ad_113, and its post-publish verification failure rate of 7% stays within the 10% limit. ad_113 also meets the limit at 7.29% but costs more per outcome, so it receives no new budget. The plan counts only verified first published working projects as outcomes, not starter projects created, which is why those counts can differ from the final result. No budget remains unallocated."
+ },
+ "key": "b260f1969a4241397101de38765fefcac6180bad3070f935ea6ee04284cb9361",
+ "label": "writer:case_554",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 962,
+  "output_tokens": 202
+ },
+ "usd": 0.0081742
+}

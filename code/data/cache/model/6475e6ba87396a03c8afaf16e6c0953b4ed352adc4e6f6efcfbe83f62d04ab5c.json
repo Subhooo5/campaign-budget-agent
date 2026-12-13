@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 912,
+   "output_tokens": 234,
+   "status": "parse_error",
+   "usd": 0.000221
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1189,
+   "output_tokens": 178,
+   "status": "ok",
+   "usd": 0.00022070000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 budget goes to ad_97 in Colorado, which has the lower cost per fulfilled first app order at 5.88 USD, and its seven-day uninstall rate of 8.51 percent meets the 10 percent limit. No budget is left unallocated, and ad_98 is not funded because its cost per outcome of 8.23 USD is higher. The past campaign report is not used as a benchmark because it is outside these facts."
+ },
+ "key": "6475e6ba87396a03c8afaf16e6c0953b4ed352adc4e6f6efcfbe83f62d04ab5c",
+ "label": "writer:case_448",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1189,
+  "output_tokens": 178
+ },
+ "usd": 0.00022070000000000002
+}

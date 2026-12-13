@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1527,
+   "output_tokens": 205,
+   "status": "ok",
+   "usd": 0.0104942
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $160 goes to ad_127 in the Northeast within scope_831, where its confirmed cost per outcome of $6.28 beats ad_128 at $11.86 and its featured bar substitution rate of 8.21 percent meets the 10 percent limit. The breakdown that matters is by scope: in scope_832 ad_128 was more efficient at $5.08 versus $13.34 for ad_127, and both met the limit, but neither is funded there because there is no room under the scope cap. No budget is left unallocated."
+ },
+ "key": "01ce2def49372da609a6c8adda8e8442ce0886130a5be9d053a63a178eeaf5ed",
+ "label": "writer:case_297",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1527,
+  "output_tokens": 205
+ },
+ "usd": 0.0104942
+}

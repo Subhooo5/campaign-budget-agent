@@ -1,0 +1,45 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "Amul ice cream parlour storefront",
+     "Amul and Amul Hindi signboard",
+     "Ice-cream Parlour sign",
+     "orange bean bag chairs",
+     "display freezer",
+     "ice cream cup icon",
+     "ice cream bars icon",
+     "ice cream sundae icon",
+     "cloud graphics"
+    ],
+    "on_screen_text": [
+     "Amul",
+     "Real Milk. Real Ice Cream.",
+     "Ice-cream Parlour",
+     "The Taste of India",
+     "Real Milk Real Ice-cream",
+     "YOUR FAVOURITE",
+     "FLAVOURS,",
+     "NOW CLOSER TO YOU.",
+     "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+     "WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+    ],
+    "people": [],
+    "setting": "ice cream parlour storefront on blue background"
+   }
+  ]
+ },
+ "key": "f1d94534dd0a559a720af084f2147284f05ee4cf7ff2bc5b0389d86a065c0b9b",
+ "label": "media:media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 424,
+  "output_tokens": 325
+ },
+ "usd": 0.0064805
+}

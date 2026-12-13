@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 958,
+   "output_tokens": 347,
+   "status": "parse_error",
+   "usd": 0.0002821
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1348,
+   "output_tokens": 164,
+   "status": "ok",
+   "usd": 0.00022960000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Nashik receives $75 for ad_71, the only funded option, because its confirmed cost_per_outcome of 6.79 USD is the primary metric and its invalid_campaign_code_rate of 7.96 percent meets the 10 percent limit. ad_72 in Parbhani is not funded because its outcome is still pending at the cutoff, so the remaining $75 stays unallocated."
+ },
+ "key": "28173d5e117f9237809e5c52cd551f63b8abb2f37afa61f9bb84f61ba72fe51b",
+ "label": "writer:case_225",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1348,
+  "output_tokens": 164
+ },
+ "usd": 0.00022960000000000002
+}

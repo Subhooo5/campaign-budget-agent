@@ -1,0 +1,35 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy phone case with blue stand",
+     "red phone case",
+     "beige phone case on green cord",
+     "black phone case with orange grip",
+     "open wallet card holder with yellow card",
+     "green braided crossbody cord",
+     "Dx logo"
+    ],
+    "on_screen_text": [
+     "Do More With Stack",
+     "Mix. Match. Make It Yours!"
+    ],
+    "people": [],
+    "setting": "studio gray gradient background"
+   }
+  ]
+ },
+ "key": "8a2df4fa4188b8faff6f447d388696c87a30ac6ce2a4e420b122f59974f9626e",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 148
+ },
+ "usd": 0.0025185999999999997
+}

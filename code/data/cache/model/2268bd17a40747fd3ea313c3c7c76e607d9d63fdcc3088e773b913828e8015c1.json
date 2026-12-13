@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1184,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.0002167
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_93 in California with 62 USD and in New York with 35 USD, leaving 28 USD unallocated. ad_93 is the only ad funded because the facts show it is the only approved ad with allocations; it is ranked on cost per outcome, with the eligible Air Monarch IV return rate as the limit check. The 28 USD remainder is unallocated because the facts record no further approved room for it."
+ },
+ "key": "2268bd17a40747fd3ea313c3c7c76e607d9d63fdcc3088e773b913828e8015c1",
+ "label": "writer:case_529",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1184,
+  "output_tokens": 171
+ },
+ "usd": 0.0002167
+}

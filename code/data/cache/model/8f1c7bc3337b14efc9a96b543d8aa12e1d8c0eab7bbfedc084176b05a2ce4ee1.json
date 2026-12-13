@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1040,
+   "output_tokens": 236,
+   "status": "parse_error",
+   "usd": 0.00023480000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1319,
+   "output_tokens": 183,
+   "status": "ok",
+   "usd": 0.00023620000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 150 USD of the Mumbai budget goes to ad_33 under scope_449, which has the higher net_value of 216.25 against 70.25 for ad_34 and the lower-or-equal eligible_case_return_rate of 7.63 percent, both within the 10 percent limit. ad_34 is not funded because its net_value is lower; both ads meet the secondary limit, so the choice rests on primary value, and no budget is left unallocated."
+ },
+ "key": "8f1c7bc3337b14efc9a96b543d8aa12e1d8c0eab7bbfedc084176b05a2ce4ee1",
+ "label": "writer:case_245",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1319,
+  "output_tokens": 183
+ },
+ "usd": 0.00023620000000000002
+}

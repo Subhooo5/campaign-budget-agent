@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1507,
+   "output_tokens": 217,
+   "status": "ok",
+   "usd": 0.0106542
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_118 with 75 USD in California and 35 USD in Florida, chosen on cost per retained Soundgear Clips order (3.58 USD in California, 7.61 USD in Florida), and both cells keep the return rate within the 10% limit (6.67% and 7.28%). ad_117 is not funded: in California it also meets the limit at 7.59% but costs more per outcome at 5.37 USD. The remaining 40 USD stays unallocated because the plan places no further budget. No completed comparison in the facts credits a single creative element."
+ },
+ "key": "d7a35eae81a2a73025cbe5cc7a568f2701f86c269b963478334b623a70d13893",
+ "label": "writer:case_585",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1507,
+  "output_tokens": 217
+ },
+ "usd": 0.0106542
+}

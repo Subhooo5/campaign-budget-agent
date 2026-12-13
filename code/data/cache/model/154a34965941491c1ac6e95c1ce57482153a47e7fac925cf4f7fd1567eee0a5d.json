@@ -1,0 +1,50 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 424,
+   "output_tokens": 136,
+   "status": "ok",
+   "usd": 0.004606600000000001
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "square logo icon",
+     "point of sale terminal",
+     "payment card",
+     "wrapped food basket",
+     "paper bag"
+    ],
+    "on_screen_text": [
+     "Easy to set up.",
+     "Ready to sell."
+    ],
+    "people": [
+     "smiling worker in apron and cap",
+     "smiling man in background",
+     "customer in green jacket",
+     "customer holding card"
+    ],
+    "setting": "busy food counter"
+   }
+  ]
+ },
+ "key": "154a34965941491c1ac6e95c1ce57482153a47e7fac925cf4f7fd1567eee0a5d",
+ "label": "media:media/square/merchant-payment-setup-1430259711995845.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 136
+ },
+ "usd": 0.004606600000000001
+}

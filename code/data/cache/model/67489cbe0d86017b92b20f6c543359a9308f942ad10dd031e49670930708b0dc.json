@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1086,
+   "output_tokens": 213,
+   "status": "ok",
+   "usd": 0.008890200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $155 goes to ad_123 in New York, which leads on the primary metric with confirmed net value of $3843.07 versus $3403.07 for ad_124. Both ads meet the coastal_collection_return_rate limit of 8 percent or lower, at 5.13 percent for ad_123 and 4.17 percent for ad_124, so ad_123 should lead. No ad is excluded and no budget stays unallocated. The plan uses the confirmed net value figures in the facts, not the per-unit contribution terms quoted in the request."
+ },
+ "key": "67489cbe0d86017b92b20f6c543359a9308f942ad10dd031e49670930708b0dc",
+ "label": "writer:case_158",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1086,
+  "output_tokens": 213
+ },
+ "usd": 0.008890200000000001
+}

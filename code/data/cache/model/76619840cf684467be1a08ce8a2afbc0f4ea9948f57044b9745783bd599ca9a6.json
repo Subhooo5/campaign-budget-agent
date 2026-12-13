@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1374,
+   "output_tokens": 230,
+   "status": "parse_error",
+   "usd": 0.0002652
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1647,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00026950000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is allocated to ad_51 in the Northeast scope scope_770, the ad with the highest net_value (7893.62 USD) among scope_770 arms, and its late_gift_delivery_rate of 4.55 percent is within the 8 percent limit. Ad_50 and ad_51 in scope_769 are not funded because that scope has no room under its cap, and the budget is fully used, so nothing remains unallocated."
+ },
+ "key": "76619840cf684467be1a08ce8a2afbc0f4ea9948f57044b9745783bd599ca9a6",
+ "label": "writer:case_211",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1647,
+  "output_tokens": 184
+ },
+ "usd": 0.00026950000000000005
+}

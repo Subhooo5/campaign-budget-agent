@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 967,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.0001925
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 125 dollars is funded in the Twin Cities under scope_683, split to ad_09 as the only allocation, and the plan leaves no budget unallocated. The primary metric is max_confirmed_outcomes, measured as net fulfilled featured Apple units, and the secondary late_gift_fulfillment_rate limit of 6 percent is met. No ads or markets were left out of funding."
+ },
+ "key": "0787e38e9e380b0b984aee431f8315483642065340b4df259ed48a536f13725f",
+ "label": "writer:case_90",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 967,
+  "output_tokens": 166
+ },
+ "usd": 0.0001925
+}

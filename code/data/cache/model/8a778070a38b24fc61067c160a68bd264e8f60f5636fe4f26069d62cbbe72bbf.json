@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1115,
+   "output_tokens": 725,
+   "status": "ok",
+   "usd": 0.00047988
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "The rationale says $15 stays unallocated because the current shared cap on ad_113 and ad_114 together is lower than the remaining budget. The plan's ad_limits are 82 for ad_113 and 63 for ad_114, which sum to 145, not less than the $145 budget. ad_114 is allocated $48, which is $15 below its $63 limit, so the plan data does not support that reason."
+  ]
+ },
+ "key": "8a778070a38b24fc61067c160a68bd264e8f60f5636fe4f26069d62cbbe72bbf",
+ "label": "evaluator:case_375",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1115,
+  "output_tokens": 725
+ },
+ "usd": 0.00047988
+}

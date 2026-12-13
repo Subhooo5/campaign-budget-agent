@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1600,
+   "output_tokens": 221,
+   "status": "ok",
+   "usd": 0.0111062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $130 budget, $45 goes to ad_97 in Colorado (cost per outcome $5.5, seven day uninstall rate 7.69% within the 10% limit) and $75 goes to ad_98 in Texas ($8.47, 6.76% within the limit). ad_99 in Colorado is not funded despite its $3.93 cost per outcome because its 15% uninstall rate misses the 10% limit. $10 stays unallocated. The proposed ad_97 comparison is still awaiting approval and has no results, so it does not affect today's spend."
+ },
+ "key": "2ecdc26c19df90a25af3a88d4f8f0faeaba70b905c2ebd506ca2f50cd0663796",
+ "label": "writer:case_224",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1600,
+  "output_tokens": 221
+ },
+ "usd": 0.0111062
+}

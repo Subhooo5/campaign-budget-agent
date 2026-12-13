@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 957,
+   "output_tokens": 814,
+   "status": "ok",
+   "usd": 0.0005155
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_47 receives the full 120 USD allocation in Northeast, and no budget is left unallocated. Its primary cost_per_outcome is 3.88 USD across 45 qualifying outcomes, and its failed_guide_delivery_rate of 6.12 percent meets the limit of 8 percent. ad_46 is not allocated any budget in this plan."
+ },
+ "key": "a746a5fbd52b4f2c6ac18b7600bf7396b7647900d320f9ea572bacffbf2771f0",
+ "label": "writer:case_267",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 957,
+  "output_tokens": 814
+ },
+ "usd": 0.0005155
+}

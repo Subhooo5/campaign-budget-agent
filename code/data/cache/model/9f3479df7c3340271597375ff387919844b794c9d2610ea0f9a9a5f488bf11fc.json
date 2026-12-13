@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_82 in Atlanta is funded, at 81 USD, because it has a confirmed cost per outcome of 3.45 USD and a substitution rate of 4.76 percent, within the 7 limit. ad_81 misses the limit at 18.52 percent. ad_84 is pending its substitution review, so it is not funded. ad_83 has no room in Chicago, so 101 USD stays unallocated. If ad_84 cleared the limit, its 3.18 USD cost per outcome in Atlanta would make it worth revisiting."
+ },
+ "key": "9f3479df7c3340271597375ff387919844b794c9d2610ea0f9a9a5f488bf11fc",
+ "label": "writer:case_19",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2521,
+  "output_tokens": 216
+ },
+ "usd": 0.007458
+}

@@ -1,0 +1,94 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "app window screenshot",
+     "GitHub logo",
+     "prompt input box",
+     "pull request list",
+     "sidebar navigation",
+     "green square"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "Home",
+     "My work",
+     "Automations",
+     "Customize",
+     "Search",
+     "Sessions",
+     "Chats",
+     "release-dashboard",
+     "release-api",
+     "Ask anything, paste a URL, type / for commands, # for issues & for sessions...",
+     "Interactive",
+     "GPT-5.6 Sol",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Unsandboxed",
+     "Add project",
+     "Up next",
+     "Recently updated pull requests and issues across your connected repos.",
+     "View all",
+     "Replace static GitHub logo with waving octocat in session empty state #4705",
+     "github/github-app · RodBotas · 1 hour ago · +41 -8",
+     "Harden invertocat home UI coupling contract #5776",
+     "skip-changelog",
+     "github/github-app · RodBotas · 1 day ago · +811 -124",
+     "Rod Botas"
+    ],
+    "people": [],
+    "setting": "app interface on gradient background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "zoomed app window screenshot",
+     "GitHub logo",
+     "prompt input box",
+     "mouse cursor",
+     "pull request list",
+     "green square"
+    ],
+    "on_screen_text": [
+     "GITHUB COPILOT APP",
+     "A single change, scaled",
+     "across the stack.",
+     "Ask anything, paste a URL, type / for commands, # for issues pa",
+     "Interactive",
+     "GPT-5.6 Sol",
+     "Medium · 400k",
+     "Select repositories",
+     "New worktree",
+     "main",
+     "Unsandbox",
+     "Up next",
+     "Recently updated pull requests and issues across your connected rep",
+     "Replace static GitHub logo with waving octocat in session",
+     "github/github-app · RodBotas · 1 hour ago · +41 -8",
+     "Harden invertocat home UI coupling contract #5776",
+     "skip",
+     "github/github-app · RodBotas · 1 day ago · +811 -124"
+    ],
+    "people": [],
+    "setting": "zoomed app interface on gradient background"
+   }
+  ]
+ },
+ "key": "24e765e55f493eecc43b23b4e344b76d2767a343f49cb4582ea596a30c9dc5f0",
+ "label": "media:media/github/one-patch-every-repo-1029248403561261.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 666
+ },
+ "usd": 0.0106986
+}

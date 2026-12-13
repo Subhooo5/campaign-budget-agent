@@ -1,0 +1,37 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "white chest of drawers tipping forward",
+     "open drawers with clothes and toys",
+     "teddy bear on dresser top",
+     "white table lamp",
+     "framed photo",
+     "green decorative ball",
+     "pink blanket"
+    ],
+    "on_screen_text": [
+     "Anchoring furniture",
+     "keeps homes safer"
+    ],
+    "people": [
+     "woman in red cardigan and floral blouse pointing at camera, one hand on dresser"
+    ],
+    "setting": "studio grey background"
+   }
+  ]
+ },
+ "key": "63aea243d7c3ba68b9abdaf077e0ec058778a6541c014120ff0ed49237e56da0",
+ "label": "media:media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 314,
+  "output_tokens": 163
+ },
+ "usd": 0.00012243
+}

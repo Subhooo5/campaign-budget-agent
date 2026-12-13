@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1057,
+   "output_tokens": 176,
+   "status": "ok",
+   "usd": 0.0080342
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_132 in Texas, the only ad that meets the 10% cap on first sandbox publish failure rate: its rate is 8% (20 of 250) at a cost per verified first sandbox campaign published of $6.05. ad_131 is not funded. Its cost per outcome is lower at $4.54, but its failure rate of 11% (11 of 100) misses the limit. No budget stays unallocated."
+ },
+ "key": "d90b917497b7f3e2e6690fb8e94c82c48d94e617325839bbccf73be0c4bd17d7",
+ "label": "writer:case_510",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1057,
+  "output_tokens": 176
+ },
+ "usd": 0.0080342
+}

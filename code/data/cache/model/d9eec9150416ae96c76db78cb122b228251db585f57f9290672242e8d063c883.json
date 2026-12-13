@@ -1,0 +1,52 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "toy dollhouse with red roof",
+     "Calico Critters logo",
+     "snowflake graphics",
+     "red festive border"
+    ],
+    "on_screen_text": [
+     "Calico Critters"
+    ],
+    "people": [],
+    "setting": "blurred room with shelf and wall decor on tabletop"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "toy dollhouse close-up",
+     "red roof",
+     "balcony with railing",
+     "arched window",
+     "front door with red awning",
+     "white shuttered windows",
+     "small figurine on balcony",
+     "Calico Critters logo",
+     "snowflake graphics",
+     "red festive border"
+    ],
+    "on_screen_text": [
+     "Calico Critters"
+    ],
+    "people": [],
+    "setting": "tabletop in front of toy house"
+   }
+  ]
+ },
+ "key": "d9eec9150416ae96c76db78cb122b228251db585f57f9290672242e8d063c883",
+ "label": "media:media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 242
+ },
+ "usd": 0.0064586
+}

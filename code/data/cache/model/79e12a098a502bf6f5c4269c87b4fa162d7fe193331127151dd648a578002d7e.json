@@ -1,0 +1,47 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 424,
+   "output_tokens": 136,
+   "status": "ok",
+   "usd": 0.004606600000000001
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "blue Bose Sport Open Earbuds",
+     "open earbud on ear",
+     "navy hooded jacket"
+    ],
+    "on_screen_text": [
+     "Flex a cool hue",
+     "BOSE",
+     "Sport Open Earbuds"
+    ],
+    "people": [
+     "young man adjusting hood",
+     "close-up of ear with earbud"
+    ],
+    "setting": "light blue studio background"
+   }
+  ]
+ },
+ "key": "79e12a098a502bf6f5c4269c87b4fa162d7fe193331127151dd648a578002d7e",
+ "label": "media:media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 136
+ },
+ "usd": 0.004606600000000001
+}

@@ -1,0 +1,83 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_382",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The audited rate must be at least 95%.",
+   "source": "case_382",
+   "template": "secondary_floor"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_108",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_525"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Require a clean live-mode audit and a first-attempt routing audit that passes the floor.",
+   "source": "case_382"
+  },
+  {
+   "sentence": "A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check.",
+   "source": "case_382"
+  },
+  {
+   "sentence": "Require zero live-mode misroutes in the separate live-mode routing review.",
+   "source": "case_382"
+  },
+  {
+   "sentence": "The first-attempt floor and the zero-misroute requirement apply separately.",
+   "source": "case_382"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Require a clean live-mode audit and a first-attempt routing audit that passes the floor.",
+   "restates_rule"
+  ],
+  [
+   "A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check.",
+   "outcome_definition"
+  ],
+  [
+   "Require zero live-mode misroutes in the separate live-mode routing review.",
+   "secondary_gate"
+  ],
+  [
+   "The first-attempt floor and the zero-misroute requirement apply separately.",
+   "restates_rule"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_107",
+   "rank": 6.945384615384615,
+   "scope": "scope_525"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-10-23",
+  "brief": "campaign_23",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1113",
+   "delivery_1114",
+   "delivery_1115"
+  ],
+  "scopes": [
+   "scope_525",
+   "scope_526"
+  ]
+ },
+ "shared_cap_used": null
+}

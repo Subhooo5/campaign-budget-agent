@@ -1,0 +1,63 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_643",
+ "creative_gate": [],
+ "directives": [],
+ "exclusions": [
+  {
+   "ad": "ad_191",
+   "reason": "secondary result pending at the cutoff",
+   "scope": "scope_1464"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100.",
+   "source": "case_643"
+  },
+  {
+   "sentence": "Require the Spanish variant\u2019s worst-case rate to be at or below the 2% limit before spending today.",
+   "source": "case_643"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100.",
+   "framing"
+  ],
+  [
+   "Require the Spanish variant\u2019s worst-case rate to be at or below the 2% limit before spending today.",
+   "secondary_gate"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_107",
+   "rank": 8.05,
+   "scope": "scope_1464"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-10-24",
+  "brief": "campaign_23",
+  "comparisons": [
+   "ab-test_643"
+  ],
+  "deliveries": [
+   "delivery_2485",
+   "delivery_2486",
+   "delivery_2487"
+  ],
+  "scopes": [
+   "scope_1464",
+   "scope_1465"
+  ]
+ },
+ "shared_cap_used": null
+}

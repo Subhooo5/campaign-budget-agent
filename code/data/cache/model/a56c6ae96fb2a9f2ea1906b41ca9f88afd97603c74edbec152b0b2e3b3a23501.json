@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 998,
+   "output_tokens": 216,
+   "status": "ok",
+   "usd": 0.0085982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 155 USD goes to ad_37 in California, which has the lower confirmed cost per outcome at 5.47 USD versus 7.46 USD for ad_38. ad_37 also passes the secondary check, with an invalid estimate rate of 5.41 percent against the 8 percent limit. ad_38 meets that limit too at 5.88 percent, but it costs more per outcome, so it gets no money, and no budget is left unallocated. The facts include no past campaign report or comparable benchmark, so that report cannot serve as a benchmark here."
+ },
+ "key": "a56c6ae96fb2a9f2ea1906b41ca9f88afd97603c74edbec152b0b2e3b3a23501",
+ "label": "writer:case_607",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 998,
+  "output_tokens": 216
+ },
+ "usd": 0.0085982
+}

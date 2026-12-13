@@ -1,0 +1,79 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_101",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The participating shops can safely show the Da Hong Pao with Cap only.",
+   "source": "ad-limit_650",
+   "template": "l_req_safely_show"
+  },
+  {
+   "sentence": "The participating shops can safely show the Da Hong Pao with Cap only.",
+   "source": "ad-limit_653",
+   "template": "l_req_safely_show"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_101",
+   "excluded_reason": null,
+   "log": [
+    "Da Hong Pao (copy)",
+    "Cap (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1113"
+  },
+  {
+   "ad": "ad_102",
+   "excluded_reason": null,
+   "log": [
+    "Da Hong Pao (copy)",
+    "Cap (tag objects)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1113"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_101",
+   "rank": 4.404782608695652,
+   "scope": "scope_1113"
+  },
+  {
+   "ad": "ad_102",
+   "rank": 4.404782608695652,
+   "scope": "scope_1113"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_649",
+   "ad-limit_650",
+   "ad-limit_652",
+   "ad-limit_653"
+  ],
+  "as_of": "2026-07-24",
+  "brief": "campaign_22",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2005",
+   "delivery_2006",
+   "delivery_2007"
+  ],
+  "scopes": [
+   "scope_1113",
+   "scope_1114"
+  ]
+ },
+ "shared_cap_used": null
+}

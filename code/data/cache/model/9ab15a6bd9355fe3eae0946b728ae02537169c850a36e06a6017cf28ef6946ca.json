@@ -1,0 +1,29 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "smartphone back with triple camera",
+     "smartphone front with wallpaper screen",
+     "Apple logo",
+     "white titanium phones"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "9ab15a6bd9355fe3eae0946b728ae02537169c850a36e06a6017cf28ef6946ca",
+ "label": "media:media/apple/iphone-trade-in-1446205074020714.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 953,
+  "input_tokens": 512,
+  "output_tokens": 94
+ },
+ "usd": 0.0043465
+}

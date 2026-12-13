@@ -1,0 +1,23 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_32",
+    "finding": "arm_01 produced 18 outcomes on $36.00 ($2.00 each) with a 2.00% paid pickup cancellation rate (2/100), which meets the <=8% limit. arm_02 produced 12 outcomes on $36.00 ($3.00 each) with a 3.00% paid pickup cancellation rate (3/100), which also meets the <=8% limit. Only the media asset was varied while copy, audience, market, placement and arm spend were held fixed, so the difference can be credited to the media asset, not to the single-cup framing."
+   }
+  ],
+  "rationale": "The full $40 is allocated to ad_102 in Los Angeles, which has the lower cost per qualifying outcome at $2 versus $3 for ad_101, and both ads keep paid pickup cancellations within the 8% limit at 2% and 3%. No budget is left unallocated, and ad_101 is not funded."
+ },
+ "key": "73f864f6a67e65ddc6624b53e94cb5441112c807edc1fd9d0452758629701ac0",
+ "label": "writer:case_32",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1373,
+  "output_tokens": 342
+ },
+ "usd": 0.0003211
+}

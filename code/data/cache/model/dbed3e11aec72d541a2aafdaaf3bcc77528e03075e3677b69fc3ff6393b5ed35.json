@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1239,
+   "output_tokens": 195,
+   "status": "ok",
+   "usd": 0.009142200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $120 is committed today to ad_85 in Hyderabad, leaving 0 unallocated. ad_85 has the lower confirmed cost per outcome at $4.46 from 22 qualifying outcomes, and its first-order delivery failure rate of 7.08% meets the 10% limit. ad_86 also meets the limit at 8.22% with 13 outcomes, but its cost per outcome is higher at $7.54, so it receives no allocation in this plan."
+ },
+ "key": "dbed3e11aec72d541a2aafdaaf3bcc77528e03075e3677b69fc3ff6393b5ed35",
+ "label": "writer:case_621",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1239,
+  "output_tokens": 195
+ },
+ "usd": 0.009142200000000001
+}

@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['100']"
+   ],
+   "input_tokens": 3224,
+   "output_tokens": 265,
+   "status": "parse_error",
+   "usd": 0.0184822
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3535,
+   "output_tokens": 266,
+   "status": "ok",
+   "usd": 0.019746200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "ad_23 gets $74 in Greater London and ad_21 gets $87 in West Midlands: each has the lowest confirmed cost per outcome in its market among ads whose gift claim rejection rate meets the 11% limit (ad_23 at $3.5 and 4.35%, ad_21 at $2.41 and 4.35%). Not funded: ad_19 in Greater London and ad_23 in West Midlands miss the limit, while ad_22 in Greater London and ad_19 in West Midlands were still pending at the cutoff. $21 of the $182 budget stays unallocated. A claims-per-spend figure is not part of the plan's facts, so the call order is not ranked on that measure."
+ },
+ "key": "e442e65bd53f1f587d97035025fa518355d73815c15c4131c52ccab27830988b",
+ "label": "writer:case_05",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3535,
+  "output_tokens": 266
+ },
+ "usd": 0.019746200000000002
+}

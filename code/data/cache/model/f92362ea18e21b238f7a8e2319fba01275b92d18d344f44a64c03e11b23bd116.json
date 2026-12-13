@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1011,
+   "output_tokens": 174,
+   "status": "ok",
+   "usd": 0.0078102
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 goes to ad_72 in Parbhani, which has the lower confirmed cost per verified eligible in-store purchase at $6.52 versus $9.78 for ad_71 in Nashik. ad_72's invalid campaign-code rate is 10%, which meets the 10% cap (at or below), and ad_71 also meets it at 8%. No ad or market is excluded, and no budget stays unallocated."
+ },
+ "key": "f92362ea18e21b238f7a8e2319fba01275b92d18d344f44a64c03e11b23bd116",
+ "label": "writer:case_116",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1011,
+  "output_tokens": 174
+ },
+ "usd": 0.0078102
+}

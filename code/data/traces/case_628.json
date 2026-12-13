@@ -1,0 +1,58 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_628",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The draft creative question is \u2018should the ZIP availability check appear before the basket example?\u2019 The test is awaiting approval.",
+   "source": "case_628",
+   "template": "test_draft_question"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_84",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_1449"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_81",
+   "rank": 3.9082608695652175,
+   "scope": "scope_1449"
+  },
+  {
+   "ad": "ad_82",
+   "rank": 5.618125,
+   "scope": "scope_1450"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_617",
+   "ad-limit_618",
+   "ad-limit_619"
+  ],
+  "as_of": "2026-07-01",
+  "brief": "campaign_18",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2462",
+   "delivery_2463",
+   "delivery_2464"
+  ],
+  "scopes": [
+   "scope_1449",
+   "scope_1450"
+  ]
+ },
+ "shared_cap_used": null
+}

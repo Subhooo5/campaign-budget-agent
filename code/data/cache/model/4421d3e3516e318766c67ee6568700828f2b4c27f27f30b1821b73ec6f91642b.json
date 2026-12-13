@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1017,
+   "output_tokens": 227,
+   "status": "ok",
+   "usd": 0.008894200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $140 budget, $70 goes to ad_64 in designated area B, where it delivered a confirmed cost per outcome of $5.4 and an install eligibility rejection rate of 1.92 percent, within the 5 percent limit. ad_63 in designated area A is not funded because its ad limit is $0, even though its cost per outcome was $3.86 and its rejection rate of 2.54 percent met the limit. The remaining $70 stays unallocated because no other funded ad or market can use it, so $70 is the additional spend you can actually use for eligible attributed first app opens."
+ },
+ "key": "4421d3e3516e318766c67ee6568700828f2b4c27f27f30b1821b73ec6f91642b",
+ "label": "writer:case_423",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1017,
+  "output_tokens": 227
+ },
+ "usd": 0.008894200000000001
+}

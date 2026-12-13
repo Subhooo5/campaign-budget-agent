@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Submission artifacts and logs
+*.zip
+/log.txt
+
+# Python and tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
+
+# HackerRank's supplied dataset (their property)
+dataset/

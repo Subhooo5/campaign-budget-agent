@@ -1,0 +1,110 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_588",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The white SKU display is the only approved presentation for this placement.",
+   "source": "ad-limit_929",
+   "template": "l_req_only_approved"
+  },
+  {
+   "sentence": "The still must visibly show a light upper and contrasting Swoosh.",
+   "source": "ad-limit_929",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The white SKU display is the only approved presentation for this placement.",
+   "source": "ad-limit_931",
+   "template": "l_req_only_approved"
+  },
+  {
+   "sentence": "The still must visibly show a light upper and contrasting Swoosh.",
+   "source": "ad-limit_931",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "The black SKU placement is reserved for the all-black shoe shown in the image.",
+   "source": "ad-limit_933",
+   "template": "l_req_reserved_for"
+  },
+  {
+   "sentence": "The white SKU cannot be used in this booking.",
+   "source": "ad-limit_933",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The black SKU placement is reserved for the all-black shoe shown in the image.",
+   "source": "ad-limit_934",
+   "template": "l_req_reserved_for"
+  },
+  {
+   "sentence": "The white SKU cannot be used in this booking.",
+   "source": "ad-limit_934",
+   "template": "l_req_cannot"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_219",
+   "reason": "placement note requirement not shown",
+   "scope": "scope_1353"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_218",
+   "excluded_reason": null,
+   "log": [
+    "all-black shoe (tag objects)"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1353"
+  },
+  {
+   "ad": "ad_219",
+   "excluded_reason": "placement note requirement not shown",
+   "log": [
+    "missing: all-black shoe"
+   ],
+   "matched_required": 0,
+   "scope": "scope_1353"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_218",
+   "rank": 7.50927536231884,
+   "scope": "scope_1353"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_929",
+   "ad-limit_931",
+   "ad-limit_933",
+   "ad-limit_934"
+  ],
+  "as_of": "2026-09-25",
+  "brief": "campaign_20",
+  "comparisons": [
+   "ab-test_588"
+  ],
+  "deliveries": [
+   "delivery_2336",
+   "delivery_2337",
+   "delivery_2338"
+  ],
+  "scopes": [
+   "scope_1353",
+   "scope_1354"
+  ]
+ },
+ "shared_cap_used": null
+}

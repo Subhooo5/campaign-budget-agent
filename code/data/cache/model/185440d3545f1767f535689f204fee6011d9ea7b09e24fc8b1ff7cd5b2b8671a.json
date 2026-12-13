@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Only ad_87 is funded: $74 in Pune and $94 in Hyderabad. It has the lowest cost per outcome among ads that meet the secondary limit (first delivery failure rate at or below 11%), at 3.56 USD in Pune and 2.8 USD in Hyderabad. ad_90 is cheaper but misses the limit, and ad_85 is not funded because its secondary result is pending. $23 stays unallocated."
+ },
+ "key": "185440d3545f1767f535689f204fee6011d9ea7b09e24fc8b1ff7cd5b2b8671a",
+ "label": "writer:case_20",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2953,
+  "output_tokens": 181
+ },
+ "usd": 0.007972
+}

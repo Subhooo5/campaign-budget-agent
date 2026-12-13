@@ -1,0 +1,44 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 424,
+   "output_tokens": 114,
+   "status": "ok",
+   "usd": 0.0041666
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "navy leatherette phone case",
+     "phone with triple camera",
+     "empty phone case",
+     "brand logo"
+    ],
+    "on_screen_text": [
+     "Simply Timeless",
+     "A Refined Silhouette of Rich Leatherette."
+    ],
+    "people": [],
+    "setting": "studio light gray background"
+   }
+  ]
+ },
+ "key": "8809adc5840514aed97d8196a5955e0956dd7d2a37c703974ab33c63acb4e269",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 114
+ },
+ "usd": 0.0041666
+}

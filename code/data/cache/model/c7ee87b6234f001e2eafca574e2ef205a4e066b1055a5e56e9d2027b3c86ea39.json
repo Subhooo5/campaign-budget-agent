@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funded: ad_47 in the Northeast ($78) and ad_48 in West Coast ($66), each the lowest cost per outcome among ads meeting the 92 percent delivery-success floor (ad_47 at 3.73 USD, 93.75 percent; ad_48 at 4.62 USD, 94.12 percent). Not funded: ad_46 (secondary pending in both markets), ad_49 (misses the floor in both), ad_48 in the Northeast (80 percent) and ad_47 in West Coast (82.61 percent). The remaining 56 USD stays unallocated. The Northeast volume leader is ad_48 with 20 outcomes, but it misses the floor."
+ },
+ "key": "c7ee87b6234f001e2eafca574e2ef205a4e066b1055a5e56e9d2027b3c86ea39",
+ "label": "writer:case_11",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2674,
+  "output_tokens": 264
+ },
+ "usd": 0.008244
+}

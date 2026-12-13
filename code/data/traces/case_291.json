@@ -1,0 +1,102 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_128",
+   "disqualified": "",
+   "limit_id": "ad-limit_763",
+   "price": 160.0,
+   "projected": 36,
+   "rank": -0.5524999999999999,
+   "scope_id": "scope_475"
+  },
+  {
+   "ad_id": "ad_127",
+   "disqualified": "",
+   "limit_id": "ad-limit_761",
+   "price": 160.0,
+   "projected": 46,
+   "rank": -0.30812499999999987,
+   "scope_id": "scope_475"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_291",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The reservations are full-budget alternatives.",
+   "source": "case_291",
+   "template": "block_alternatives"
+  },
+  {
+   "sentence": "Use at most one and leave the budget unallocated if neither offers positive net value.",
+   "source": "case_291",
+   "template": "block_positive_net"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $160 booking.",
+   "source": "ad-limit_761",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $5.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_761",
+   "template": "l_contribution"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $160 booking.",
+   "source": "ad-limit_763",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $7.55 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_763",
+   "template": "l_contribution"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "A Hershey\u2019s Northeast retail partner has approved one Creme Bar placement.",
+   "source": "case_291"
+  },
+  {
+   "sentence": "Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate.",
+   "source": "case_291"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "A Hershey\u2019s Northeast retail partner has approved one Creme Bar placement.",
+   "framing"
+  ],
+  [
+   "Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate.",
+   "framing"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_761",
+   "ad-limit_763"
+  ],
+  "as_of": "2026-05-07",
+  "brief": "campaign_27",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1037",
+   "delivery_1038",
+   "delivery_1039"
+  ],
+  "scopes": [
+   "scope_475",
+   "scope_476"
+  ]
+ },
+ "shared_cap_used": null
+}

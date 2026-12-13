@@ -1,0 +1,32 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "phone with triple camera lenses",
+     "tan leather phone case",
+     "raised camera bezel",
+     "logo mark"
+    ],
+    "on_screen_text": [
+     "Elevated Protection",
+     "Raised Camera Bezel For Everyday Protection."
+    ],
+    "people": [],
+    "setting": "light gray studio background"
+   }
+  ]
+ },
+ "key": "b1fcb37f3887218efd7e363f329594757181adab3487c399d702d6878df221b1",
+ "label": "media:media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 117
+ },
+ "usd": 0.0022086
+}

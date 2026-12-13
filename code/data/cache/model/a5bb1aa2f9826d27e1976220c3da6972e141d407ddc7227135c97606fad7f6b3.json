@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1239,
+   "output_tokens": 190,
+   "status": "ok",
+   "usd": 0.0090422
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Yes, the full $150 is committed today to ad_117 in California, which has the lower confirmed cost per retained Soundgear Clips order at $4.26 versus $7.74 for ad_118, from 20 qualifying outcomes. ad_117 also meets the return-rate limit of 10%, at 7.14% (2 of 28). ad_118 meets the limit at 8% but costs more per outcome, so it gets no allocation this round. No budget is left unallocated."
+ },
+ "key": "a5bb1aa2f9826d27e1976220c3da6972e141d407ddc7227135c97606fad7f6b3",
+ "label": "writer:case_315",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1239,
+  "output_tokens": 190
+ },
+ "usd": 0.0090422
+}

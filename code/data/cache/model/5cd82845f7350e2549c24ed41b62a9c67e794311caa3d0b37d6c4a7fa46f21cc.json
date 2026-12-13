@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Funding goes to ads that meet the cancellation limit of 10 percent (<=) and have the lowest confirmed cost per outcome. In Greater London, ad_69 gets 30 and ad_70 gets 45; in West Midlands, ad_70 gets 89. ad_67 and ad_68 in Greater London, ad_67 in West Midlands (misses limit) and ad_69 in West Midlands (pending) are not funded. 36 of the 200 budget stays unallocated."
+ },
+ "key": "5cd82845f7350e2549c24ed41b62a9c67e794311caa3d0b37d6c4a7fa46f21cc",
+ "label": "writer:case_16",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 2553,
+  "output_tokens": 197
+ },
+ "usd": 0.007332
+}

@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 840,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 56,
+   "output_tokens": 39,
+   "status": "ok",
+   "usd": 0.001172
+  }
+ ],
+ "data": {
+  "excluded_elements": [],
+  "required_elements": [
+   "forward-facing outdoor running footage",
+   "training caption"
+  ]
+ },
+ "key": "d70893e86ea20274b79f8af50e0564870d672c167882a2c872d00d03daf35c4a",
+ "label": "requirement:c696e0586ae4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 840,
+  "cache_write": 0,
+  "input_tokens": 56,
+  "output_tokens": 39
+ },
+ "usd": 0.001172
+}

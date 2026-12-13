@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1228,
+   "output_tokens": 70,
+   "status": "ok",
+   "usd": 0.00015780000000000001
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says the allocation is in Greater London, but the plan data gives only scope_id scope_1312 with no market name, so the market claim is not supported by the plan data."
+  ]
+ },
+ "key": "fe528f6c730a2d2a5bf3734749d6e1f7f571982d6cf6cd78ad6a8cc8e3062ed9",
+ "label": "evaluator:case_483",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 0,
+  "input_tokens": 1228,
+  "output_tokens": 70
+ },
+ "usd": 0.00015780000000000001
+}

@@ -1,0 +1,51 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "light blue over-ear headphones",
+     "open earbud charging case",
+     "navy earbud case",
+     "white earbud case with earbuds",
+     "Bose logo"
+    ],
+    "on_screen_text": [
+     "BOSE",
+     "COASTAL",
+     "LIMITED-EDITION COLLECTION"
+    ],
+    "people": [],
+    "setting": "blue gradient studio background with reflective surface"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "light blue over-ear headphones",
+     "denim jacket",
+     "rings",
+     "Bose logo"
+    ],
+    "on_screen_text": [
+     "BOSE"
+    ],
+    "people": [
+     "woman with long hair wearing headphones facing camera"
+    ],
+    "setting": "blue studio background"
+   }
+  ]
+ },
+ "key": "2fa1a271740a660ba6f04a5fd727e1392697b4a5075f01d3e0dab6b240aa1c1c",
+ "label": "media:media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1372,
+  "output_tokens": 232
+ },
+ "usd": 0.005254600000000001
+}

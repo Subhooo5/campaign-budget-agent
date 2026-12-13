@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1325,
+   "output_tokens": 215,
+   "status": "ok",
+   "usd": 0.009886200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_29 with $72 in Dallas–Fort Worth and $35 in Houston, judged on cost per outcome ($4.12 and $7.42) while staying within the 10% number transfer failure rate limit (8.51% and 5.88%). ad_28 also met the limit in Dallas–Fort Worth at 8.06% but cost more per outcome at $5.67, so it receives no allocation. The remaining $38 of the $145 budget stays unallocated because the plan places no further spend. No completed comparison credits a single creative element."
+ },
+ "key": "b7bb9b5afe82180f51809d3d47f7159d34804c172016870e993a059231021fb5",
+ "label": "writer:case_546",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1325,
+  "output_tokens": 215
+ },
+ "usd": 0.009886200000000001
+}

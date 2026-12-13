@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 940,
+   "output_tokens": 273,
+   "status": "parse_error",
+   "usd": 0.0002433
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1256,
+   "output_tokens": 176,
+   "status": "ok",
+   "usd": 0.00022640000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $140 goes to ad_25 in the United States (scope_438) because it meets the failed guide delivery limit of 8 percent at 6 percent, while ad_24 misses that limit at 9 percent. ad_24 is not funded for that reason, even though its cost_per_outcome of 3.99 USD is lower than ad_25's 5.23 USD. The unallocated budget is 0 USD, so no money is held back."
+ },
+ "key": "02e092afbfc3cfe23affafb39cc25042e425ba531dd2a063e5149b8add85d53e",
+ "label": "writer:case_231",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1256,
+  "output_tokens": 176
+ },
+ "usd": 0.00022640000000000003
+}

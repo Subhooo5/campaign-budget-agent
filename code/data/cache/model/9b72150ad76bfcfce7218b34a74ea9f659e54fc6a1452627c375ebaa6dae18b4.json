@@ -1,0 +1,36 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "blue open earbud on ear",
+     "close-up blue open earbud",
+     "navy jacket with white hood lining",
+     "green t-shirt"
+    ],
+    "on_screen_text": [
+     "Flex a cool hue",
+     "BOSE",
+     "Sport Open Earbuds"
+    ],
+    "people": [
+     "young man pulling jacket hood, in profile",
+     "close-up of man's ear wearing earbud"
+    ],
+    "setting": "split-panel studio with light blue background"
+   }
+  ]
+ },
+ "key": "9b72150ad76bfcfce7218b34a74ea9f659e54fc6a1452627c375ebaa6dae18b4",
+ "label": "media:media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 424,
+  "output_tokens": 157
+ },
+ "usd": 0.0026086
+}

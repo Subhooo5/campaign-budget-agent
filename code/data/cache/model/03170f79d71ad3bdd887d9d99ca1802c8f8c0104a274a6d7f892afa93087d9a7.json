@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "rationale uses numbers not in FACTS: ['130', '3']"
+   ],
+   "input_tokens": 1316,
+   "output_tokens": 235,
+   "status": "parse_error",
+   "usd": 0.010250200000000001
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1600,
+   "output_tokens": 241,
+   "status": "ok",
+   "usd": 0.011506200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Next week's budget puts $82 into ad_113 in the Northeast and $48 into ad_114 on the West Coast, chosen on cost per verified first published working project ($6.51 and $10.06), with both ads meeting the 10% post publish verification failure limit (7.69% and 7.45%). No ad is excluded. $15 of the $145 stays unallocated because the current shared cap on ad_113 and ad_114 together is lower than the remaining budget. A later test would compare current ad_113 with a version that changes only when the workflow check appears, switching only if cost per outcome drops and the failure rate stays at or below 10%."
+ },
+ "key": "03170f79d71ad3bdd887d9d99ca1802c8f8c0104a274a6d7f892afa93087d9a7",
+ "label": "writer:case_375",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1600,
+  "output_tokens": 241
+ },
+ "usd": 0.011506200000000001
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 893,
+   "output_tokens": 226,
+   "status": "parse_error",
+   "usd": 0.00021510000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1162,
+   "output_tokens": 171,
+   "status": "ok",
+   "usd": 0.0002145
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 140 USD goes to ad_64 in designated area B, the lowest cost per eligible attributed first app open at 5.68 USD, with an install eligibility rejection rate of 2.63 percent, under the 5 percent limit. No other variant is funded because ad_63 in designated area A has a higher cost per outcome of 9.47 USD, and the plan leaves 0 USD unallocated."
+ },
+ "key": "83bf5f5ff9bb61f5ddc373409be139e4e4c0ff6b541606a9d5a595e7716600e1",
+ "label": "writer:case_434",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1162,
+  "output_tokens": 171
+ },
+ "usd": 0.0002145
+}

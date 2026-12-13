@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 988,
+   "output_tokens": 217,
+   "status": "ok",
+   "usd": 0.008578200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 135 USD goes to ad_58 in US Eastern, which has the lowest confirmed cost per first confirmed two-channel cross-post at 3.67 USD and a two-channel publication failure rate of 9.71 percent, within the 12 percent limit. ad_61 also meets the limit at 10.53 percent but costs more per outcome at 6.33 USD, so it gets no allocation. The breakdown that matters is ad by region (US Eastern), judged on cost per outcome first and then the failure-rate check. No budget is left unallocated."
+ },
+ "key": "35e956b31e79964177344033632a0ff3af02604362a21b3ebd4ac0041c2a34e8",
+ "label": "writer:case_213",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 988,
+  "output_tokens": 217
+ },
+ "usd": 0.008578200000000001
+}

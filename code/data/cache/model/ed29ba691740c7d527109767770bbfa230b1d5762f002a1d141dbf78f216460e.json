@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 955,
+   "output_tokens": 196,
+   "status": "parse_error",
+   "usd": 0.0002063
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1194,
+   "output_tokens": 146,
+   "status": "ok",
+   "usd": 0.00020520000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 goes to ad_11 in the Twin Cities (scope_463), chosen because it has the higher primary result of 195 confirmed outcomes against 143 for ad_09 and both meet the late gift fulfillment limit of 6 percent. No budget is left unallocated, and ad_09 receives no funding in this plan."
+ },
+ "key": "ed29ba691740c7d527109767770bbfa230b1d5762f002a1d141dbf78f216460e",
+ "label": "writer:case_272",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1194,
+  "output_tokens": 146
+ },
+ "usd": 0.00020520000000000003
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 930,
+   "output_tokens": 204,
+   "status": "parse_error",
+   "usd": 0.0002078
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1177,
+   "output_tokens": 152,
+   "status": "ok",
+   "usd": 0.0002065
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $150 budget is funded in California on ad_117, the only allocation, because it has the lowest cost_per_outcome at 4.26 USD across 20 qualifying outcomes and meets the eligible return rate limit of 10 percent at 7.14. No other ads are funded, and the unallocated budget is 0, so the whole amount can be committed today."
+ },
+ "key": "4dadbec38e33b968a981e6b2fb00aedde36198f745ae32f081a9f40e79019584",
+ "label": "writer:case_315",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1177,
+  "output_tokens": 152
+ },
+ "usd": 0.0002065
+}

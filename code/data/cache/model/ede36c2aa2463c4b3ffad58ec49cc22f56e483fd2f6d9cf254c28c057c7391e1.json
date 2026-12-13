@@ -1,0 +1,24 @@
+{
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_85",
+   "element": "second sentence of the copy",
+   "proposed_change": "New to Flipkart? Check the first-order offer in the app and enter your PIN code to see delivery availability before you order.",
+   "reason": "ad_85 currently has a cost per outcome of 4 USD and a first order delivery failure rate of 4 percent against the 10 percent limit, so this edit tests a clearer delivery message without changing the offer or CTA.",
+   "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "The full $50 is funded to ad_85 in Hyderabad, with nothing left unallocated. Its cost per outcome is 4 USD, and it meets the secondary limit, with first order delivery failure rate at 4 percent against a limit of 10 percent or less. Nothing is excluded. The Meesho creative is not in the facts, so its incentives and results cannot be read or used as a benchmark. A one-element delivery-message test of ad_85 is proposed."
+ },
+ "key": "ede36c2aa2463c4b3ffad58ec49cc22f56e483fd2f6d9cf254c28c057c7391e1",
+ "label": "writer:case_33",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 861,
+  "output_tokens": 381
+ },
+ "usd": 0.005788
+}

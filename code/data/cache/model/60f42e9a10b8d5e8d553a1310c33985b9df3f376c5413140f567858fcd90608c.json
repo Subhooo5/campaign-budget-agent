@@ -1,0 +1,38 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "solid black background"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "red phone case",
+     "partial phone corner",
+     "logo on case",
+     "three round buttons",
+     "particles dispersing from case"
+    ],
+    "on_screen_text": [],
+    "people": [],
+    "setting": "studio white background"
+   }
+  ]
+ },
+ "key": "60f42e9a10b8d5e8d553a1310c33985b9df3f376c5413140f567858fcd90608c",
+ "label": "media:media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 1924,
+  "output_tokens": 134
+ },
+ "usd": 0.005378600000000001
+}

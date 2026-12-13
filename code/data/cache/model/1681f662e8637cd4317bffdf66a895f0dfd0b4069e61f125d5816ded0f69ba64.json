@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 763,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00017348000000000003
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says all 160 USD goes to ad_127 and ad_128 receives no funds, which matches allocations. However, the prose states ad_127 has 336 qualifying retained orders, consistent with data. The prose claim that ad_127's featured bar substitution rate 6.38 percent meets the limit is consistent. The contradiction: the prose says ad_128 receives no funds in this plan, but the plan data has no allocation for ad_128 so this is consistent; no contradiction found in allocation amounts."
+  ]
+ },
+ "key": "1681f662e8637cd4317bffdf66a895f0dfd0b4069e61f125d5816ded0f69ba64",
+ "label": "evaluator:case_365",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 763,
+  "output_tokens": 184
+ },
+ "usd": 0.00017348000000000003
+}

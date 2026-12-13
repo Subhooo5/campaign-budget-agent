@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1324,
+   "output_tokens": 128,
+   "status": "ok",
+   "usd": 0.00020228
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose states ad_42 in Texas has a 6.67% return rate within the limit and $7.96 cost per outcome; the plan data matches these values, so no issue there. However, the prose says ad_42 has a 'limit' check of 10% which matches data. Verified: no contradiction in allocations, metrics, or exclusions except none found."
+  ]
+ },
+ "key": "80df630ac9095f1d366542479d0398ae11d015e71063befcd731f2291013b1cb",
+ "label": "evaluator:case_618",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 1324,
+  "output_tokens": 128
+ },
+ "usd": 0.00020228
+}

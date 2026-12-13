@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1413,
+   "output_tokens": 338,
+   "status": "ok",
+   "usd": 0.00032310000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_642",
+    "finding": "arm_01 (ad_107, English): 14 outcomes on $112.70 at $8.05 each, with a 0.99% live mode misrouting rate (1/101) that meets the <=2% limit. arm_02 (ad_191, Spanish): 28 outcomes on $112.70 at $4.03 each, but its secondary result is pending, so it cannot yet be confirmed against the limit. Only the copy language differed between arms, so the difference can be credited to copy language."
+   }
+  ],
+  "rationale": "All $140 goes to ad_107 in US Eastern, the English arm, because it has the lower cost per outcome at $8.05 and meets the live mode misrouting limit of 2% at 0.99%. ad_191, the Spanish arm, is not funded because its secondary misrouting result is still pending at the cutoff, and unallocated budget is $0 so the full amount is committed."
+ },
+ "key": "97c0a8832b446f5ec074650b303b6eeebfb7dcd4d1be1f81e7883f0d61e704b1",
+ "label": "writer:case_642",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1413,
+  "output_tokens": 338
+ },
+ "usd": 0.00032310000000000005
+}

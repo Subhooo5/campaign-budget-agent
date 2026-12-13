@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1130,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.0081062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 goes to ad_54 in the Northeast, the only ad that meets the secondary limit: its target company share of booked demos is 75%, meeting the 75% minimum, at a cost per attended qualifying demo of $4.17. ad_55 has the lower cost per outcome at $3.29 but is not funded because its share of 72% misses the 75% limit. No budget is left unallocated."
+ },
+ "key": "801bd2c1caca529f32c6c010ac38dede25eab9f74e449430708abd14ac4b6aa7",
+ "label": "writer:case_389",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1130,
+  "output_tokens": 165
+ },
+ "usd": 0.0081062
+}

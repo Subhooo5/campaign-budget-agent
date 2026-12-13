@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 898,
+   "output_tokens": 191,
+   "status": "ok",
+   "usd": 0.00019810000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 150 USD: 75 USD is funded for ad_34 in Delhi NCR, where cost per outcome is 6.89 and the eligible case return rate of 7.14 is within the 10 limit. ad_33 in Mumbai is not funded because its ad limit is $0, even though its cost per outcome of 4.46 and return rate of 5.71 meet the limit. The remaining 75 USD stays unallocated because the facts give no further funded placement for it."
+ },
+ "key": "a48fbb53e25543261583c3feb7e9d20e87f0651f731396657f839833b769f31a",
+ "label": "writer:case_335",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 898,
+  "output_tokens": 191
+ },
+ "usd": 0.00019810000000000002
+}

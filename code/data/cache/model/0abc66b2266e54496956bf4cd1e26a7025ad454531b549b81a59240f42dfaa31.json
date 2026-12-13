@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 969,
+   "output_tokens": 323,
+   "status": "parse_error",
+   "usd": 0.0002712
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1335,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.0002243
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The budget of 155 USD is funded entirely to ad_124 in New York, since it is the only allocation and unallocated budget is 0. ad_124 is chosen for the net_value primary metric, and its coastal_collection_return_rate of 4.84 percent meets the limit of 8 percent or less. ad_123 is not funded because the creative gate found no required element matched."
+ },
+ "key": "0abc66b2266e54496956bf4cd1e26a7025ad454531b549b81a59240f42dfaa31",
+ "label": "writer:case_304",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1335,
+  "output_tokens": 156
+ },
+ "usd": 0.0002243
+}

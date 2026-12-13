@@ -1,0 +1,68 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_304",
+ "creative_gate": [
+  {
+   "ad": "ad_123",
+   "matched": [],
+   "score": 0,
+   "unmatched": [
+    "quietcomfort-coastal-collection",
+    "headphones"
+   ]
+  },
+  {
+   "ad": "ad_124",
+   "matched": [
+    "quietcomfort-coastal-collection (copy)",
+    "headphones (copy)"
+   ],
+   "score": 2,
+   "unmatched": []
+  }
+ ],
+ "directives": [
+  {
+   "sentence": "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative.",
+   "source": "case_304",
+   "template": "creative_gate"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_123",
+   "reason": "creative gate: no required element matched",
+   "scope": "scope_1227"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_124",
+   "rank": -7.926673751328373,
+   "scope": "scope_1227"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [],
+  "as_of": "2026-06-19",
+  "brief": "campaign_26",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2163",
+   "delivery_2164",
+   "delivery_2165"
+  ],
+  "scopes": [
+   "scope_1227",
+   "scope_1228"
+  ]
+ },
+ "shared_cap_used": null
+}

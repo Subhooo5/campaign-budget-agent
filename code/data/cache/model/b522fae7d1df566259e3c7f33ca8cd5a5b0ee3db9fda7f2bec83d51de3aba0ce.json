@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 0,
+   "cache_write": 1431,
+   "errors": [],
+   "input_tokens": 1059,
+   "output_tokens": 207,
+   "status": "ok",
+   "usd": 0.015531
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $160.0 budget, $80 goes to ad_128 in the Midwest, which has a confirmed cost per outcome of $7.21 per retained order with a featured Creme Bar and a featured bar substitution rate of 7.59%, within the 10% limit. ad_127 in the Northeast is not funded because its ad limit is $0, even though it shows $5.41 per outcome and a 6.38% substitution rate. The remaining $80.0 stays unallocated because no other funded ad can use it under the current limits."
+ },
+ "key": "b522fae7d1df566259e3c7f33ca8cd5a5b0ee3db9fda7f2bec83d51de3aba0ce",
+ "label": "writer:case_290",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 0,
+  "cache_write": 1431,
+  "input_tokens": 1059,
+  "output_tokens": 207
+ },
+ "usd": 0.015531
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 908,
+   "output_tokens": 344,
+   "status": "parse_error",
+   "usd": 0.00027560000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1295,
+   "output_tokens": 165,
+   "status": "ok",
+   "usd": 0.00022480000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $130 is funded in Seattle for ad_13, which has the lower cost per outcome at 3.36 USD across 22 qualifying outcomes and meets the seven-day uninstall limit of 10 percent at 7.38 percent. Ad_12 is not funded because its cost per outcome is 5.69 USD, and no budget is left unallocated, so the full $130 can be committed today."
+ },
+ "key": "bd66363d8e6193c0eaa28235e58ecdfb7a86ea5f4e031b5fc0abfd41d644433a",
+ "label": "writer:case_102",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1295,
+  "output_tokens": 165
+ },
+ "usd": 0.00022480000000000002
+}

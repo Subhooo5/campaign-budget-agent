@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1426,
+   "output_tokens": 381,
+   "status": "ok",
+   "usd": 0.00034590000000000006
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_241",
+    "finding": "arm_01 (ad_211) produced 68 qualifying outcomes at $8.21 cost per outcome on $558.46 spend, with a 5.56 percent failed guide delivery rate (20 of 360), which meets the 8 percent limit. arm_02 (ad_210) produced 92 qualifying outcomes at $6.07 cost per outcome on $558.46 spend, with a 5.88 percent failed guide delivery rate (17 of 289), which also meets the limit. Only the media asset varied, with copy, CTA, audience, market, placement and spend held fixed, so the difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "No allocations are funded because the placement note requirement is not shown in scope_1186, so the full $140 budget stays unallocated. The completed comparison ab-test_241 isolated the media asset, with ad_211 at $8.21 per outcome and ad_210 at $6.07 per outcome, and both arms meet the failed guide delivery limit of 8 percent."
+ },
+ "key": "c08a133d48cba8e303c6945f3031fbf990486671ef783a73d22ca185b8e44738",
+ "label": "writer:case_241",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1426,
+  "output_tokens": 381
+ },
+ "usd": 0.00034590000000000006
+}

@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1725,
+   "output_tokens": 211,
+   "status": "ok",
+   "usd": 0.0114062
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $160, $95 goes to ad_41 in California (cost per outcome $5.43, return rate 5.56% within the 10% limit) and $65 goes to ad_42 in Texas ($7.96, return rate 6.67% within the limit). ad_45 is not funded because, despite a lower $3.98 cost per outcome, its 15% return rate misses the 10% limit. The proposed comparison on showing the exact workflow earlier is only awaiting approval, so it does not affect today's spend. No budget is left unallocated."
+ },
+ "key": "ac1292692dc08bf2d84b3c51208034152a6b4bba25047df536f4b5e5564c61c8",
+ "label": "writer:case_618",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1725,
+  "output_tokens": 211
+ },
+ "usd": 0.0114062
+}

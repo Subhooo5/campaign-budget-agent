@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1113,
+   "output_tokens": 162,
+   "status": "ok",
+   "usd": 0.0079782
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 goes to ad_140 in the Northeast, the GitHub creative you can extend. It costs $5.51 per verified first assigned workflow and its audited practice-organization share is 84.44%, which meets the 82% floor. ad_139 has the lower cost at $4.13 but is not funded because its share of 78.16% misses the 82% limit. No budget is left unallocated."
+ },
+ "key": "62ec13d00e4c82ebcced45181daf835d71792e281839fa2beb3b3ffb0fa8bdc9",
+ "label": "writer:case_358",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1113,
+  "output_tokens": 162
+ },
+ "usd": 0.0079782
+}

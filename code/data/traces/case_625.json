@@ -1,0 +1,98 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_625",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself.",
+   "source": "ad-limit_692",
+   "template": "l_req_must"
+  },
+  {
+   "sentence": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself.",
+   "source": "ad-limit_695",
+   "template": "l_req_must"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_75",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1375"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "We need to book the Renault dealer-calendar placement in Greater London today.",
+   "source": "case_625"
+  },
+  {
+   "sentence": "Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork?",
+   "source": "case_625"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_75",
+   "excluded_reason": null,
+   "log": [
+    "E-Tech Electric trim (copy)",
+    "missing: Book Now"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1375"
+  },
+  {
+   "ad": "ad_76",
+   "excluded_reason": null,
+   "log": [
+    "Book Now (cta)",
+    "E-Tech Electric trim (copy)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1375"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [
+  [
+   "We need to book the Renault dealer-calendar placement in Greater London today.",
+   "framing"
+  ],
+  [
+   "Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork?",
+   "framing"
+  ]
+ ],
+ "ranking": [
+  {
+   "ad": "ad_76",
+   "rank": 6.2716666666666665,
+   "scope": "scope_1375"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_691",
+   "ad-limit_692",
+   "ad-limit_694",
+   "ad-limit_695"
+  ],
+  "as_of": "2026-04-24",
+  "brief": "campaign_17",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_2366",
+   "delivery_2367",
+   "delivery_2368"
+  ],
+  "scopes": [
+   "scope_1375",
+   "scope_1376"
+  ]
+ },
+ "shared_cap_used": null
+}

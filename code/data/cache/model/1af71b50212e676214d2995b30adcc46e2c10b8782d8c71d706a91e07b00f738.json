@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 910,
+   "output_tokens": 236,
+   "status": "parse_error",
+   "usd": 0.00022180000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1189,
+   "output_tokens": 184,
+   "status": "ok",
+   "usd": 0.00022370000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 budget is funded for ad_135 in the Northeast (scope_900) because it has the primary cost_per_outcome of 4.06 USD and meets the secondary limit of first_exercise_test_failure_rate at 9.72 percent against a 12 percent maximum. No budget is unallocated and nothing is excluded; the facts do not state any additional spend beyond this allocation, so no further spend can be confirmed for the next cutoff."
+ },
+ "key": "1af71b50212e676214d2995b30adcc46e2c10b8782d8c71d706a91e07b00f738",
+ "label": "writer:case_398",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1189,
+  "output_tokens": 184
+ },
+ "usd": 0.00022370000000000002
+}

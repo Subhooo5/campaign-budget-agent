@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 951,
+   "output_tokens": 341,
+   "status": "parse_error",
+   "usd": 0.00027840000000000005
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1335,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.0002258
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_132 in Texas because it is the only ad that meets the 10% first sandbox publish failure limit, at 8 percent. Its cost per verified first sandbox campaign published is 6.05 USD, against 4.54 USD for ad_131, which is not funded because its failure rate is 11 percent, above the limit. No budget is left unallocated."
+ },
+ "key": "e7414a89f7401aa94a427e3a2c085a7592a53717fe583f000e3c8463b5c146d5",
+ "label": "writer:case_510",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1335,
+  "output_tokens": 159
+ },
+ "usd": 0.0002258
+}

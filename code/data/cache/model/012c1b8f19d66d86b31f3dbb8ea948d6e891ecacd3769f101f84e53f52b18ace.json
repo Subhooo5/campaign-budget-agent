@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1068,
+   "output_tokens": 895,
+   "status": "ok",
+   "usd": 0.0005671
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD is allocated to ad_12 in Seattle, leaving 0 USD unallocated. ad_12 shows a cost per outcome of 6.41 USD as the primary metric and a seven day uninstall rate of 6.52%, which meets the 10% limit. The facts do not confirm that ad_12 can be booked under the latest placement approval, and Seattle has one pickup slot left, so the booking is unconfirmed. No ads are excluded."
+ },
+ "key": "012c1b8f19d66d86b31f3dbb8ea948d6e891ecacd3769f101f84e53f52b18ace",
+ "label": "writer:case_236",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1068,
+  "output_tokens": 895
+ },
+ "usd": 0.0005671
+}

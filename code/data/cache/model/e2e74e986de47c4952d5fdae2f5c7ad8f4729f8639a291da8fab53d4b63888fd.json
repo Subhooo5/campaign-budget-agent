@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1181,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00021040000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_23 with 67 USD in Greater London and 35 USD in West Midlands, since it is the only ad with delivery results in the facts and it meets the rejected_eligible_area_claim_rate limit of 8 in both markets. The facts show no comparisons and no non-funded ads, and 33 USD remains unallocated because the facts give no further supported room for it."
+ },
+ "key": "e2e74e986de47c4952d5fdae2f5c7ad8f4729f8639a291da8fab53d4b63888fd",
+ "label": "writer:case_334",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1181,
+  "output_tokens": 159
+ },
+ "usd": 0.00021040000000000005
+}

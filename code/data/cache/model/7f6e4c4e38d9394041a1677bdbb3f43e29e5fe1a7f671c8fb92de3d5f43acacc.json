@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1438,
+   "output_tokens": 227,
+   "status": "parse_error",
+   "usd": 0.0002701
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1708,
+   "output_tokens": 172,
+   "status": "ok",
+   "usd": 0.00026960000000000005
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 145 is funded for ad_28 in Dallas–Fort Worth under scope_766, which is the allocation the program selected on cost per outcome. ad_28 is the most efficient qualified delivery there, and its number transfer failure rate of 5.71 is within the limit of 10. ad_29 and the scope_767 options were not funded because they had no room under the scope cap. No budget is left unallocated."
+ },
+ "key": "7f6e4c4e38d9394041a1677bdbb3f43e29e5fe1a7f671c8fb92de3d5f43acacc",
+ "label": "writer:case_208",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1708,
+  "output_tokens": 172
+ },
+ "usd": 0.00026960000000000005
+}

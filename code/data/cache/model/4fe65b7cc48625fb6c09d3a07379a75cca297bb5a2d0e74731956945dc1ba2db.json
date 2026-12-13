@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1119,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.008842200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $135 goes to ad_23 in Greater London, which ties ad_21 on cost per confirmed eligible gift claim at $5.14 and has the lower rejected eligible-area claim rate, 4.55% against a limit of 8%. ad_21 also meets the limit at 5% but receives no allocation; no ads are listed as not funded and no budget is left unallocated. The facts do not cover a production note or on-screen visuals, so we cannot confirm what appears in the first seconds or which wording must be retained."
+ },
+ "key": "4fe65b7cc48625fb6c09d3a07379a75cca297bb5a2d0e74731956945dc1ba2db",
+ "label": "writer:case_237",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1119,
+  "output_tokens": 204
+ },
+ "usd": 0.008842200000000001
+}

@@ -1,0 +1,54 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [
+    "copy_edit.reference must be copied verbatim from the copy or CTA of reference_source"
+   ],
+   "input_tokens": 1771,
+   "output_tokens": 600,
+   "status": "parse_error",
+   "usd": 0.0193702
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 2427,
+   "output_tokens": 618,
+   "status": "ok",
+   "usd": 0.0223542
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_194",
+   "element": "video opening",
+   "proposed_change": "Test a cut of ad_194 that opens with the 00:10–00:12 segment, keeping the copy \"Explore what you can do on the Galaxy Z Fold8.\" and the CTA \"Learn More\" unchanged.",
+   "reason": "The 00:10–00:12 segment drew 73 CTA clicks from 9249 playbacks (0.79 per 100) versus 0.36 in the current opening, so switch only if cost per qualifying outcome falls and the return rate stays at or below 10%.",
+   "reference": "Explore what you can do on the Galaxy Z Fold8.",
+   "reference_source": "ad_194"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_456",
+    "finding": "arm_01 recorded 69 outcomes on $775.44 ($11.24 each), with a 7.46% eligible Fold8 return rate (40/536). arm_02 recorded 93 outcomes on $775.44 ($8.34 each), with a 6.56% return rate (28/427). Both arms meet the <=10% limit. The facts list no varied element: copy, CTA, media, audience, market, placement and spend were all held fixed. No single element can be credited, so the result applies to the full ads only."
+   }
+  ],
+  "rationale": "All $160 goes to ad_194 in California (scope_1303). The plan ranks on cost per qualifying outcome, and ad_194 records $11.24 each with a 7.46% eligible Fold8 return rate, which meets the <=10% limit. ad_195 is not funded because a higher-scoring candidate wins the placement, so none of its observed difference can be used as a rollout basis. No budget is left unallocated, and a follow-up should isolate one creative element of ad_194, the video opening."
+ },
+ "key": "aaf0eb052ee37b57cfb544178a6ea15a0467c66387b1c4c6ad40874196dd2a84",
+ "label": "writer:case_456",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 2427,
+  "output_tokens": 618
+ },
+ "usd": 0.0223542
+}

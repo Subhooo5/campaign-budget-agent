@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 880,
+   "output_tokens": 198,
+   "status": "ok",
+   "usd": 0.0001998
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All 130 USD is funded for ad_97 in Colorado, the only allocation, because it has the lowest cost_per_outcome at 5.21 USD and meets the seven-day uninstall limit at 6.12 percent against a 10 percent maximum. No budget is left unallocated (0 USD), and no ads are excluded. ad_98 was not funded, and the facts give no comparison showing why it was dropped beyond its higher cost_per_outcome of 7.3 USD in Texas."
+ },
+ "key": "07a2b24c04e957547285c9999c18145445df0167417371fc35424868653219dd",
+ "label": "writer:case_622",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 880,
+  "output_tokens": 198
+ },
+ "usd": 0.0001998
+}

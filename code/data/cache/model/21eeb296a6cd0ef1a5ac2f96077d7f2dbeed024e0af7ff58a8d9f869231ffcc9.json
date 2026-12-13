@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1105,
+   "output_tokens": 218,
+   "status": "ok",
+   "usd": 0.0090662
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $120 goes to ad_01 in New York City because it has the lower confirmed cost per outcome, $4.86 from 23 qualifying outcomes, and its kit eligibility rejection rate of 9.3% (12 of 129) is within the 12% limit. ad_05 also meets the limit at 9.62% (10 of 104) but costs more at $6.58 from 17 qualifying outcomes, so it receives nothing. The plan uses only the confirmed counts shown here, not newer unsigned dashboard figures. No budget stays unallocated."
+ },
+ "key": "21eeb296a6cd0ef1a5ac2f96077d7f2dbeed024e0af7ff58a8d9f869231ffcc9",
+ "label": "writer:case_164",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1105,
+  "output_tokens": 218
+ },
+ "usd": 0.0090662
+}

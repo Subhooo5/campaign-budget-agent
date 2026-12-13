@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 950,
+   "output_tokens": 212,
+   "status": "parse_error",
+   "usd": 0.00021380000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1205,
+   "output_tokens": 156,
+   "status": "ok",
+   "usd": 0.0002113
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $130 is not committed today: $65 is funded for ad_140 in the Northeast (scope_646), which has the confirmed cost per outcome of 8.84 USD and meets the workflow verification failure limit of 12 percent at 9.82 percent. ad_139 is not funded because its outcome is still pending at the cutoff, so $65 remains unallocated."
+ },
+ "key": "65f429ea450e9fd3028f05bf7b9e7a982237626985a730c81a473f2ea9f88e36",
+ "label": "writer:case_609",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1205,
+  "output_tokens": 156
+ },
+ "usd": 0.0002113
+}

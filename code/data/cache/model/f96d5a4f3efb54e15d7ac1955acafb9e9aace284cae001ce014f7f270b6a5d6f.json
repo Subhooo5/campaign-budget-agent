@@ -1,0 +1,61 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 636,
+   "output_tokens": 204,
+   "status": "ok",
+   "usd": 0.0068146000000000005
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "red roof toy cottage",
+     "animal figurines in outfits",
+     "Calico Critters logo",
+     "flower planters",
+     "toy trees",
+     "wooden fence"
+    ],
+    "on_screen_text": [
+     "Calico Critters®"
+    ],
+    "people": [],
+    "setting": "miniature toy village landscape"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "red roof toy cottage",
+     "white table",
+     "wall bunting",
+     "shelves with bins"
+    ],
+    "on_screen_text": [],
+    "people": [
+     "girl with curly hair smiling",
+     "boy in green sweater"
+    ],
+    "setting": "bright playroom"
+   }
+  ]
+ },
+ "key": "f96d5a4f3efb54e15d7ac1955acafb9e9aace284cae001ce014f7f270b6a5d6f",
+ "label": "media:media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 636,
+  "output_tokens": 204
+ },
+ "usd": 0.0068146000000000005
+}

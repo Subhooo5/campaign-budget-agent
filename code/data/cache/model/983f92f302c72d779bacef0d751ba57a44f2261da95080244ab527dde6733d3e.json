@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1228,
+   "output_tokens": 418,
+   "status": "ok",
+   "usd": 0.013558200000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_347",
+    "finding": "arm_01 (ad_37) produced 66 outcomes on $475.92, at $7.21 each, with a 7.02% invalid estimate rate (28/399). arm_02 (ad_155) produced 150 outcomes on $475.92, at $3.17 each, with a 6.8% invalid estimate rate (35/515). Both arms meet the <=8% limit. The arms differed in ad copy and CTA label, while the media asset, audience, language setting, market, placement and spend were held fixed. Because more than one element differed, the result applies to the full ads and no single element can be credited."
+   }
+  ],
+  "rationale": "All $155 goes to ad_155 in California, which reached 150 outcomes at $3.17 each versus $7.21 for ad_37, and both meet the <=8% invalid estimate rate limit (6.8% and 7.02%). No ad is excluded and no budget stays unallocated. The improvement cannot be credited to a single creative edit: the test changed both the ad copy and the CTA label, so the claim applies to ad_155 as a whole ad. The facts cover only California, so they do not show where else it could be repeated."
+ },
+ "key": "983f92f302c72d779bacef0d751ba57a44f2261da95080244ab527dde6733d3e",
+ "label": "writer:case_347",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1228,
+  "output_tokens": 418
+ },
+ "usd": 0.013558200000000001
+}

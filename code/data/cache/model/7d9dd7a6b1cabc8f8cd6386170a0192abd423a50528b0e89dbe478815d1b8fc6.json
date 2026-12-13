@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 890,
+   "output_tokens": 160,
+   "status": "ok",
+   "usd": 0.0001818
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The plan funds ad_123 in New York with 155 USD, the full budget, with 0 USD unallocated. Net value is the primary metric; coastal_collection_return_rate at 4.76 percent meets the limit of 8 or less. No ads were left unfunded, and no comparisons were run, so the facts do not show which spend would earn the most net contribution beyond this allocation."
+ },
+ "key": "7d9dd7a6b1cabc8f8cd6386170a0192abd423a50528b0e89dbe478815d1b8fc6",
+ "label": "writer:case_468",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 890,
+  "output_tokens": 160
+ },
+ "usd": 0.0001818
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 919,
+   "output_tokens": 225,
+   "status": "parse_error",
+   "usd": 0.00021720000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1187,
+   "output_tokens": 170,
+   "status": "ok",
+   "usd": 0.0002165
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 125 USD is funded in the Northeast for ad_50 (scope_1199), chosen to maximize net_value, the primary metric, while meeting the late_gift_delivery_rate limit of 8 percent or less. Nothing is left unfunded and no budget is unallocated. The facts do not include a past campaign benchmark, so this plan cannot confirm whether that report is usable for this client."
+ },
+ "key": "f2f89269f914ce15ec2e85f4a1274c3e55cf5bbc3acc3ce2baba3fe756b9af79",
+ "label": "writer:case_273",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1187,
+  "output_tokens": 170
+ },
+ "usd": 0.0002165
+}

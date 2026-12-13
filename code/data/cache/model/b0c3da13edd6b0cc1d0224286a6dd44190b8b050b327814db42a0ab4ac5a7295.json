@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 934,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.0001867
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 is funded in Hyderabad for ad_85 (scope_648), which has the lower cost_per_outcome at 4.46 USD over 22 qualifying outcomes and a first_order_delivery_failure_rate of 7.08 percent, within the 10 percent limit. No other option is funded, and the unallocated budget is 0 USD, so nothing is held back."
+ },
+ "key": "b0c3da13edd6b0cc1d0224286a6dd44190b8b050b327814db42a0ab4ac5a7295",
+ "label": "writer:case_621",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 934,
+  "output_tokens": 161
+ },
+ "usd": 0.0001867
+}

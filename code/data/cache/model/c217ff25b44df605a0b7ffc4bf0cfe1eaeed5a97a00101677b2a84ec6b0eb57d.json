@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1281,
+   "output_tokens": 578,
+   "status": "ok",
+   "usd": 0.0169702
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_139",
+   "element": "second sentence of the copy",
+   "proposed_change": "\"Run the assigned steps, then verify the release notes it produces in your practice organization.\"",
+   "reason": "ad_139 already meets the 6% verification failure limit at 5%, so the test changes only this verification sentence to see whether cost per outcome drops below $4.21 while the rate stays at or below 6%.",
+   "reference": "Run the assigned steps and check the result in your practice organization.",
+   "reference_source": "ad_139"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_139 receives $90 in the Northeast at a confirmed cost per outcome of $4.21, with a workflow verification failure rate of 5%, within the 6% limit. ad_142 is not funded: its $3.64 cost per outcome is lower, but its 8.33% failure rate misses the limit. $60 stays unallocated and is available for the proposed test of one edited element in ad_139, which is estimated at $50 and fits the budget. The facts do not state the remaining room above the test's minimum."
+ },
+ "key": "c217ff25b44df605a0b7ffc4bf0cfe1eaeed5a97a00101677b2a84ec6b0eb57d",
+ "label": "writer:case_636",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1281,
+  "output_tokens": 578
+ },
+ "usd": 0.0169702
+}

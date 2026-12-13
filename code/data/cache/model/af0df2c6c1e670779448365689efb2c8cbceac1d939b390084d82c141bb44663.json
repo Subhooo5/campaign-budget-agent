@@ -1,0 +1,228 @@
+{
+ "data": {
+  "frames": [
+   {
+    "cta": [],
+    "frame_index": 0,
+    "objects": [
+     "iced green matcha drink in Starbucks cup"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]"
+    ],
+    "people": [
+     "smiling woman with red hair in green knit sweater"
+    ],
+    "setting": "indoor cafe"
+   },
+   {
+    "cta": [],
+    "frame_index": 1,
+    "objects": [
+     "iced green matcha drink in Starbucks cup"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]"
+    ],
+    "people": [
+     "smiling woman with red hair in green knit sweater"
+    ],
+    "setting": "indoor cafe"
+   },
+   {
+    "cta": [],
+    "frame_index": 2,
+    "objects": [
+     "iced green matcha drink in Starbucks cup"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]"
+    ],
+    "people": [
+     "smiling woman with red hair in green knit sweater"
+    ],
+    "setting": "indoor cafe"
+   },
+   {
+    "cta": [],
+    "frame_index": 3,
+    "objects": [
+     "iced green matcha drink in Starbucks cup"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]"
+    ],
+    "people": [
+     "smiling woman with red hair in green knit sweater"
+    ],
+    "setting": "indoor cafe"
+   },
+   {
+    "cta": [],
+    "frame_index": 4,
+    "objects": [
+     "iced green matcha drink in Starbucks cup"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Coffee break?",
+     "We've got you."
+    ],
+    "people": [
+     "smiling woman with red hair in green knit sweater"
+    ],
+    "setting": "indoor cafe"
+   },
+   {
+    "cta": [],
+    "frame_index": 5,
+    "objects": [
+     "phone held in hand",
+     "key ring with keys",
+     "denim jacket"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]"
+    ],
+    "people": [
+     "person in denim jacket holding phone"
+    ],
+    "setting": "outdoor park"
+   },
+   {
+    "cta": [],
+    "frame_index": 6,
+    "objects": [
+     "phone held in hand",
+     "key ring with keys",
+     "denim jacket"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Order ahead",
+     "in the app"
+    ],
+    "people": [
+     "person in denim jacket holding phone"
+    ],
+    "setting": "outdoor park"
+   },
+   {
+    "cta": [],
+    "frame_index": 7,
+    "objects": [
+     "phone held in hand",
+     "key ring with keys",
+     "denim jacket"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Order ahead",
+     "in the app"
+    ],
+    "people": [
+     "person in denim jacket holding phone"
+    ],
+    "setting": "outdoor park"
+   },
+   {
+    "cta": [],
+    "frame_index": 8,
+    "objects": [
+     "phone held in hand",
+     "key ring with keys",
+     "denim jacket"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Order ahead",
+     "in the app"
+    ],
+    "people": [
+     "person in denim jacket holding phone"
+    ],
+    "setting": "outdoor park"
+   },
+   {
+    "cta": [],
+    "frame_index": 9,
+    "objects": [
+     "phone held in hand",
+     "key ring with keys",
+     "denim jacket"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Order ahead",
+     "in the app"
+    ],
+    "people": [
+     "person in denim jacket holding phone"
+    ],
+    "setting": "outdoor park"
+   },
+   {
+    "cta": [],
+    "frame_index": 10,
+    "objects": [
+     "pickup time selector interface",
+     "green time dropdown",
+     "coffee close-up"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Pick the time that",
+     "works for you",
+     "Pickup time",
+     "3–6 mins",
+     "or schedule",
+     "ASAP in 3-6 mins",
+     "11:10-11:15",
+     "11:15-11:20"
+    ],
+    "people": [],
+    "setting": "close-up coffee background"
+   },
+   {
+    "cta": [
+     "Download the app and join"
+    ],
+    "frame_index": 11,
+    "objects": [
+     "coffee close-up"
+    ],
+    "on_screen_text": [
+     "STARBUCKS® REWARDS",
+     "[FUNKY MUSIC]",
+     "Download",
+     "the app",
+     "and join",
+     "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+    ],
+    "people": [],
+    "setting": "close-up coffee background"
+   }
+  ]
+ },
+ "key": "af0df2c6c1e670779448365689efb2c8cbceac1d939b390084d82c141bb44663",
+ "label": "media:media/starbucks/scheduled-pickup-1094349916323568.mp4",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 11454,
+  "output_tokens": 1425
+ },
+ "usd": 0.037348599999999996
+}

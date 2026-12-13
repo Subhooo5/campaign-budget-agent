@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1579,
+   "output_tokens": 336,
+   "status": "ok",
+   "usd": 0.0003387
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_455",
+    "finding": "arm_01 produced 93 outcomes on $509.04 at $5.47 each, with a 7.46% first order delivery failure rate (35/469), which meets the <=10% limit. arm_02 produced 69 outcomes on $509.04 at $7.38 each, with a 7.81% first order delivery failure rate (35/448), which also meets the <=10% limit. Only the copy language changed (en vs te), so the cost difference can be credited to the copy language."
+   }
+  ],
+  "rationale": "No allocations are funded because the placement note in scope_1301 excludes the English button, so ad_216 and ad_217 are not funded and the full $120 stays unallocated until an eligible candidate shows the required elements. The completed comparison ab-test_455 shows arm_01 at $5.47 per outcome versus $7.38 for arm_02, and both meet the 10% delivery failure limit."
+ },
+ "key": "7fd700fa266dc844b406ac2cef9f48d2e050fd0ef2c2dcd479720d976b621876",
+ "label": "writer:case_455",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1579,
+  "output_tokens": 336
+ },
+ "usd": 0.0003387
+}

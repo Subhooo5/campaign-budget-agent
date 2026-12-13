@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1520,
+   "output_tokens": 346,
+   "status": "parse_error",
+   "usd": 0.0003378
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1909,
+   "output_tokens": 210,
+   "status": "ok",
+   "usd": 0.00030869999999999997
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $150 is split $90 to ad_117 in California and $60 to ad_118 in Florida, with zero left unallocated, to minimize cost per retained eligible Soundgear Clips order (cost_per_outcome) while keeping the eligible return rate at or below 10%. ad_117 is at 6.45% and ad_118 at 6.67%, both within the limit. ad_121 is not funded in California because its return rate of 14.94% misses the limit. The proposed creative comparison is awaiting approval and should not change today's spend."
+ },
+ "key": "cfe774c8d6a5391542b5c4971ff24ef5ea071f658512b60549b78636d6386f46",
+ "label": "writer:case_328",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1909,
+  "output_tokens": 210
+ },
+ "usd": 0.00030869999999999997
+}

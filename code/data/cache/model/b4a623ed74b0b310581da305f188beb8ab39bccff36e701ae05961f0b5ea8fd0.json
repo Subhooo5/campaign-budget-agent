@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 999,
+   "output_tokens": 217,
+   "status": "parse_error",
+   "usd": 0.0002212
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1259,
+   "output_tokens": 161,
+   "status": "ok",
+   "usd": 0.00021920000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Seattle scope_596 funds ad_13 with 123 USD, the only allocation in the facts. It reaches 91 confirmed qualifying outcomes against 811.3 USD spend and a 7.89 percent seven-day uninstall rate, which meets the 10 percent limit. The remaining 7 USD stays unallocated, and ad_12 is not funded in the facts."
+ },
+ "key": "b4a623ed74b0b310581da305f188beb8ab39bccff36e701ae05961f0b5ea8fd0",
+ "label": "writer:case_520",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1259,
+  "output_tokens": 161
+ },
+ "usd": 0.00021920000000000002
+}

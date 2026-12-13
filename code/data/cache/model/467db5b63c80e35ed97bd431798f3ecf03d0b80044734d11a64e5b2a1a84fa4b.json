@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1051,
+   "output_tokens": 213,
+   "status": "parse_error",
+   "usd": 0.00022440000000000003
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1307,
+   "output_tokens": 157,
+   "status": "ok",
+   "usd": 0.00022200000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The Northeast budget of 130 USD is funded to ad_139, which has the lower cost per outcome at 6.66 USD and meets the secondary limit at 83.33 percent against the 82 percent minimum. ad_140 is not funded because its secondary result is pending at the cutoff, even though its primary cost is 5.18 USD. No budget is left unallocated."
+ },
+ "key": "467db5b63c80e35ed97bd431798f3ecf03d0b80044734d11a64e5b2a1a84fa4b",
+ "label": "writer:case_189",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1307,
+  "output_tokens": 157
+ },
+ "usd": 0.00022200000000000003
+}

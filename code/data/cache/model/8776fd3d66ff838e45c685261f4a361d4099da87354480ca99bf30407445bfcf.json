@@ -1,0 +1,18 @@
+{
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The $50 is funded to ad_76 in West Midlands, which has the primary cost per outcome of 5 USD and meets the dealer no-show limit of 18 percent at 10 percent. ad_75 is not funded because its ad limit is $0, even though its cost per outcome is 3 USD. The remaining $20 stays unallocated because the facts show no further eligible allocation for it."
+ },
+ "key": "8776fd3d66ff838e45c685261f4a361d4099da87354480ca99bf30407445bfcf",
+ "label": "writer:case_35",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1245,
+  "output_tokens": 163
+ },
+ "usd": 0.0002188
+}

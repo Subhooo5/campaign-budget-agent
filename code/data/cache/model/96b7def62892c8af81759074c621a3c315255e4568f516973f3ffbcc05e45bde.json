@@ -1,0 +1,42 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1517,
+   "output_tokens": 948,
+   "status": "ok",
+   "usd": 0.025314200000000002
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_213",
+   "element": "the copy sentence",
+   "proposed_change": "\"Look up your dresser model first, then request IKEA’s free wall-anchoring kit.\"",
+   "reason": "This tests clearer eligibility wording against the current ad_213 while audience, placement, offer, CTA and spend per arm stay fixed, and it switches only if cost per outcome falls below $14.07 and the rejection rate stays at or below 12%.",
+   "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+   "reference_source": "ad_213"
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_409",
+    "finding": "arm_01 had 49 outcomes on $689.43 ($14.07 each) with an 8.82% kit eligibility rejection rate (42/476). arm_02 had 36 outcomes on $689.43 ($19.15 each) with a 9.80% rate (35/357). Both arms meet the <=12% limit. Only the media asset differed; copy, CTA, audience, language setting, market, placement and spend were held fixed. The difference can therefore be credited to the media asset."
+   }
+  ],
+  "rationale": "All $120 goes to ad_213 in New York City because it has the lower confirmed cost per outcome, $14.07 against $19.15 for ad_212, and its kit eligibility rejection rate of 8.82% meets the <=12% limit. No ad or market is left unfunded, and no budget stays unallocated. The facts include no trafficking note, timestamp or image detail, so none is cited. The existing comparison supports crediting the media asset, and the proposed follow-up test changes one element of ad_213."
+ },
+ "key": "96b7def62892c8af81759074c621a3c315255e4568f516973f3ffbcc05e45bde",
+ "label": "writer:case_409",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1517,
+  "output_tokens": 948
+ },
+ "usd": 0.025314200000000002
+}

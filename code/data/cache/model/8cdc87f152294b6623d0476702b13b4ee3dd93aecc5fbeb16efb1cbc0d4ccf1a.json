@@ -1,0 +1,37 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1670,
+   "output_tokens": 417,
+   "status": "ok",
+   "usd": 0.0153062
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_92",
+   "element": "first sentence of the copy",
+   "proposed_change": "\"See available sizes for the Nike Air Monarch IV. A trainer for days on and off the field.\"",
+   "reason": "Moving the size cue earlier may help more orders stay kept, and the test must keep the eligible return rate at or below 10% while lowering cost per outcome from $3.54.",
+   "reference": "See available sizes for the Nike Air Monarch IV.",
+   "reference_source": "ad_92"
+  },
+  "copy_edit_requested": true,
+  "findings": [],
+  "rationale": "ad_92 gets $52 in California and ad_93 gets $70 in New York; both have confirmed cost per outcome ($3.54 and $4.84) and eligible Air Monarch IV return rates (7.55% and 8.16%) within the 10% limit. ad_93 is not funded in California because its return rate of 13.11% misses the limit, despite its $2.79 cost per outcome. The remaining $62 stays unallocated for a proposed California test of ad_92 with one edited element, estimated at $60, which fits the budget. Switch only if the edit lowers cost per qualifying outcome and the return rate stays at or below 10% after both arms settle."
+ },
+ "key": "8cdc87f152294b6623d0476702b13b4ee3dd93aecc5fbeb16efb1cbc0d4ccf1a",
+ "label": "writer:case_121",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1670,
+  "output_tokens": 417
+ },
+ "usd": 0.0153062
+}

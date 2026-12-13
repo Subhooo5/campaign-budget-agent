@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1132,
+   "output_tokens": 505,
+   "status": "ok",
+   "usd": 0.0003785
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_182",
+   "element": "first sentence of the copy",
+   "proposed_change": "Check availability for the Coastal Collection open earbuds first.",
+   "reason": "The ad_182 arm produced 110 outcomes against 65 for ad_123 on the same $373.40 spend, but its return-rate result is still pending, so the edit should be retested with the secondary limit confirmed before it is applied.",
+   "reference": "Check availability for the Coastal Collection open earbuds first."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_399",
+    "finding": "arm_01 (ad_123) produced 65 outcomes on $373.40 spend with a 6.61% Coastal Collection return rate (16 of 242), which meets the <=8% limit. arm_02 (ad_182) produced 110 outcomes on $373.40 spend, with its secondary result still pending. Only the ad copy was varied, so the difference can be credited to the copy change."
+   }
+  ],
+  "rationale": "The full $155 budget is allocated to ad_123 in New York (scope_233) because it has a confirmed net_value of 2356.6 USD on $373.40 spend and meets the coastal_collection_return_rate limit of <=8 at 6.61%. ad_182 is not funded because its secondary result is still pending at the cutoff, so there is no unallocated budget. The team cannot yet apply the ad_182 copy edit as a funded change until its return rate is confirmed."
+ },
+ "key": "ae39f29c786ae339eb01c3f1448b622339102646adf59cbe812bf7767fd11c94",
+ "label": "writer:case_399",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1132,
+  "output_tokens": 505
+ },
+ "usd": 0.0003785
+}

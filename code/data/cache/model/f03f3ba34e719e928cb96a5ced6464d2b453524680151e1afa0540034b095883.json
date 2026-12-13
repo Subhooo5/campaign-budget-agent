@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 3119,
+   "output_tokens": 432,
+   "status": "ok",
+   "usd": 0.0214022
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Of the $171, ad_04 gets $77 in Chicago (scope_40, $3.95 per confirmed kit request, 5% rejection within the 8% limit) and ad_05 gets $77 in New York City (scope_54, $2.74, 5%). The city name alone misleads: ad_05 is cheapest in Chicago at $3.6 but misses the limit there at 20%, while ad_04 is pending in New York City. Others are unfunded for missing the limit (ad_03, ad_05 Chicago; ad_01, ad_02 New York City) or pending (ad_02 Chicago). The facts do not trace the reviewer's copied Chicago count to one delivery, and $17 stays unallocated."
+ },
+ "key": "f03f3ba34e719e928cb96a5ced6464d2b453524680151e1afa0540034b095883",
+ "label": "writer:case_02",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 3119,
+  "output_tokens": 432
+ },
+ "usd": 0.0214022
+}

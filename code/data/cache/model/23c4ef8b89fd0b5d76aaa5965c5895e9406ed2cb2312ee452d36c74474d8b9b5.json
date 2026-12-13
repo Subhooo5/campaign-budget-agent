@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1438,
+   "output_tokens": 224,
+   "status": "ok",
+   "usd": 0.0105182
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Fund ad_107 in US Eastern with $70, where it reached a confirmed cost per outcome of $6.36 against $10.17 for ad_108 there, with a 0% live-mode misrouting rate within the 2% limit. Fund ad_108 in US Pacific with $35, at $15.43 per outcome and also 0% misrouting within the limit. No ad is excluded, and no completed comparison exists, so the deck's credit to one creative cannot be confirmed from these facts. $35 stays unallocated because the plan sets no further room supported by delivery-level results."
+ },
+ "key": "23c4ef8b89fd0b5d76aaa5965c5895e9406ed2cb2312ee452d36c74474d8b9b5",
+ "label": "writer:case_353",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1438,
+  "output_tokens": 224
+ },
+ "usd": 0.0105182
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 953,
+   "output_tokens": 214,
+   "status": "parse_error",
+   "usd": 0.00021510000000000002
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1210,
+   "output_tokens": 163,
+   "status": "ok",
+   "usd": 0.0002153
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Budget of 160 is split: 80 is allocated to ad_128 in the Midwest (scope_825), where cost per outcome is 7.21 and the featured bar substitution rate is 7.59, within the 10 limit. ad_127 in the Northeast is not funded because its ad limit is $0. The remaining 80 stays unallocated because the facts do not assign it to any ad or market."
+ },
+ "key": "722b633a65e5c0dd18111c7a402e1c0fb87042b45fd41ace3fa824a614aac76a",
+ "label": "writer:case_290",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1210,
+  "output_tokens": 163
+ },
+ "usd": 0.0002153
+}

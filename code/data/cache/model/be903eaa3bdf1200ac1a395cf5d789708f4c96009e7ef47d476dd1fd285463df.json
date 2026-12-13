@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1417,
+   "output_tokens": 398,
+   "status": "ok",
+   "usd": 0.0003535000000000001
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_454",
+    "finding": "arm_01 produced 100 qualifying outcomes on $703.52 spend, a cost per outcome of $7.04, with an invalid estimate rate of 5.97 (32 of 536), which meets the limit of 8. arm_02 produced 74 outcomes on $703.52, a cost per outcome of $9.51, with an invalid estimate rate of 4.76 (24 of 504), which also meets the limit. Both arms meet the secondary limit. Only the media asset was varied, with copy, CTA, audience, market, placement and spend held fixed, so the cost difference can be credited to the media asset."
+   }
+  ],
+  "rationale": "No budget is allocated: the full $155 stays unallocated because both California ads (ad_214 and ad_215) are not funded, since the placement note requirement is not shown in scope_1299 and that dependency is still open. ad_215 has the lower cost per outcome at $7.04 with its invalid estimate rate meeting the limit of 8, while ad_214 is at $9.51, so the placement can be reconsidered once the note is available."
+ },
+ "key": "be903eaa3bdf1200ac1a395cf5d789708f4c96009e7ef47d476dd1fd285463df",
+ "label": "writer:case_454",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1417,
+  "output_tokens": 398
+ },
+ "usd": 0.0003535000000000001
+}

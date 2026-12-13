@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1141,
+   "output_tokens": 515,
+   "status": "ok",
+   "usd": 0.0003844
+  }
+ ],
+ "data": {
+  "copy_edit": {
+   "ad_variant_id": "ad_81",
+   "element": "first sentence of the copy",
+   "proposed_change": "Check grocery delivery for your ZIP code before building a basket.",
+   "reason": "The alternative copy in ad_170 produced $5.99 per outcome across 132 outcomes against $10.13 across 78 outcomes for ad_81 on the same $790.32 spend, though its substitution result is still pending.",
+   "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code."
+  },
+  "copy_edit_requested": true,
+  "findings": [
+   {
+    "comparison_id": "ab-test_200",
+    "finding": "ad_81 arm_01 produced 78 outcomes on $790.32 ($10.13 each) with an 8.85% substitution rate (60 of 678), which meets the 10 limit. ad_170 arm_02 produced 132 outcomes on $790.32 ($5.99 each), but its secondary substitution result is pending, so it cannot yet be shown to meet the limit. The arms differed only in ad copy, with CTA, media, audience, market, placement and spend held fixed, so the difference can be credited to the copy."
+   }
+  ],
+  "rationale": "The full $160 budget is allocated to ad_81 in Atlanta, the only funded ad, since it has the lower cost per outcome ($10.13) and meets the substitution rate limit of 10 at 8.85%. ad_170 is not funded because its secondary substitution result was still pending at the cutoff. No budget remains unallocated."
+ },
+ "key": "3f44bcfb62bbd9bbfee2aebd0f86e782fba17ee259e4d115817ab1581036ae50",
+ "label": "writer:case_200",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1141,
+  "output_tokens": 515
+ },
+ "usd": 0.0003844
+}

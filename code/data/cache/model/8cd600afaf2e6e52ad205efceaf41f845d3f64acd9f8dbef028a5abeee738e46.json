@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 980,
+   "output_tokens": 265,
+   "status": "parse_error",
+   "usd": 0.0002433
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1288,
+   "output_tokens": 212,
+   "status": "ok",
+   "usd": 0.0002476
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "Ad_128 receives the $80 allocation in Northeast (scope_454), since it is the only confirmed option with cost_per_outcome of 6.29 USD and a featured_bar_substitution_rate of 8.11 percent, which is within the 10 percent limit. Ad_127 is not funded because its outcome is pending at the cutoff, and its substitution rate of 7.27 percent meets the limit but its primary result is unproven. The remaining $80 stays unallocated because the facts do not provide a confirmed second option to fund."
+ },
+ "key": "8cd600afaf2e6e52ad205efceaf41f845d3f64acd9f8dbef028a5abeee738e46",
+ "label": "writer:case_254",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1288,
+  "output_tokens": 212
+ },
+ "usd": 0.0002476
+}

@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1431,
+   "output_tokens": 215,
+   "status": "parse_error",
+   "usd": 0.00026339999999999995
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1689,
+   "output_tokens": 166,
+   "status": "ok",
+   "usd": 0.0002647
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full budget of 135 USD is allocated to ad_102 in Los Angeles (scope_812), the most efficient qualified delivery by cost per fulfilled paid featured-drink order, with a paid pickup cancellation rate of 5.08 percent, under the 8 percent limit. Nothing is funded in scope_813 because it had no room under the scope cap, and no budget is left unallocated."
+ },
+ "key": "86b1baf3940d014b52153288897e3888f18abc3c866c0393ff29917f84fd3377",
+ "label": "writer:case_270",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1689,
+  "output_tokens": 166
+ },
+ "usd": 0.0002647
+}

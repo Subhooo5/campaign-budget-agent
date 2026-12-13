@@ -1,0 +1,94 @@
+{
+ "blocks": [],
+ "booking_options": [
+  "Seattle video: $60, 12 orders, 3/20 uninstalls \u2014 rejected: combined rate over the limit",
+  "Boston text: $60, 8 orders, 1/20 uninstalls",
+  "Two-market bundle: $100, 17 orders, 2/30 uninstalls",
+  "Seattle video + Boston text: $120, 20 orders, 4/40 uninstalls \u2014 rejected: a market over its cap",
+  "Seattle video + Two-market bundle: $160, 29 orders, 5/50 uninstalls \u2014 rejected: overlaps",
+  "Boston text + Two-market bundle: $160, 25 orders, 3/50 uninstalls \u2014 rejected: overlaps",
+  "Seattle video + Boston text + Two-market bundle: $220, 37 orders, 6/70 uninstalls \u2014 rejected: overlaps"
+ ],
+ "case_id": "case_442",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls.",
+   "source": "case_442",
+   "template": "option_standalone"
+  },
+  {
+   "sentence": "Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall.",
+   "source": "case_442",
+   "template": "option_standalone"
+  },
+  {
+   "sentence": "Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7.",
+   "source": "case_442",
+   "template": "option_bundle"
+  },
+  {
+   "sentence": "The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs.",
+   "source": "case_442",
+   "template": "option_bundle_uninstalls"
+  },
+  {
+   "sentence": "Buy each option at most once.",
+   "source": "case_442",
+   "template": "option_once"
+  },
+  {
+   "sentence": "The bundle overlaps both standalone buys.",
+   "source": "case_442",
+   "template": "option_overlap"
+  },
+  {
+   "sentence": "The booking options and projected counts are fixed and cannot be prorated.",
+   "source": "case_442",
+   "template": "option_fixed"
+  },
+  {
+   "sentence": "Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts.",
+   "source": "case_442",
+   "template": "option_rollout_limit"
+  },
+  {
+   "sentence": "There is also a 12% uninstall cap in every funded market.",
+   "source": "case_442",
+   "template": "option_market_cap"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_12",
+   "reason": "secondary result misses the limit",
+   "scope": "scope_293"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_18",
+   "ad-limit_19"
+  ],
+  "as_of": "2026-06-02",
+  "brief": "campaign_03",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_759",
+   "delivery_760",
+   "delivery_761"
+  ],
+  "scopes": [
+   "scope_293",
+   "scope_294"
+  ]
+ },
+ "shared_cap_used": null
+}

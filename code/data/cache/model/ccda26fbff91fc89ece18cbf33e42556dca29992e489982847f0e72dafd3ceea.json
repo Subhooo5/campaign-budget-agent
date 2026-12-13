@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1415,
+   "output_tokens": 622,
+   "status": "ok",
+   "usd": 0.00046530000000000003
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 120 USD budget goes to ad_46 in the Northeast under scope_744, the lowest cost per outcome at 4.71 USD across 68 qualifying outcomes, and its failed guide delivery rate of 4.76 percent is within the limit of 8 percent. ad_46 and ad_47 in scope_745 are not funded because there is no room under the scope cap. No budget is left unallocated. The breakdown that matters is the scope, since results are tracked separately for scope_744 and scope_745."
+ },
+ "key": "ccda26fbff91fc89ece18cbf33e42556dca29992e489982847f0e72dafd3ceea",
+ "label": "writer:case_178",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1415,
+  "output_tokens": 622
+ },
+ "usd": 0.00046530000000000003
+}

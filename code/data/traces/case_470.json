@@ -1,0 +1,94 @@
+{
+ "blocks": [
+  {
+   "ad_id": "ad_101",
+   "disqualified": "net value not positive",
+   "limit_id": "ad-limit_740",
+   "price": 135.0,
+   "projected": 19,
+   "rank": 0.2611111111111111,
+   "scope_id": "scope_564"
+  },
+  {
+   "ad_id": "ad_102",
+   "disqualified": "net value not positive",
+   "limit_id": "ad-limit_742",
+   "price": 135.0,
+   "projected": 14,
+   "rank": 0.32592592592592595,
+   "scope_id": "scope_564"
+  }
+ ],
+ "booking_options": [],
+ "case_id": "case_470",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The reservations are full-budget alternatives.",
+   "source": "case_470",
+   "template": "block_alternatives"
+  },
+  {
+   "sentence": "Use at most one and leave the budget unallocated if neither offers positive net value.",
+   "source": "case_470",
+   "template": "block_positive_net"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $135 booking.",
+   "source": "ad-limit_740",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_740",
+   "template": "l_contribution"
+  },
+  {
+   "sentence": "Signed account finance terms for this full $135 booking.",
+   "source": "ad-limit_742",
+   "template": "l_block_finance"
+  },
+  {
+   "sentence": "Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive.",
+   "source": "ad-limit_742",
+   "template": "l_contribution"
+  }
+ ],
+ "exclusions": [],
+ "min_outcomes": [],
+ "model_queue": [
+  {
+   "sentence": "Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving.",
+   "source": "case_470"
+  }
+ ],
+ "open_dependencies": [],
+ "placement_notes": [],
+ "prose": "model",
+ "question_labels": [
+  [
+   "Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving.",
+   "framing"
+  ]
+ ],
+ "ranking": [],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_740",
+   "ad-limit_742"
+  ],
+  "as_of": "2026-07-24",
+  "brief": "campaign_22",
+  "comparisons": [],
+  "deliveries": [
+   "delivery_1172",
+   "delivery_1173",
+   "delivery_1174"
+  ],
+  "scopes": [
+   "scope_564",
+   "scope_565"
+  ]
+ },
+ "shared_cap_used": null
+}

@@ -1,0 +1,34 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1182,
+   "output_tokens": 356,
+   "status": "ok",
+   "usd": 0.000309
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [
+   {
+    "comparison_id": "ab-test_184",
+    "finding": "arm_01 reached 72 outcomes on $734.34 at $10.20 each, with a 16.67% dealer no show rate (80/480) that meets the <=18% limit. arm_02 reached 156 outcomes on $734.34 at $4.71 each, with a 17.36% dealer no show rate (105/605) that also meets the <=18% limit. Both arms meet the secondary limit. Ad copy and CTA label both differed, so the gap cannot be credited to a single element and the result applies only to the full ads."
+   }
+  ],
+  "rationale": "All $155 is funded for ad_169 in Greater London to minimise cost per attended eligible Kangoo E-Tech test drive, with dealer no show rate at or below 18% as the secondary limit check. Nothing is left unfunded and no budget is held back, since unallocated budget is $0. The client's question about crediting one creative edit cannot be answered as a single-element claim from these facts."
+ },
+ "key": "a7a8315d54d31c67544930149a75fad21c27b15f2e460ef993a112d5f329e472",
+ "label": "writer:case_184",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1182,
+  "output_tokens": 356
+ },
+ "usd": 0.000309
+}

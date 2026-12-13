@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 914,
+   "output_tokens": 328,
+   "status": "parse_error",
+   "usd": 0.0002682
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1285,
+   "output_tokens": 148,
+   "status": "ok",
+   "usd": 0.0002153
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $120 goes to ad_131 in Texas (scope_640), which has the lower cost per verified first sandbox campaign published at 4.96 USD against 6.62 for ad_132, and its first sandbox publish failure rate of 10 percent meets the 10 percent limit. No budget is left unallocated and nothing is unfunded."
+ },
+ "key": "7dd1f75ebe8f46336f86b3b0e32d42d85f75014358604036b131fdb5977820d9",
+ "label": "writer:case_590",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1285,
+  "output_tokens": 148
+ },
+ "usd": 0.0002153
+}

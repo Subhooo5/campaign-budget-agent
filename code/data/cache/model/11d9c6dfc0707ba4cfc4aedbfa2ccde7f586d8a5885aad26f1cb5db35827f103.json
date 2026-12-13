@@ -1,0 +1,58 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 953,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 512,
+   "output_tokens": 196,
+   "status": "ok",
+   "usd": 0.0061586
+  }
+ ],
+ "data": {
+  "frames": [
+   {
+    "cta": [
+     "Read the guide"
+    ],
+    "frame_index": 0,
+    "objects": [
+     "Postman logo",
+     "guide booklet cover",
+     "bank building icon",
+     "dollar coin icon",
+     "bar chart icon",
+     "hexagon icon with checkmark",
+     "orange button"
+    ],
+    "on_screen_text": [
+     "POSTMAN",
+     "A faster way to tame",
+     "API sprawl.",
+     "Platform engineering",
+     "tips for a growing",
+     "API footprint.",
+     "Read the guide",
+     "POSTMAN",
+     "API Platform Engineering:",
+     "From API Sprawl to",
+     "Governed by Default"
+    ],
+    "people": [],
+    "setting": "peach gradient background"
+   }
+  ]
+ },
+ "key": "11d9c6dfc0707ba4cfc4aedbfa2ccde7f586d8a5885aad26f1cb5db35827f103",
+ "label": "media:media/postman/api-platform-guide-908447204974668.jpg",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 953,
+  "cache_write": 0,
+  "input_tokens": 512,
+  "output_tokens": 196
+ },
+ "usd": 0.0061586
+}

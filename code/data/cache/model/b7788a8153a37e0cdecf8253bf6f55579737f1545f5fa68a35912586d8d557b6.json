@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1431,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 1033,
+   "output_tokens": 209,
+   "status": "ok",
+   "usd": 0.0085982
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full 130 USD budget goes to ad_54 in Northeast, which has the lower confirmed cost per outcome at 4.93 USD versus 6.16 USD for ad_55. Both ads meet the secondary limit, with qualified demo no-show rates of 18.42% and 15.69% against a 20% maximum, so ad_54 wins on the primary metric. No budget stays unallocated, and no ad is excluded. The facts contain no past campaign report or comparable benchmark, so that report is not used to guide this plan."
+ },
+ "key": "b7788a8153a37e0cdecf8253bf6f55579737f1545f5fa68a35912586d8d557b6",
+ "label": "writer:case_354",
+ "model": "claude-opus-5-5",
+ "usage": {
+  "cache_read": 1431,
+  "cache_write": 0,
+  "input_tokens": 1033,
+  "output_tokens": 209
+ },
+ "usd": 0.0085982
+}

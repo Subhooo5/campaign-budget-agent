@@ -1,0 +1,29 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 860,
+   "output_tokens": 159,
+   "status": "ok",
+   "usd": 0.00017830000000000002
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "All $145 is funded to ad_114 in the Northeast (scope_617), the variant with the lower primary cost_per_outcome of 4.79 USD against 7.18 USD for ad_113, and it also meets the post-publish verification failure limit of 10 percent at 7 percent. No budget is left unallocated and nothing is excluded, so the full amount goes to this single market."
+ },
+ "key": "ba1c603f0a372d7ea6cef45bfbb26e266479c0c70ac906deb1950798a46f8f32",
+ "label": "writer:case_554",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 860,
+  "output_tokens": 159
+ },
+ "usd": 0.00017830000000000002
+}

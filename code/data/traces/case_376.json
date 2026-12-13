@@ -1,0 +1,102 @@
+{
+ "blocks": [],
+ "booking_options": [],
+ "case_id": "case_376",
+ "creative_gate": [],
+ "directives": [
+  {
+   "sentence": "The reminder placement requires the purple Payment Links title card to be readable.",
+   "source": "ad-limit_839",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A checkout capture cannot fill this slot.",
+   "source": "ad-limit_839",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The reminder placement requires the purple Payment Links title card to be readable.",
+   "source": "ad-limit_841",
+   "template": "l_req_requires"
+  },
+  {
+   "sentence": "A checkout capture cannot fill this slot.",
+   "source": "ad-limit_841",
+   "template": "l_req_cannot"
+  },
+  {
+   "sentence": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list.",
+   "source": "ad-limit_843",
+   "template": "l_req_needs"
+  },
+  {
+   "sentence": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list.",
+   "source": "ad-limit_844",
+   "template": "l_req_needs"
+  }
+ ],
+ "exclusions": [
+  {
+   "ad": "ad_204",
+   "reason": "placement note: a higher-scoring candidate wins",
+   "scope": "scope_1263"
+  }
+ ],
+ "min_outcomes": [],
+ "model_queue": [],
+ "open_dependencies": [],
+ "placement_notes": [
+  {
+   "ad": "ad_204",
+   "excluded_reason": null,
+   "log": [
+    "readable example checkout (copy)",
+    "missing: payment-method list"
+   ],
+   "matched_required": 1,
+   "scope": "scope_1263"
+  },
+  {
+   "ad": "ad_205",
+   "excluded_reason": null,
+   "log": [
+    "readable example checkout (copy)",
+    "payment-method list (tag on_screen_text)"
+   ],
+   "matched_required": 2,
+   "scope": "scope_1263"
+  }
+ ],
+ "prose": "model",
+ "question_labels": [],
+ "ranking": [
+  {
+   "ad": "ad_205",
+   "rank": 7.873913043478261,
+   "scope": "scope_1263"
+  }
+ ],
+ "retrieval": {
+  "ad_limits": [
+   "ad-limit_839",
+   "ad-limit_841",
+   "ad-limit_843",
+   "ad-limit_844"
+  ],
+  "as_of": "2026-10-23",
+  "brief": "campaign_23",
+  "comparisons": [
+   "ab-test_376"
+  ],
+  "deliveries": [
+   "delivery_2212",
+   "delivery_2213",
+   "delivery_2214"
+  ],
+  "scopes": [
+   "scope_1263",
+   "scope_1264"
+  ]
+ },
+ "shared_cap_used": null
+}

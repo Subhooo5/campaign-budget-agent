@@ -1,0 +1,38 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 967,
+   "output_tokens": 232,
+   "status": "parse_error",
+   "usd": 0.0002255
+  },
+  {
+   "attempt": 2,
+   "cache_read": 1280,
+   "cache_write": 0,
+   "input_tokens": 1242,
+   "output_tokens": 181,
+   "status": "ok",
+   "usd": 0.0002275
+  }
+ ],
+ "data": {
+  "copy_edit": null,
+  "copy_edit_requested": false,
+  "findings": [],
+  "rationale": "The full $125 is funded in Twin Cities (scope_943) for ad_11, the only allocation, because it has the most confirmed outcomes (92 versus 40 for ad_09) on the primary metric of max confirmed outcomes. Both ads meet the late gift fulfillment rate limit of 6 percent or less (ad_11 at 3.33, ad_09 at 3.47). No budget is left unallocated and nothing is excluded."
+ },
+ "key": "a6b00704f85c5d832723724c83f86933ff05059aeba8ca841081ea05aeefce47",
+ "label": "writer:case_464",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 1280,
+  "cache_write": 0,
+  "input_tokens": 1242,
+  "output_tokens": 181
+ },
+ "usd": 0.0002275
+}

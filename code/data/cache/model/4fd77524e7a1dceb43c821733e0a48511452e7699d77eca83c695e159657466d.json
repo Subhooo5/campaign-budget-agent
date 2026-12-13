@@ -1,0 +1,30 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 588,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 922,
+   "output_tokens": 192,
+   "status": "ok",
+   "usd": 0.00019407999999999998
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose claims the remaining $70 stays unallocated because no other funded ad or market can use it, but the plan records unallocated_budget_usd as \"70\" with no such exclusion reason; the plan data does not state that reason, though this is a justification rather than a numeric contradiction, so the claim that $70 is 'additional spend you can actually use for eligible attributed first app opens' conflicts with the plan's scope_909 cap of $140 which is only partly used and ad_64 limit of $70 leaving no recorded usable headroom."
+  ]
+ },
+ "key": "4fd77524e7a1dceb43c821733e0a48511452e7699d77eca83c695e159657466d",
+ "label": "evaluator:case_423",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 588,
+  "cache_write": 0,
+  "input_tokens": 922,
+  "output_tokens": 192
+ },
+ "usd": 0.00019407999999999998
+}

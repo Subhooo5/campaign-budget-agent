@@ -1,0 +1,31 @@
+{
+ "attempts": [
+  {
+   "attempt": 1,
+   "cache_read": 518,
+   "cache_write": 0,
+   "errors": [],
+   "input_tokens": 752,
+   "output_tokens": 223,
+   "status": "ok",
+   "usd": 0.00019187999999999999
+  }
+ ],
+ "data": {
+  "consistent": false,
+  "issues": [
+   "Prose says ad_123 in New York is not funded because its ad limit is $0, but the plan data contains no such ad limit; the plan shows ad_123 with a secondary limit of 8.0 and meets_limit true, and no allocation to ad_123 exists, so the stated reason is not supported by the plan data.",
+   "Prose states the total budget is $155, but the plan's allocation of $77 plus unallocated_budget_usd of $78 sums to $155 only if consistent; however the prose's claim that $77 is 'the additional spend you can actually put to work now' is not a data field and the stated $155 total is not present in the plan data."
+  ]
+ },
+ "key": "9e360e978e8af19526e3310c6dcb7bbfc24a588fbb721d3fcbf279bcdc5a5486",
+ "label": "evaluator:case_492",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "cache_read": 518,
+  "cache_write": 0,
+  "input_tokens": 752,
+  "output_tokens": 223
+ },
+ "usd": 0.00019187999999999999
+}
